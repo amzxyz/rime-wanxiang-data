@@ -12053,9 +12053,9 @@ sort: by_weight
 草图	cǎo tú	2634
 草屯	cǎo tún	842
 草湾	cǎo wān	594
-曹魏	cáo wèi	1142
+槽位	cáo wèi	1142
+曹魏	cáo wèi	162
 草味	cǎo wèi	62
-槽位	cáo wèi	62
 草窝	cǎo wō	35
 草屋	cǎo wū	122
 草乌	cǎo wū	116
@@ -86142,8 +86142,8 @@ sort: by_weight
 猛啊	měng a	724
 萌爸	méng bà	558
 梦八	mèng bā	414
-蒙版	méng bǎn	2383
-蒙板	méng bǎn	594
+蒙板	méng bǎn	2383
+蒙版	méng bǎn	594
 盟邦	méng bāng	53
 萌宝	méng bǎo	976
 懵逼	měng bī	5247
@@ -92156,9 +92156,9 @@ sort: by_weight
 泥炉	ní lú	370
 泥螺	ní luó	1228
 逆旅	nì lǚ	936
-尼玛	ní mǎ	10086
+你吗	nǐ ma	10086
 你妈	nǐ mā	5039
-你吗	nǐ ma	540
+尼玛	ní mǎ	540
 你骂	nǐ mà	135
 尼马	ní mǎ	108
 你买	nǐ mǎi	6063
@@ -115441,17 +115441,17 @@ sort: by_weight
 视高	shì gāo	97
 诗稿	shī gǎo	77
 是个	shì gè	194313
-诗歌	shī gē	16971
-十个	shí gè	12352
+十个	shí gè	16971
+诗歌	shī gē	12352
 时隔	shí gé	3981
 师哥	shī gē	1507
+十格	shí gé	420
 事隔	shì gé	408
 失格	shī gé	191
 适格	shì gé	152
 使个	shǐ gè	121
 诗格	shī gé	96
 石阁	shí gé	76
-十格	shí gé	20
 是给	shì gěi	7960
 是跟	shì gēn	4126
 十根	shí gēn	160
@@ -164554,8 +164554,8 @@ sort: by_weight
 再租	zài zū	670
 甾族	zāi zú	636
 在做	zài zuò	33055
-在座	zài zuò	9410
-再做	zài zuò	772
+再做	zài zuò	9410
+在座	zài zuò	772
 再作	zài zuò	392
 再坐	zài zuò	313
 暂按	zàn àn	580
@@ -166188,8 +166188,8 @@ sort: by_weight
 战吗	zhàn ma	1991
 战马	zhàn mǎ	1891
 展卖	zhǎn mài	16
-沾满	zhān mǎn	1432
-占满	zhàn mǎn	863
+占满	zhàn mǎn	1432
+沾满	zhān mǎn	863
 站满	zhàn mǎn	857
 粘满	zhān mǎn	572
 蘸满	zhàn mǎn	430
@@ -198839,8 +198839,8 @@ sort: by_weight
 保险杆	bǎo xiǎn gān	44
 保险杠	bǎo xiǎn gàng	600
 保险股	bǎo xiǎn gǔ	1044
-保鲜罐	bǎo xiān guàn	235
-保险管	bǎo xiǎn guǎn	9
+保险管	bǎo xiǎn guǎn	235
+保鲜罐	bǎo xiān guàn	90
 保险柜	bǎo xiǎn guì	738
 保鲜柜	bǎo xiān guì	549
 宝仙鬼	bǎo xiān guǐ	193
@@ -208287,6 +208287,7 @@ sort: by_weight
 编辑它	biān jí tā	549
 编辑完	biān jí wán	129
 编辑学	biān jí xué	91
+编辑页	biān jí yè	73
 编辑员	biān jí yuán	6
 编辑者	biān jí zhě	308
 编辑中	biān jí zhōng	788
@@ -233592,8 +233593,8 @@ sort: by_weight
 超出的	chāo chū de	734
 超出额	chāo chū é	382
 炒出来	chǎo chū lái	1071
-抄出来	chāo chū lái	513
-吵出来	chǎo chū lái	234
+超出来	chāo chū lái	513
+抄出来	chāo chū lái	234
 超出了	chāo chū le	5718
 炒出了	chǎo chū le	446
 超储率	chāo chǔ lǜ	328
@@ -293615,6 +293616,8 @@ sort: by_weight
 都不缺	dōu bù quē	754
 都不让	dōu bú ràng	1143
 都不如	dōu bù rú	8227
+都不上	dōu bú shàng	311
+都补上	dōu bǔ shàng	282
 都不剩	dōu bú shèng	807
 都不胜	dōu bú shèng	428
 都不是	dōu bú shì	39909
@@ -322877,6 +322880,7 @@ sort: by_weight
 该会吧	gāi huì ba	495
 该回答	gāi huí dá	1064
 该回到	gāi huí dào	684
+改回到	gǎi huí dào	262
 该恢复	gāi huī fù	590
 该会馆	gāi huì guǎn	378
 该回归	gāi huí guī	648
@@ -613373,7 +613377,8 @@ sort: by_weight
 他累了	tā lèi le	688
 她累了	tā lèi le	524
 他泪水	tā lèi shuǐ	288
-他累死	tā lèi sǐ	1053
+他类似	tā lèi sì	1053
+他累死	tā lèi sǐ	232
 他勒死	tā lēi sǐ	185
 他雷霆	tā léi tíng	266
 他肋下	tā lèi xià	234
@@ -646227,6 +646232,8 @@ sort: by_weight
 完了说	wán le shuō	734
 玩乐团	wán lè tuán	603
 玩了玩	wán le wán	173
+玩了下	wán le xià	498
+完了下	wán le xià	222
 弯了腰	wān le yāo	35
 完了再	wán le zài	1102
 完了这	wán le zhè	1152
@@ -742707,6 +742714,7 @@ sort: by_weight
 用住了	yòng zhù le	508
 拥住了	yōng zhù le	171
 永住权	yǒng zhù quán	338
+用注释	yòng zhù shì	333
 咏竹诗	yǒng zhú shī	207
 用砖砌	yòng zhuān qì	50
 用装了	yòng zhuāng le	513
@@ -747944,6 +747952,8 @@ sort: by_weight
 有些急	yǒu xiē jí	35
 有些紧	yǒu xiē jǐn	41
 有些苦	yǒu xiē kǔ	878
+有些宽	yǒu xiē kuān	64
+有些款	yǒu xiē kuǎn	32
 又写了	yòu xiě le	810
 又歇了	yòu xiē le	323
 又谢了	yòu xiè le	213
@@ -788591,6 +788601,7 @@ sort: by_weight
 祝自己	zhù zì jǐ	166
 住自己	zhù zì jǐ	135
 竹子脚	zhú zi jiǎo	464
+逐字节	zhú zì jié	155
 诸子阶	zhū zǐ jiē	76
 竹子坑	zhú zi kēng	207
 竹子里	zhú zi lǐ	464
@@ -1455552,7 +1455563,6 @@ sort: by_weight
 人合作对策	rén hé zuò duì cè	10
 人狠话不多	rén hěn huà bù duō	10
 仁恒江湾城	rén héng jiāng wān chéng	10
-仁后真耶子	rén hòu zhēn yé zǐ	10
 人活天地间	rén huó tiān dì jiān	10
 人活一辈子	rén huó yí bèi zi	10
 人活一口气	rén huó yì kǒu qì	10
@@ -1455569,7 +1455579,6 @@ sort: by_weight
 人间有情天	rén jiān yǒu qíng tiān	10
 人间重晚晴	rén jiān zhòng wǎn qíng	10
 认缴出资额	rèn jiǎo chū zī é	10
-人杰地灵灵	rén jié dì líng líng	10
 人境庐主人	rén jìng lú zhǔ rén	10
 人就是江湖	rén jiù shì jiāng hú	10
 人居环境奖	rén jū huán jìng jiǎng	10
@@ -1455579,8 +1455588,6 @@ sort: by_weight
 认可和尊重	rèn kě hé zūn zhòng	10
 仁科环形山	rén kē huán xíng shān	10
 仁科纪念奖	rén kē jì niàn jiǎng	10
-仁科记念赏	rén kē jì niàn shǎng	10
-仁科沙也加	rén kē shā yě jiā	10
 人口稠密区	rén kǒu chóu mì qū	10
 人口的变化	rén kǒu de biàn huà	10
 人口的聚集	rén kǒu de jù jí	10
