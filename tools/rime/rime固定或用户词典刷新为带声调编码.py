@@ -165,13 +165,67 @@ SPECIAL_RULES = {
 CUSTOM_PHRASE_FILE = "词组.dict.yaml"
 
 
+class _PreferredPhrases:
+    """手工词重叠时，长词先占位，等长按词表中首次出现的顺序占位。"""
+
+    def __init__(self):
+        self._order = {}
+        self._lengths_by_initial = {}
+
+    def update(self, phrases):
+        for word in phrases:
+            if word not in self._order:
+                self._order[word] = len(self._order)
+                self._lengths_by_initial.setdefault(word[0], set()).add(len(word))
+
+    def split(self, text):
+        if len(text) < 2 or not self._order:
+            return text
+
+        matches = []
+        text_length = len(text)
+        for start, initial in enumerate(text):
+            for length in self._lengths_by_initial.get(initial, ()):
+                end = start + length
+                if end <= text_length:
+                    order = self._order.get(text[start:end])
+                    if order is not None:
+                        matches.append((-length, order, start))
+        if not matches:
+            return text
+
+        occupied = bytearray(text_length)
+        selected = []
+        for negative_length, _, start in sorted(matches):
+            length = -negative_length
+            end = start + length
+            if any(occupied[start:end]):
+                continue
+            occupied[start:end] = b'\x01' * length
+            selected.append((start, end))
+
+        pieces = []
+        cursor = 0
+        for start, end in sorted(selected):
+            if cursor < start:
+                pieces.append(text[cursor:start])
+            pieces.append(text[start:end])
+            cursor = end
+        if cursor < text_length:
+            pieces.append(text[cursor:])
+        return pieces
+
+
+_preferred_phrases = _PreferredPhrases()
+
+
 def _load_custom_pinyin_file(path: str, s_map: dict, p_map: dict) -> tuple[int, int]:
     """读取单个自定义拼音文件；后加载的数据覆盖先加载的数据。"""
     single_count = 0
     phrase_count = 0
 
     with open(path, encoding="utf-8") as f:
-        for raw in f:
+        for line_number, raw in enumerate(f, 1):
             line = raw.rstrip("\n")
             if not line or line.startswith("#"):
                 continue
@@ -192,9 +246,10 @@ def _load_custom_pinyin_file(path: str, s_map: dict, p_map: dict) -> tuple[int, 
             if len(word) == 1:
                 s_map[ord(word)] = ",".join(plist)
                 single_count += 1
+            elif len(plist) != len(word):
+                print(f"[WARN] {path}:{line_number} 拼音音节数与词长不一致，已跳过")
             else:
-                # pypinyin.load_phrases_dict 要求：
-                # {"重庆": [["chóng"], ["qìng"]]}
+                # 保留词条首次出现的顺序，同词读音由最后一条更新。
                 p_map[word] = [[p] for p in plist]
                 phrase_count += 1
 
@@ -209,7 +264,8 @@ def load_custom_pinyin_from_directory(directory: str):
       1. 目录内普通 .txt / .yaml 文件（按文件名排序，保证结果稳定）
       2. 词组.dict.yaml 最后加载，作为词组拼音最终覆盖层
 
-    同一个词重复定义时，后加载的定义覆盖前面的定义。
+    手工词重叠时长词优先，等长按首次出现的顺序。同词读音取最后一条。
+    手工词锁定的区段交给 pypinyin 单独转换，未覆盖的区段照常分词。
     """
     s_map, p_map = {}, {}
 
@@ -243,9 +299,9 @@ def load_custom_pinyin_from_directory(directory: str):
             override_path, s_map, p_map
         )
 
-    # 所有自定义数据一次性覆盖 pypinyin 内置数据。
     if p_map:
         load_phrases_dict(p_map)
+        _preferred_phrases.update(p_map)
         print(
             f"✓ 词组拼音加载 {len(p_map)} 条"
             f"（普通层 {normal_phrase}，"
@@ -338,7 +394,7 @@ def mixed_word_pinyin(word):
             pys = [
                 x[0]
                 for x in pinyin(
-                    "".join(han_buffer),
+                    _preferred_phrases.split("".join(han_buffer)),
                     style=PINYIN_STYLE,
                     heteronym=False
                 )
@@ -615,7 +671,7 @@ def process_files(path_in: str, path_out: str):
 if __name__ == "__main__":
     input_dir  = "/home/amz/Documents/输入法方案/原始词库"
     output_dir = "/home/amz/Documents/输入法方案/rime-wanxiang-data/dicts"
-    custom_dir = "pinyin_data"
+    custom_dir = str(_REPO_ROOT / "pinyin_data")
 
     load_custom_pinyin_from_directory(custom_dir)
     process_files(input_dir, output_dir)
