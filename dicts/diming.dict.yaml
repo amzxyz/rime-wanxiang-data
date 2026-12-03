@@ -1645,7 +1645,6 @@ sort: by_weight
 蚌谷乡	bàng gǔ xiāng	10
 邦均镇	bāng jūn zhèn	10
 榜罗镇	bǎng luó zhèn	283
-蚌山区	bàng shān qū	160
 榜山镇	bǎng shān zhèn	10
 浜松市	bāng sōng shì	369
 榜头镇	bǎng tóu zhèn	10
@@ -2035,6 +2034,7 @@ sort: by_weight
 本庄市	běn zhuāng shì	549
 本庄镇	běn zhuāng zhèn	10
 蚌埠市	bèng bù shì	26
+蚌山区	bèng shān qū	160
 碧安乡	bì ān xiāng	10
 必背镇	bì bèi zhèn	10
 碧波镇	bì bō zhèn	10
@@ -3946,7 +3946,6 @@ sort: by_weight
 大将站	dà jiàng zhàn	129
 大将镇	dà jiàng zhèn	78
 大江镇	dà jiāng zhèn	56
-大觉寺	dà jiào sì	173
 大角县	dà jiǎo xiàn	308
 大角站	dà jiǎo zhàn	117
 大交镇	dà jiāo zhèn	72
@@ -3966,6 +3965,7 @@ sort: by_weight
 大荆镇	dà jīng zhèn	10
 大具乡	dà jù xiāng	53
 达居乡	dá jū xiāng	10
+大觉寺	dà jué sì	173
 大均乡	dà jūn xiāng	79
 达卡市	dá kǎ shì	296
 达卡乡	dá kǎ xiāng	10
@@ -64942,7 +64942,7 @@ sort: by_weight
 韦南戈县	wéi nán gē xiàn	10
 渭南韩城	wèi nán hán chéng	10
 渭南合阳	wèi nán hé yáng	10
-渭南华阴	wèi nán huá yīn	10
+渭南华阴	wèi nán huà yīn	10
 渭南华州	wèi nán huá zhōu	10
 渭南临渭	wèi nán lín wèi	10
 渭南南站	wèi nán nán zhàn	162
@@ -73795,7 +73795,7 @@ sort: by_weight
 云南丽江	yún nán lì jiāng	10
 云南临沧	yún nán lín cāng	10
 云南普洱	yún nán pǔ ěr	10
-云南曲靖	yún nán qǔ jìng	10
+云南曲靖	yún nán qū jìng	10
 云南乡镇	yún nán xiāng zhèn	10
 云南驿镇	yún nán yì zhèn	10
 云南玉溪	yún nán yù xī	10
@@ -76481,7 +76481,7 @@ sort: by_weight
 祖师庙镇	zǔ shī miào zhèn	10
 祖营坞村	zǔ yíng wù cūn	10
 祖元福村	zǔ yuán fú cūn	10
-钻石山站	zuān shí shān zhàn	603
+钻石山站	zuàn shí shān zhàn	603
 钻天咀村	zuān tiān jǔ cūn	10
 醉观公园	zuì guān gōng yuán	256
 最良新村	zuì liáng xīn cūn	10
@@ -79925,7 +79925,7 @@ sort: by_weight
 七星岗街道	qī xīng gǎng jiē dào	10
 七星泡农场	qī xīng pào nóng chǎng	10
 七星区街道	qī xīng qū jiē dào	10
-七一路街道	qī yí lù jiē dào	10
+七一路街道	qī yī lù jiē dào	10
 祁州路街道	qí zhōu lù jiē dào	10
 恰尔巴格乡	qià ěr bā gé xiāng	10
 恰尔巴格镇	qià ěr bā gé zhèn	10
@@ -81218,7 +81218,7 @@ sort: by_weight
 五泄风景区	wǔ xiè fēng jǐng qū	10
 五星街街道	wǔ xīng jiē jiē dào	10
 舞阳坝街道	wǔ yáng bà jiē dào	10
-五一路街道	wǔ yí lù jiē dào	10
+五一路街道	wǔ yī lù jiē dào	10
 无影山街道	wú yǐng shān jiē dào	10
 五指峰林场	wǔ zhǐ fēng lín chǎng	10
 吴忠红寺堡	wú zhōng hóng sì bǔ	10
@@ -81306,7 +81306,7 @@ sort: by_weight
 西霞院街道	xī xiá yuàn jiē dào	10
 西乡塘街道	xī xiāng táng jiē dào	10
 夕阳彝族乡	xī yáng yí zú xiāng	10
-西一路街道	xī yí lù jiē dào	10
+西一路街道	xī yī lù jiē dào	10
 希依提墩乡	xī yī tí dūn xiāng	10
 西营城街道	xī yíng chéng jiē dào	10
 西营门街道	xī yíng mén jiē dào	10
@@ -82028,7 +82028,7 @@ sort: by_weight
 云南临沧市	yún nán lín cāng shì	10
 云南路街道	yún nán lù jiē dào	10
 云南普洱市	yún nán pǔ ěr shì	10
-云南曲靖市	yún nán qǔ jìng shì	10
+云南曲靖市	yún nán qū jìng shì	10
 云南玉溪市	yún nán yù xī shì	10
 云南昭通市	yún nán zhāo tōng shì	10
 云鹏道街道	yún péng dào jiē dào	10
@@ -82644,7 +82644,7 @@ sort: by_weight
 本溪市平山区	běn xī shì píng shān qū	10
 本溪市溪湖区	běn xī shì xī hú qū	10
 本溪望溪公园	běn xī wàng xī gōng yuán	10
-蚌埠市蚌山区	bèng bù shì bàng shān qū	10
+蚌埠市蚌山区	bèng bù shì bèng shān qū	10
 蚌埠市固镇县	bèng bù shì gù zhèn xiàn	10
 蚌埠市淮上区	bèng bù shì huái shàng qū	10
 蚌埠市怀远县	bèng bù shì huái yuǎn xiàn	10
