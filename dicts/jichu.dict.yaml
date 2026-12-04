@@ -24994,6 +24994,7 @@ sort: by_weight
 刀座	dāo zuò	69
 倒座	dào zuò	9
 稻作	dào zuò	7
+的啊	de a	15341
 的爱	de ài	2421
 德安	dé ān	72
 德昂	dé áng	19
@@ -38699,7 +38700,7 @@ sort: by_weight
 该奖	gāi jiǎng	775
 该叫	gāi jiào	232
 改叫	gǎi jiào	94
-该教	gāi jiào	75
+该教	gāi jiāo	75
 该交	gāi jiāo	60
 该节	gāi jié	1246
 该届	gāi jiè	904
@@ -61960,7 +61961,7 @@ sort: by_weight
 叫到	jiào dào	1356
 叫道	jiào dào	1196
 交道	jiāo dào	546
-教到	jiào dào	335
+教到	jiāo dào	335
 浇到	jiāo dào	257
 礁岛	jiāo dǎo	154
 铰刀	jiǎo dāo	94
@@ -62110,7 +62111,7 @@ sort: by_weight
 叫号	jiào hào	1369
 姣好	jiāo hǎo	640
 交好	jiāo hǎo	480
-教好	jiào hǎo	160
+教好	jiāo hǎo	160
 娇好	jiāo hǎo	128
 交合	jiāo hé	619
 胶合	jiāo hé	477
@@ -62425,7 +62426,7 @@ sort: by_weight
 叫起	jiào qǐ	373
 娇气	jiāo qì	244
 胶漆	jiāo qī	195
-教起	jiào qǐ	174
+教起	jiāo qǐ	174
 交齐	jiāo qí	155
 角旗	jiǎo qí	140
 骄气	jiāo qì	126
@@ -62433,7 +62434,7 @@ sort: by_weight
 交契	jiāo qì	102
 角器	jiǎo qì	58
 叫气	jiào qì	55
-教棋	jiào qí	35
+教棋	jiāo qí	35
 交钱	jiāo qián	6745
 较前	jiào qián	788
 较浅	jiào qiǎn	329
@@ -62634,7 +62635,7 @@ sort: by_weight
 交完	jiāo wán	584
 叫完	jiào wán	364
 胶丸	jiāo wán	291
-教完	jiào wán	232
+教完	jiāo wán	232
 交往	jiāo wǎng	9439
 较旺	jiào wàng	986
 矫枉	jiǎo wǎng	869
@@ -62813,7 +62814,7 @@ sort: by_weight
 矫诏	jiǎo zhào	277
 叫着	jiào zhe	1906
 教者	jiào zhě	634
-教着	jiào zhe	178
+教着	jiāo zhe	178
 较真	jiào zhēn	4047
 叫阵	jiào zhèn	94
 矫正	jiǎo zhèng	8874
@@ -71098,7 +71099,7 @@ sort: by_weight
 龈交	kěn jiāo	392
 肯叫	kěn jiào	73
 肯交	kěn jiāo	73
-肯教	kěn jiào	73
+肯教	kěn jiāo	73
 垦垦	kěn kěn	10
 肯来	kěn lái	63
 啃老	kěn lǎo	1535
@@ -73656,7 +73657,7 @@ sort: by_weight
 来见	lái jiàn	376
 来讲	lái jiǎng	59249
 来叫	lái jiào	1454
-来教	lái jiào	1045
+来教	lái jiāo	1045
 来接	lái jiē	2901
 来届	lái jiè	666
 赖姐	lài jiě	235
@@ -81760,7 +81761,7 @@ sort: by_weight
 乱讲	luàn jiǎng	465
 乱叫	luàn jiào	609
 乱交	luàn jiāo	166
-乱教	luàn jiào	132
+乱教	luàn jiāo	132
 乱接	luàn jiē	82
 栾姐	luán jiě	4
 孪晶	luán jīng	495
@@ -85267,7 +85268,7 @@ sort: by_weight
 没交	méi jiāo	487
 没叫	méi jiào	216
 煤焦	méi jiāo	97
-没教	méi jiào	77
+没教	méi jiāo	77
 眉胶	méi jiāo	74
 美脚	měi jiǎo	61
 没脚	méi jiǎo	48
@@ -90779,7 +90780,7 @@ sort: by_weight
 南郊	nán jiāo	686
 南角	nán jiǎo	257
 难嚼	nán jiáo	234
-难教	nán jiào	208
+难教	nán jiāo	208
 南峤	nán jiào	57
 难解	nán jiě	820
 南街	nán jiē	178
@@ -91850,7 +91851,7 @@ sort: by_weight
 能讲	néng jiǎng	175
 能叫	néng jiào	1366
 能交	néng jiāo	549
-能教	néng jiào	128
+能教	néng jiāo	128
 能接	néng jiē	694
 能阶	néng jiē	417
 能解	néng jiě	333
@@ -124138,6 +124139,7 @@ sort: by_weight
 嗍面	suō miàn	233
 所灭	suǒ miè	421
 索命	suǒ mìng	402
+锁模	suǒ mó	344
 所谋	suǒ móu	66
 索姆	suǒ mǔ	85
 唢呐	suǒ nà	1680
@@ -141519,7 +141521,7 @@ sort: by_weight
 鲜椒	xiān jiāo	135
 显教	xiǎn jiào	131
 现浇	xiàn jiāo	119
-先教	xiān jiào	95
+先教	xiān jiāo	95
 线椒	xiàn jiāo	84
 先叫	xiān jiào	76
 闲角	xián jiǎo	62
@@ -152881,7 +152883,7 @@ sort: by_weight
 要交	yào jiāo	3922
 要角	yào jiǎo	449
 要叫	yào jiào	359
-要教	yào jiào	287
+要教	yào jiāo	287
 腰胶	yāo jiāo	126
 咬胶	yǎo jiāo	69
 咬脚	yǎo jiǎo	52
@@ -164318,7 +164320,7 @@ sort: by_weight
 再降	zài jiàng	373
 再叫	zài jiào	732
 在叫	zài jiào	496
-再教	zài jiào	292
+再教	zài jiāo	292
 在教	zài jiào	233
 再交	zài jiāo	186
 再接	zài jiē	631
@@ -173606,7 +173608,8 @@ sort: by_weight
 珠兰	zhū lán	51
 逐浪	zhú làng	204
 柱廊	zhù láng	194
-筑牢	zhù láo	144
+筑牢	zhù láo	182
+煮老	zhǔ lǎo	144
 助老	zhù lǎo	141
 朱老	zhū lǎo	130
 祝老	zhù lǎo	105
@@ -186684,7 +186687,7 @@ sort: by_weight
 把你家	bǎ nǐ jiā	386
 把你叫	bǎ nǐ jiào	616
 把你交	bǎ nǐ jiāo	505
-把你教	bǎ nǐ jiào	338
+把你教	bǎ nǐ jiāo	338
 把你借	bǎ nǐ jiè	436
 把你就	bǎ nǐ jiù	454
 把你开	bǎ nǐ kāi	572
@@ -190636,7 +190639,7 @@ sort: by_weight
 把丈夫	bǎ zhàng fū	675
 把长官	bǎ zhǎng guān	382
 把账号	bǎ zhàng hào	630
-把帐号	bǎ zhàng hào	505
+把账号	bǎ zhàng hào	505
 把账户	bǎ zhàng hù	544
 把帐结	bǎ zhàng jié	428
 把章节	bǎ zhāng jié	300
@@ -208480,7 +208483,7 @@ sort: by_weight
 变焦比	biàn jiāo bǐ	450
 边叫边	biān jiào biān	16
 边搅边	biān jiǎo biān	14
-边教边	biān jiào biān	13
+边教边	biān jiāo biān	13
 边角边	biān jiǎo biān	12
 编教材	biān jiào cái	693
 边角处	biān jiǎo chù	598
@@ -217549,7 +217552,7 @@ sort: by_weight
 不好记	bù hǎo jì	236
 不好嫁	bù hǎo jià	680
 不好讲	bù hǎo jiǎng	675
-不好教	bù hǎo jiào	549
+不好教	bù hǎo jiāo	549
 不好接	bù hǎo jiē	25
 不好解	bù hǎo jiě	22
 不好进	bù hǎo jìn	760
@@ -217921,7 +217924,7 @@ sort: by_weight
 不会将	bú huì jiāng	851
 不会降	bú huì jiàng	541
 不会叫	bú huì jiào	909
-不会教	bú huì jiào	749
+不会教	bú huì jiāo	749
 不会借	bú huì jiè	670
 不会解	bú huì jiě	39
 不会救	bú huì jiù	616
@@ -219038,7 +219041,7 @@ sort: by_weight
 不肯给	bù kěn gěi	896
 不肯交	bù kěn jiāo	52
 不肯叫	bù kěn jiào	52
-不肯教	bù kěn jiào	52
+不肯教	bù kěn jiāo	52
 不肯接	bù kěn jiē	828
 不肯来	bù kěn lái	44
 不啃老	bù kěn lǎo	594
@@ -223952,7 +223955,7 @@ sort: by_weight
 不用减	bú yòng jiǎn	576
 不用讲	bú yòng jiǎng	292
 不用交	bú yòng jiāo	968
-不用教	bú yòng jiào	578
+不用教	bú yòng jiāo	578
 不用接	bú yòng jiē	35
 不用开	bú yòng kāi	932
 不用看	bú yòng kàn	3357
@@ -251075,7 +251078,7 @@ sort: by_weight
 从美国	cóng měi guó	2270
 从美好	cóng měi hǎo	410
 从没将	cóng méi jiāng	243
-从没教	cóng méi jiào	270
+从没教	cóng méi jiāo	270
 从没进	cóng méi jìn	598
 从没看	cóng méi kàn	760
 从煤矿	cóng méi kuàng	364
@@ -252383,7 +252386,7 @@ sort: by_weight
 从未化	cóng wèi huà	302
 从未回	cóng wèi huí	536
 从未叫	cóng wèi jiào	378
-从未教	cóng wèi jiào	266
+从未教	cóng wèi jiāo	266
 从未尽	cóng wèi jìn	292
 从未开	cóng wèi kāi	680
 从未看	cóng wèi kàn	819
@@ -325031,7 +325034,7 @@ sort: by_weight
 盖章垫	gài zhāng diàn	52
 盖章费	gài zhāng fèi	171
 该账号	gāi zhàng hào	724
-该帐号	gāi zhàng hào	513
+该账号	gāi zhàng hào	513
 盖章后	gài zhāng hòu	66
 该账户	gāi zhàng hù	801
 盖章件	gài zhāng jiàn	19
@@ -333663,7 +333666,7 @@ sort: by_weight
 给你花	gěi nǐ huā	738
 给你寄	gěi nǐ jì	734
 给你讲	gěi nǐ jiǎng	1161
-给你教	gěi nǐ jiào	486
+给你教	gěi nǐ jiāo	486
 给你开	gěi nǐ kāi	43
 给你看	gěi nǐ kàn	4186
 给你砍	gěi nǐ kǎn	396
@@ -333960,7 +333963,7 @@ sort: by_weight
 给我滚	gěi wǒ gǔn	204
 给我花	gěi wǒ huā	693
 给我讲	gěi wǒ jiǎng	1919
-给我教	gěi wǒ jiào	504
+给我教	gěi wǒ jiāo	504
 给我看	gěi wǒ kàn	3008
 给我哭	gěi wǒ kū	459
 给我了	gěi wǒ le	1215
@@ -350676,7 +350679,7 @@ sort: by_weight
 还没讲	hái méi jiǎng	66
 还没交	hái méi jiāo	670
 还没叫	hái méi jiào	433
-还没教	hái méi jiào	52
+还没教	hái méi jiāo	52
 还没结	hái méi jié	68
 还没接	hái méi jiē	9
 还没进	hái méi jìn	1040
@@ -351254,7 +351257,8 @@ sort: by_weight
 还是也	hái shì yě	720
 海事业	hǎi shì yè	505
 海石一	hǎi shí yī	238
-还是硬	hái shì yìng	1012
+还适应	hái shì yìng	1012
+还是硬	hái shì yìng	301
 还是用	hái shì yòng	5875
 还是有	hái shì yǒu	31767
 还是与	hái shì yǔ	981
@@ -411183,7 +411187,7 @@ sort: by_weight
 将账簿	jiāng zhàng bù	288
 将丈夫	jiāng zhàng fū	598
 将账号	jiāng zhàng hào	594
-将帐号	jiāng zhàng hào	342
+将账号	jiāng zhàng hào	342
 将账户	jiāng zhàng hù	603
 将涨价	jiāng zhǎng jià	495
 将蟑螂	jiāng zhāng láng	374
@@ -411896,7 +411900,7 @@ sort: by_weight
 胶澳租	jiāo ào zū	486
 叫爸爸	jiào bà ba	782
 叫爸妈	jiào bà mā	554
-教爸妈	jiào bà mā	42
+教爸妈	jiāo bà mā	42
 叫白虎	jiào bái hǔ	342
 交白卷	jiāo bái juàn	242
 焦白术	jiāo bái zhú	279
@@ -411953,7 +411957,7 @@ sort: by_weight
 搅拌桩	jiǎo bàn zhuāng	297
 搅拌子	jiǎo bàn zǐ	310
 叫保安	jiào bǎo ān	82
-教宝宝	jiào bǎo bao	734
+教宝宝	jiāo bǎo bao	734
 叫宝宝	jiào bǎo bao	479
 叫宝贝	jiào bǎo bèi	495
 交保费	jiāo bǎo fèi	778
@@ -411986,7 +411990,7 @@ sort: by_weight
 交表示	jiāo biǎo shì	342
 胶别多	jiāo bié duō	32
 叫别人	jiào bié rén	1008
-教别人	jiào bié rén	317
+教别人	jiāo bié rén	317
 角滨路	jiǎo bīn lù	266
 浇冰机	jiāo bīng jī	71
 脚冰凉	jiǎo bīng liáng	1035
@@ -412006,11 +412010,11 @@ sort: by_weight
 搅不动	jiǎo bú dòng	81
 胶不够	jiāo bú gòu	40
 叫不惯	jiào bú guàn	52
-教不好	jiào bù hǎo	765
+教不好	jiāo bù hǎo	765
 教不会	jiāo bú huì	684
 叫不叫	jiào bú jiào	210
 交不交	jiāo bù jiāo	125
-教不教	jiào bú jiào	100
+教不教	jiāo bù jiāo	100
 教不倦	jiào bú juàn	225
 搅不开	jiǎo bù kāi	81
 脚步快	jiǎo bù kuài	472
@@ -412071,7 +412075,7 @@ sort: by_weight
 交叉沟	jiāo chā gōu	162
 交叉骨	jiāo chā gǔ	396
 交叉合	jiāo chā hé	121
-教插花	jiào chā huā	41
+教插花	jiāo chā huā	41
 交叉肌	jiāo chā jī	99
 交叉积	jiāo chā jī	65
 交叉剪	jiāo chā jiǎn	50
@@ -412109,7 +412113,7 @@ sort: by_weight
 交差了	jiāo chāi le	594
 交肠病	jiāo cháng bìng	45
 交场费	jiāo chǎng fèi	35
-教唱歌	jiào chàng gē	477
+教唱歌	jiāo chàng gē	477
 较常见	jiào cháng jiàn	1323
 教场街	jiào chǎng jiē	238
 校场街	jiào chǎng jiē	52
@@ -412183,7 +412187,7 @@ sort: by_weight
 角川洲	jiǎo chuān zhōu	324
 椒疮病	jiāo chuāng bìng	45
 叫床声	jiào chuáng shēng	25
-教吹箫	jiào chuī xiāo	400
+教吹箫	jiāo chuī xiāo	400
 叫春声	jiào chūn shēng	76
 缴存额	jiǎo cún é	28
 缴存人	jiǎo cún rén	603
@@ -412210,7 +412214,7 @@ sort: by_weight
 交大附	jiāo dà fù	3
 叫大哥	jiào dà gē	594
 脚打滑	jiǎo dǎ huá	66
-教大家	jiào dà jiā	3520
+教大家	jiāo dà jiā	3520
 交答卷	jiāo dá juàn	356
 脚打开	jiǎo dǎ kāi	648
 较大了	jiào dà le	814
@@ -412296,7 +412300,7 @@ sort: by_weight
 较低的	jiào dī de	6264
 娇滴滴	jiāo dī dī	446
 叫滴滴	jiào dī dī	401
-教弟弟	jiào dì di	361
+教弟弟	jiāo dì di	361
 较低端	jiào dī duān	652
 交底会	jiāo dǐ huì	6
 较低级	jiào dī jí	47
@@ -412400,7 +412404,7 @@ sort: by_weight
 焦耳热	jiāo ěr rè	392
 骄儿诗	jiāo ér shī	117
 叫儿子	jiào ér zi	644
-教儿子	jiào ér zi	524
+教儿子	jiāo ér zi	524
 叫法吧	jiào fǎ ba	306
 交罚款	jiāo fá kuǎn	342
 缴罚款	jiǎo fá kuǎn	308
@@ -412411,7 +412415,7 @@ sort: by_weight
 交房贷	jiāo fáng dài	28
 脚放低	jiǎo fàng dī	53
 椒房殿	jiāo fáng diàn	513
-教方法	jiào fāng fǎ	684
+教方法	jiāo fāng fǎ	684
 交房费	jiāo fáng fèi	387
 交房后	jiāo fáng hòu	549
 教坊记	jiào fāng jì	243
@@ -412490,7 +412494,7 @@ sort: by_weight
 焦港河	jiāo gǎng hé	52
 焦岗湖	jiāo gǎng hú	9
 脚刚迈	jiǎo gāng mài	418
-教钢琴	jiào gāng qín	504
+教钢琴	jiāo gāng qín	504
 角钢塔	jiǎo gāng tǎ	94
 交稿吧	jiāo gǎo ba	698
 较高的	jiào gāo de	16805
@@ -412833,7 +412837,7 @@ sort: by_weight
 叫几声	jiào jǐ shēng	680
 交击声	jiāo jī shēng	342
 交际时	jiāo jì shí	500
-教技术	jiào jì shù	572
+教技术	jiāo jì shù	572
 教祭司	jiào jì sī	464
 交际舞	jiāo jì wǔ	50
 嚼几下	jiáo jǐ xià	508
@@ -412884,10 +412888,10 @@ sort: by_weight
 角角上	jiǎo jiǎo shàng	356
 交交手	jiāo jiāo shǒu	6
 浇浇水	jiāo jiāo shuǐ	549
-教教他	jiào jiāo tā	585
-教教她	jiào jiāo tā	448
+教教他	jiāo jiao tā	585
+教教她	jiāo jiao tā	448
 搅搅糖	jiǎo jiǎo táng	364
-教教我	jiào jiāo wǒ	496
+教教我	jiāo jiao wǒ	496
 交交心	jiāo jiāo xīn	356
 佼佼者	jiǎo jiǎo zhě	5263
 姣姣者	jiāo jiāo zhě	364
@@ -413023,7 +413027,7 @@ sort: by_weight
 叫老了	jiào lǎo le	436
 叫老婆	jiào lǎo pó	626
 叫老人	jiào lǎo rén	450
-教老人	jiào lǎo rén	42
+教老人	jiāo lǎo rén	42
 叫老师	jiào lǎo shī	675
 焦老师	jiāo lǎo shī	331
 交了吧	jiāo le ba	454
@@ -413188,7 +413192,7 @@ sort: by_weight
 椒麻酱	jiāo má jiàng	58
 脚麻了	jiǎo má le	31
 叫妈妈	jiào mā ma	855
-教妈妈	jiào mā ma	464
+教妈妈	jiāo mā ma	464
 叫骂声	jiào mà shēng	119
 椒麻味	jiāo má wèi	84
 椒麻油	jiāo má yóu	58
@@ -413251,7 +413255,7 @@ sort: by_weight
 较耐寒	jiào nài hán	468
 较耐旱	jiào nài hàn	342
 叫奶奶	jiào nǎi nai	590
-教奶奶	jiào nǎi nai	42
+教奶奶	jiāo nǎi nai	42
 较耐阴	jiào nài yīn	13
 较难的	jiào nán de	279
 胶南的	jiāo nán de	3
@@ -413283,7 +413287,7 @@ sort: by_weight
 教你了	jiāo nǐ le	572
 叫你妈	jiào nǐ mā	47
 叫你们	jiào nǐ men	342
-教你们	jiào nǐ men	308
+教你们	jiāo nǐ men	308
 叫你呢	jiào nǐ ne	52
 叫你声	jiào nǐ shēng	310
 教你挑	jiāo nǐ tiāo	450
@@ -413311,7 +413315,7 @@ sort: by_weight
 脚扭了	jiǎo niǔ le	518
 脚扭伤	jiǎo niǔ shāng	53
 教弩台	jiào nǔ tái	248
-教女儿	jiào nǚ er	626
+教女儿	jiāo nǚ er	626
 焦女士	jiāo nǚ shì	288
 娇女诗	jiāo nǚ shī	122
 交女友	jiāo nǚ yǒu	580
@@ -413366,7 +413370,7 @@ sort: by_weight
 角旗杆	jiǎo qí gān	35
 交期快	jiāo qī kuài	162
 叫起来	jiào qǐ lái	813
-教起来	jiào qǐ lái	518
+教起来	jiāo qǐ lái	518
 娇气了	jiāo qì le	567
 交齐了	jiāo qí le	369
 搅起了	jiǎo qǐ le	195
@@ -413577,7 +413581,7 @@ sort: by_weight
 叫兽吧	jiào shòu ba	432
 教授吧	jiào shòu ba	270
 脚手板	jiǎo shǒu bǎn	369
-教授法	jiāo shòu fǎ	31
+教授法	jiào shòu fǎ	31
 交首付	jiāo shǒu fù	608
 交手过	jiāo shǒu guò	648
 教授会	jiào shòu huì	320
@@ -413587,23 +413591,23 @@ sort: by_weight
 脚手架	jiǎo shǒu jià	801
 教授家	jiào shòu jiā	608
 交手了	jiāo shǒu le	742
-教授了	jiāo shòu le	418
+教授了	jiào shòu le	418
 教授楼	jiào shòu lóu	338
 教授率	jiào shòu lǜ	454
 教授们	jiào shòu men	954
-教授派	jiāo shòu pài	306
+教授派	jiào shòu pài	306
 脚手桥	jiǎo shǒu qiáo	45
 交收日	jiāo shōu rì	338
 脚受伤	jiǎo shòu shāng	716
 交手时	jiāo shǒu shí	648
-教授时	jiāo shòu shí	540
-教授师	jiāo shòu shī	226
+教授时	jiào shòu shí	540
+教授师	jiào shòu shī	226
 胶手套	jiāo shǒu tào	756
 教授学	jiào shòu xué	918
 叫兽医	jiào shòu yī	63
-教授者	jiāo shòu zhě	351
-教授中	jiāo shòu zhōng	1017
-教书吧	jiào shū ba	284
+教授者	jiào shòu zhě	351
+教授中	jiào shòu zhōng	1017
+教书吧	jiāo shū ba	284
 焦树德	jiāo shù dé	207
 交书费	jiāo shū fèi	13
 焦书记	jiāo shū jì	22
@@ -413676,9 +413680,9 @@ sort: by_weight
 脚踏力	jiǎo tà lì	64
 脚踏犁	jiǎo tà lí	42
 叫他们	jiào tā men	1196
-教他们	jiào tā men	1190
+教他们	jiāo tā men	1190
 叫她们	jiào tā men	764
-教她们	jiào tā men	568
+教她们	jiāo tā men	568
 脚踏器	jiǎo tà qì	37
 脚踏式	jiǎo tà shì	22
 叫他死	jiào tā sǐ	392
@@ -413757,12 +413761,12 @@ sort: by_weight
 胶体物	jiāo tǐ wù	387
 胶体学	jiāo tǐ xué	45
 胶体银	jiāo tǐ yín	162
-教体育	jiào tǐ yù	526
+教体育	jiāo tǐ yù	526
 叫天王	jiào tiān wáng	346
 叫天子	jiào tiān zǐ	6
 教条化	jiào tiáo huà	66
 教条式	jiào tiáo shì	94
-教跳舞	jiào tiào wǔ	423
+教跳舞	jiāo tiào wǔ	423
 郊铁路	jiāo tiě lù	878
 叫停了	jiào tíng le	465
 交通啊	jiāo tōng a	477
@@ -413828,7 +413832,7 @@ sort: by_weight
 交投站	jiāo tóu zhàn	34
 教徒吧	jiào tú ba	292
 胶涂薄	jiāo tú báo	32
-教徒弟	jiào tú dì	176
+教徒弟	jiāo tú dì	176
 剿土匪	jiǎo tǔ fěi	351
 搅土机	jiǎo tǔ jī	90
 教徒们	jiào tú men	734
@@ -413851,7 +413855,7 @@ sort: by_weight
 交完货	jiāo wán huò	212
 教玩具	jiào wán jù	621
 交完了	jiāo wán le	526
-教完了	jiào wán le	380
+教完了	jiāo wán le	380
 浇完了	jiāo wán le	205
 交晚了	jiāo wǎn le	73
 缴完了	jiǎo wán le	55
@@ -413901,7 +413905,7 @@ sort: by_weight
 叫我吧	jiào wǒ ba	657
 教我吧	jiāo wǒ ba	308
 叫我出	jiào wǒ chū	716
-教我的	jiào wǒ de	950
+教我的	jiāo wǒ de	950
 脚窝灯	jiǎo wō dēng	73
 教我改	jiāo wǒ gǎi	279
 叫我干	jiào wǒ gàn	572
@@ -413914,7 +413918,7 @@ sort: by_weight
 叫我妈	jiào wǒ mā	698
 叫我吗	jiào wǒ ma	410
 叫我们	jiào wǒ men	2113
-教我们	jiào wǒ men	1055
+教我们	jiāo wǒ men	1055
 脚窝浅	jiǎo wō qiǎn	37
 叫我去	jiào wǒ qù	1080
 叫我啥	jiào wǒ shá	284
@@ -413929,7 +413933,7 @@ sort: by_weight
 教务办	jiào wù bàn	392
 教务部	jiào wù bù	31
 教务处	jiào wù chù	2211
-教舞蹈	jiào wǔ dǎo	468
+教舞蹈	jiāo wǔ dǎo	468
 教务科	jiào wù kē	25
 教物理	jiāo wù lǐ	526
 教五楼	jiào wǔ lóu	306
@@ -413960,7 +413964,7 @@ sort: by_weight
 脚下路	jiǎo xià lù	414
 脚下球	jiǎo xià qiú	35
 叫下去	jiào xià qù	446
-教下去	jiào xià qù	376
+教下去	jiāo xià qù	376
 交下去	jiāo xià qù	221
 郊县的	jiāo xiàn de	598
 脚先掉	jiǎo xiān diào	25
@@ -413994,7 +413998,7 @@ sort: by_weight
 叫小帅	jiào xiǎo shuài	243
 娇小型	jiāo xiǎo xíng	675
 较小型	jiào xiǎo xíng	441
-教小学	jiào xiǎo xué	837
+教小学	jiāo xiǎo xué	837
 叫嚣着	jiào xiāo zhe	804
 较小值	jiào xiǎo zhí	16
 胶鞋厂	jiāo xié chǎng	202
@@ -414064,7 +414068,7 @@ sort: by_weight
 教学日	jiào xué rì	432
 教学赛	jiào xué sài	3
 教学上	jiào xué shàng	857
-教学生	jiào xué shēng	1309
+教学生	jiāo xué shēng	1309
 教学时	jiào xué shí	163
 教学厅	jiào xué tīng	346
 教学网	jiào xué wǎng	0
@@ -414220,7 +414224,7 @@ sort: by_weight
 叫一下	jiào yí xià	680
 交一下	jiāo yí xià	502
 搅一下	jiǎo yí xià	58
-教一下	jiào yí xià	26
+教一下	jiāo yí xià	26
 交易线	jiāo yì xiàn	544
 浇一些	jiāo yì xiē	792
 交一些	jiāo yì xiē	479
@@ -414272,7 +414276,7 @@ sort: by_weight
 较优秀	jiào yōu xiù	1008
 焦佑瀛	jiāo yòu yíng	297
 焦祐瀛	jiāo yòu yíng	144
-教游泳	jiào yóu yǒng	477
+教游泳	jiāo yóu yǒng	477
 焦油值	jiāo yóu zhí	76
 教育啊	jiào yù a	639
 教育吧	jiào yù ba	598
@@ -414565,7 +414569,7 @@ sort: by_weight
 饺子粉	jiǎo zi fěn	410
 饺子馆	jiǎo zi guǎn	154
 饺子机	jiǎo zi jī	6
-教自己	jiào zì jǐ	5
+教自己	jiāo zì jǐ	5
 角子机	jiǎo zǐ jī	4
 饺子酒	jiǎo zi jiǔ	306
 饺子了	jiǎo zi le	842
@@ -414601,13 +414605,13 @@ sort: by_weight
 叫作爱	jiào zuò ài	297
 叫做吧	jiào zuò ba	320
 角坐标	jiǎo zuò biāo	882
-教做菜	jiào zuò cài	472
+教做菜	jiāo zuò cài	472
 焦作仓	jiāo zuò cāng	90
 焦作的	jiāo zuò de	518
 焦作东	jiāo zuò dōng	207
 叫座儿	jiào zuò er	162
 叫作了	jiào zuò le	243
-教做人	jiào zuò rén	724
+教做人	jiāo zuò rén	724
 焦作人	jiāo zuò rén	426
 交作业	jiāo zuò yè	1203
 焦作有	jiāo zuò yǒu	279
@@ -440361,7 +440365,7 @@ sort: by_weight
 可以将	kě yǐ jiāng	15474
 可以讲	kě yǐ jiǎng	976
 可以叫	kě yǐ jiào	1318
-可以教	kě yǐ jiào	939
+可以教	kě yǐ jiāo	939
 可移胶	kě yí jiāo	130
 可以借	kě yǐ jiè	1778
 可以接	kě yǐ jiē	1224
@@ -471578,7 +471582,7 @@ sort: by_weight
 马马甲	mǎ mǎ jiǎ	84
 妈妈讲	mā ma jiǎng	828
 妈妈叫	mā ma jiào	788
-妈妈教	mā ma jiào	646
+妈妈教	mā ma jiāo	646
 妈妈经	mā ma jīng	904
 妈妈看	mā ma kàn	1094
 妈妈哭	mā ma kū	706
@@ -474424,7 +474428,7 @@ sort: by_weight
 慢慢煎	màn màn jiān	580
 慢慢讲	màn màn jiǎng	774
 慢慢降	màn màn jiàng	589
-慢慢教	màn màn jiào	634
+慢慢教	màn màn jiāo	634
 慢慢就	màn màn jiù	1143
 慢慢卷	màn màn juǎn	32
 慢慢嚼	màn màn jué	585
@@ -478550,7 +478554,7 @@ sort: by_weight
 没交过	méi jiāo guò	386
 没教过	méi jiāo guò	138
 没叫过	méi jiào guò	110
-没教好	méi jiào hǎo	122
+没教好	méi jiāo hǎo	122
 煤焦化	méi jiāo huà	504
 没教会	méi jiāo huì	446
 没交集	méi jiāo jí	75
@@ -498977,7 +498981,7 @@ sort: by_weight
 能降温	néng jiàng wēn	9
 能交房	néng jiāo fáng	464
 能交个	néng jiāo gè	450
-能教好	néng jiào hǎo	531
+能教好	néng jiāo hǎo	531
 能教会	néng jiāo huì	232
 能交流	néng jiāo liú	226
 能交易	néng jiāo yì	896
@@ -500720,7 +500724,7 @@ sort: by_weight
 你别讲	nǐ bié jiǎng	274
 你别将	nǐ bié jiāng	179
 你别叫	nǐ bié jiào	536
-你别教	nǐ bié jiào	213
+你别教	nǐ bié jiāo	213
 你别进	nǐ bié jìn	441
 你别开	nǐ bié kāi	513
 你别看	nǐ bié kàn	864
@@ -500936,7 +500940,7 @@ sort: by_weight
 你不将	nǐ bù jiāng	45
 你不叫	nǐ bú jiào	608
 你不交	nǐ bù jiāo	441
-你不教	nǐ bú jiào	286
+你不教	nǐ bù jiāo	286
 你补缴	nǐ bǔ jiǎo	202
 你不接	nǐ bù jiē	44
 你不借	nǐ bú jiè	40
@@ -502390,7 +502394,6 @@ sort: by_weight
 你的将	nǐ de jiāng	338
 你的脚	nǐ de jiǎo	1053
 你的叫	nǐ de jiào	388
-你得教	nǐ de jiào	179
 你得紧	nǐ de jǐn	292
 你的酒	nǐ de jiǔ	1008
 你的就	nǐ de jiù	616
@@ -502587,6 +502590,7 @@ sort: by_weight
 你得花	nǐ děi huā	490
 你得会	nǐ děi huì	603
 你得叫	nǐ děi jiào	428
+你得教	nǐ děi jiāo	179
 你得快	nǐ děi kuài	346
 你得来	nǐ děi lái	436
 你得买	nǐ děi mǎi	500
@@ -505720,7 +505724,7 @@ sort: by_weight
 你教过	nǐ jiāo guò	179
 你叫好	nǐ jiào hǎo	374
 你交好	nǐ jiāo hǎo	312
-你教好	nǐ jiào hǎo	164
+你教好	nǐ jiāo hǎo	164
 你教坏	nǐ jiāo huài	328
 你交换	nǐ jiāo huàn	540
 你搅黄	nǐ jiǎo huáng	270
@@ -506863,7 +506867,7 @@ sort: by_weight
 你来或	nǐ lái huò	500
 你来见	nǐ lái jiàn	500
 你来讲	nǐ lái jiǎng	666
-你来教	nǐ lái jiào	580
+你来教	nǐ lái jiāo	580
 你来叫	nǐ lái jiào	251
 你来接	nǐ lái jiē	662
 你来就	nǐ lái jiù	630
@@ -507658,7 +507662,7 @@ sort: by_weight
 你眉间	nǐ méi jiān	304
 你没讲	nǐ méi jiǎng	310
 你没交	nǐ méi jiāo	38
-你没教	nǐ méi jiào	34
+你没教	nǐ méi jiāo	34
 你没叫	nǐ méi jiào	31
 你没接	nǐ méi jiē	6
 你没进	nǐ méi jìn	22
@@ -507907,7 +507911,7 @@ sort: by_weight
 你们讲	nǐ men jiǎng	741
 你们叫	nǐ men jiào	752
 你们交	nǐ men jiāo	608
-你们教	nǐ men jiào	387
+你们教	nǐ men jiāo	387
 你们接	nǐ men jiē	747
 你们借	nǐ men jiè	433
 你们进	nǐ men jìn	868
@@ -508595,7 +508599,7 @@ sort: by_weight
 你能讲	nǐ néng jiǎng	634
 你能将	nǐ néng jiāng	524
 你能叫	nǐ néng jiào	594
-你能教	nǐ néng jiào	467
+你能教	nǐ néng jiāo	467
 你能借	nǐ néng jiè	950
 你能解	nǐ néng jiě	278
 你能进	nǐ néng jìn	630
@@ -513572,7 +513576,7 @@ sort: by_weight
 你要将	nǐ yào jiāng	626
 你要讲	nǐ yào jiǎng	479
 你要叫	nǐ yào jiào	580
-你要教	nǐ yào jiào	467
+你要教	nǐ yào jiāo	467
 你要交	nǐ yào jiāo	317
 你要接	nǐ yào jiē	634
 你要借	nǐ yào jiè	369
@@ -514711,9 +514715,9 @@ sort: by_weight
 你再将	nǐ zài jiāng	365
 你再讲	nǐ zài jiǎng	247
 你在叫	nǐ zài jiào	585
-你在教	nǐ zài jiào	433
+你在教	nǐ zài jiāo	433
 你再叫	nǐ zài jiào	265
-你再教	nǐ zài jiào	185
+你再教	nǐ zài jiāo	185
 你在接	nǐ zài jiē	572
 你再进	nǐ zài jìn	536
 你在京	nǐ zài jīng	608
@@ -515002,7 +515006,7 @@ sort: by_weight
 你掌管	nǐ zhǎng guǎn	410
 你长官	nǐ zhǎng guān	144
 你账号	nǐ zhàng hào	558
-你帐号	nǐ zhàng hào	433
+你账号	nǐ zhàng hào	433
 你账户	nǐ zhàng hù	626
 你张家	nǐ zhāng jiā	297
 你长姐	nǐ zhǎng jiě	392
@@ -554842,7 +554846,7 @@ sort: by_weight
 人要吃	rén yào chī	810
 人要多	rén yào duō	886
 人咬狗	rén yǎo gǒu	482
-人要教	rén yào jiào	378
+人要教	rén yào jiāo	378
 人妖恋	rén yāo liàn	310
 人要钱	rén yào qián	706
 人咬伤	rén yǎo shāng	414
@@ -555100,7 +555104,7 @@ sort: by_weight
 认真活	rèn zhēn huó	490
 认真记	rèn zhēn jì	774
 认真讲	rèn zhēn jiǎng	693
-认真教	rèn zhēn jiào	72
+认真教	rèn zhēn jiāo	72
 认真劲	rèn zhēn jìn	47
 认真看	rèn zhēn kàn	1377
 认真了	rèn zhēn le	1017
@@ -557462,7 +557466,7 @@ sort: by_weight
 如何将	rú hé jiāng	3856
 如何讲	rú hé jiǎng	752
 如何叫	rú hé jiào	1026
-如何教	rú hé jiào	733
+如何教	rú hé jiāo	733
 如何交	rú hé jiāo	341
 如何解	rú hé jiě	1678
 如何进	rú hé jìn	1606
@@ -594908,7 +594912,7 @@ sort: by_weight
 谁来过	shuí lái guò	482
 谁来还	shuí lái hái	423
 谁来讲	shuí lái jiǎng	423
-谁来教	shuí lái jiào	522
+谁来教	shuí lái jiāo	522
 谁来接	shuí lái jiē	652
 谁来看	shuí lái kàn	504
 谁来了	shuí lái le	760
@@ -606987,7 +606991,7 @@ sort: by_weight
 他不讲	tā bù jiǎng	572
 他不将	tā bù jiāng	243
 他不叫	tā bú jiào	495
-他不教	tā bú jiào	346
+他不教	tā bù jiāo	346
 他不解	tā bù jiě	706
 他不接	tā bù jiē	540
 他不仅	tā bù jǐn	4054
@@ -611426,7 +611430,7 @@ sort: by_weight
 他会将	tā huì jiāng	639
 他会讲	tā huì jiǎng	391
 他会叫	tā huì jiào	531
-他会教	tā huì jiào	422
+他会教	tā huì jiāo	422
 他会尽	tā huì jìn	621
 他回京	tā huí jīng	513
 他回绝	tā huí jué	364
@@ -613421,7 +613425,7 @@ sort: by_weight
 他来回	tā lái huí	590
 他来见	tā lái jiàn	554
 他来讲	tā lái jiǎng	693
-他来教	tā lái jiào	454
+他来教	tā lái jiāo	454
 他来叫	tā lái jiào	217
 他来接	tā lái jiē	688
 他来救	tā lái jiù	450
@@ -615014,7 +615018,7 @@ sort: by_weight
 他能记	tā néng jì	500
 他能将	tā néng jiāng	540
 他能叫	tā néng jiào	378
-他能教	tā néng jiào	308
+他能教	tā néng jiāo	308
 他能接	tā néng jiē	626
 他能解	tā néng jiě	87
 他能进	tā néng jìn	495
@@ -620525,7 +620529,7 @@ sort: by_weight
 他要将	tā yào jiāng	598
 他要讲	tā yào jiǎng	391
 他要叫	tā yào jiào	414
-他要教	tā yào jiào	315
+他要教	tā yào jiāo	315
 他要借	tā yào jiè	414
 他咬紧	tā yǎo jǐn	513
 他要开	tā yào kāi	585
@@ -621845,7 +621849,7 @@ sort: by_weight
 他再将	tā zài jiāng	208
 他再讲	tā zài jiǎng	154
 他在叫	tā zài jiào	652
-他在教	tā zài jiào	391
+他在教	tā zài jiāo	391
 他再叫	tā zài jiào	161
 它在叫	tā zài jiào	31
 他再进	tā zài jìn	436
@@ -622599,7 +622603,7 @@ sort: by_weight
 他只将	tā zhǐ jiāng	258
 他执教	tā zhí jiào	670
 他只叫	tā zhǐ jiào	251
-他只教	tā zhī jiào	166
+他只教	tā zhǐ jiāo	166
 他指教	tā zhǐ jiào	137
 他直接	tā zhí jiē	1228
 他指节	tā zhǐ jié	236
@@ -631034,7 +631038,7 @@ sort: by_weight
 提前花	tí qián huā	436
 提前讲	tí qián jiǎng	102
 提前交	tí qián jiāo	774
-提前教	tí qián jiào	445
+提前教	tí qián jiāo	445
 提前进	tí qián jìn	1053
 提前看	tí qián kàn	896
 提前考	tí qián kǎo	716
@@ -648563,7 +648567,7 @@ sort: by_weight
 网上好	wǎng shàng hǎo	819
 往上加	wǎng shàng jiā	32
 网上见	wǎng shàng jiàn	680
-网上教	wǎng shàng jiào	770
+网上教	wǎng shàng jiāo	770
 往上举	wǎng shàng jǔ	482
 网上开	wǎng shàng kāi	1030
 网上看	wǎng shàng kàn	685
@@ -655783,7 +655787,7 @@ sort: by_weight
 我不讲	wǒ bù jiǎng	702
 我不将	wǒ bù jiāng	289
 我不叫	wǒ bú jiào	644
-我不教	wǒ bú jiào	445
+我不教	wǒ bù jiāo	445
 我不交	wǒ bù jiāo	242
 我补交	wǒ bǔ jiāo	197
 我不接	wǒ bù jiē	72
@@ -657374,7 +657378,6 @@ sort: by_weight
 我盗版	wǒ dào bǎn	382
 我倒杯	wǒ dào bēi	590
 我道别	wǒ dào bié	459
-我到不	wǒ dào bù	936
 我倒不	wǒ dào bù	536
 我倒茶	wǒ dào chá	414
 我到场	wǒ dào chǎng	346
@@ -660736,7 +660739,7 @@ sort: by_weight
 我会将	wǒ huì jiāng	832
 我会讲	wǒ huì jiǎng	505
 我会叫	wǒ huì jiào	644
-我会教	wǒ huì jiào	521
+我会教	wǒ huì jiāo	521
 我会接	wǒ huì jiē	621
 我会进	wǒ huì jìn	505
 我回敬	wǒ huí jìng	513
@@ -662888,7 +662891,7 @@ sort: by_weight
 我来见	wǒ lái jiàn	518
 我来讲	wǒ lái jiǎng	1107
 我来交	wǒ lái jiāo	814
-我来教	wǒ lái jiào	391
+我来教	wǒ lái jiāo	391
 我来叫	wǒ lái jiào	255
 我来接	wǒ lái jiē	860
 我来就	wǒ lái jiù	747
@@ -663686,7 +663689,7 @@ sort: by_weight
 我妈家	wǒ mā jiā	680
 我妈讲	wǒ mā jiǎng	567
 我妈叫	wǒ mā jiào	662
-我妈教	wǒ mā jiào	460
+我妈教	wǒ mā jiāo	460
 我骂街	wǒ mà jiē	279
 我妈进	wǒ mā jìn	490
 我妈就	wǒ mā jiù	1102
@@ -663987,7 +663990,7 @@ sort: by_weight
 我没见	wǒ méi jiàn	107
 我没讲	wǒ méi jiǎng	508
 我没叫	wǒ méi jiào	540
-我没教	wǒ méi jiào	418
+我没教	wǒ méi jiāo	418
 我没交	wǒ méi jiāo	268
 我没接	wǒ méi jiē	752
 我没劲	wǒ méi jìn	612
@@ -664295,7 +664298,7 @@ sort: by_weight
 我们叫	wǒ men jiào	1134
 我们交	wǒ men jiāo	912
 我们较	wǒ men jiào	580
-我们教	wǒ men jiào	362
+我们教	wǒ men jiāo	362
 我们脚	wǒ men jiǎo	150
 我们接	wǒ men jiē	1238
 我们结	wǒ men jié	1003
@@ -665167,7 +665170,7 @@ sort: by_weight
 我能讲	wǒ néng jiǎng	477
 我能将	wǒ néng jiāng	357
 我能叫	wǒ néng jiào	441
-我能教	wǒ néng jiào	361
+我能教	wǒ néng jiāo	361
 我能借	wǒ néng jiè	868
 我能接	wǒ néng jiē	494
 我能解	wǒ néng jiě	260
@@ -669738,7 +669741,7 @@ sort: by_weight
 我先将	wǒ xiān jiāng	418
 我先叫	wǒ xiān jiào	446
 我先交	wǒ xiān jiāo	334
-我先教	wǒ xiān jiào	221
+我先教	wǒ xiān jiāo	221
 我先接	wǒ xiān jiē	468
 我先借	wǒ xiān jiè	331
 我先进	wǒ xiān jìn	688
@@ -670892,7 +670895,7 @@ sort: by_weight
 我要讲	wǒ yào jiǎng	828
 我要将	wǒ yào jiāng	562
 我要叫	wǒ yào jiào	608
-我要教	wǒ yào jiào	502
+我要教	wǒ yào jiāo	502
 我要交	wǒ yào jiāo	309
 我要借	wǒ yào jiè	549
 我要接	wǒ yào jiē	429
@@ -671153,7 +671156,7 @@ sort: by_weight
 我也将	wǒ yě jiāng	716
 我也讲	wǒ yě jiǎng	536
 我也叫	wǒ yě jiào	634
-我也教	wǒ yě jiào	399
+我也教	wǒ yě jiāo	399
 我也借	wǒ yě jiè	544
 我也进	wǒ yě jìn	652
 我也仅	wǒ yě jǐn	464
@@ -672383,8 +672386,8 @@ sort: by_weight
 我在讲	wǒ zài jiǎng	475
 我再将	wǒ zài jiāng	221
 我再叫	wǒ zài jiào	738
-我在教	wǒ zài jiào	460
-我再教	wǒ zài jiào	296
+我在教	wǒ zài jiāo	460
+我再教	wǒ zài jiāo	296
 我在叫	wǒ zài jiào	218
 我在街	wǒ zài jiē	747
 我再接	wǒ zài jiē	426
@@ -672709,7 +672712,7 @@ sort: by_weight
 我长个	wǒ zhǎng gè	320
 我掌管	wǒ zhǎng guǎn	378
 我账号	wǒ zhàng hào	644
-我帐号	wǒ zhàng hào	521
+我账号	wǒ zhàng hào	521
 我账户	wǒ zhàng hù	576
 我张家	wǒ zhāng jiā	382
 我长姐	wǒ zhǎng jiě	356
@@ -673210,7 +673213,7 @@ sort: by_weight
 我只讲	wǒ zhǐ jiǎng	639
 我只叫	wǒ zhǐ jiào	486
 我执教	wǒ zhí jiào	395
-我只教	wǒ zhī jiào	229
+我只教	wǒ zhǐ jiāo	229
 我直接	wǒ zhí jiē	1346
 我至今	wǒ zhì jīn	1197
 我之境	wǒ zhī jìng	531
@@ -677105,8 +677108,8 @@ sort: by_weight
 武器箱	wǔ qì xiāng	400
 无器械	wú qì xiè	747
 无企业	wú qǐ yè	504
+无歧义	wú qí yì	129
 五七一	wǔ qī yī	3
-无歧义	wú qí yì	2
 武器战	wǔ qì zhàn	110
 武器站	wǔ qì zhàn	99
 武器展	wǔ qì zhǎn	89
@@ -712259,7 +712262,7 @@ sort: by_weight
 需要加	xū yào jiā	1588
 需要架	xū yào jià	433
 需要将	xū yào jiāng	3614
-需要教	xū yào jiào	963
+需要教	xū yào jiāo	963
 需要开	xū yào kāi	320
 需要看	xū yào kàn	1332
 需要靠	xū yào kào	1044
@@ -754730,7 +754733,7 @@ sort: by_weight
 愿意嫁	yuàn yì jià	760
 园艺剪	yuán yì jiǎn	346
 愿意将	yuàn yì jiāng	414
-愿意教	yuàn yì jiào	792
+愿意教	yuàn yì jiāo	792
 愿意交	yuàn yì jiāo	642
 愿意接	yuàn yì jiē	1292
 愿意借	yuàn yì jiè	635
@@ -755581,7 +755584,7 @@ sort: by_weight
 约教练	yuē jiào liàn	46
 越焦虑	yuè jiāo lǜ	720
 越叫越	yuè jiào yuè	19
-越教越	yuè jiào yuè	17
+越教越	yuè jiāo yuè	17
 月结单	yuè jié dān	392
 月姐姐	yuè jiě jie	594
 越接近	yuè jiē jìn	1184
@@ -764459,7 +764462,7 @@ sort: by_weight
 怎么讲	zěn me jiǎng	1567
 怎么降	zěn me jiàng	702
 怎么叫	zěn me jiào	1066
-怎么教	zěn me jiào	260
+怎么教	zěn me jiāo	260
 怎么交	zěn me jiāo	208
 怎么缴	zěn me jiǎo	166
 怎么解	zěn me jiě	1557
@@ -764676,7 +764679,7 @@ sort: by_weight
 怎样建	zěn yàng jiàn	720
 怎样讲	zěn yàng jiǎng	554
 怎样叫	zěn yàng jiào	796
-怎样教	zěn yàng jiào	452
+怎样教	zěn yàng jiāo	452
 怎样看	zěn yàng kàn	100
 怎样考	zěn yàng kǎo	630
 怎样啦	zěn yàng la	504
@@ -767220,9 +767223,9 @@ sort: by_weight
 涨过价	zhǎng guò jià	38
 涨过了	zhǎng guò le	504
 账号啊	zhàng hào a	576
-帐号啊	zhàng hào a	388
+账号啊	zhàng hào a	388
 账号吧	zhàng hào ba	464
-帐号吧	zhàng hào ba	300
+账号吧	zhàng hào ba	300
 掌好舵	zhǎng hǎo duò	234
 账号和	zhàng hào hé	1004
 长好了	zhǎng hǎo le	242
@@ -778457,8 +778460,8 @@ sort: by_weight
 直角尺	zhí jiǎo chǐ	320
 纸胶带	zhǐ jiāo dài	684
 直角的	zhí jiǎo de	138
-执教的	zhí jiāo de	124
-职教的	zhí jiāo de	112
+执教的	zhí jiào de	124
+职教的	zhí jiào de	112
 直交的	zhí jiāo de	101
 支教队	zhī jiào duì	549
 执教过	zhí jiào guò	724
@@ -778470,7 +778473,7 @@ sort: by_weight
 指交界	zhǐ jiāo jiè	19
 只交了	zhǐ jiāo le	626
 只叫了	zhǐ jiào le	471
-只教了	zhī jiào le	302
+只教了	zhī jiāo le	302
 制胶类	zhì jiāo lèi	2
 纸铰链	zhǐ jiǎo liàn	32
 职教路	zhí jiào lù	230
@@ -789843,7 +789846,7 @@ sort: by_weight
 专门法	zhuān mén fǎ	594
 专门化	zhuān mén huà	157
 专门家	zhuān mén jiā	16
-专门教	zhuān mén jiào	792
+专门教	zhuān mén jiāo	792
 专门买	zhuān mén mǎi	886
 专门去	zhuān mén qù	1188
 专门史	zhuān mén shǐ	468
@@ -816860,14 +816863,14 @@ sort: by_weight
 爆浆鸡排	bào jiāng jī pái	536
 爆浆奶油	bào jiāng nǎi yóu	99
 爆浆芝士	bào jiāng zhī shì	346
-包教包会	bāo jiào bāo huì	276
+包教包会	bāo jiāo bāo huì	276
 保角对应	bǎo jiǎo duì yìng	45
 宝交公司	bǎo jiāo gōng sī	4
 包胶滚筒	bāo jiāo gǔn tǒng	45
 包交换网	bāo jiāo huàn wǎng	212
 宝交龙钮	bǎo jiāo lóng niǔ	202
 保角映射	bǎo jiǎo yìng shè	180
-保教知识	bǎo jiāo zhī shi	0
+保教知识	bǎo jiào zhī shi	0
 包饺子啊	bāo jiǎo zi a	6
 包饺子吃	bāo jiǎo zi chī	19
 包饺子了	bāo jiǎo zi le	468
@@ -820163,7 +820166,7 @@ sort: by_weight
 被教育家	bèi jiào yù jiā	144
 被教育者	bèi jiào yù zhě	57
 北郊这边	běi jiāo zhè biān	171
-被教做人	bèi jiào zuò rén	436
+被教做人	bèi jiāo zuò rén	436
 被劫持到	bèi jié chí dào	374
 被劫持了	bèi jié chí le	495
 被揭穿后	bèi jiē chuān hòu	490
@@ -835656,7 +835659,7 @@ sort: by_weight
 不教花瘦	bú jiào huā shòu	130
 不交流啊	bù jiāo liú a	52
 不叫你了	bú jiào nǐ le	261
-不教你了	bú jiào nǐ le	190
+不教你了	bù jiāo nǐ le	190
 不交朋友	bù jiāo péng you	432
 不交僧道	bù jiāo sēng dào	50
 不交闪现	bù jiāo shǎn xiàn	162
@@ -835668,7 +835671,7 @@ sort: by_weight
 补缴税款	bǔ jiǎo shuì kuǎn	236
 补交税款	bǔ jiāo shuì kuǎn	212
 补交摊费	bǔ jiāo tān fèi	34
-不教我们	bú jiào wǒ men	28
+不教我们	bù jiāo wǒ men	28
 不交学费	bù jiāo xué fèi	446
 不教学了	bú jiào xué le	117
 不叫着我	bú jiào zhe wǒ	117
@@ -841957,7 +841960,7 @@ sort: by_weight
 不用买了	bú yòng mǎi le	742
 不用卖了	bú yòng mài le	236
 不用那么	bú yòng nà me	688
-不用你教	bú yòng nǐ jiào	382
+不用你教	bú yòng nǐ jiāo	382
 不用你陪	bú yòng nǐ péi	369
 不用年检	bú yòng nián jiǎn	279
 不用怕的	bú yòng pà de	396
@@ -861662,6 +861665,8 @@ sort: by_weight
 触摸脸部	chù mō liǎn bù	576
 触摸屏幕	chù mō píng mù	166
 触摸屏式	chù mō píng shì	266
+触摸区域	chù mō qū yù	80
+出没区域	chū mò qū yù	32
 出模时间	chū mó shí jiān	28
 触摸事件	chù mō shì jiàn	25
 初末速度	chū mò sù dù	52
@@ -882662,7 +882667,7 @@ sort: by_weight
 道教仪范	dào jiào yí fàn	144
 道教义枢	dào jiào yì shū	238
 道教艺术	dào jiào yì shù	163
-道教音乐	dào jiāo yīn yuè	16
+道教音乐	dào jiào yīn yuè	16
 道教用语	dào jiào yòng yǔ	225
 道教之音	dào jiào zhī yīn	279
 道教专题	dào jiào zhuān tí	50
@@ -907892,9 +907897,11 @@ sort: by_weight
 而教化之	ér jiào huà zhī	4
 二阶变分	èr jiē biàn fēn	130
 二阶导数	èr jiē dǎo shù	301
+二阶低通	èr jiē dī tōng	19
 二阶电路	èr jiē diàn lù	194
 二阶法宝	èr jiē fǎ bǎo	4
 二阶方程	èr jiē fāng chéng	202
+二阶高通	èr jiē gāo tōng	19
 二阶过程	èr jiē guò chéng	50
 二届国代	èr jiè guó dài	117
 二阶极点	èr jiē jí diǎn	50
@@ -922247,7 +922254,7 @@ sort: by_weight
 分享一组	fēn xiǎng yì zǔ	598
 分享音乐	fēn xiǎng yīn yuè	107
 分享有礼	fēn xiǎng yǒu lǐ	441
-分享帐号	fēn xiǎng zhàng hào	4
+分享账号	fēn xiǎng zhàng hào	4
 分享照片	fēn xiǎng zhào piān	886
 分享智慧	fēn xiǎng zhì huì	666
 分享知识	fēn xiǎng zhī shi	900
@@ -925161,12 +925168,12 @@ sort: by_weight
 佛教仪式	fó jiào yí shì	486
 佛教艺术	fó jiào yì shù	47
 佛教医院	fó jiào yī yuàn	279
-佛教音乐	fó jiāo yīn yuè	50
+佛教音乐	fó jiào yīn yuè	50
 佛教用语	fó jiào yòng yǔ	567
 佛教语录	fó jiào yǔ lù	76
 佛教院校	fó jiào yuàn xiào	297
-佛教哲学	fó jiāo zhé xué	504
-佛教知识	fó jiāo zhī shi	459
+佛教哲学	fó jiào zhé xué	504
+佛教知识	fó jiào zhī shi	459
 佛教植物	fó jiào zhí wù	162
 佛教咒语	fó jiào zhòu yǔ	279
 佛教专题	fó jiào zhuān tí	76
@@ -931284,7 +931291,7 @@ sort: by_weight
 该怎么画	gāi zěn me huà	522
 该怎么回	gāi zěn me huí	1080
 该怎么活	gāi zěn me huó	670
-该怎么教	gāi zěn me jiào	693
+该怎么教	gāi zěn me jiāo	693
 该怎么开	gāi zěn me kāi	864
 该怎么看	gāi zěn me kàn	878
 该怎么弄	gāi zěn me nòng	684
@@ -952077,7 +952084,7 @@ sort: by_weight
 灌浆作业	guàn jiāng zuò yè	99
 管教不严	guǎn jiào bù yán	508
 管脚定义	guǎn jiǎo dìng yì	3
-管教孩子	guǎn jiāo hái zi	738
+管教孩子	guǎn jiào hái zi	738
 管脚兼容	guǎn jiǎo jiān róng	202
 灌胶深度	guàn jiāo shēn dù	36
 管教太严	guǎn jiào tài yán	306
@@ -962392,7 +962399,7 @@ sort: by_weight
 海永启隆	hǎi yǒng qǐ lóng	117
 还用说吗	hái yòng shuō ma	232
 还用问吗	hái yòng wèn ma	69
-还用我教	hái yòng wǒ jiào	333
+还用我教	hái yòng wǒ jiāo	333
 还用想吗	hái yòng xiǎng ma	72
 还有罢了	hái yǒu bà le	4
 还有办法	hái yǒu bàn fǎ	163
@@ -975849,7 +975856,7 @@ sort: by_weight
 呼叫服务	hū jiào fú wù	590
 呼叫功能	hū jiào gōng néng	432
 呼叫号码	hū jiào hào mǎ	3
-互教互学	hù jiào hù xué	9
+互教互学	hù jiāo hù xué	9
 胡椒花生	hú jiāo huā shēng	130
 呼叫间隔	hū jiào jiàn gé	32
 呼叫救援	hū jiào jiù yuán	446
@@ -985205,7 +985212,7 @@ sort: by_weight
 回教协会	huí jiào xié huì	432
 回教信徒	huí jiào xìn tú	194
 会教训你	huì jiào xun nǐ	212
-回教哲学	huí jiāo zhé xué	130
+回教哲学	huí jiào zhé xué	130
 汇洁股份	huì jié gǔ fèn	238
 灰阶过渡	huī jiē guò dù	180
 会结婚吗	huì jié hūn ma	428
@@ -1005612,7 +1005619,7 @@ sort: by_weight
 监理月报	jiān lǐ yuè bào	99
 简历造假	jiǎn lì zào jiǎ	571
 简历怎么	jiǎn lì zěn me	567
-建立帐号	jiàn lì zhàng hào	266
+建立账号	jiàn lì zhàng hào	266
 监理招标	jiān lǐ zhāo biāo	459
 简历照片	jiǎn lì zhào piān	351
 建立政府	jiàn lì zhèng fǔ	38
@@ -1009291,7 +1009298,7 @@ sort: by_weight
 叫不出口	jiào bù chū kǒu	38
 叫不出来	jiào bù chū lái	166
 交不出来	jiāo bù chū lái	149
-教不出来	jiào bù chū lái	134
+教不出来	jiāo bù chū lái	134
 缴不出来	jiǎo bù chū lái	121
 叫不出名	jiào bù chū míng	19
 交不出去	jiāo bù chū qù	3
@@ -1009315,7 +1009322,7 @@ sort: by_weight
 交不了货	jiāo bù liǎo huò	288
 脚不落地	jiǎo bú luò dì	6
 交不起费	jiāo bù qǐ fèi	4
-教不起来	jiào bù qǐ lái	220
+教不起来	jiāo bù qǐ lái	220
 脚步轻健	jiǎo bù qīng jiàn	99
 叫不上车	jiào bú shàng chē	4
 叫不上名	jiào bú shàng míng	860
@@ -1009439,7 +1009446,7 @@ sort: by_weight
 轿车销量	jiào chē xiāo liàng	702
 交车仪式	jiāo chē yí shì	9
 轿车自燃	jiào chē zì rán	405
-教乘法数	jiào chéng fǎ shù	202
+教乘法数	jiāo chéng fǎ shù	202
 教程合集	jiào chéng hé jí	369
 教程视频	jiào chéng shì pín	886
 教程学习	jiào chéng xué xí	684
@@ -1009573,8 +1009580,8 @@ sort: by_weight
 教导有方	jiào dǎo yǒu fāng	63
 教导主任	jiào dǎo zhǔ rèn	945
 教导总队	jiào dǎo zǒng duì	554
-教得不错	jiào dé bú cuò	9
-教得不好	jiào de bù hǎo	66
+教得不错	jiāo dé bú cuò	9
+教得不好	jiāo de bù hǎo	66
 角的大小	jiǎo de dà xiǎo	554
 脚的大小	jiǎo de dà xiǎo	312
 角的单位	jiǎo de dān wèi	230
@@ -1009862,7 +1009869,7 @@ sort: by_weight
 交行沃德	jiāo háng wò dé	130
 较好的对	jiào hǎo de duì	482
 姣好的脸	jiāo hǎo de liǎn	423
-教好孩子	jiào hǎo hái zi	526
+教好孩子	jiāo hǎo hái zi	526
 叫好叫座	jiào hǎo jiào zuò	160
 叫号看板	jiào hào kàn bǎn	31
 叫号喇叭	jiào hào lǎ bā	31
@@ -1009871,7 +1009878,7 @@ sort: by_weight
 姣好身材	jiāo hǎo shēn cái	549
 叫号时间	jiào hào shí jiān	31
 叫号系统	jiào hào xì tǒng	13
-教好学生	jiào hǎo xué shēng	482
+教好学生	jiāo hǎo xué shēng	482
 胶合板厂	jiāo hé bǎn chǎng	252
 胶合板门	jiāo hé bǎn mén	76
 胶合定理	jiāo hé dìng lǐ	45
@@ -1010074,7 +1010081,7 @@ sort: by_weight
 叫几个人	jiào jǐ gè rén	536
 交际礼仪	jiāo jì lǐ yí	549
 交际能力	jiāo jì néng lì	706
-教几年级	jiào jǐ nián jí	3
+教几年级	jiāo jǐ nián jí	3
 交际圈子	jiāo jì quān zi	698
 焦急如焚	jiāo jí rú fén	302
 焦急万分	jiāo jí wàn fēn	119
@@ -1010118,8 +1010125,8 @@ sort: by_weight
 胶胶扰扰	jiāo jiāo rǎo rǎo	3
 娇娇弱弱	jiāo jiāo ruò ruò	9
 娇娇同学	jiāo jiāo tóng xué	189
-教教我啊	jiào jiāo wǒ a	572
-教教我吧	jiào jiāo wǒ ba	621
+教教我啊	jiāo jiao wǒ a	572
+教教我吧	jiāo jiao wǒ ba	621
 教教我们	jiāo jiao wǒ men	486
 娇娇羞羞	jiāo jiāo xiū xiū	144
 交角章动	jiāo jiǎo zhāng dòng	99
@@ -1010864,7 +1010871,7 @@ sort: by_weight
 胶水溢了	jiāo shuǐ yì le	40
 胶水在哪	jiāo shuǐ zài nǎ	32
 胶水粘接	jiāo shuǐ zhān jiē	356
-教谁做事	jiào shuí zuò shì	52
+教谁做事	jiāo shuí zuò shì	52
 绞丝儿旁	jiǎo sī er páng	45
 叫死叫活	jiào sǐ jiào huó	144
 焦思苦虑	jiāo sī kǔ lǜ	4
@@ -1011250,7 +1011257,7 @@ sort: by_weight
 叫我玩玩	jiào wǒ wán wán	42
 教我下棋	jiāo wǒ xià qí	238
 叫我想想	jiào wǒ xiǎng xiǎng	153
-教我一下	jiào wǒ yí xià	50
+教我一下	jiāo wǒ yí xià	50
 叫我主人	jiào wǒ zhǔ rén	342
 教我做人	jiāo wǒ zuò rén	135
 教我做事	jiāo wǒ zuò shì	52
@@ -1011308,7 +1011315,7 @@ sort: by_weight
 娇小可人	jiāo xiǎo kě rén	500
 娇小玲珑	jiāo xiǎo líng lóng	72
 娇小女生	jiāo xiǎo nǚ shēng	432
-教小朋友	jiào xiǎo péng you	720
+教小朋友	jiāo xiǎo péng you	720
 较小区域	jiào xiǎo qū yù	302
 娇小柔弱	jiāo xiǎo róu ruò	387
 娇小身材	jiāo xiǎo shēn cái	405
@@ -1011668,7 +1011675,7 @@ sort: by_weight
 交易习惯	jiāo yì xí guàn	693
 交易系统	jiāo yì xì tǒng	10095
 交易席位	jiāo yì xí wèi	806
-教一下吧	jiào yí xià ba	405
+教一下吧	jiāo yí xià ba	405
 教义宪章	jiào yì xiàn zhāng	144
 交易心得	jiāo yì xīn dé	75
 交易信号	jiāo yì xìn hào	711
@@ -1037470,7 +1037477,6 @@ sort: by_weight
 看傻了都	kàn shǎ le dōu	52
 看傻了眼	kàn shǎ le yǎn	50
 看啥书了	kàn shá shū le	76
-看杀卫玠	kàn shā wèi jiè	6
 看傻眼了	kàn shǎ yǎn le	626
 砍鲨战术	kǎn shā zhàn shù	324
 看啥子书	kàn shá zi shū	4
@@ -1037553,8 +1037559,8 @@ sort: by_weight
 看似真实	kàn sì zhēn shí	378
 看他来不	kàn tā lái bù	189
 看他俩的	kàn tā liǎ de	392
-看她脸色	kàn tā liǎn sè	585
-看他脸色	kàn tā liǎn sè	479
+看他脸色	kàn tā liǎn sè	585
+看她脸色	kàn tā liǎn sè	479
 看他们的	kàn tā men de	1184
 看他们游	kàn tā men yóu	202
 看他去不	kàn tā qù bù	99
@@ -1039488,7 +1039494,7 @@ sort: by_weight
 可悲可泣	kě bēi kě qì	202
 可悲可叹	kě bēi kě tàn	248
 可悲之处	kě bēi zhī chù	436
-课本没教	kè běn méi jiào	171
+课本没教	kè běn méi jiāo	171
 课本内容	kè běn nèi róng	698
 科本尼克	kē běn ní kè	76
 科本斯号	kē běn sī hào	382
@@ -1051763,7 +1051769,7 @@ sort: by_weight
 老师备课	lǎo shī bèi kè	428
 老实本分	lǎo shi běn fèn	333
 老师表示	lǎo shī biǎo shì	873
-老师不教	lǎo shī bú jiào	418
+老师不教	lǎo shī bù jiāo	418
 老师不就	lǎo shī bú jiù	378
 老师补课	lǎo shī bǔ kè	459
 老是不肯	lǎo shì bù kěn	261
@@ -1051839,7 +1051845,7 @@ sort: by_weight
 老师老师	lǎo shī lǎo shī	954
 老式猎枪	lǎo shì liè qiāng	153
 老是骂我	lǎo shì mà wǒ	310
-老师没教	lǎo shī méi jiào	44
+老师没教	lǎo shī méi jiāo	44
 老师没骂	lǎo shī méi mà	50
 老师没收	lǎo shī mò shōu	19
 老实木讷	lǎo shi mù nè	428
@@ -1063733,7 +1063739,7 @@ sort: by_weight
 临时增项	lín shí zēng xiàng	103
 临时占道	lín shí zhàn dào	405
 临时占位	lín shí zhàn wèi	52
-临时帐号	lín shí zhàng hào	99
+临时账号	lín shí zhàng hào	99
 临时账户	lín shí zhàng hù	410
 临时照明	lín shí zhào míng	220
 临时折返	lín shí zhé fǎn	83
@@ -1070314,7 +1070320,7 @@ sort: by_weight
 乱嚼舌头	luàn jiáo shé tou	324
 乱绞丝儿	luàn jiǎo sī er	45
 乱搅一气	luàn jiǎo yí qì	45
-乱教一气	luàn jiào yí qì	4
+乱教一气	luàn jiāo yí qì	4
 鸾胶再续	luán jiāo zài xù	45
 乱接电线	luàn jiē diàn xiàn	428
 栾金东街	luán jīn dōng jiē	130
@@ -1101206,7 +1101212,7 @@ sort: by_weight
 泥浆水带	ní jiāng shuǐ dài	45
 泥浆脱水	ní jiāng tuō shuǐ	45
 泥浆粘接	ní jiāng zhān jiē	37
-你教教他	nǐ jiào jiāo tā	189
+你教教他	nǐ jiāo jiao tā	189
 你叫叫他	nǐ jiào jiào tā	4
 你交了钱	nǐ jiāo le qián	418
 你叫咩名	nǐ jiào miē míng	117
@@ -1101214,7 +1101220,7 @@ sort: by_weight
 你叫啥了	nǐ jiào shá le	99
 你叫啥呀	nǐ jiào shá ya	50
 你叫啥子	nǐ jiào shá zi	76
-你教我的	nǐ jiào wǒ de	486
+你教我的	nǐ jiāo wǒ de	486
 你接不接	nǐ jiē bù jiē	19
 你截个图	nǐ jié gè tú	194
 你结过婚	nǐ jié guò hūn	9
@@ -1131422,7 +1131428,7 @@ sort: by_weight
 清剿行动	qīng jiǎo xíng dòng	22
 青椒鸭丁	qīng jiāo yā dīng	99
 请教药师	qǐng jiào yào shī	171
-请教一个	qǐng jiāo yí gè	22
+请教一个	qǐng jiào yí gè	22
 请教一下	qǐng jiào yí xià	650
 青椒玉米	qīng jiāo yù mǐ	3
 清教运动	qīng jiào yùn dòng	45
@@ -1151635,6 +1151641,7 @@ sort: by_weight
 撒个欢儿	sā gè huān ér	6
 撒个小谎	sā gè xiǎo huǎng	306
 撒格逊语	sā gé xùn yǔ	76
+萨根公式	sà gēn gōng shì	11
 撒狗粮啊	sā gǒu liáng a	153
 撒古拉斯	sā gǔ lā sī	76
 仨瓜俩枣	sā guā liǎ zǎo	207
@@ -1188537,7 +1188544,7 @@ sort: by_weight
 受安隐乐	shòu ān yǐn lè	117
 手把梅花	shǒu bǎ méi huā	117
 手把手地	shǒu bǎ shǒu dì	684
-手把手教	shǒu bǎ shǒu jiào	1316
+手把手教	shǒu bǎ shǒu jiāo	1316
 手办改造	shǒu bàn gǎi zào	54
 手扳葫芦	shǒu bān hú lu	306
 手板葫芦	shǒu bǎn hú lu	42
@@ -1190303,7 +1190310,7 @@ sort: by_weight
 收款银行	shōu kuǎn yín háng	19
 收款音箱	shōu kuǎn yīn xiāng	100
 收款账号	shōu kuǎn zhàng hào	495
-收款帐号	shōu kuǎn zhàng hào	300
+收款账号	shōu kuǎn zhàng hào	300
 收款账户	shōu kuǎn zhàng hù	585
 收款助手	shōu kuǎn zhù shǒu	45
 受拉部分	shòu lā bù fen	76
@@ -1211331,7 +1211338,7 @@ sort: by_weight
 抬脚就走	tái jiǎo jiù zǒu	540
 钛角闪石	tài jiǎo shǎn shí	45
 太焦铁路	tài jiāo tiě lù	428
-胎教音乐	tāi jiāo yīn yuè	402
+胎教音乐	tāi jiào yīn yuè	402
 太接地气	tài jiē dì qì	119
 台阶底下	tái jiē dǐ xià	238
 泰洁干洗	tài jié gān xǐ	153
@@ -1232360,7 +1232367,7 @@ sort: by_weight
 外交学会	wài jiāo xué huì	513
 外交学家	wài jiāo xué jiā	117
 外交学人	wài jiāo xué rén	180
-外教英语	wài jiāo yīng yǔ	513
+外教英语	wài jiào yīng yǔ	513
 外交用语	wài jiāo yòng yǔ	338
 外交邮袋	wài jiāo yóu dài	3
 外教在线	wài jiào zài xiàn	270
@@ -1246207,6 +1246214,7 @@ sort: by_weight
 我当云何	wǒ dāng yún hé	144
 我当真了	wǒ dàng zhēn le	468
 我当作佛	wǒ dàng zuò fó	76
+我到不到	wǒ dào bú dào	93
 我到底是	wǒ dào dǐ shì	954
 我到家拉	wǒ dào jiā lā	45
 我到家了	wǒ dào jiā le	576
@@ -1247085,7 +1247093,7 @@ sort: by_weight
 我给你个	wǒ gěi nǐ gè	182
 我给你回	wǒ gěi nǐ huí	374
 我给你交	wǒ gěi nǐ jiāo	6
-我给你教	wǒ gěi nǐ jiào	5
+我给你教	wǒ gěi nǐ jiāo	5
 我给你们	wǒ gěi nǐ men	1601
 我给你闹	wǒ gěi nǐ nào	4
 我给你拍	wǒ gěi nǐ pāi	6
@@ -1247678,7 +1247686,7 @@ sort: by_weight
 我叫啥呢	wǒ jiào shá ne	4
 我叫山鸡	wǒ jiào shān jī	6
 我叫他爸	wǒ jiào tā bà	270
-我教他的	wǒ jiào tā de	324
+我教他的	wǒ jiāo tā de	324
 我叫他下	wǒ jiào tā xià	130
 我叫小光	wǒ jiào xiǎo guāng	4
 我叫小新	wǒ jiào xiǎo xīn	45
@@ -1266662,7 +1266670,7 @@ sort: by_weight
 县教体局	xiàn jiào tǐ jú	630
 现浇箱梁	xiàn jiāo xiāng liáng	288
 县教研室	xiàn jiào yán shì	342
-先教一下	xiān jiào yí xià	20
+先教一下	xiān jiāo yí xià	20
 闲教鹦鹉	xián jiào yīng wǔ	117
 县教育局	xiàn jiào yù jú	66
 闲教玉笼	xián jiào yù lóng	117
@@ -1268743,7 +1268751,7 @@ sort: by_weight
 鲜血四溅	xiān xuè sì jiàn	513
 献血条例	xiàn xuè tiáo lì	212
 先学先改	xiān xué xiān gǎi	45
-现学现教	xiàn xué xiàn jiào	6
+现学现教	xiàn xué xiàn jiāo	6
 现学现卖	xiàn xué xiàn mài	311
 现学现用	xiàn xué xiàn yòng	188
 献血小板	xiàn xuè xiǎo bǎn	500
@@ -1288029,7 +1288037,7 @@ sort: by_weight
 休眠孢子	xiū mián bāo zǐ	189
 休眠火山	xiū mián huǒ shān	50
 休眠模式	xiū mián mó shì	78
-休眠帐号	xiū mián zhàng hào	76
+休眠账号	xiū mián zhàng hào	76
 休眠账户	xiū mián zhàng hù	576
 休眠状态	xiū mián zhuàng tài	283
 羞明畏日	xiū míng wèi rì	45
@@ -1302327,7 +1302335,7 @@ sort: by_weight
 也不怀疑	yě bù huái yí	585
 也不慌张	yě bù huāng zhāng	477
 也不会差	yě bú huì chà	1495
-也不会教	yě bú huì jiào	44
+也不会教	yě bú huì jiāo	44
 也不会救	yě bú huì jiù	333
 也不会啦	yě bú huì la	180
 也不会来	yě bú huì lái	321
@@ -1311237,7 +1311245,7 @@ sort: by_weight
 医教结合	yī jiào jié hé	446
 异教金属	yì jiào jīn shǔ	302
 一脚劲射	yì jiǎo jìng shè	41
-一教就会	yí jiào jiù huì	53
+一教就会	yì jiāo jiù huì	53
 以教九御	yǐ jiào jiǔ yù	99
 衣角卷边	yī jiǎo juǎn biān	52
 一脚跨进	yì jiǎo kuà jìn	364
@@ -1311297,6 +1311305,7 @@ sort: by_weight
 异界大陆	yì jiè dà lù	266
 一阶导数	yī jiē dǎo shù	188
 以解倒悬	yǐ jiě dào xuán	99
+一阶低通	yī jiē dī tōng	19
 一接电话	yì jiē diàn huà	522
 已接电话	yǐ jiē diàn huà	129
 一阶电路	yī jiē diàn lù	212
@@ -1311305,6 +1311314,7 @@ sort: by_weight
 一皆覆载	yī jiē fù zài	99
 易节改操	yì jié gǎi cāo	45
 逸节高风	yì jié gāo fēng	90
+一阶高通	yī jiē gāo tōng	19
 翼捷股份	yì jié gǔ fèn	256
 一阶惯性	yī jiē guàn xìng	261
 一介过客	yí jiè guò kè	50
@@ -1350113,7 +1350123,7 @@ sort: by_weight
 在角落里	zài jiǎo luò lǐ	578
 在教师节	zài jiào shī jié	22
 在教研室	zài jiào yán shì	356
-再教一遍	zài jiào yí biàn	32
+再教一遍	zài jiāo yí biàn	32
 再叫一次	zài jiào yí cì	46
 再搅一会	zài jiǎo yí huì	31
 再叫一辆	zài jiào yí liàng	46
@@ -1352562,7 +1352572,7 @@ sort: by_weight
 早教益智	zǎo jiào yì zhì	472
 早教幼教	zǎo jiào yòu jiào	310
 早教指导	zǎo jiào zhǐ dǎo	320
-早教知识	zǎo jiāo zhī shi	630
+早教知识	zǎo jiào zhī shi	630
 早教中心	zǎo jiào zhōng xīn	832
 早借早还	zǎo jiè zǎo hái	45
 藻金黄素	zǎo jīn huáng sù	90
@@ -1356426,11 +1356436,11 @@ sort: by_weight
 账号等级	zhàng hào děng jí	382
 账号掉线	zhàng hào diào xiàn	103
 账号封锁	zhàng hào fēng suǒ	243
-帐号封锁	zhàng hào fēng suǒ	42
+账号封锁	zhàng hào fēng suǒ	42
 账号管理	zhàng hào guǎn lǐ	603
 账号类型	zhàng hào lèi xíng	333
 账号密码	zhàng hào mì mǎ	1476
-帐号请求	zhàng hào qǐng qiú	153
+账号请求	zhàng hào qǐng qiú	153
 账号请求	zhàng hào qǐng qiú	4
 账号设置	zhàng hào shè zhì	616
 账号信息	zhàng hào xìn xī	765
@@ -1370701,7 +1370711,7 @@ sort: by_weight
 直角设计	zhí jiǎo shè jì	306
 纸角折了	zhǐ jiǎo shé le	36
 直焦摄影	zhí jiāo shè yǐng	30
-指教什么	zhǐ jiāo shén me	248
+指教什么	zhǐ jiào shén me	248
 支教生活	zhī jiào shēng huó	356
 职教师资	zhí jiào shī zī	472
 直角梯形	zhí jiǎo tī xíng	6
@@ -1396777,7 +1396787,7 @@ sort: by_weight
 宗教报纸	zōng jiào bào zhǐ	50
 宗教背景	zōng jiào bèi jǐng	634
 宗教场所	zōng jiào chǎng suǒ	904
-宗教地理	zōng jiāo dì lǐ	315
+宗教地理	zōng jiào dì lǐ	315
 宗教典籍	zōng jiào diǎn jí	472
 总角动量	zǒng jiǎo dòng liàng	454
 宗教氛围	zōng jiào fēn wéi	657
@@ -1396813,7 +1396823,7 @@ sort: by_weight
 宗教事件	zōng jiào shì jiàn	297
 宗教势力	zōng jiào shì lì	684
 宗教事务	zōng jiào shì wù	60
-宗教书籍	zōng jiāo shū jí	468
+宗教书籍	zōng jiào shū jí	468
 宗教术语	zōng jiào shù yǔ	310
 宗教思想	zōng jiào sī xiǎng	706
 宗教体系	zōng jiào tǐ xì	531
@@ -1396844,16 +1396854,16 @@ sort: by_weight
 宗教遗物	zōng jiào yí wù	171
 宗教意义	zōng jiào yì yì	639
 宗教医院	zōng jiào yī yuàn	130
-宗教音乐	zōng jiāo yīn yuè	430
+宗教音乐	zōng jiào yīn yuè	430
 宗教院校	zōng jiào yuàn xiào	392
 宗教杂志	zōng jiào zá zhì	153
 宗教战争	zōng jiào zhàn zhēng	765
-宗教哲学	zōng jiāo zhé xué	160
+宗教哲学	zōng jiào zhé xué	160
 宗教政策	zōng jiào zhèng cè	66
 宗教政党	zōng jiào zhèng dǎng	324
-宗教政治	zōng jiāo zhèng zhì	19
+宗教政治	zōng jiào zhèng zhì	19
 总角之交	zǒng jiǎo zhī jiāo	9
-宗教知识	zōng jiāo zhī shi	508
+宗教知识	zōng jiào zhī shi	508
 总角之宴	zǒng jiǎo zhī yàn	351
 宗教转变	zōng jiào zhuǎn biàn	207
 宗教自由	zōng jiào zì yóu	107
@@ -1415329,6 +1415339,7 @@ sort: by_weight
 得了糖尿病	dé le táng niào bìng	10
 得了一种病	dé le yì zhǒng bìng	10
 德雷伯分类	dé léi bó fēn lèi	10
+德雷克公式	dé léi kè gōng shì	10
 德雷珀定律	dé léi pò dìng lǜ	10
 得理不让人	dé lǐ bú ràng rén	10
 得理不饶人	dé lǐ bù ráo rén	10
@@ -1420116,7 +1420127,7 @@ sort: by_weight
 反校园暴力	fǎn xiào yuán bào lì	10
 反校园欺凌	fǎn xiào yuán qī líng	10
 反邪教协会	fǎn xié jiào xié huì	10
-反邪教知识	fǎn xié jiāo zhī shi	10
+反邪教知识	fǎn xié jiào zhī shi	10
 番泻叶泻叶	fān xiè yè xiè yè	10
 烦心的事情	fán xīn de shì qíng	10
 翻新老爷车	fān xīn lǎo yé chē	10
@@ -1422529,7 +1422540,7 @@ sort: by_weight
 父母皆祸害	fù mǔ jiē huò hai	10
 父母那一辈	fù mǔ nà yí bèi	10
 父母与子女	fù mǔ yǔ zǐ nǚ	10
-父母怎么教	fù mǔ zěn me jiào	10
+父母怎么教	fù mǔ zěn me jiāo	10
 父母之爱子	fù mǔ zhī ài zǐ	10
 呋喃硫胺片	fū nán liú àn piàn	10
 呋喃妥因片	fū nán tuǒ yīn piàn	10
@@ -1426506,7 +1426517,7 @@ sort: by_weight
 管理与运营	guǎn lǐ yǔ yùn yíng	10
 管理员登录	guǎn lǐ yuán dēng lù	10
 管理员登陆	guǎn lǐ yuán dēng lù	10
-管理员帐号	guǎn lǐ yuán zhàng hào	10
+管理员账号	guǎn lǐ yuán zhàng hào	10
 管理员账号	guǎn lǐ yuán zhàng hào	10
 管理员指引	guǎn lǐ yuán zhǐ yǐn	10
 管理制度化	guǎn lǐ zhì dù huà	10
@@ -1435055,7 +1435066,7 @@ sort: by_weight
 监理等单位	jiān lǐ děng dān wèi	10
 监理工程师	jiān lǐ gōng chéng shī	10
 健力士纪录	jiàn lì shì jì lù	10
-建立新帐号	jiàn lì xīn zhàng hào	10
+建立新账号	jiàn lì xīn zhàng hào	10
 健力运动员	jiàn lì yùn dòng yuán	10
 简历怎么写	jiǎn lì zěn me xiě	10
 煎俩荷包蛋	jiān liǎ hé bāo dàn	10
@@ -1435684,7 +1435695,7 @@ sort: by_weight
 交大出版社	jiāo dà chū bǎn shè	10
 交大二附院	jiāo dà èr fù yuàn	10
 脚打后脑勺	jiǎo dǎ hòu nǎo sháo	10
-教大家一招	jiào dà jiā yì zhāo	10
+教大家一招	jiāo dà jiā yì zhāo	10
 交大科技园	jiāo dà kē jì yuán	10
 交大农学院	jiāo dà nóng xué yuàn	10
 交大一附院	jiāo dà yí fù yuàn	10
@@ -1435856,7 +1435867,7 @@ sort: by_weight
 娇嫩的花朵	jiāo nèn de huā duǒ	10
 娇嫩的肌肤	jiāo nèn de jī fū	10
 娇嫩的皮肤	jiāo nèn de pí fū	10
-教你们做人	jiào nǐ men zuò rén	10
+教你们做人	jiāo nǐ men zuò rén	10
 教你在家做	jiāo nǐ zài jiā zuò	10
 叫你做什么	jiào nǐ zuò shén me	10
 胶黏剂产品	jiāo nián jì chǎn pǐn	10
@@ -1435868,7 +1435879,7 @@ sort: by_weight
 矫情的小孩	jiáo qing de xiǎo hái	10
 较轻的重量	jiào qīng de zhòng liàng	10
 教区博物馆	jiào qū bó wù guǎn	10
-教然后知困	jiào rán hòu zhī kùn	10
+教然后知困	jiāo rán hòu zhī kùn	10
 骄人的成绩	jiāo rén de chéng jì	10
 骄人的业绩	jiāo rén de yè jì	10
 骄人的战绩	jiāo rén de zhàn jì	10
@@ -1435931,7 +1435942,7 @@ sort: by_weight
 脚踏几只船	jiǎo tà jǐ zhī chuán	10
 脚踏两条船	jiǎo tà liǎng tiáo chuán	10
 脚踏两只船	jiǎo tà liǎng zhī chuán	10
-教他们做人	jiào tā men zuò rén	10
+教他们做人	jiāo tā men zuò rén	10
 脚踏三条船	jiǎo tà sān tiáo chuán	10
 脚踏实地干	jiǎo tà shí dì gàn	10
 郊坛下官窑	jiāo tán xià guān yáo	10
@@ -1435975,7 +1435986,7 @@ sort: by_weight
 交往的朋友	jiāo wǎng de péng you	10
 脚尾饭事件	jiǎo wěi fàn shì jiàn	10
 叫我的名字	jiào wǒ de míng zì	10
-教我们做人	jiào wǒ men zuò rén	10
+教我们做人	jiāo wǒ men zuò rén	10
 交无穷分配	jiāo wú qióng fēn pèi	10
 教习庶吉士	jiào xí shù jí shì	10
 绞吸挖泥船	jiǎo xī wā ní chuán	10
@@ -1436045,7 +1436056,7 @@ sort: by_weight
 交银施罗德	jiāo yín shī luó dé	10
 交友不慎啊	jiāo yǒu bú shèn a	10
 较有代表性	jiào yǒu dài biǎo xìng	10
-教又教不会	jiào yòu jiāo bú huì	10
+教又教不会	jiāo yòu jiāo bú huì	10
 焦油中间槽	jiāo yóu zhōng jiān cáo	10
 教育部印发	jiào yù bù yìn fā	10
 教育部直属	jiào yù bù zhí shǔ	10
@@ -1441949,7 +1441960,7 @@ sort: by_weight
 老师和专家	lǎo shī hé zhuān jiā	10
 老师讲课时	lǎo shī jiǎng kè shí	10
 老师教的好	lǎo shī jiāo de hǎo	10
-老师教得好	lǎo shī jiào de hǎo	10
+老师教得好	lǎo shī jiāo de hǎo	10
 老师就是帅	lǎo shī jiù shì shuài	10
 老师看到后	lǎo shī kàn dào hòu	10
 老石坎水库	lǎo shí kǎn shuǐ kù	10
@@ -1462513,7 +1462524,7 @@ sort: by_weight
 食用增稠剂	shí yòng zēng chóu jì	10
 使用者界面	shǐ yòng zhě jiè miàn	10
 使用者介面	shǐ yòng zhě jiè miàn	10
-使用者帐号	shǐ yòng zhě zhàng hào	10
+使用者账号	shǐ yòng zhě zhàng hào	10
 使用者帐户	shǐ yòng zhě zhàng hù	10
 食用植物油	shí yòng zhí wù yóu	10
 实用主义者	shí yòng zhǔ yì zhě	10
@@ -1462794,8 +1462805,8 @@ sort: by_weight
 矢作纱友里	shǐ zuò shā yǒu lǐ	10
 首爱国歌曲	shǒu ài guó gē qǔ	10
 受案登记表	shòu àn dēng jì biǎo	10
-手把手的教	shǒu bǎ shǒu de jiào	10
-手把手地教	shǒu bǎ shǒu dì jiào	10
+手把手的教	shǒu bǎ shǒu de jiāo	10
+手把手地教	shǒu bǎ shǒu de jiāo	10
 手把手指导	shǒu bǎ shǒu zhǐ dǎo	10
 首办责任制	shǒu bàn zé rèn zhì	10
 寿保险公司	shòu bǎo xiǎn gōng sī	10
@@ -1463974,7 +1463985,7 @@ sort: by_weight
 双有理态射	shuāng yǒu lǐ tài shè	10
 双有理映射	shuāng yǒu lǐ yìng shè	10
 双鱼白羊座	shuāng yú bái yáng zuò	10
-双语不用教	shuāng yǔ bú yòng jiào	10
+双语不用教	shuāng yǔ bú yòng jiāo	10
 双鱼海纳佰	shuāng yú hǎi nà bǎi	10
 双鱼狂想曲	shuāng yú kuáng xiǎng qǔ	10
 双榆树西里	shuāng yú shù xī lǐ	10
@@ -1480769,7 +1480780,7 @@ sort: by_weight
 一次性箱套	yí cì xìng xiāng tào	10
 一次性牙垫	yí cì xìng yá diàn	10
 一次性浴巾	yí cì xìng yù jīn	10
-一次性帐号	yí cì xìng zhàng hào	10
+一次性账号	yí cì xìng zhàng hào	10
 一次性针头	yí cì xìng zhēn tóu	10
 一次性纸垫	yí cì xìng zhǐ diàn	10
 一次一密法	yí cì yí mì fǎ	10
@@ -1487544,7 +1487555,7 @@ sort: by_weight
 张公山新村	zhāng gōng shān xīn cūn	10
 章公祖师像	zhāng gōng zǔ shī xiàng	10
 张鲑鱼之梦	zhāng guī yú zhī mèng	10
-帐号已注销	zhàng hào yǐ zhù xiāo	10
+账号已注销	zhàng hào yǐ zhù xiāo	10
 账号与安全	zhàng hào yǔ ān quán	10
 张黑女墓志	zhāng hè rǔ mù zhì	10
 张衡环形山	zhāng héng huán xíng shān	10
@@ -1499632,7 +1499643,7 @@ sort: by_weight
 次元的黑暗面	cì yuán de hēi àn miàn	10
 磁约束反应堆	cí yuē shù fǎn yìng duī	10
 磁约束核聚变	cí yuē shù hé jù biàn	10
-此帐号不存在	cǐ zhàng hào bù cún zài	10
+此账号不存在	cǐ zhàng hào bù cún zài	10
 磁致热电效应	cí zhì rè diàn xiào yìng	10
 磁致伸缩效应	cí zhì shēn suō xiào yìng	10
 此之谓大丈夫	cǐ zhī wèi dà zhàng fū	10
@@ -1502620,7 +1502631,7 @@ sort: by_weight
 多重线性形式	duō chóng xiàn xìng xíng shì	10
 多重线性映射	duō chóng xiàn xìng yìng shè	10
 多重相关系数	duō chóng xiāng guān xì shù	10
-多重帐号模板	duō chóng zhàng hào mú bǎn	10
+多重账号模板	duō chóng zhàng hào mú bǎn	10
 多愁善感的人	duō chóu shàn gǎn de rén	10
 多出来的时间	duō chū lái de shí jiān	10
 多出来的自由	duō chū lái de zì yóu	10
@@ -1529873,7 +1529884,7 @@ sort: by_weight
 外交部长王毅	wài jiāo bù zhǎng wáng yì	10
 外交家杨公素	wài jiāo jiā yáng gōng sù	10
 外交领事人员	wài jiāo lǐng shì rén yuán	10
-外教英语培训	wài jiāo yīng yǔ péi xùn	10
+外教英语培训	wài jiào yīng yǔ péi xùn	10
 外接音源接口	wài jiē yīn yuán jiē kǒu	10
 外镜式激光器	wài jìng shì jī guāng qì	10
 外科百效全书	wài kē bǎi xiào quán shū	10
