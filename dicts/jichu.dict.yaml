@@ -26242,7 +26242,6 @@ sort: by_weight
 低球	dī qiú	567
 低丘	dī qiū	504
 敌酋	dí qiú	384
-地区	dì qū	68797
 迪曲	dí qǔ	608
 低区	dī qū	466
 笛曲	dí qǔ	408
@@ -179860,7 +179859,6 @@ sort: by_weight
 按地点	àn dì diǎn	378
 按地段	àn dì duàn	351
 暗地里	àn dì lǐ	2198
-按地区	àn dì qū	160
 按地上	àn dì shàng	464
 安第斯	ān dì sī	345
 安迪苏	ān dí sū	47
@@ -183589,7 +183587,6 @@ sort: by_weight
 拔地起	bá dì qǐ	19
 把地契	bǎ dì qì	17
 把地球	bǎ dì qiú	868
-把地区	bǎ dì qū	382
 把敌人	bǎ dí rén	832
 把第三	bǎ dì sān	698
 把地上	bǎ dì shàng	765
@@ -204926,7 +204923,6 @@ sort: by_weight
 本地女	běn dì nǚ	621
 本地盘	běn dì pán	19
 本地球	běn dì qiú	698
-本地区	běn dì qū	958
 本地人	běn dì rén	8403
 本地上	běn dì shàng	688
 本地生	běn dì shēng	214
@@ -228157,7 +228153,6 @@ sort: by_weight
 草地等	cǎo dì děng	38
 草地里	cǎo dì lǐ	97
 草地绿	cǎo dì lǜ	513
-草地区	cǎo dì qū	42
 草地上	cǎo dì shàng	1240
 草地鞋	cǎo dì xié	35
 草地中	cǎo dì zhōng	25
@@ -232326,6 +232321,7 @@ sort: by_weight
 长江店	cháng jiāng diàn	288
 长江东	cháng jiāng dōng	13
 长豇豆	cháng jiāng dòu	436
+长江号	cháng jiāng hào	100
 长江河	cháng jiāng hé	522
 长江街	cháng jiāng jiē	504
 长江局	cháng jiāng jú	38
@@ -248210,7 +248206,6 @@ sort: by_weight
 此地了	cǐ dì le	450
 次低配	cì dī pèi	477
 次低频	cì dī pín	230
-此地区	cǐ dì qū	57
 此地人	cǐ dì rén	500
 此地时	cǐ dì shí	526
 词典啊	cí diǎn a	374
@@ -268679,7 +268674,6 @@ sort: by_weight
 但底盘	dàn dǐ pán	351
 但低频	dàn dī pín	356
 但地球	dàn dì qiú	554
-但地区	dàn dì qū	432
 但的确	dàn dí què	976
 但敌人	dàn dí rén	472
 但第三	dàn dì sān	724
@@ -280066,7 +280060,6 @@ sort: by_weight
 的地步	de dì bù	1588
 的地点	de dì diǎn	1503
 的地方	de dì fāng	2866
-的地区	de dì qū	1800
 得第一	dé dì yī	135
 的地址	de dì zhǐ	1534
 的点啊	de diǎn a	792
@@ -293982,7 +293975,6 @@ sort: by_weight
 兜底户	dōu dǐ hù	202
 兜底了	dōu dǐ le	554
 都低了	dōu dī le	323
-都地区	dōu dì qū	43
 兜底线	dōu dǐ xiàn	428
 兜底性	dōu dǐ xìng	378
 斗地主	dòu dì zhǔ	1931
@@ -852038,6 +852030,7 @@ sort: by_weight
 巢门宽度	cháo mén kuān dù	32
 超萌父女	chāo méng fù nǚ	212
 超猛乐园	chāo měng lè yuán	144
+超萌特攻	chāo méng tè gōng	10
 超糜棱岩	chāo mí léng yán	45
 超敏反应	chāo mǐn fǎn yìng	163
 超敏感性	chāo mǐn gǎn xìng	144
@@ -996275,6 +996268,7 @@ sort: by_weight
 记事作文	jì shì zuò wén	338
 棘手案件	jí shǒu àn jiàn	306
 疾首蹙额	jí shǒu cù é	13
+吉首大学	jí shǒu dà xué	10
 棘手的事	jí shǒu de shì	47
 寄售点卡	jì shòu diǎn kǎ	310
 极受恩宠	jí shòu ēn chǒng	99
@@ -1062552,6 +1062546,7 @@ sort: by_weight
 辽朝宗室	liáo cháo zōng shì	279
 料车到了	liào chē dào le	31
 蓼城大道	liǎo chéng dà dào	50
+聊城大学	liáo chéng dà xué	10
 辽城望月	liáo chéng wàng yuè	99
 燎出焦味	liáo chū jiāo wèi	59
 了此残生	liǎo cǐ cán shēng	78
@@ -1163526,6 +1163521,7 @@ sort: by_weight
 上肢瘢痕	shàng zhī bān hén	50
 上直播课	shàng zhí bō kè	477
 上智大学	shàng zhì dà xué	612
+上智大学	shàng zhì dà xué	10
 上肢带骨	shàng zhī dài gǔ	153
 上肢单瘫	shàng zhī dān tān	45
 上肢动脉	shàng zhī dòng mài	99
@@ -1384919,6 +1384915,7 @@ sort: by_weight
 主播打赏	zhǔ bō dǎ shǎng	392
 主播大秀	zhǔ bō dà xiù	130
 筑波大学	zhù bō dà xué	113
+筑波大学	zhù bō dà xué	10
 主播等级	zhǔ bō děng jí	212
 逐波而去	zhú bō ér qù	45
 主播公会	zhǔ bō gōng huì	279
@@ -1404099,6 +1404096,7 @@ sort: by_weight
 安全带勒脖	ān quán dài lè bó	10
 安全带太紧	ān quán dài tài jǐn	10
 安全地进行	ān quán de jìn xíng	10
+安全的距离	ān quán de jù lí	10
 安全的食品	ān quán de shí pǐn	10
 安全地完成	ān quán de wán chéng	10
 安全等领域	ān quán děng lǐng yù	10
@@ -1410201,12 +1410199,15 @@ sort: by_weight
 昌江核电站	chāng jiāng hé diàn zhàn	10
 长江和黄河	cháng jiāng hé huáng hé	10
 长江黄河长	cháng jiāng huáng hé zhǎng	10
+长江经济带	cháng jiāng jīng jì dài	10
 长江口以北	cháng jiāng kǒu yǐ běi	10
 长江日报路	cháng jiāng rì bào lù	10
+长江三角洲	cháng jiāng sān jiǎo zhōu	10
 长江韬奋奖	cháng jiāng tāo fèn jiǎng	10
 长江万里图	cháng jiāng wàn lǐ tú	10
 长江文明馆	cháng jiāng wén míng guǎn	10
 长江与黄河	cháng jiāng yǔ huáng hé	10
+长江中下游	cháng jiāng zhōng xià yóu	10
 长江主干流	cháng jiāng zhǔ gàn liú	10
 长角的南瓜	cháng jiǎo de nán guā	10
 长角海天牛	cháng jiǎo hǎi tiān niú	10
@@ -1411905,6 +1411906,7 @@ sort: by_weight
 充沛的动力	chōng pèi de dòng lì	10
 充沛的活力	chōng pèi de huó lì	10
 充沛的精力	chōng pèi de jīng lì	10
+充沛的精力	chōng pèi de jīng lì	10
 充沛的精神	chōng pèi de jīng shén	10
 充沛的情感	chōng pèi de qíng gǎn	10
 充沛的体力	chōng pèi de tǐ lì	10
@@ -1412020,6 +1412022,7 @@ sort: by_weight
 重组蛋白质	chóng zǔ dàn bái zhì	10
 充足的弹药	chōng zú de dàn yào	10
 充足的电力	chōng zú de diàn lì	10
+充足的睡眠	chōng zú de shuì mián	10
 重组干扰素	chóng zǔ gān rǎo sù	10
 充足理由律	chōng zú lǐ yóu lǜ	10
 重组完成后	chóng zǔ wán chéng hòu	10
@@ -1415018,10 +1415021,13 @@ sort: by_weight
 当春天来临	dāng chūn tiān lái lín	10
 当代的中国	dāng dài de zhōng guó	10
 当代诗歌史	dāng dài shī gē shǐ	10
+当代舞蹈团	dāng dài wǔ dǎo tuán	10
 当代中国画	dāng dài zhōng guó huà	10
+党的纯洁性	dǎng de chún jié xìng	10
 党的十二大	dǎng de shí èr dà	10
 党的十七大	dǎng de shí qī dà	10
 党的十五大	dǎng de shí wǔ dà	10
+党的先进性	dǎng de xiān jìn xìng	10
 当地的美食	dāng dì de měi shí	10
 当地的习俗	dāng dì de xí sú	10
 当地乡政府	dāng dì xiāng zhèng fǔ	10
@@ -1417114,6 +1417120,7 @@ sort: by_weight
 电脑和电视	diàn nǎo hé diàn shì	10
 电脑和网络	diàn nǎo hé wǎng luò	10
 电脑及配件	diàn nǎo jí pèi jiàn	10
+电脑售票网	diàn nǎo shòu piào wǎng	10
 电脑验光仪	diàn nǎo yàn guāng yí	10
 电脑与手机	diàn nǎo yǔ shǒu jī	10
 店内的装修	diàn nèi de zhuāng xiū	10
@@ -1420541,6 +1420548,7 @@ sort: by_weight
 访倒是访过	fǎng dào shì fǎng guò	10
 房德里耶斯	fáng dé lǐ yé sī	10
 房地产大厦	fáng dì chǎn dà shà	10
+房地产抵押	fáng dì chǎn dǐ yā	10
 房地产供给	fáng dì chǎn gōng jǐ	10
 房地产估价	fáng dì chǎn gū jià	10
 房地产经纪	fáng dì chǎn jīng jì	10
@@ -1423284,6 +1423292,7 @@ sort: by_weight
 腹中的孩子	fù zhōng de hái zi	10
 腹中的胎儿	fù zhōng de tāi ér	10
 府中三人众	fǔ zhōng sān rén zhòng	10
+副中心建设	fù zhōng xīn jiàn shè	10
 抚州采茶戏	fǔ zhōu cǎi chá xì	10
 覆舟山之战	fù zhōu shān zhī zhàn	10
 腹主动脉瘤	fù zhǔ dòng mài liú	10
@@ -1424503,6 +1424512,7 @@ sort: by_weight
 高震按摩机	gāo zhèn àn mó jī	10
 高脂肪食品	gāo zhī fáng shí pǐn	10
 高质量党建	gāo zhì liàng dǎng jiàn	10
+高质量发展	gāo zhì liàng fā zhǎn	10
 高质量发展	gāo zhì liàng fā zhǎn	10
 高质量见效	gāo zhì liàng jiàn xiào	10
 高职升本科	gāo zhí shēng běn kē	10
@@ -1427344,6 +1427354,7 @@ sort: by_weight
 硅化构造岩	guī huà gòu zào yán	10
 规划和管理	guī huà hé guǎn lǐ	10
 规划和建设	guī huà hé jiàn shè	10
+规划和建设	guī huà hé jiàn shè	10
 规划和目标	guī huà hé mù biāo	10
 规划和设计	guī huà hé shè jì	10
 归化和异化	guī huà hé yì huà	10
@@ -1427354,6 +1427365,7 @@ sort: by_weight
 贵花田光司	guì huā tián guāng sī	10
 桂花条头糕	guì huā tiáo tóu gāo	10
 规划与建设	guī huà yǔ jiàn shè	10
+规划与设计	guī huà yǔ shè jì	10
 规划与设计	guī huà yǔ shè jì	10
 归化与异化	guī huà yǔ yì huà	10
 归化运动员	guī huà yùn dòng yuán	10
@@ -1427384,6 +1427396,7 @@ sort: by_weight
 规律的睡眠	guī lǜ de shuì mián	10
 规律的饮食	guī lǜ de yǐn shí	10
 规律的运动	guī lǜ de yùn dòng	10
+规律的作息	guī lǜ de zuò xī	10
 规律的作息	guī lǜ de zuò xī	10
 鬼马砵砵车	guǐ mǎ bō bō chē	10
 鬼马黄巴士	guǐ mǎ huáng bā shì	10
@@ -1428633,6 +1428646,7 @@ sort: by_weight
 航天飞行器	háng tiān fēi xíng qì	10
 航位推测法	háng wèi tuī cè fǎ	10
 航位推算法	háng wèi tuī suàn fǎ	10
+航务管理局	háng wù guǎn lǐ jú	10
 杭新景高速	háng xīn jǐng gāo sù	10
 航行者一号	háng xíng zhě yī hào	10
 航行者乐队	háng xíng zhě yuè duì	10
@@ -1428649,6 +1428663,7 @@ sort: by_weight
 行业内人士	háng yè nèi rén shì	10
 行业引领者	háng yè yǐn lǐng zhě	10
 行业与市场	háng yè yǔ shì chǎng	10
+航运管理局	háng yùn guǎn lǐ jú	10
 航运交通界	háng yùn jiāo tōng jiè	10
 杭州滨江区	háng zhōu bīn jiāng qū	10
 杭州的蚂蚁	háng zhōu de mǎ yǐ	10
@@ -1429103,6 +1429118,7 @@ sort: by_weight
 何当金络脑	hé dāng jīn luò nǎo	10
 河道保洁员	hé dào bǎo jié yuán	10
 河道管理处	hé dào guǎn lǐ chù	10
+河道管理处	hé dào guǎn lǐ chù	10
 喝倒是喝过	hē dào shì hē guò	10
 河道水环境	hé dào shuǐ huán jìng	10
 和道一文字	hé dào yì wén zì	10
@@ -1429190,6 +1429206,7 @@ sort: by_weight
 合痕不变量	hé hén bú biàn liàng	10
 合痕不变式	hé hén bú biàn shì	10
 褐红背岩鹨	hè hóng bèi yán liù	10
+河湖管理处	hé hú guǎn lǐ chù	10
 河湖管理处	hé hú guǎn lǐ chù	10
 和呼和浩特	hé hū hé hào tè	10
 合乎经济原	hé hū jīng jì yuán	10
@@ -1429380,6 +1429397,7 @@ sort: by_weight
 荷氏薄荷糖	hé shì bò he táng	10
 河师大附中	hé shī dà fù zhōng	10
 合适的发型	hé shì de fà xíng	10
+合适的距离	hé shì de jù lí	10
 合适的买卖	hé shì de mǎi mài	10
 合适的契机	hé shì de qì jī	10
 合适的型号	hé shì de xíng hào	10
@@ -1431028,6 +1431046,7 @@ sort: by_weight
 花江盾翅藤	huā jiāng dùn chì téng	10
 花椒和八角	huā jiāo hé bā jiǎo	10
 花椒和辣椒	huā jiāo hé là jiāo	10
+化进程加快	huà jìn chéng jiā kuài	10
 化进程加快	huà jìn chéng jiā kuài	10
 花京院典明	huā jīng yuàn diǎn míng	10
 花开彼岸天	huā kāi bǐ àn tiān	10
@@ -1433324,6 +1433343,8 @@ sort: by_weight
 积极的防守	jī jí de fáng shǒu	10
 积极的氛围	jī jí de fēn wéi	10
 积极的态度	jī jí de tài dù	10
+积极的态度	jī jí de tài dù	10
+积极的心态	jī jí de xīn tài	10
 积极地寻找	jī jí de xún zhǎo	10
 唧唧复唧唧	jī jī fù jī jī	10
 吉吉哈迪德	jí jí hā dí dé	10
@@ -1435286,10 +1435307,16 @@ sort: by_weight
 健康的肠道	jiàn kāng de cháng dào	10
 健康地成长	jiàn kāng de chéng zhǎng	10
 健康的美食	jiàn kāng de měi shí	10
+健康的身体	jiàn kāng de shēn tǐ	10
 健康的生活	jiàn kāng de shēng huó	10
 健康地生活	jiàn kāng de shēng huó	10
 健康的食品	jiàn kāng de shí pǐn	10
+健康的体魄	jiàn kāng de tǐ pò	10
+健康的体重	jiàn kāng de tǐ zhòng	10
 健康的心理	jiàn kāng de xīn lǐ	10
+健康的心态	jiàn kāng de xīn tài	10
+健康的饮食	jiàn kāng de yǐn shí	10
+健康的状态	jiàn kāng de zhuàng tài	10
 健康和安全	jiàn kāng hé ān quán	10
 健康和保健	jiàn kāng hé bǎo jiàn	10
 健康和福利	jiàn kāng hé fú lì	10
@@ -1435438,11 +1435465,13 @@ sort: by_weight
 建设二路站	jiàn shè èr lù zhàn	10
 建设和改造	jiàn shè hé gǎi zào	10
 建设和管理	jiàn shè hé guǎn lǐ	10
+建设和管理	jiàn shè hé guǎn lǐ	10
 建设和经营	jiàn shè hé jīng yíng	10
 建设和维护	jiàn shè hé wéi hù	10
 建设和运行	jiàn shè hé yùn xíng	10
 建设和运营	jiàn shè hé yùn yíng	10
 建设及运营	jiàn shè jí yùn yíng	10
+建设维护税	jiàn shè wéi hù shuì	10
 建设信息网	jiàn shè xìn xī wǎng	10
 建设一路站	jiàn shè yí lù zhàn	10
 建设与投资	jiàn shè yǔ tóu zī	10
@@ -1436209,6 +1436238,7 @@ sort: by_weight
 教师休息室	jiào shī xiū xi shì	10
 教师与家长	jiào shī yǔ jiā zhǎng	10
 教师资格网	jiào shī zī gé wǎng	10
+教师资格证	jiào shī zī gé zhèng	10
 教师资格证	jiào shī zī gé zhèng	10
 教授的研究	jiào shòu de yán jiū	10
 教授级高工	jiào shòu jí gāo gōng	10
@@ -1438226,8 +1438256,10 @@ sort: by_weight
 精细化工品	jīng xì huà gōng pǐn	10
 精细化工展	jīng xì huà gōng zhǎn	10
 精细化管理	jīng xì huà guǎn lǐ	10
+精细化管理	jīng xì huà guǎn lǐ	10
 精细化落实	jīng xì huà luò shí	10
 精细化学品	jīng xì huà xué pǐn	10
+精细化治理	jīng xì huà zhì lǐ	10
 京西矿务局	jīng xī kuàng wù jú	10
 精细模空间	jīng xì mó kōng jiān	10
 竟夕起相思	jìng xī qǐ xiāng sī	10
@@ -1439759,6 +1439791,7 @@ sort: by_weight
 开放的思想	kāi fàng de sī xiǎng	10
 开放的态度	kāi fàng de tài dù	10
 开放的文化	kāi fàng de wén huà	10
+开放的心态	kāi fàng de xīn tài	10
 开放的胸怀	kāi fàng de xiōng huái	10
 开放的政策	kāi fàng de zhèng cè	10
 开放的中国	kāi fàng de zhōng guó	10
@@ -1441443,6 +1441476,7 @@ sort: by_weight
 快乐的小魔	kuài lè de xiǎo mó	10
 快乐的小鸟	kuài lè de xiǎo niǎo	10
 快乐的小羊	kuài lè de xiǎo yáng	10
+快乐的心情	kuài lè de xīn qíng	10
 快乐的星猫	kuài lè de xīng māo	10
 快乐的学习	kuài lè de xué xí	10
 快乐地学习	kuài lè de xué xí	10
@@ -1442326,6 +1442360,10 @@ sort: by_weight
 乐富门国际	lè fù mén guó jì	10
 勒福型骨析	lè fú xíng gǔ xī	10
 勒格耐席姆	lè gé nài xí mǔ	10
+乐观的情绪	lè guān de qíng xù	10
+乐观的态度	lè guān de tài dù	10
+乐观的心情	lè guān de xīn qíng	10
+乐观的心态	lè guān de xīn tài	10
 乐观和坚强	lè guān hé jiān qiáng	10
 乐观主义者	lè guān zhǔ yì zhě	10
 勒哈木苏伦	lè hā mù sū lún	10
@@ -1443558,15 +1443596,20 @@ sort: by_weight
 良好的礼仪	liáng hǎo de lǐ yí	10
 良好的品德	liáng hǎo de pǐn dé	10
 良好的品格	liáng hǎo de pǐn gé	10
+良好的情绪	liáng hǎo de qíng xù	10
 良好的韧性	liáng hǎo de rèn xìng	10
 良好的人缘	liáng hǎo de rén yuán	10
+良好的身材	liáng hǎo de shēn cái	10
 良好的声誉	liáng hǎo de shēng yù	10
 良好的视野	liáng hǎo de shì yě	10
+良好的睡眠	liáng hǎo de shuì mián	10
 良好的吸附	liáng hǎo de xī fù	10
 良好的校风	liáng hǎo de xiào fēng	10
 良好的心理	liáng hǎo de xīn lǐ	10
+良好的心情	liáng hǎo de xīn qíng	10
 良好的秩序	liáng hǎo de zhì xù	10
 良好的祝愿	liáng hǎo de zhù yuàn	10
+良好的状态	liáng hǎo de zhuàng tài	10
 两河口大坝	liǎng hé kǒu dà bà	10
 梁河设治局	liáng hé shè zhì jú	10
 晾几件衣服	liàng jǐ jiàn yī fu	10
@@ -1449878,7 +1449921,9 @@ sort: by_weight
 念桥边红药	niàn qiáo biān hóng yào	10
 年轻的德国	nián qīng de dé guó	10
 年轻的老师	nián qīng de lǎo shī	10
+年轻的秘诀	nián qīng de mì jué	10
 年轻的奴隶	nián qīng de nú lì	10
+年轻的心态	nián qīng de xīn tài	10
 年轻的一代	nián qīng de yí dài	10
 年轻的优势	nián qīng de yōu shì	10
 年轻的战士	nián qīng de zhàn shì	10
@@ -1451164,6 +1451209,7 @@ sort: by_weight
 鹏飞九万里	péng fēi jiǔ wàn lǐ	10
 澎湖北甲宫	péng hú běi jiǎ gōng	10
 棚户区改造	péng hù qū gǎi zào	10
+棚户区改造	péng hù qū gǎi zào	10
 彭加莱代数	péng jiā lái dài shù	12
 彭家山战斗	péng jiā shān zhàn dòu	10
 膨结线虫目	péng jié xiàn chóng mù	10
@@ -1451691,6 +1451737,7 @@ sort: by_weight
 平巷与平硐	píng hàng yǔ píng dòng	10
 平和打包厂	píng hé dǎ bāo chǎng	10
 平和岛静雄	píng hé dǎo jìng xióng	10
+平和的心态	píng hé de xīn tài	10
 平和堂实业	píng hé táng shí yè	10
 平河天满宫	píng hé tiān mǎn gōng	10
 平衡杆支架	píng héng gān zhī jià	10
@@ -1454654,6 +1454701,7 @@ sort: by_weight
 青心乌龙茶	qīng xīn wū lóng chá	10
 轻型冲锋枪	qīng xíng chōng fēng qiāng	10
 轻型大物竿	qīng xíng dà wù gān	1
+清醒的头脑	qīng xǐng de tóu nǎo	10
 轻型电动车	qīng xíng diàn dòng chē	10
 轻型钢结构	qīng xíng gāng jié gòu	10
 轻型攻击机	qīng xíng gōng jī jī	10
@@ -1455703,6 +1455751,7 @@ sort: by_weight
 群儿戏于庭	qún ér xì yú tíng	10
 群分裂扩张	qún fēn liè kuò zhāng	10
 群公告置顶	qún gōng gào zhì dǐng	10
+群和都市圈	qún hé dū shì quān	10
 群己权界论	qún jǐ quán jiè lùn	10
 群流脑疫苗	qún liú nǎo yì miáo	10
 群龙默示录	qún lóng mò shì lù	10
@@ -1458632,6 +1458681,7 @@ sort: by_weight
 上野千鹤子	shàng yě qiān hè zǐ	10
 上野英三郎	shàng yě yīng sān láng	10
 商业与文化	shāng yè yǔ wén huà	10
+商业综合体	shāng yè zōng hé tǐ	10
 上一部作品	shàng yí bù zuò pǐn	10
 上一次交手	shàng yí cì jiāo shǒu	10
 上衣的尺码	shàng yī de chǐ mǎ	10
@@ -1459700,6 +1459750,8 @@ sort: by_weight
 身体的恢复	shēn tǐ de huī fù	10
 身体的机能	shēn tǐ de jī néng	10
 身体的肌肉	shēn tǐ de jī ròu	10
+身体的健康	shēn tǐ de jiàn kāng	10
+身体的平衡	shēn tǐ de píng héng	10
 身体的消化	shēn tǐ de xiāo huà	10
 身体的重心	shēn tǐ de zhòng xīn	10
 身体的主人	shēn tǐ de zhǔ rén	10
@@ -1460691,11 +1460743,13 @@ sort: by_weight
 是淡黄色的	shì dàn huáng sè de	10
 是单亲家庭	shì dān qīn jiā tíng	10
 是但求其爱	shì dàn qiú qí ài	10
+适当的距离	shì dàng de jù lí	10
 适当的留白	shì dàng de liú bái	10
 适当的露肤	shì dàng de lù fū	10
 适当的时机	shì dàng de shí jī	10
 适当的修剪	shì dàng de xiū jiǎn	10
 适当地运动	shì dàng de yùn dòng	10
+适当的运动	shì dàng de yùn dòng	10
 适当性义务	shì dàng xìng yì wù	10
 十到二十次	shí dào èr shí cì	24
 食道裂孔疝	shí dào liè kǒng shàn	10
@@ -1461565,6 +1461619,7 @@ sort: by_weight
 适量的水分	shì liàng de shuǐ fèn	10
 适量的温水	shì liàng de wēn shuǐ	10
 适量的香油	shì liàng de xiāng yóu	10
+适量的运动	shì liàng de yùn dòng	10
 适量的运动	shì liàng de yùn dòng	10
 适量的脂肪	shì liàng de zhī fáng	10
 矢量发动机	shǐ liàng fā dòng jī	10
@@ -1463923,6 +1463978,7 @@ sort: by_weight
 数字化影像	shù zì huà yǐng xiàng	10
 数字化站房	shù zì huà zhàn fáng	10
 数字化智能	shù zì huà zhì néng	10
+数字化转型	shù zì huà zhuǎn xíng	10
 数字货币不	shù zì huò bì bù	10
 数字或字母	shù zì huò zì mǔ	10
 数字转英文	shù zì zhuǎn yīng wén	10
@@ -1469755,6 +1469811,7 @@ sort: by_weight
 网盖红褶伞	wǎng gài hóng zhě sǎn	10
 网格管理员	wǎng gé guǎn lǐ yuán	10
 网格化管理	wǎng gé huà guǎn lǐ	10
+网格化管理	wǎng gé huà guǎn lǐ	10
 网格雷诺数	wǎng gé léi nuò shù	10
 王恭厂爆炸	wáng gōng chǎng bào zhà	10
 王恭厂事件	wáng gōng chǎng shì jiàn	10
@@ -1469889,6 +1469946,7 @@ sort: by_weight
 忘身于外者	wàng shēn yú wài zhě	10
 往深圳方向	wǎng shēn zhèn fāng xiàng	10
 旺盛的斗志	wàng shèng de dòu zhì	10
+旺盛的精力	wàng shèng de jīng lì	10
 旺盛的精力	wàng shèng de jīng lì	10
 往事不如烟	wǎng shì bù rú yān	10
 往事的回忆	wǎng shì de huí yì	10
@@ -1470297,6 +1470355,7 @@ sort: by_weight
 渭河平原带	wèi hé píng yuán dài	10
 围合式布局	wéi hé shì bù jú	10
 为何这么吊	wèi hé zhè me diào	10
+维护建设税	wéi hù jiàn shè shuì	10
 危化品泄漏	wēi huà pǐn xiè lòu	10
 为华语乐坛	wéi huá yǔ yuè tán	10
 味皇茶餐厅	wèi huáng chá cān tīng	10
@@ -1474295,6 +1474354,7 @@ sort: by_weight
 现代和传统	xiàn dài hé chuán tǒng	10
 现代和起亚	xiàn dài hé qǐ yà	10
 现代化程度	xiàn dài huà chéng dù	10
+现代化建设	xiàn dài huà jiàn shè	10
 现代化之路	xiàn dài huà zhī lù	10
 现代假名遣	xiàn dài jiǎ míng qiǎn	10
 现代经济史	xiàn dài jīng jì shǐ	10
@@ -1481149,6 +1481209,7 @@ sort: by_weight
 一点一点地	yì diǎn yì diǎn de	10
 一点一点画	yì diǎn yì diǎn huà	10
 一定的程度	yí dìng de chéng dù	10
+一定的距离	yí dìng de jù lí	10
 一定的湿度	yí dìng de shī dù	10
 一定会懂得	yí dìng huì dǒng de	10
 一定会火的	yí dìng huì huǒ de	10
@@ -1481178,6 +1481239,7 @@ sort: by_weight
 一段转换炉	yí duàn zhuǎn huàn lú	10
 一对狗男女	yí duì gǒu nán nǚ	10
 一对金属板	yí duì jīn shǔ bǎn	10
+一对一辅导	yī duì yī fǔ dǎo	10
 艺多不压身	yì duō bù yā shēn	10
 一朵花的幽	yì duǒ huā de yōu	10
 亿多立方米	yì duō lì fāng mǐ	10
@@ -1481541,6 +1481603,7 @@ sort: by_weight
 一棵面包树	yì kē miàn bāo shù	10
 依克明安旗	yī kè míng ān qí	10
 一颗柠檬茶	yì kē níng méng chá	10
+一颗平常心	yì kē píng cháng xīn	10
 一颗平常心	yì kē píng cháng xīn	10
 一棵圣诞树	yì kē shèng dàn shù	10
 一颗手榴弹	yì kē shǒu liú dàn	10
@@ -1485380,6 +1485443,7 @@ sort: by_weight
 愉快地使用	yú kuài de shǐ yòng	10
 愉快的玩耍	yú kuài de wán shuǎ	10
 愉快地玩耍	yú kuài de wán shuǎ	10
+愉快的心情	yú kuài de xīn qíng	10
 与拉玛相会	yǔ lā mǎ xiāng huì	10
 与来源不符	yǔ lái yuán bù fú	10
 玉兰大道站	yù lán dà dào zhàn	10
@@ -1485807,6 +1485871,7 @@ sort: by_weight
 愉悦的情绪	yú yuè de qíng xù	10
 愉悦的事情	yú yuè de shì qíng	10
 愉悦的体验	yú yuè de tǐ yàn	10
+愉悦的心情	yú yuè de xīn qíng	10
 愉悦的心情	yú yuè de xīn qíng	10
 愉悦了身心	yú yuè le shēn xīn	10
 与越人水战	yǔ yuè rén shuǐ zhàn	10
@@ -1489108,8 +1489173,10 @@ sort: by_weight
 正确地引导	zhèng què de yǐn dǎo	10
 正确的指法	zhèng què de zhǐ fǎ	10
 正确地执行	zhèng què de zhí xíng	10
+正确的姿势	zhèng què de zī shì	10
 正确的做事	zhèng què de zuò shì	10
 正确地做事	zhèng què de zuò shì	10
+正确的坐姿	zhèng què de zuò zī	10
 正确的卡多	zhèng què dí kǎ duō	10
 正确和错误	zhèng què hé cuò wù	10
 正确与错误	zhèng què yǔ cuò wù	10
@@ -1489685,6 +1489752,7 @@ sort: by_weight
 质检不合格	zhì jiǎn bù hé gé	10
 之简单任务	zhī jiǎn dān rèn wù	10
 指尖的华丽	zhǐ jiān de huá lì	10
+之间的竞争	zhī jiān de jìng zhēng	10
 指尖的温度	zhǐ jiān de wēn dù	10
 指间的温度	zhǐ jiān de wēn dù	10
 指尖的温暖	zhǐ jiān de wēn nuǎn	10
@@ -1492579,20 +1492647,24 @@ sort: by_weight
 紫花鱼灯草	zǐ huā yú dēng cǎo	10
 自己吃自己	zì jǐ chī zì jǐ	10
 自己的城市	zì jǐ de chéng shì	10
+自己的初心	zì jǐ de chū xīn	10
 自己的地方	zì jǐ de dì fāng	10
 自己的东西	zì jǐ de dōng xi	10
 自己的短处	zì jǐ de duǎn chù	10
 自己的房间	zì jǐ de fáng jiān	10
 自己的方式	zì jǐ de fāng shì	10
+自己的个性	zì jǐ de gè xìng	10
 自己的故事	zì jǐ de gù shi	10
 自己的过失	zì jǐ de guò shī	10
 自己的孩子	zì jǐ de hái zi	10
 自己的计划	zì jǐ de jì huà	10
 自己的节奏	zì jǐ de jié zòu	10
+自己的节奏	zì jǐ de jié zòu	10
 自己的角色	zì jǐ de jué sè	10
 自己的军队	zì jǐ de jūn duì	10
 自己的空间	zì jǐ de kōng jiān	10
 自己的人生	zì jǐ de rén shēng	10
+自己的身材	zì jǐ de shēn cái	10
 自己的神话	zì jǐ de shén huà	10
 自己的身世	zì jǐ de shēn shì	10
 自己的时光	zì jǐ de shí guāng	10
@@ -1493267,6 +1493339,7 @@ sort: by_weight
 综合管理科	zōng hé guǎn lǐ kē	10
 综合柜员制	zōng hé guì yuán zhì	10
 综合加能站	zōng hé jiā néng zhàn	10
+综合竞争力	zōng hé jìng zhēng lì	10
 综合考虑后	zōng hé kǎo lǜ hòu	10
 综合类高校	zōng hé lèi gāo xiào	10
 综合类院校	zōng hé lèi yuàn xiào	10
@@ -1493289,6 +1493362,7 @@ sort: by_weight
 综合性院校	zōng hé xìng yuàn xiào	10
 综合验光台	zōng hé yàn guāng tái	10
 综合验光仪	zōng hé yàn guāng yí	10
+综合执法局	zōng hé zhí fǎ jú	10
 综合自网络	zōng hé zì wǎng luò	10
 总回报掉期	zǒng huí bào diào qī	10
 总汇三明治	zǒng huì sān míng zhì	10
@@ -1493456,6 +1493530,7 @@ sort: by_weight
 阻隔紫外线	zǔ gé zǐ wài xiàn	10
 足够的兵力	zú gòu de bīng lì	10
 足够的精力	zú gòu de jīng lì	10
+足够的睡眠	zú gòu de shuì mián	10
 足够的智慧	zú gòu de zhì huì	10
 祖国保卫者	zǔ guó bǎo wèi zhě	10
 祖国的大地	zǔ guó de dà dì	10
@@ -1493681,6 +1493756,7 @@ sort: by_weight
 最佳年龄是	zuì jiā nián líng shì	10
 最佳拼搏奖	zuì jiā pīn bó jiǎng	10
 最佳诠释奖	zuì jiā quán shì jiǎng	10
+最佳实践区	zuì jiā shí jiàn qū	10
 最佳适配法	zuì jiā shì pèi fǎ	10
 最佳演奏奖	zuì jiā yǎn zòu jiǎng	10
 最佳一哩马	zuì jiā yī lī mǎ	10
@@ -1494271,7 +1494347,6 @@ sort: by_weight
 阿基米德山脉	ā jī mǐ dé shān mài	10
 阿基米德性的	ā jī mǐ dé xìng de	10
 阿基米德序域	ā jī mǐ dé xù yù	10
-阿基米得原理	ā jī mǐ dé yuán lǐ	10
 阿基米德原理	ā jī mǐ dé yuán lǐ	10
 阿基米斯基岛	ā jī mǐ sī jī dǎo	10
 阿嘉呼图克图	ā jiā hū tú kè tú	10
@@ -1494354,7 +1494429,6 @@ sort: by_weight
 爱得安安全套	ài de ān ān quán tào	10
 爱的发声练习	ài de fā shēng liàn xí	10
 爱得轰轰烈烈	ài de hōng hōng liè liè	10
-爱的轰轰烈烈	ài de hōng hōng liè liè	10
 爱德华王子岛	ài dé huá wáng zǐ dǎo	10
 埃德里奇格灯	āi dé lǐ qí gé dēng	10
 爱德林精炼法	ài dé lín jīng liàn fǎ	10
@@ -1495996,7 +1496070,6 @@ sort: by_weight
 贝塞尔不等式	bèi sāi ěr bù děng shì	10
 北桑提内尔岛	běi sāng tí nèi ěr dǎo	10
 北森蒂纳尔岛	běi sēn dì nà ěr dǎo	10
-北山摩崖造象	běi shān mó yá zào xiàng	10
 北山摩崖造像	běi shān mó yá zào xiàng	10
 北山摩岩造像	běi shān mó yán zào xiàng	10
 被上帝亲吻过	bèi shàng dì qīn wěn guò	10
@@ -1496697,11 +1496770,9 @@ sort: by_weight
 玻尔原子理论	bō ěr yuán zǐ lǐ lùn	10
 玻尔原子模型	bō ěr yuán zǐ mó xíng	10
 玻尔兹曼常量	bō ěr zī màn cháng liàng	12
-波尔兹曼常数	bō ěr zī màn cháng shù	10
 玻尔兹曼常数	bō ěr zī màn cháng shù	10
 玻尔兹曼定律	bō ěr zī màn dìng lǜ	10
 玻尔兹曼方程	bō ěr zī màn fāng chéng	10
-波尔兹曼分布	bō ěr zī màn fēn bù	10
 玻尔兹曼分布	bō ěr zī màn fēn bù	10
 玻尔兹曼公式	bō ěr zī màn gōng shì	12
 玻尔兹曼关系	bō ěr zī màn guān xì	10
@@ -1496709,7 +1496780,6 @@ sort: by_weight
 玻尔兹曼统计	bō ěr zī màn tǒng jì	10
 玻尔兹曼因子	bō ěr zī màn yīn zǐ	12
 玻尔兹曼原理	bō ěr zī màn yuán lǐ	10
-波尔兹曼原理	bō ěr zī màn yuán lǐ	10
 播放背景音乐	bō fàng bèi jǐng yīn yuè	10
 伯夫里拉福雷	bó fū lǐ lā fú léi	10
 薄扶林水塘道	bó fú lín shuǐ táng dào	10
@@ -1500498,7 +1500568,6 @@ sort: by_weight
 大连海事大学	dà lián hǎi shì dà xué	10
 大连海事法院	dà lián hǎi shì fǎ yuàn	10
 大连建新公司	dà lián jiàn xīn gōng sī	10
-打脸来的太快	dǎ liǎn lái de tài kuài	10
 打脸来得太快	dǎ liǎn lái de tài kuài	10
 大连理工大学	dà lián lǐ gōng dà xué	10
 大量镀铬饰条	dà liàng dù gè shì tiáo	10
@@ -1501873,7 +1501942,6 @@ sort: by_weight
 颠过来倒过去	diān guò lái dào guò qù	10
 碘海醇注射液	diǎn hǎi chún zhù shè yè	10
 电荷耦合器件	diàn hè ǒu hé qì jiàn	10
-电荷藕合器件	diàn hè ǒu hé qì jiàn	10
 电荷耦合元件	diàn hè ǒu hé yuán jiàn	10
 滇虹药业集团	diān hóng yào yè jí tuán	10
 电话的另一头	diàn huà de lìng yì tóu	10
@@ -1506475,7 +1506543,6 @@ sort: by_weight
 跟骨钢板纯钛	gēn gǔ gāng bǎn chún tài	10
 跟骨型接骨板	gēn gǔ xíng jiē gǔ bǎn	10
 根管充填银尖	gēn guǎn chōng tián yín jiān	10
-根冠糊剂充填	gēn guān hú jì chōng tián	10
 根管糊剂充填	gēn guǎn hú jì chōng tián	10
 跟很多人一样	gēn hěn duō rén yí yàng	10
 根据出生地法	gēn jù chū shēng dì fǎ	10
@@ -1510851,11 +1510918,9 @@ sort: by_weight
 获得诺贝尔奖	huò dé nuò bèi ěr jiǎng	10
 获得硕士学位	huò dé shuò shì xué wèi	10
 活得潇潇洒洒	huó de xiāo xiāo sǎ sǎ	10
-活的潇潇洒洒	huó de xiāo xiāo sǎ sǎ	10
 火得一塌糊涂	huǒ de yī tā hú tu	10
 获得一致好评	huò dé yí zhì hǎo píng	10
 活得有滋有味	huó de yǒu zī yǒu wèi	10
-活的有滋有味	huó de yǒu zī yǒu wèi	10
 活动活动筋骨	huó dòng huó dòng jīn gǔ	10
 活动精彩纷呈	huó dòng jīng cǎi fēn chéng	10
 活动开展以来	huó dòng kāi zhǎn yǐ lái	10
@@ -1510979,7 +1511044,6 @@ sort: by_weight
 活着为了证明	huó zhe wèi le zhèng míng	10
 获证监会通过	huò zhèng jiān huì tōng guò	10
 火之女神井儿	huǒ zhī nǚ shén jǐng ér	10
-火之女神靖儿	huǒ zhī nǚ shén jìng ér	10
 或植杖而耘耔	huò zhí zhàng ér yún zǐ	10
 击败凯尔特人	jī bài kǎi ěr tè rén	10
 吉百利史威士	jí bǎi lì shǐ wēi shì	10
@@ -1511552,7 +1511616,6 @@ sort: by_weight
 即时战术游戏	jí shí zhàn shù yóu xì	10
 基石资本公司	jī shí zī běn gōng sī	10
 即时作业系统	jí shí zuò yè xì tǒng	10
-吉首大学校长	jí shǒu dà xué xiào zhǎng	10
 吉首高速公路	jí shǒu gāo sù gōng lù	10
 技术鞭击金属	jì shù biān jī jīn shǔ	10
 集束弹药公约	jí shù dàn yào gōng yuē	10
@@ -1511616,7 +1511679,6 @@ sort: by_weight
 基希霍夫公式	jī xī huò fū gōng shì	10
 冀西南林路行	jì xī nán lín lù xíng	10
 寄希望于别人	jì xī wàng yú bié rén	10
-极限暴光时间	jí xiàn bào guāng shí jiān	10
 极限曝光时间	jí xiàn bào guāng shí jiān	10
 集贤殿大学士	jí xián diàn dà xué shì	10
 吉祥航空公司	jí xiáng háng kōng gōng sī	10
@@ -1515344,7 +1515406,6 @@ sort: by_weight
 克拉贝龙方程	kè lā bèi lóng fāng chéng	10
 克拉伯龙常数	kè lā bó lóng cháng shù	10
 克拉恩不等式	kè lā ēn bù děng shì	10
-克拉夫慈反应	kè lā fū cí fǎn yìng	10
 克拉夫茨反应	kè lā fū cí fǎn yìng	10
 克拉夫特反应	kè lā fū tè fǎn yìng	10
 克拉科夫半岛	kè lā kē fū bàn dǎo	10
@@ -1515901,7 +1515962,6 @@ sort: by_weight
 奎尔丹纳斯岛	kuí ěr dān nà sī dǎo	10
 葵芳邨葵信楼	kuí fāng cūn kuí xìn lóu	10
 亏你想得出来	kuī nǐ xiǎng de chū lái	10
-亏你想的出来	kuī nǐ xiǎng de chū lái	10
 亏欠家人太多	kuī qiàn jiā rén tài duō	10
 亏损企业治理	kuī sǔn qǐ yè zhì lǐ	10
 魁岩摩崖石刻	kuí yán mó yá shí kè	10
@@ -1516831,7 +1516891,6 @@ sort: by_weight
 联机分析处理	lián jī fēn xī chǔ lǐ	10
 连基夫克鲁格	lián jī fū kè lǔ gé	10
 联机交易处理	lián jī jiāo yì chǔ lǐ	10
-链激酶链导酶	liàn jī méi liàn dǎo méi	10
 链激酶链道酶	liàn jī méi liàn dào méi	10
 联机事务处理	lián jī shì wù chǔ lǐ	10
 廉价的劳动力	lián jià de láo dòng lì	10
@@ -1517078,7 +1517137,6 @@ sort: by_weight
 了不起的挑战	liǎo bu qǐ de tiǎo zhàn	10
 了不起的亡灵	liǎo bu qǐ de wáng líng	10
 聊不完的话题	liáo bù wán de huà tí	10
-聊城大学校长	liáo chéng dà xué xiào zhǎng	10
 聊乘化以归尽	liáo chéng huà yǐ guī jìn	10
 聊城山陕会馆	liáo chéng shān shǎn huì guǎn	10
 聊城少林武校	liáo chéng shǎo lín wǔ xiào	10
@@ -1518506,7 +1518564,6 @@ sort: by_weight
 每年春秋两季	měi nián chūn qiū liǎng jì	10
 每年举办一届	měi nián jǔ bàn yí jiè	10
 每年正月十五	měi nián zhēng yuè shí wǔ	10
-梅捏劳斯定理	méi niē láo sī dìng lǐ	10
 梅涅劳斯定理	méi niè láo sī dìng lǐ	10
 美浓国诸旧记	měi nóng guó zhū jiù jì	10
 美女们的唠叨	měi nǚ men de láo dao	10
@@ -1519093,7 +1519150,6 @@ sort: by_weight
 明治二十八年	míng zhì èr shí bā nián	10
 明知或者应知	míng zhī huò zhě yīng zhī	10
 明志技术学院	míng zhì jì shù xué yuàn	10
-明知科技大学	míng zhī kē jì dà xué	10
 明志科技大学	míng zhì kē jì dà xué	10
 明治三陆地震	míng zhì sān lù dì zhèn	10
 明治三十九年	míng zhì sān shí jiǔ nián	10
@@ -1519526,7 +1519582,6 @@ sort: by_weight
 男女交往校规	nán nǚ jiāo wǎng xiào guī	10
 男女老少皆宜	nán nǚ lǎo shào jiē yí	10
 男女授受不亲	nán nǚ shòu shòu bù qīn	10
-男女授授不亲	nán nǚ shòu shòu bù qīn	10
 男女同工同酬	nán nǚ tóng gōng tóng chóu	10
 男女之间的事	nán nǚ zhī jiān de shì	10
 男女主的感情	nán nǚ zhǔ de gǎn qíng	10
@@ -1519673,7 +1519728,6 @@ sort: by_weight
 内外科看护学	nèi wài kē kān hù xué	10
 内外螺纹缩接	nèi wài luó wén suō jiē	10
 内外伤辨惑论	nèi wài shāng biàn huò lùn	10
-内外伤辨惑沦	nèi wài shāng biàn huò lún	10
 内乌肯深空站	nèi wū kěn shēn kōng zhàn	10
 内隐联系测验	nèi yǐn lián xì cè yàn	10
 内隐智力理论	nèi yǐn zhì lì lǐ lùn	10
@@ -1522923,7 +1522977,6 @@ sort: by_weight
 热爱社会主义	rè ài shè huì zhǔ yì	10
 热爱知识的人	rè ài zhī shi de rén	10
 热比亚与赛丁	rè bǐ yà yù sài dīng	10
-热碧亚与赛丁	rè bì yà yù sài dīng	10
 热播的电视剧	rè bō de diàn shì jù	10
 热布朗三明治	rè bù lǎng sān míng zhì	10
 热带风暴艾利	rè dài fēng bào ài lì	10
@@ -1524542,7 +1524595,6 @@ sort: by_weight
 商誉减值准备	shāng yù jiǎn zhí zhǔn bèi	10
 上越教育大学	shàng yuè jiào yù dà xué	10
 上宅文化遗址	shàng zhái wén huà yí zhǐ	10
-上智大学校长	shàng zhì dà xué xiào zhǎng	10
 上中下游衔接	shàng zhōng xià yóu xián jiē	10
 上周末的联赛	shàng zhōu mò de lián sài	10
 商周彝器通考	shāng zhōu yí qì tōng kǎo	10
@@ -1524968,7 +1525020,6 @@ sort: by_weight
 审计纪委协查	shěn jì jì wěi xié chá	10
 神机军师朱武	shén jī jūn shī zhū wǔ	10
 神基投资控股	shén jī tóu zī kòng gǔ	10
-神剑御雷真决	shén jiàn yù léi zhēn jué	10
 神剑御雷真诀	shén jiàn yù léi zhēn jué	10
 身教胜于言教	shēn jiào shèng yú yán jiào	10
 身教重于言传	shēn jiào zhòng yú yán chuán	10
@@ -1525859,7 +1525910,6 @@ sort: by_weight
 市监察委员会	shì jiān chá wěi yuán huì	10
 市检察院党组	shì jiǎn chá yuàn dǎng zǔ	10
 实践创新能力	shí jiàn chuàng xīn néng lì	10
-实践大学校长	shí jiàn dà xué xiào zhǎng	10
 事件的对称差	shì jiàn de duì chèn chà	10
 事件的真实性	shì jiàn de zhēn shí xìng	10
 事件的主人公	shì jiàn de zhǔ rén gōng	10
@@ -1527378,7 +1527428,6 @@ sort: by_weight
 摔得粉身碎骨	shuāi de fěn shēn suì gǔ	10
 帅的令人发指	shuài de lìng rén fà zhǐ	10
 帅得一塌糊涂	shuài de yī tā hú tu	10
-帅的一塌糊涂	shuài de yì tā hú tu	10
 率而自逞俊快	shuài ér zì chěng jùn kuài	10
 衰减器大气压	shuāi jiǎn qì dà qì yā	10
 衰减全内反射	shuāi jiǎn quán nèi fǎn shè	10
@@ -1527433,7 +1527482,6 @@ sort: by_weight
 双方优势互补	shuāng fāng yōu shì hù bǔ	10
 双方自愿离婚	shuāng fāng zì yuàn lí hūn	10
 双分伪麻胶囊	shuāng fēn wěi má jiāo náng	10
-双酚伪麻胶囊	shuāng fēn wěi má jiāo náng	10
 双酚伪麻糖浆	shuāng fēn wěi má táng jiāng	10
 双风车咖啡馆	shuāng fēng chē kā fēi guǎn	10
 双缝干涉实验	shuāng fèng gān shè shí yàn	10
@@ -1527893,7 +1527941,6 @@ sort: by_weight
 四分之三投法	sì fēn zhī sān tóu fǎ	10
 四分之一世纪	sì fēn zhī yī shì jì	10
 四枫院夕四郎	sì fēng yuàn xī sì láng	10
-四幅式方向盘	sì fú shì fāng xiàng pán	10
 四辐式方向盘	sì fú shì fāng xiàng pán	10
 伺服自动对焦	sì fú zì dòng duì jiāo	10
 四港联动大道	sì gǎng lián dòng dà dào	10
@@ -1528123,7 +1528170,6 @@ sort: by_weight
 送大家一句话	sòng dà jiā yí jù huà	10
 宋代汴洛语音	sòng dài biàn luò yǔ yīn	10
 嵩待高速公路	sōng dài gāo sù gōng lù	10
-宋代官制词典	sòng dài guān zhì cí diǎn	10
 宋代官制辞典	sòng dài guān zhì cí diǎn	10
 宋代钧窑瓷器	sòng dài jūn yáo cí qì	10
 宋代修史制度	sòng dài xiū shǐ zhì dù	10
@@ -1528324,7 +1528370,6 @@ sort: by_weight
 算是锦上添花	suàn shì jǐn shàng tiān huā	10
 算是中规中矩	suàn shì zhòng guī zhòng jǔ	10
 算术基本定理	suàn shù jī běn dìng lǐ	10
-算数基本定理	suàn shù jī běn dìng lǐ	10
 算术几何级数	suàn shù jǐ hé jí shù	10
 算术几何平均	suàn shù jǐ hé píng jūn	10
 算数逻辑单元	suàn shù luó ji dān yuán	10
@@ -1528672,7 +1528717,6 @@ sort: by_weight
 太穆皇后窦氏	tài mù huáng hòu dòu shì	10
 台泥国际集团	tái ní guó jì jí tuán	10
 泰鸟航空公司	tài niǎo háng kōng gōng sī	10
-台澎金马地区	tái péng jīn mǎ dì qū	10
 太平公主秘史	tài píng gōng zhǔ mì shǐ	10
 太平基业证券	tài píng jī yè zhèng quàn	10
 太平天国北伐	tài píng tiān guó běi fá	10
@@ -1529645,7 +1529689,6 @@ sort: by_weight
 统计制程管制	tǒng jì zhì chéng guǎn zhì	10
 统计制程控制	tǒng jì zhì chéng kòng zhì	10
 同价位的车型	tóng jià wèi de chē xíng	10
-通鉴记事本末	tōng jiàn jì shì běn mò	10
 通鉴纪事本末	tōng jiàn jì shì běn mò	10
 同江铁路大桥	tóng jiāng tiě lù dà qiáo	10
 通孔插装技术	tōng kǒng chā zhuāng jì shù	10
@@ -1531152,7 +1531195,6 @@ sort: by_weight
 闻寡人之耳者	wén guǎ rén zhī ěr zhě	10
 温和通货膨胀	wēn hé tōng huò péng zhàng	10
 温和性噬菌体	wēn hé xìng shì jūn tǐ	10
-稳衡态宇宙论	wěn héng tài yǔ zhòu lùn	10
 稳恒态宇宙论	wěn héng tài yǔ zhòu lùn	10
 温厚高速公路	wēn hòu gāo sù gōng lù	10
 文化保守主义	wén huà bǎo shǒu zhǔ yì	10
@@ -1532466,7 +1532508,6 @@ sort: by_weight
 喜马拉雅语群	xǐ mǎ lā yǎ yǔ qún	10
 喜马拉雅语支	xǐ mǎ lā yǎ yǔ zhī	10
 喜马拉雅运动	xǐ mǎ lā yǎ yùn dòng	10
-喜玛拉雅棕熊	xǐ mǎ lā yǎ zōng xióng	10
 喜马拉雅棕熊	xǐ mǎ lā yǎ zōng xióng	10
 锡梅里克里基	xī méi lǐ kè lǐ jī	10
 溪梅晴照生香	xī méi qíng zhào shēng xiāng	10
@@ -1532668,7 +1532709,6 @@ sort: by_weight
 厦门翔业集团	xià mén xiáng yè jí tuán	10
 厦门杏南中学	xià mén xìng nán zhōng xué	10
 厦门鱼肝油厂	xià mén yú gān yóu chǎng	10
-厦门鱼肝油厰	xià mén yú gān yóu chǎng	10
 夏目漱石小说	xià mù shù shí xiǎo shuō	10
 下诺夫哥罗德	xià nuò fū gē luó dé	10
 下诺曼底大区	xià nuò màn dǐ dà qū	10
@@ -1532985,7 +1533025,6 @@ sort: by_weight
 现实就是现实	xiàn shí jiù shì xiàn shí	10
 县十六届人大	xiàn shí liù jiè rén dà	10
 现实扭曲力场	xiàn shí niǔ qū lì chǎng	10
-现实扭曲立场	xiàn shí niǔ qū lì chǎng	10
 显示器的亮度	xiǎn shì qì de liàng dù	10
 县十七届人大	xiàn shí qī jiè rén dà	10
 现实社会主义	xiàn shí shè huì zhǔ yì	10
@@ -1537219,7 +1537258,6 @@ sort: by_weight
 一樽还酹江月	yī zūn hái lèi jiāng yuè	10
 一座人行天桥	yí zuò rén xíng tiān qiáo	10
 银百高速公路	yín bǎi gāo sù gōng lù	10
-银白高速公路	yín bái gāo sù gōng lù	10
 银白色的头发	yín bái sè de tóu fa	10
 银币自由铸造	yín bì zì yóu zhù zào	10
 因病医治无效	yīn bìng yī zhì wú xiào	10
@@ -1538661,7 +1538699,6 @@ sort: by_weight
 雨水收集利用	yǔ shuǐ shōu jí lì yòng	10
 雨水收集系统	yǔ shuǐ shōu jí xì tǒng	10
 预塑形微导管	yù sù xíng wēi dǎo guǎn	10
-预塑性微导管	yù sù xìng wēi dǎo guǎn	10
 预算收支平衡	yù suàn shōu zhī píng héng	10
 渝遂高速公路	yú suì gāo sù gōng lù	10
 榆绥高速公路	yú suí gāo sù gōng lù	10
@@ -1540795,7 +1540832,6 @@ sort: by_weight
 至今无人敢娶	zhì jīn wú rén gǎn qǔ	10
 智经研究中心	zhì jīng yán jiū zhōng xīn	10
 直裾素纱襌衣	zhí jū sù shā dān yī	10
-直裾素纱褝衣	zhí jū sù shā dān yī	10
 纸卷重量整饰	zhǐ juǎn zhòng liàng zhěng shì	10
 知觉控制理论	zhī jué kòng zhì lǐ lùn	10
 直觉主义逻辑	zhí jué zhǔ yì luó ji	10
@@ -1542020,7 +1542056,6 @@ sort: by_weight
 驻比利时大使	zhù bǐ lì shí dà shǐ	10
 猪鼻子插大葱	zhū bí zi chā dà cōng	10
 诸病源候总论	zhū bìng yuán hòu zǒng lùn	10
-筑波大学校长	zhù bō dà xué xiào zhǎng	10
 筑波航天中心	zhù bō háng tiān zhōng xīn	10
 筑波技术大学	zhù bō jì shù dà xué	10
 逐步恢复正常	zhú bù huī fù zhèng cháng	10
@@ -1542046,7 +1542081,6 @@ sort: by_weight
 煮沉鱼烤落雁	zhǔ chén yú kǎo luò yàn	10
 主持人杜海涛	zhǔ chí rén dù hǎi tāo	10
 主持人和演员	zhǔ chí rén hé yǎn yuán	10
-逐次超松驰法	zhú cì chāo sōng chí fǎ	10
 逐次超松弛法	zhú cì chāo sōng chí fǎ	10
 驻村帮扶干部	zhù cūn bāng fú gàn bù	10
 珠村草堂医案	zhū cūn cǎo táng yī àn	10
@@ -1542984,7 +1543018,6 @@ sort: by_weight
 资治通鉴目录	zī zhì tōng jiàn mù lù	10
 资治通鉴前编	zī zhì tōng jiàn qián biān	10
 资治通鉴外纪	zī zhì tōng jiàn wài jì	10
-资治通鉴外记	zī zhì tōng jiàn wài jì	10
 资治通鉴续纪	zī zhì tōng jiàn xù jì	10
 资治通鉴音注	zī zhì tōng jiàn yīn zhù	10
 自治医科大学	zì zhì yī kē dà xué	10
@@ -1544553,53 +1544586,6 @@ sort: by_weight
 薄壁不锈钢水管	báo bì bú xiù gāng shuǐ guǎn	10
 保镖之翡翠娃娃	bǎo biāo zhī fěi cuì wá wa	10
 宝昌招垦设治局	bǎo chāng zhāo kěn shè zhì jú	10
-保持安全的距离	bǎo chí ān quán de jù lí	10
-保持充沛的精力	bǎo chí chōng pèi de jīng lì	10
-保持充足的睡眠	bǎo chí chōng zú de shuì mián	10
-保持党的纯洁性	bǎo chí dǎng de chún jié xìng	10
-保持党的先进性	bǎo chí dǎng de xiān jìn xìng	10
-保持规律的作息	bǎo chí guī lǜ de zuò xī	10
-保持合适的距离	bǎo chí hé shì de jù lí	10
-保持积极的态度	bǎo chí jī jí de tài dù	10
-保持积极的心态	bǎo chí jī jí de xīn tài	10
-保持健康的身体	bǎo chí jiàn kāng de shēn tǐ	10
-保持健康的体魄	bǎo chí jiàn kāng de tǐ pò	10
-保持健康的体重	bǎo chí jiàn kāng de tǐ zhòng	10
-保持健康的心态	bǎo chí jiàn kāng de xīn tài	10
-保持健康的饮食	bǎo chí jiàn kāng de yǐn shí	10
-保持健康的状态	bǎo chí jiàn kāng de zhuàng tài	10
-保持开放的心态	bǎo chí kāi fàng de xīn tài	10
-保持快乐的心情	bǎo chí kuài lè de xīn qíng	10
-保持乐观的情绪	bǎo chí lè guān de qíng xù	10
-保持乐观的态度	bǎo chí lè guān de tài dù	10
-保持乐观的心情	bǎo chí lè guān de xīn qíng	10
-保持乐观的心态	bǎo chí lè guān de xīn tài	10
-保持良好的情绪	bǎo chí liáng hǎo de qíng xù	10
-保持良好的身材	bǎo chí liáng hǎo de shēn cái	10
-保持良好的睡眠	bǎo chí liáng hǎo de shuì mián	10
-保持良好的心情	bǎo chí liáng hǎo de xīn qíng	10
-保持良好的状态	bǎo chí liáng hǎo de zhuàng tài	10
-保持年轻的秘诀	bǎo chí nián qīng de mì jué	10
-保持年轻的心态	bǎo chí nián qīng de xīn tài	10
-保持平和的心态	bǎo chí píng hé de xīn tài	10
-保持清醒的头脑	bǎo chí qīng xǐng de tóu nǎo	10
-保持身体的健康	bǎo chí shēn tǐ de jiàn kāng	10
-保持身体的平衡	bǎo chí shēn tǐ de píng héng	10
-保持适当的距离	bǎo chí shì dàng de jù lí	10
-保持适当的运动	bǎo chí shì dàng de yùn dòng	10
-保持适量的运动	bǎo chí shì liàng de yùn dòng	10
-保持旺盛的精力	bǎo chí wàng shèng de jīng lì	10
-保持一定的距离	bǎo chí yí dìng de jù lí	10
-保持一颗平常心	bǎo chí yì kē píng cháng xīn	10
-保持愉快的心情	bǎo chí yú kuài de xīn qíng	10
-保持愉悦的心情	bǎo chí yú yuè de xīn qíng	10
-保持正确的姿势	bǎo chí zhèng què de zī shì	10
-保持正确的坐姿	bǎo chí zhèng què de zuò zī	10
-保持自己的初心	bǎo chí zì jǐ de chū xīn	10
-保持自己的个性	bǎo chí zì jǐ de gè xìng	10
-保持自己的节奏	bǎo chí zì jǐ de jié zòu	10
-保持自己的身材	bǎo chí zì jǐ de shēn cái	10
-保持足够的睡眠	bǎo chí zú gòu de shuì mián	10
 报答平生未展眉	bào dá píng shēng wèi zhǎn méi	10
 饱带干粮晴带伞	bǎo dài gān liáng qíng dài sǎn	10
 宝岛少女成功记	bǎo dǎo shào nǚ chéng gōng jì	10
@@ -1544616,7 +1544602,6 @@ sort: by_weight
 保供降本齐发力	bǎo gōng jiàng běn qí fā lì	10
 报关与国际货运	bào guān yǔ guó jì huò yùn	10
 包裹得严严实实	bāo guǒ de yán yán shí shí	10
-包裹的严严实实	bāo guǒ de yán yán shí shí	10
 包裹性和支撑性	bāo guǒ xìng hé zhī chēng xìng	10
 饱汉不知饿汉饥	bǎo hàn bù zhī è hàn jī	10
 饱和度中值压力	bǎo hé dù zhōng zhí yā lì	10
@@ -1545429,7 +1545414,6 @@ sort: by_weight
 伯仲之间见伊吕	bó zhòng zhī jiān jiàn yī lǚ	10
 脖子以下都是腿	bó zi yǐ xià dōu shì tuǐ	10
 脖子以下全是腿	bó zi yǐ xià quán shì tuǐ	10
-不爱红妆爱武装	bú ài hóng zhuāng ài wǔ zhuāng	10
 不爱红装爱武装	bú ài hóng zhuāng ài wǔ zhuāng	10
 不爱江山爱美人	bú ài jiāng shān ài měi rén	10
 不爱武装爱红妆	bú ài wǔ zhuāng ài hóng zhuāng	10
@@ -1546500,23 +1546484,12 @@ sort: by_weight
 常见故障及维修	cháng jiàn gù zhàng jí wéi xiū	10
 常见植物油一览	cháng jiàn zhí wù yóu yì lǎn	10
 长江巴黎百富勤	cháng jiāng bā lí bǎi fù qín	10
-长江航务管理局	cháng jiāng háng wù guǎn lǐ jú	10
-长江航运管理局	cháng jiāng háng yùn guǎn lǐ jú	10
-长江号超萌特攻	cháng jiāng hào chāo méng tè gōng	10
-长江河道管理处	cháng jiāng hé dào guǎn lǐ chù	10
-长江后浪催前浪	cháng jiāng hòu làng cuī qián làng	10
 长江后浪推前浪	cháng jiāng hòu làng tuī qián làng	120
 长江渐落晓星沉	cháng jiāng jiàn luò xiǎo xīng chén	10
-长江经济带发展	cháng jiāng jīng jì dài fā zhǎn	10
-长江经济带建设	cháng jiāng jīng jì dài jiàn shè	10
 常将冷眼看螃蟹	cháng jiāng lěng yǎn kàn páng xiè	10
 长江前浪推后浪	cháng jiāng qián làng tuī hòu làng	10
-长江三角洲地区	cháng jiāng sān jiǎo zhōu dì qū	10
-长江三角洲区域	cháng jiāng sān jiǎo zhōu qū yù	10
 长江水产研究所	cháng jiāng shuǐ chǎn yán jiū suǒ	10
 常将有日思无日	cháng jiāng yǒu rì sī wú rì	10
-长江中下游地区	cháng jiāng zhōng xià yóu dì qū	10
-长江中下游经济	cháng jiāng zhōng xià yóu jīng jì	10
 长江中下游平原	cháng jiāng zhōng xià yóu píng yuán	10
 长江中下游一带	cháng jiāng zhōng xià yóu yí dài	10
 长郊草色绿无涯	cháng jiāo cǎo sè lǜ wú yá	10
@@ -1546903,34 +1546876,10 @@ sort: by_weight
 城商行和农商行	chéng shāng háng hé nóng shāng háng	10
 城上楼高重倚望	chéng shàng lóu gāo zhòng yǐ wàng	10
 城上斜阳画角哀	chéng shàng xié yáng huà jiǎo āi	10
-城市当代舞蹈团	chéng shì dāng dài wǔ dǎo tuán	10
-城市电脑售票网	chéng shì diàn nǎo shòu piào wǎng	10
-城市房地产抵押	chéng shì fáng dì chǎn dǐ yā	10
-城市副中心建设	chéng shì fù zhōng xīn jiàn shè	10
-城市高质量发展	chéng shì gāo zhì liàng fā zhǎn	10
-城市规划和建设	chéng shì guī huà hé jiàn shè	10
-城市规划与设计	chéng shì guī huà yǔ shè jì	10
-城市河湖管理处	chéng shì hé hú guǎn lǐ chù	10
-城市化进程加快	chéng shì huà jìn chéng jiā kuài	10
-城市建设和管理	chéng shì jiàn shè hé guǎn lǐ	10
-城市建设维护税	chéng shì jiàn shè wéi hù shuì	10
-城市精细化管理	chéng shì jīng xì huà guǎn lǐ	10
-城市精细化治理	chéng shì jīng xì huà zhì lǐ	10
-城市棚户区改造	chéng shì péng hù qū gǎi zào	10
 乘势起陇亩之中	chéng shì qǐ lǒng mǔ zhī zhōng	10
-城市群和都市圈	chéng shì qún hé dū shì quān	10
-城市商业综合体	chéng shì shāng yè zōng hé tǐ	10
 诚实守信的原则	chéng shí shǒu xìn de yuán zé	10
-城市数字化转型	chéng shì shù zì huà zhuǎn xíng	10
-城市网格化管理	chéng shì wǎng gé huà guǎn lǐ	10
-城市维护建设税	chéng shì wéi hù jiàn shè shuì	10
-城市现代化建设	chéng shì xiàn dài huà jiàn shè	10
 诚实信用的原则	chéng shí xìn yòng de yuán zé	10
 城市与城市之间	chéng shì yǔ chéng shì zhī jiān	10
-城市之间的竞争	chéng shì zhī jiān de jìng zhēng	10
-城市综合竞争力	chéng shì zōng hé jìng zhēng lì	10
-城市综合执法局	chéng shì zōng hé zhí fǎ jú	10
-城市最佳实践区	chéng shì zuì jiā shí jiàn qū	10
 承受风险的能力	chéng shòu fēng xiǎn de néng lì	10
 承受压力的能力	chéng shòu yā lì de néng lì	10
 成熟前有丝分裂	chéng shú qián yǒu sī fēn liè	10
@@ -1547263,8 +1547212,6 @@ sort: by_weight
 处在崩溃的边缘	chǔ zài bēng kuì de biān yuán	10
 出众的身体素质	chū zhòng de shēn tǐ sù zhì	10
 初中及以上学历	chū zhōng jí yǐ shàng xué lì	10
-初中教师资格证	chū zhōng jiào shī zī gé zhèng	10
-初中一对一辅导	chū zhōng yī duì yī fǔ dǎo	10
 楚子使与师言曰	chǔ zǐ shǐ yǔ shī yán yuē	10
 揣着明白装糊涂	chuāi zhe míng bai zhuāng hú tú	10
 川贝止咳口服液	chuān bèi zhǐ ké kǒu fú yè	10
@@ -1547523,8 +1547470,7 @@ sort: by_weight
 磁带磁带转换器	cí dài cí dài zhuǎn huàn qì	10
 磁带卡片转换器	cí dài kǎ piàn zhuǎn huàn qì	10
 此地尽能开眼界	cǐ dì jìn néng kāi yǎn jiè	10
-此地空馀黄鹤楼	cǐ dì kōng yú huáng hè lóu	10
-此地空余黄鹤楼	cǐ dì kòng yú huáng hè lóu	10
+此地空余黄鹤楼	cǐ dì kōng yú huáng hè lóu	10
 此地无银三百两	cǐ dì wú yín sān bǎi liǎng	10
 此地有崇山峻岭	cǐ dì yǒu chóng shān jùn lǐng	10
 雌二醇缓释贴片	cí èr chún huǎn shì tiē piàn	10
@@ -1547767,7 +1547713,6 @@ sort: by_weight
 错把妻子当帽子	cuò bǎ qī zǐ dāng mào zi	10
 错把油门当刹车	cuò bǎ yóu mén dāng shā chē	10
 搓得鹅儿黄欲就	cuō dé é ér huáng yù jiù	10
-搓得蛾儿黄欲就	cuō dé é ér huáng yù jiù	10
 嵯峨野观光铁道	cuó é yě guān guāng tiě dào	10
 错过就是一辈子	cuò guò jiù shì yí bèi zi	10
 错误监测和纠正	cuò wù jiān cè hé jiū zhèng	10
@@ -1549116,7 +1549061,6 @@ sort: by_weight
 独活重齿毛当归	dú huó zhòng chǐ máo dāng guī	10
 渡江胜利纪念碑	dù jiāng shèng lì jì niàn bēi	10
 渡江胜利纪念馆	dù jiāng shèng lì jì niàn guǎn	10
-渡尽劫波兄弟在	dù jìn jié bō xiōng dì zài	10
 度尽劫波兄弟在	dù jìn jié bō xiōng dì zài	10
 独具匠心的设计	dú jù jiàng xīn de shè jì	10
 独具特色的文化	dú jù tè sè de wén huà	10
@@ -1549183,7 +1549127,6 @@ sort: by_weight
 杜仲牛膝人参草	dù zhòng niú xī rén shēn cǎo	10
 杜仲牛膝桑寄生	dù zhòng niú xī sāng jì shēng	10
 肚子饿得咕咕叫	dù zi è de gū gū jiào	10
-肚子饿的咕咕叫	dù zi è de gū gū jiào	10
 肚子里的小宝宝	dù zi lǐ de xiǎo bǎo bǎo	10
 独自凄凉还自遣	dú zì qī liáng hái zì qiǎn	10
 肚子疼怨灶王爷	dù zi téng yuàn zào wáng yé	10
@@ -1549274,7 +1549217,6 @@ sort: by_weight
 对我不理不睬的	duì wǒ bù lǐ bù cǎi de	10
 队伍正规化建设	duì wǔ zhèng guī huà jiàn shè	10
 队伍专业化建设	duì wǔ zhuān yè huà jiàn shè	10
-对象连接与嵌入	duì xiàng lián jiē yǔ qiàn rù	10
 对象链接与嵌入	duì xiàng liàn jiē yǔ qiàn rù	10
 对消梳状磨节机	duì xiāo shū zhuàng mó jié jī	10
 对乙酰氨基酚片	duì yǐ xiān ān jī fēn piàn	10
@@ -1550211,7 +1550153,6 @@ sort: by_weight
 粉丝也纷纷表示	fěn sī yě fēn fēn biǎo shì	10
 芬太尼透皮贴剂	fēn tài ní tòu pí tiē jì	10
 分体式大灯设计	fēn tǐ shì dà dēng shè jì	10
-粪土当年万户候	fèn tǔ dāng nián wàn hù hòu	10
 粪土当年万户侯	fèn tǔ dāng nián wàn hù hóu	10
 粪土之墙不可杇	fèn tǔ zhī qiáng bù kě wū	10
 酚妥拉明分散片	fēn tuǒ lā míng fēn sàn piàn	10
@@ -1552559,7 +1552500,6 @@ sort: by_weight
 华生克里克模型	huá shēng kè lǐ kè mó xíng	10
 画图省识春风面	huà tú shěng shí chūn fēng miàn	10
 花褪残红青杏小	huā tuì cán hóng qīng xìng xiǎo	10
-华陀无奈小虫何	huá tuó wú nài xiǎo chóng hé	10
 华佗无奈小虫何	huà tuó wú nài xiǎo chóng hé	10
 化学发光自显影	huà xué fā guāng zì xiǎn yǐng	10
 化学感受性反射	huà xué gǎn shòu xìng fǎn shè	10
@@ -1553694,7 +1553634,6 @@ sort: by_weight
 六军不发无奈何	liù jūn bù fā wú nài hé	10
 刘郎已恨蓬山远	liú láng yǐ hèn péng shān yuǎn	10
 琉璃河商周遗址	liú lí hé shāng zhōu yí zhǐ	10
-流连戏蝶时时舞	liú lián xì dié shí shí wǔ	10
 留连戏蝶时时舞	liú lián xì dié shí shí wǔ	10
 流脑多糖体疫苗	liú nǎo duō táng tǐ yì miáo	10
 六年级上册数学	liù nián jí shàng cè shù xué	10
@@ -1553752,7 +1553691,6 @@ sort: by_weight
 路上行人欲断魂	lù shàng xíng rén yù duàn hún	10
 渌水荡漾清猿啼	lù shuǐ dàng yàng qīng yuán tí	10
 露似真珠月似弓	lù sì zhēn zhū yuè sì gōng	10
-露似珍珠月似弓	lù sì zhēn zhū yuè sì gōng	10
 露天矿采剥方法	lù tiān kuàng cǎi bō fāng fǎ	10
 卢瓦尔河谷大区	lú wǎ ěr hé gǔ dà qū	10
 乱红飞过秋千去	luàn hóng fēi guò qiū qiān qù	10
@@ -1553884,7 +1553822,6 @@ sort: by_weight
 毛里求斯共和国	máo lǐ qiú sī gòng hé guó	10
 冒天下之大不韪	mào tiān xià zhī dà bù wěi	10
 茅檐长扫净无苔	máo yán cháng sǎo jìng wú tái	10
-茅檐长扫静无苔	máo yán cháng sǎo jìng wú tái	10
 美宝保湿洁面乳	měi bǎo bǎo shī jié miàn rǔ	10
 美宝湿润烧伤膏	měi bǎo shī rùn shāo shāng gāo	10
 美得不要不要的	měi de bú yào bú yào de	10
@@ -1556111,7 +1556048,6 @@ sort: by_weight
 惟草木之零落兮	wéi cǎo mù zhī líng luò xī	10
 未成曲调先有情	wèi chéng qǔ diào xiān yǒu qíng	10
 渭城朝雨浥轻尘	wèi chéng zhāo yǔ yì qīng chén	10
-渭城朝雨邑轻尘	wèi chéng zhāo yǔ yì qīng chén	10
 唯赤则非邦也与	wéi chì zé fēi bāng yě yǔ	10
 胃蛋白酶口服液	wèi dàn bái méi kǒu fú yè	10
 韦德伯恩小定理	wéi dé bó ēn xiǎo dìng lǐ	10
@@ -1557377,7 +1557313,6 @@ sort: by_weight
 一言为重百金轻	yī yán wéi zhòng bǎi jīn qīng	10
 以燕溪石城为锋	yǐ yàn xī shí chéng wéi fēng	10
 一夜飞度镜湖月	yí yè fēi dù jìng hú yuè	10
-一夜飞渡镜湖月	yí yè fēi dù jìng hú yuè	10
 一夜乡心五处同	yí yè xiāng xīn wǔ chù tóng	10
 一夜征人尽望乡	yí yè zhēng rén jìn wàng xiāng	10
 益以茯苓甘草臣	yì yǐ fú líng gān cǎo chén	10
