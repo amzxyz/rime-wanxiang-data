@@ -3046,7 +3046,7 @@
 募得	mù de
 木得	mù de
 拿得	ná de
-你得	nǐ de
+你得	nǐ děi
 老曾	lǎo zēng
 爬得	pá de
 怕得	pà de
@@ -3063,15 +3063,15 @@
 入得	rù de
 死得	sǐ de
 撕得	sī de
-他得	tā de
-她得	tā de
+他得	tā děi
+她得	tā děi
 踢得	tī de
 提得	tí de
 剃得	tì de
 涂得	tú de
 吐得	tǔ de
 挖得	wā de
-我得	wǒ de
+我得	wǒ děi
 握得	wò de
 捂得	wǔ de
 洗得	xǐ de
@@ -4621,7 +4621,7 @@
 夹衣	jiá yī
 夹袄	jiá ǎo
 夹裤	jiá kù
-夺得	duó de
+夺得	duó dé
 奄忽	yǎn hū
 奇事	qí shì
 奇人	qí rén
@@ -5995,7 +5995,7 @@
 疑难	yí nán
 疖子	jiē zi
 疟子	yào zi
-开行	kāi háng
+开行	kāi xíng
 囤货	tún huò
 疟疾	nüè jí
 疲累	pí lèi
@@ -6455,7 +6455,7 @@
 舍去	shě qù
 舍己	shě jǐ
 舍弃	shě qì
-舍得	shě dé
+舍得	shě de
 舒服	shū fu
 舞会	wǔ huì
 舞台	wǔ tái
@@ -10473,7 +10473,7 @@
 拼得	pīn de
 切得	qiē de
 窃得	qiè de
-求得	qiú de
+求得	qiú dé
 染得	rǎn de
 绕得	rào de
 人得	rén de
@@ -10525,7 +10525,7 @@
 游得	yóu de
 咱得	zán de
 造得	zào de
-怎得	zěn de
+怎得	zěn dé
 炸得	zhà de
 扎得	zhā de
 榨得	zhà de
@@ -13113,10 +13113,10 @@
 律令	lǜ lìng
 律条	lǜ tiáo
 得亏	děi kuī
-得劲	děi jìn
+得劲	dé jìn
 得当	dé dàng
 得手	dé shǒu
-得空	dé kōng
+得空	dé kòng
 得间	dé jiàn
 微分	wēi fēn
 微晕	wēi yùn
@@ -16310,7 +16310,7 @@
 几行	jǐ háng
 罗什	luó shí
 按行	àn háng
-调课	tiáo kè
+调课	diào kè
 为民	wèi mín
 为毛	wèi máo
 为君	wèi jūn
@@ -18611,7 +18611,7 @@
 六幺	liù yāo
 六淫	liù yín
 封蜡	fēng là
-调入	tiáo rù
+调入	diào rù
 调速	tiáo sù
 调大	tiáo dà
 调蓄	tiáo xù
@@ -19457,7 +19457,7 @@
 农父	nóng fù
 西教	xī jiào
 调法	diào fǎ
-调伏	diào fú
+调伏	tiáo fú
 潘妃	pān fēi
 外任	wài rèn
 洗炼	xǐ liàn
@@ -19465,7 +19465,7 @@
 绿浪	lǜ làng
 调露	diào lù
 洗马	xiǎn mǎ
-调律	diào lǜ
+调律	tiáo lǜ
 洗面	xǐ miàn
 系名	xì míng
 调气	tiáo qì
@@ -19688,7 +19688,7 @@
 施暴	shī bào
 选法	xuǎn fǎ
 石鳖	shí biē
-眯缝	mī féng
+眯缝	mī feng
 牙行	yá háng
 旋即	xuán jí
 选集	xuǎn jí
@@ -20251,7 +20251,7 @@
 仿得	fǎng de
 防得	fáng de
 疯得	fēng de
-缝得	fèng de
+缝得	féng de
 乖得	guāi de
 管得	guǎn de
 关得	guān de
@@ -22785,7 +22785,7 @@
 指令	zhǐ lìng
 指供	zhǐ gòng
 指教	zhǐ jiào
-指缝	zhǐ féng
+指缝	zhǐ fèng
 挑唆	tiǎo suō
 挑嘴	tiāo zuǐ
 挑头	tiǎo tóu
@@ -27254,7 +27254,7 @@
 调血	tiáo xuè
 调颜	tiáo yán
 调拌	tiáo bàn
-调班	tiáo bān
+调班	diào bān
 调参	tiáo cān
 调车	diào chē
 调到	tiáo dào
@@ -27993,7 +27993,7 @@
 钓台	diào tái
 新朝	xīn cháo
 信臣	xìn chén
-调心	diào xīn
+调心	tiáo xīn
 调药	diào yào
 彭越	péng yuè
 委令	wěi lìng
@@ -30796,7 +30796,7 @@
 绷脸	běng liǎn
 缓行	huǎn xíng
 编校	biān jiào
-缝工	fèng gōng
+缝工	féng gōng
 缝线	féng xiàn
 缝缀	féng zhuì
 散帅	sǎn shuài
@@ -32760,7 +32760,7 @@
 臭钱	chòu qián
 抽选	chōu xuǎn
 传报	chuán bào
-国相	guó xiāng
+国相	guó xiàng
 铜片	tóng piàn
 国正	guó zhèng
 垦荒	kěn huāng
@@ -33104,9 +33104,9 @@
 调兵	diào bīng
 略称	lüè chēng
 吊颈	diào jǐng
-调平	diào píng
+调平	tiáo píng
 调迁	diào qiān
-调身	diào shēn
+调身	tiáo shēn
 彭彭	bāng bāng
 凋亡	diāo wáng
 调弦	tiáo xián
@@ -35179,7 +35179,7 @@
 弓长	gōng cháng
 明将	míng jiàng
 名种	míng zhǒng
-冲调	chōng diào
+冲调	chōng tiáo
 冲风	chōng fēng
 冲冠	chōng guān
 发冠	fà guān
@@ -36113,6 +36113,63 @@
 菥蓂	xī mì
 镗孔	táng kǒng
 螲蟷	dié dāng
+盛到	chéng dào
+盛进	chéng jìn
+盛起	chéng qǐ
+盛着	chéng zhe
+缝的	féng de
+调神	tiáo shén
+调峰	tiáo fēng
+调仓	tiáo cāng
+调淡	tiáo dàn
+调浓	tiáo nóng
+调稀	tiáo xī
+调快	tiáo kuài
+调酱	tiáo jiàng
+调胶	tiáo jiāo
+调浆	tiáo jiāng
+调墨	tiáo mò
+调漆	tiáo qī
+调辣	tiáo là
+调甜	tiáo tián
+调酸	tiáo suān
+调咸	tiáo xián
+调薪	tiáo xīn
+调增	tiáo zēng
+调减	tiáo jiǎn
+调涨	tiáo zhǎng
+调升	tiáo shēng
+缝好	féng hǎo
+缝了	féng le
+缝成	féng chéng
+缝接	féng jiē
+缝针	féng zhēn
+缝裳	féng cháng
+缝错	féng cuò
+缝反	féng fǎn
+缝歪	féng wāi
+再缝	zài féng
+难缝	nán féng
+不缝	bù féng
+缝衲	féng nà
+缝作	féng zuò
+欲缝	yù féng
+暇缝	xiá féng
+缝掖	fèng yè
+盛以	chéng yǐ
+盛来	chéng lái
+盛了	chéng le
+朝光	zhāo guāng
+朝昏	zhāo hūn
+朝眠	zhāo mián
+朝起	zhāo qǐ
+朝烟	zhāo yān
+朝游	zhāo yóu
+朝颜	zhāo yán
+双冠	shuāng guàn
+得先	děi xiān
+系牢	jì láo
+系住	jì zhù
 调查处	diào chá chù
 调高度	tiáo gāo dù
 调时间	tiáo shí jiān
@@ -36340,7 +36397,7 @@
 调亮度	tiáo liàng dù
 调压力	tiáo yā lì
 调合页	tiáo hé yè
-调和了	tiáo hú le
+调和了	tiáo hé le
 调大小	tiáo dà xiǎo
 调大火	tiáo dà huǒ
 调座椅	tiáo zuò yǐ
@@ -39663,7 +39720,7 @@
 都得了	dōu dé le
 夺得了	duó dé le
 多得了	duō dé le
-分得了	fēn dé le
+分得了	fēn de liǎo
 获得了	huò dé le
 活得了	huó de le
 觉得了	jué de le
@@ -39674,7 +39731,7 @@
 没得了	méi de le
 谋得了	móu dé le
 难得了	nán dé le
-拍得了	pāi dé le
+拍得了	pāi de liǎo
 求得了	qiú dé le
 却得了	què dé le
 认得了	rèn dé le
@@ -42925,7 +42982,7 @@
 爆一爆	bào yí bào
 保一保	bǎo yì bǎo
 没收了	mò shōu le
-比得了	bǐ dé liǎo
+比得了	bǐ de liǎo
 比不了	bǐ bù liǎo
 便得了	biàn dé le
 打得了	dǎ de liǎo
@@ -43667,8 +43724,8 @@
 便可得	biàn kě dé
 逼得了	bī de liǎo
 大得了	dà de liǎo
-当得了	dāng dé le
-懂得了	dǒng dé le
+当得了	dāng de liǎo
+懂得了	dǒng de le
 伐得了	fá de liǎo
 刚得了	gāng dé le
 顾得了	gù de liǎo
@@ -44023,7 +44080,7 @@
 印刷体	yìn shuā tǐ
 印度教	yìn dù jiào
 印度洋	yìn dù yáng
-卷子本	juǎn zi běn
+卷子本	juàn zi běn
 卷积云	juǎn jī yún
 卷笔刀	juǎn bǐ dāo
 卷铺盖	juǎn pū gài
@@ -45444,7 +45501,7 @@
 小一号	xiǎo yí hào
 小一些	xiǎo yì xiē
 小一只	xiǎo yì zhī
-下一卷	xià yì juǎn
+下一卷	xià yí juàn
 下一圈	xià yì quān
 下一趟	xià yí tàng
 吓一跳	xià yí tiào
@@ -46220,7 +46277,7 @@
 不消失	bù xiāo shī
 不晓事	bù xiǎo shì
 不小心	bù xiǎo xīn
-不协调	bù xié diào
+不协调	bù xié tiáo
 不心动	bù xīn dòng
 不兴奋	bù xīng fèn
 不性感	bú xìng gǎn
@@ -46682,7 +46739,7 @@
 短袖子	duǎn xiù zi
 对面子	duì miàn zi
 饭馆子	fàn guǎn zi
-翻卷子	fān juǎn zi
+翻卷子	fān juàn zi
 饭团子	fàn tuán zi
 饭桌子	fàn zhuō zi
 放盘子	fàng pán zi
@@ -46770,7 +46827,7 @@
 农家子	nóng jiā zǐ
 排房子	pái fáng zi
 拍片子	pāi piān zi
-判卷子	pàn juǎn zi
+判卷子	pàn juàn zi
 篇帖子	piān tiě zi
 瓶盖子	píng gài zi
 呛鼻子	qiàng bí zi
@@ -46889,7 +46946,7 @@
 西道行	xī dào xíng
 栅格化	shān gé huà
 会赢得	huì yíng dé
-长得比	zhǎng dé bǐ
+长得比	zhǎng de bǐ
 长得矮	zhǎng de ǎi
 长得大	zhǎng de dà
 长得可	zhǎng de kě
@@ -47824,7 +47881,7 @@
 学术性	xué shù xìng
 宇宙观	yǔ zhòu guān
 干劲儿	gàn jìn er
-得劲儿	děi jìn er
+得劲儿	dé jìn er
 没劲儿	méi jìn er
 猛劲儿	měng jìn er
 韧劲儿	rèn jìn er
@@ -49640,7 +49697,7 @@
 没收拾	méi shōu shí
 没收谁	mò shōu shuí
 没收住	méi shōu zhù
-帮得了	bāng dé liǎo
+帮得了	bāng de liǎo
 帮不了	bāng bù liǎo
 变得了	biàn de liǎo
 用处置	yòng chǔ zhì
@@ -49874,9 +49931,9 @@
 还不了	huán bù liǎo
 成宿舍	chéng sù shè
 卡喉咙	qiǎ hóu long
-长得白	zhǎng dé bái
-长得好	zhǎng dé hǎo
-长得很	zhǎng dé hěn
+长得白	zhǎng de bái
+长得好	zhǎng de hǎo
+长得很	zhǎng de hěn
 长得多	zhǎng de duō
 长得高	zhǎng de gāo
 长得够	zhǎng de gòu
@@ -51350,7 +51407,7 @@
 打江山	dǎ jiāng shān
 当头棒	dāng tóu bàng
 大先生	dà xiān sheng
-调阴阳	diào yīn yáng
+调阴阳	tiáo yīn yáng
 定点数	dìng diǎn shù
 叮叮猫	dīng dīng māo
 电路卡	diàn lù kǎ
@@ -51445,7 +51502,7 @@
 中原子	zhōng yuán zǐ
 重原子	zhòng yuán zǐ
 添加行	tiān jiā háng
-长得挺	zhǎng dé tǐng
+长得挺	zhǎng de tǐng
 长得丑	zhǎng de chǒu
 长得乖	zhǎng de guāi
 长得怪	zhǎng de guài
@@ -53057,15 +53114,15 @@
 每相从	měi xiāng cóng
 每相见	měi xiāng jiàn
 君为我	jūn wéi wǒ
-中将军	zhōng jiàng jūn
-少将军	shào jiàng jūn
-两将军	liǎng jiàng jūn
-偏将军	piān jiàng jūn
-门将军	mén jiàng jūn
-王将军	wáng jiàng jūn
-老将军	lǎo jiàng jūn
-败将军	bài jiàng jūn
-拜将军	bài jiàng jūn
+中将军	zhōng jiāng jūn
+少将军	shào jiāng jūn
+两将军	liǎng jiāng jūn
+偏将军	piān jiāng jūn
+门将军	mén jiāng jūn
+王将军	wáng jiāng jūn
+老将军	lǎo jiāng jūn
+败将军	bài jiāng jūn
+拜将军	bài jiāng jūn
 成长期	chéng zhǎng qī
 成长路	chéng zhǎng lù
 生长线	shēng zhǎng xiàn
@@ -53294,7 +53351,7 @@
 怎样教	zěn yàng jiāo
 专门教	zhuān mén jiāo
 卷拔树	juǎn bá shù
-一卷书	yì juàn shū
+一卷书	yí juàn shū
 两卷书	liǎng juàn shū
 卷尾猴	juǎn wěi hóu
 卷尾虫	juǎn wěi chóng
@@ -53604,6 +53661,236 @@
 史肖石	shǐ xiào shí
 三个𠙽	sān gè zhì
 两个㔾	liǎng gè xiān
+二将军	èr jiāng jūn
+福将军	fú jiāng jūn
+副将军	fù jiāng jūn
+裨将军	pí jiāng jūn
+鬼将军	guǐ jiāng jūn
+虎将军	hǔ jiāng jūn
+女将军	nǚ jiāng jūn
+四将军	sì jiāng jūn
+一将军	yì jiāng jūn
+盛到衰	shèng dào shuāi
+盛一大	chéng yí dà
+盛一勺	chéng yì sháo
+牙缝的	yá fèng de
+不调查	bú diào chá
+一调伏	yì tiáo fú
+调水温	tiáo shuǐ wēn
+调饮食	tiáo yǐn shí
+调入盐	tiáo rù yán
+本调的	běn diào de
+单调的	dān diào de
+高调的	gāo diào de
+强调的	qiáng diào de
+走调的	zǒu diào de
+变调的	biàn diào de
+声调和	shēng diào hé
+气调袋	qì tiáo dài
+气调库	qì tiáo kù
+气调箱	qì tiáo xiāng
+缝舞衣	féng wǔ yī
+缝布袋	féng bù dài
+缝布作	féng bù zuò
+缝不牢	féng bù láo
+缝不齐	féng bù qí
+缝不直	féng bù zhí
+缝不住	féng bú zhù
+缝肛门	féng gāng mén
+缝几针	féng jǐ zhēn
+缝匠肌	féng jiàng jī
+缝裤脚	féng kù jiǎo
+缝裤子	féng kù zi
+缝里布	féng lǐ bù
+缝裂口	féng liè kǒu
+缝破洞	féng pò dòng
+缝起来	féng qǐ lái
+缝鞋垫	féng xié diàn
+缝袖口	féng xiù kǒu
+缝叶莺	féng yè yīng
+缝一缝	féng yì féng
+缝了缝	féng le féng
+缝一下	féng yí xià
+缝衣服	féng yī fu
+缝双目	féng shuāng mù
+缝罗裙	féng luó qún
+缝罗胜	féng luó shèng
+缝蕙叶	féng huì yè
+缝轻素	féng qīng sù
+缝春衣	féng chūn yī
+缝新裳	féng xīn cháng
+缝已成	féng yǐ chéng
+缝未成	féng wèi chéng
+缝双袖	féng shuāng xiù
+缝黄帔	féng huáng pèi
+缝百衲	féng bǎi nà
+缝白纻	féng bái zhù
+缝为绝	féng wéi jué
+缝海图	féng hǎi tú
+起缝素	qǐ féng sù
+夜深缝	yè shēn féng
+缝合时	féng hé shí
+缝合法	féng hé fǎ
+夜缝裳	yè féng cháng
+女缝裳	nǚ féng cháng
+盛不了	chéng bù liǎo
+更盛了	gèng shèng le
+太盛了	tài shèng le
+盛出师	shèng chū shī
+朝荣殊	zhāo róng shū
+朝阳照	zhāo yáng zhào
+含朝阳	hán zhāo yáng
+送朝阳	sòng zhāo yáng
+晞朝阳	xī zhāo yáng
+窥朝阳	kuī zhāo yáng
+冷朝光	lěng cháo guāng
+朝光度	zhāo guāng dù
+朝光满	zhāo guāng mǎn
+在朝昏	zài zhāo hūn
+卷帘人	juǎn lián rén
+长卷幔	cháng juǎn màn
+旗长卷	qí cháng juǎn
+烫大卷	tàng dà juǎn
+烫小卷	tàng xiǎo juǎn
+大卷纸	dà juǎn zhǐ
+小卷毛	xiǎo juǎn máo
+不开卷	bù kāi juàn
+预测卷	yù cè juàn
+题卷后	tí juàn hòu
+几卷书	jǐ juàn shū
+经三卷	jīng sān juàn
+四卷经	sì juàn jīng
+全三卷	quán sān juàn
+全四卷	quán sì juàn
+书百卷	shū bǎi juàn
+千卷楼	qiān juàn lóu
+第八卷	dì bā juàn
+第二卷	dì èr juàn
+第九卷	dì jiǔ juàn
+第六卷	dì liù juàn
+第七卷	dì qī juàn
+第三卷	dì sān juàn
+第十卷	dì shí juàn
+第四卷	dì sì juàn
+第五卷	dì wǔ juàn
+第一卷	dì yī juàn
+长大点	zhǎng dà diǎn
+长大时	zhǎng dà shí
+长大成	zhǎng dà chéng
+长高了	zhǎng gāo le
+长高铁	cháng gāo tiě
+长高速	cháng gāo sù
+心长在	xīn cháng zài
+春长在	chūn cháng zài
+恨长在	hèn cháng zài
+碑长在	bēi cháng zài
+声长在	shēng cháng zài
+长在梦	cháng zài mèng
+长高枕	cháng gāo zhěn
+长春观	cháng chūn guàn
+春偏好	chūn piān hǎo
+松偏好	sōng piān hǎo
+双冠龙	shuāng guān lóng
+双冠蜥	shuāng guān xī
+国相望	guó xiāng wàng
+国相战	guó xiāng zhàn
+国相争	guó xiāng zhēng
+德国相	dé guó xiāng
+弹琴邑	tán qín yì
+将相食	jiāng xiāng shí
+为国相	wéi guó xiàng
+国开行	guó kāi háng
+亚开行	yà kāi háng
+开行树	kāi háng shù
+开行殿	kāi xíng diàn
+没成行	méi chéng xíng
+未成行	wèi chéng xíng
+成行计	chéng xíng jì
+船行任	chuán xíng rèn
+船行欲	chuán xíng yù
+小船行	xiǎo chuán xíng
+榜船行	bǎng chuán xíng
+拨船行	bō chuán xíng
+在行进	zài xíng jìn
+大行家	dà háng jiā
+僧一行	sēng yī xíng
+将同行	jiāng tóng xíng
+不得空	bù dé kòng
+没得空	méi dé kòng
+得空里	dé kōng lǐ
+得空垆	dé kōng lú
+得空牢	dé kōng láo
+求得很	qiú de hěn
+舍得酒	shě dé jiǔ
+常得慰	cháng dé wèi
+常得从	cháng dé cóng
+常得杯	cháng dé bēi
+便得造	biàn dé zào
+便得诗	biàn dé shī
+便得睡	biàn dé shuì
+扶便得	fú biàn dé
+出得去	chū de qù
+回得去	huí de qù
+充得快	chōng de kuài
+蹿得快	cuān de kuài
+够得到	gòu de dào
+放得了	fàng de liǎo
+得一舟	dé yì zhōu
+我得尔	wǒ dé ěr
+得一分	dé yì fēn
+他得出	tā dé chū
+他得分	tā dé fēn
+他得到	tā dé dào
+他得奖	tā dé jiǎng
+他得救	tā dé jiù
+他得病	tā dé bìng
+他得过	tā dé guò
+他得逞	tā dé chěng
+你得出	nǐ dé chū
+你得到	nǐ dé dào
+你得奖	nǐ dé jiǎng
+你得救	nǐ dé jiù
+你得空	nǐ dé kòng
+你得胜	nǐ dé shèng
+你得过	nǐ dé guò
+她得出	tā dé chū
+她得分	tā dé fēn
+她得到	tā dé dào
+她得奖	tā dé jiǎng
+她得救	tā dé jiù
+她得病	tā dé bìng
+她得过	tā dé guò
+我得出	wǒ dé chū
+我得分	wǒ dé fēn
+我得到	wǒ dé dào
+我得奖	wǒ dé jiǎng
+我得救	wǒ dé jiù
+我得知	wǒ dé zhī
+我得空	wǒ dé kòng
+我得胜	wǒ dé shèng
+我得过	wǒ dé guò
+我得闲	wǒ dé xián
+不我得	bù wǒ dé
+得道资	dé dào zī
+得安林	dé ān lín
+得会稽	dé kuài jī
+得二士	dé èr shì
+得君砚	dé jūn yàn
+得生还	dé shēng huán
+得不了	dé bù liǎo
+系扣子	jì kòu zi
+系领带	jì lǐng dài
+系围巾	jì wéi jīn
+系围裙	jì wéi qún
+系腰带	jì yāo dài
+联系好	lián xì hǎo
+联系上	lián xì shàng
+联系紧	lián xì jǐn
+关系上	guān xì shàng
+系上统	xì shàng tǒng
+舌系带	shé xì dài
+唇系带	chún xì dài
+颊系带	jiá xì dài
 调查处置	diào chá chǔ zhì
 调查处理	diào chá chǔ lǐ
 音调高度	yīn diào gāo dù
@@ -55175,7 +55462,7 @@
 血糊淋刺	xiě hú lín cì
 血糊流拉	xiě hú liú lā
 朝气勃勃	zhāo qì bó bó
-还回得去	hái huí dé qù
+还回得去	hái huí de qù
 还回不去	hái huí bú qù
 为之侧目	wèi zhī cè mù
 我得下了	wǒ děi xià le
@@ -56187,7 +56474,7 @@
 斗筲之器	dǒu shāo zhī qì
 方头不劣	fāng tóu bú liè
 旗开得胜	qí kāi dé shèng
-无缝天衣	wú féng tiān yī
+无缝天衣	wú fèng tiān yī
 日削月朘	rì xuē yuè juān
 日朘月削	rì juān yuè xuē
 日省月修	rì xǐng yuè xiū
@@ -57453,9 +57740,9 @@
 金相玉映	jīn xiāng yù yìng
 金蝉脱壳	jīn chán tuō qiào
 钻坚研微	zuàn jiān yán wēi
-钻天觅缝	zuàn tiān mì féng
+钻天觅缝	zuān tiān mì fèng
 钻山塞海	zuàn shān sāi hǎi
-钻洞觅缝	zuàn dòng mì féng
+钻洞觅缝	zuān dòng mì fèng
 铁板钉钉	tiě bǎn dìng dīng
 铢两悉称	zhū liǎng xī chèn
 铢量寸度	zhū liáng cùn duó
@@ -58420,6 +58707,199 @@
 长于此道	cháng yú cǐ dào
 长于用兵	cháng yú yòng bīng
 长于上古	cháng yú shàng gǔ
+盛了一碗	chéng le yì wǎn
+少将军衔	shào jiàng jūn xián
+中将军衔	zhōng jiàng jūn xián
+大将军衔	dà jiàng jūn xián
+准将军衔	zhǔn jiàng jūn xián
+门将军团	mén jiàng jūn tuán
+摄家将军	shè jiā jiāng jūn
+一条缝的	yì tiáo fèng de
+一道缝的	yí dào fèng de
+没缝的蛋	méi fèng de dàn
+门缝得堵	mén fèng děi dǔ
+裂缝得补	liè fèng děi bǔ
+裂缝得到	liè fèng dé dào
+调入蚝油	tiáo rù háo yóu
+调入精盐	tiáo rù jīng yán
+调入食盐	tiáo rù shí yán
+调入味精	tiáo rù wèi jīng
+调入少许	tiáo rù shǎo xǔ
+服从调配	fú cóng diào pèi
+集中调配	jí zhōng diào pèi
+紧急调配	jǐn jí diào pèi
+人员调配	rén yuán diào pèi
+调配兵力	diào pèi bīng lì
+调配车辆	diào pèi chē liàng
+调配警力	diào pèi jǐng lì
+调配人员	diào pèi rén yuán
+调配物资	diào pèi wù zī
+调配资源	diào pèi zī yuán
+物资调配	wù zī diào pèi
+运力调配	yùn lì diào pèi
+资金调配	zī jīn diào pèi
+资源调配	zī yuán diào pèi
+统筹调配	tǒng chóu diào pèi
+土方调配	tǔ fāng diào pèi
+函数回调	hán shù huí diào
+接口回调	jiē kǒu huí diào
+事件回调	shì jiàn huí diào
+气调包装	qì tiáo bāo zhuāng
+气调保鲜	qì tiáo bǎo xiān
+气调贮藏	qì tiáo zhù cáng
+调的五度	diào de wǔ dù
+缝缝补补	féng féng bǔ bǔ
+胶缝补强	jiāo fèng bǔ qiáng
+有缝线路	yǒu fèng xiàn lù
+眯缝着眼	mī feng zhe yǎn
+百花盛放	bǎi huā shèng fàng
+盛装容器	chéng zhuāng róng qì
+盛装食物	chéng zhuāng shí wù
+盛装液体	chéng zhuāng yè tǐ
+莫恃朝荣	mò shì zhāo róng
+春朝烟雨	chūn zhāo yān yǔ
+朝行巴水	zhāo xíng bā shuǐ
+朝行楚水	zhāo xíng chǔ shuǐ
+朝行敷水	zhāo xíng fū shuǐ
+朝行青泥	zhāo xíng qīng ní
+朝行九衢	zhāo xíng jiǔ qú
+朝行犀浦	zhāo xíng xī pǔ
+朝行曳杖	zhāo xíng yè zhàng
+朝看法云	zhāo kàn fǎ yún
+朝阳叠浪	zhāo yáng dié làng
+朝阳复照	zhāo yáng fù zhào
+朝阳晴照	zhāo yáng qíng zhào
+朝阳映屋	zhāo yáng yìng wū
+大壑朝阳	dà hè zhāo yáng
+地际朝阳	dì jì zhāo yáng
+杲杲朝阳	gǎo gǎo zhāo yáng
+朝阳常照	zhāo yáng cháng zhào
+心若朝阳	xīn ruò zhāo yáng
+万卷曲肱	wàn juàn qū gōng
+得宝卷纸	dé bǎo juǎn zhǐ
+读书千卷	dú shū qiān juàn
+一卷素书	yí juàn sù shū
+一卷檀经	yí juàn tán jīng
+书一万卷	shū yí wàn juàn
+第二十卷	dì èr shí juàn
+第六十卷	dì liù shí juàn
+第三十卷	dì sān shí juàn
+第十八卷	dì shí bā juàn
+第十二卷	dì shí èr juàn
+第十九卷	dì shí jiǔ juàn
+第十六卷	dì shí liù juàn
+第十七卷	dì shí qī juàn
+第十三卷	dì shí sān juàn
+第十四卷	dì shí sì juàn
+第十五卷	dì shí wǔ juàn
+第十一卷	dì shí yī juàn
+第四十卷	dì sì shí juàn
+第五十卷	dì wǔ shí juàn
+下一卷纸	xià yì juǎn zhǐ
+长大下坡	cháng dà xià pō
+白云长在	bái yún cháng zài
+山川长在	shān chuān cháng zài
+教会学生	jiāo huì xué shēng
+双冠丽鱼	shuāng guān lì yú
+历史传记	lì shǐ zhuàn jì
+人物传记	rén wù zhuàn jì
+鸾声将将	luán shēng qiāng qiāng
+佩玉将将	pèi yù qiāng qiāng
+鼓钟将将	gǔ zhōng qiāng qiāng
+磬筦将将	qìng guǎn qiāng qiāng
+膺将相图	yīng jiàng xiàng tú
+出将相图	chū jiàng xiàng tú
+九日重阳	jiǔ rì chóng yáng
+重装步兵	zhòng zhuāng bù bīng
+重装骑兵	zhòng zhuāng qí bīng
+重装坦克	zhòng zhuāng tǎn kè
+重装徒步	zhòng zhuāng tú bù
+重装英雄	zhòng zhuāng yīng xióng
+兰石重装	lán shí zhòng zhuāng
+三一重装	sān yī zhòng zhuāng
+长得萧何	cháng dé xiāo hé
+列车开行	liè chē kāi xíng
+未能成行	wèi néng chéng xíng
+如期成行	rú qī chéng xíng
+雁不成行	yàn bù chéng háng
+正品行货	zhèng pǐn háng huò
+一行禅师	yī xíng chán shī
+一行参加	yì xíng cān jiā
+携手同行	xié shǒu tóng xíng
+梦行当觉	mèng xíng dāng jué
+雾行当扫	wù xíng dāng sǎo
+行当摆尘	xíng dāng bǎi chén
+行当白露	xíng dāng bái lù
+行当报知	xíng dāng bào zhī
+行当反招	xíng dāng fǎn zhāo
+行当封侯	xíng dāng fēng hóu
+行当奉麾	xíng dāng fèng huī
+行当浮桂	xíng dāng fú guì
+行当隔帘	xíng dāng gé lián
+行当挂其	xíng dāng guà qí
+行当怀书	xíng dāng huái shū
+行当见三	xíng dāng jiàn sān
+行当腊欲	xíng dāng là yù
+行当蒙顾	xíng dāng méng gù
+行当糜烂	xíng dāng mí làn
+行当念徂	xíng dāng niàn cú
+行当遣俗	xíng dāng qiǎn sú
+行当驱下	xíng dāng qū xià
+行当入幕	xíng dāng rù mù
+行当收汉	xíng dāng shōu hàn
+行当衰暮	xíng dāng shuāi mù
+行当务功	xíng dāng wù gōng
+行当译文	xíng dāng yì wén
+行当遇时	xíng dāng yù shí
+行当早著	xíng dāng zǎo zhù
+行当知此	xíng dāng zhī cǐ
+行当治状	xíng dāng zhì zhuàng
+行当中流	xíng dāng zhōng liú
+行当自劾	xíng dāng zì hé
+月行当暮	yuè xíng dāng mù
+秩行当启	zhì xíng dāng qǐ
+虏行当翦	lǔ xíng dāng jiǎn
+行当自勉	xíng dāng zì miǎn
+行当马檛	xíng dāng mǎ zhuā
+行当一矢	xíng dāng yì shǐ
+行当更向	xíng dāng gèng xiàng
+行当投劾	xíng dāng tóu hé
+行当寿星	xíng dāng shòu xīng
+岁行当满	suì xíng dāng mǎn
+一行访问	yì xíng fǎng wèn
+将同行业	jiāng tóng háng yè
+抢得先机	qiǎng dé xiān jī
+占得先机	zhàn dé xiān jī
+占得上风	zhàn dé shàng fēng
+占得欢娱	zhàn dé huān yú
+留得青山	liú dé qīng shān
+留得一钱	liú dé yì qián
+留得五千	liú dé wǔ qiān
+留得归乡	liú dé guī xiāng
+留得生前	liú dé shēng qián
+常得远人	cháng dé yuǎn rén
+山舍得幽	shān shè dé yōu
+沱牌舍得	tuó pái shě dé
+他得驱驰	tā dé qū chí
+我得出去	wǒ děi chū qù
+你得出去	nǐ děi chū qù
+他得出去	tā děi chū qù
+我得过来	wǒ děi guò lái
+你得过来	nǐ děi guò lái
+你得救他	nǐ děi jiù tā
+我得救人	wǒ děi jiù rén
+我得闻之	wǒ dé wén zhī
+得人间事	dé rén jiān shì
+系鞋带儿	jì xié dài er
+系在腰间	jì zài yāo jiān
+真系好盏	zhēn xì hǎo zhǎn
+系带成形	xì dài chéng xíng
+系带矫正	xì dài jiǎo zhèng
+系带切断	xì dài qiē duàn
+赶紧系鞋	gǎn jǐn jì xié
+包皮系带	bāo pí xì dài
+阴唇系带	yīn chún xì dài
+阴蒂系带	yīn dì xì dài
 不尽如人意	bú jìn rú rén yì
 朝朝云气随	zhāo zhāo yún qì suí
 且暂还家去	qiě zàn huán jiā qù
@@ -59249,7 +59729,7 @@
 张居正大传	zhāng jū zhèng dà zhuàn
 死生一乘传	sǐ shēng yī chéng zhuàn
 黑奴吁天录	hēi nú yù tiān lù
-物应春偏好	wù yīng chūn piān hǎo
+物应春偏好	wù yìng chūn piān hǎo
 映殿松偏好	yìng diàn sōng piān hǎo
 浮名相引住	fú míng xiāng yǐn zhù
 回面相是非	huí miàn xiāng shì fēi
@@ -59288,6 +59768,26 @@
 我忧长于生	wǒ yōu cháng yú shēng
 夏夜长于秋	xià yè cháng yú qiū
 远别长于死	yuǎn bié cháng yú sǐ
+土石方调配	tǔ shí fāng diào pèi
+朝行逼鱼龙	zhāo xíng bī yú lóng
+朝行云满车	zhāo xíng yún mǎn chē
+朝阳半荡漾	zhāo yáng bàn dàng yàng
+朝阳出帝台	zhāo yáng chū dì tái
+朝阳丽秋水	zhāo yáng lì qiū shuǐ
+朝阳午又斜	zhāo yáng wǔ yòu xié
+一卷晋公诗	yí juàn jìn gōng shī
+一卷陶潜诗	yí juàn táo qián shī
+下一卷胶片	xià yì juǎn jiāo piàn
+长得见青青	cháng dé jiàn qīng qīng
+偏爱好东西	piān ài hǎo dōng xi
+将领儿孙行	jiāng lǐng ér sūn xíng
+舍得彝族乡	shě dé yí zú xiāng
+四极我得制	sì jí wǒ dé zhì
+得夫子之道	dé fū zǐ zhī dào
+得斗升之水	dé dǒu shēng zhī shuǐ
+系了安全带	jì le ān quán dài
+系着安全带	jì zhe ān quán dài
+回盲瓣系带	huí máng bàn xì dài
 依法从严查处	yī fǎ cóng yán chá chǔ
 受限空间作业	shòu xiàn kōng jiān zuò yè
 喝凉水都塞牙	hē liáng shuǐ dōu sāi yá
