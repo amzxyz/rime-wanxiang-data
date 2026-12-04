@@ -675,4 +675,13 @@ if __name__ == "__main__":
 
     load_custom_pinyin_from_directory(custom_dir)
     process_files(input_dir, output_dir)
+
+    phrase_file = Path(custom_dir) / CUSTOM_PHRASE_FILE
+    alternatives_file = Path(input_dir) / "duoyin.dict.yaml"
+    if phrase_file.is_file() and alternatives_file.is_file():
+        from generate_polyphonic_phrases import write_polyphonic_phrases
+
+        query_file = _PYPINYIN_DIR / "polyphonic_phrases.json"
+        count = write_polyphonic_phrases(phrase_file, alternatives_file, query_file)
+        print(f"✓ 多音词组索引 {count} 条 → {query_file.name}")
     print("✓ 全部文件处理完成")

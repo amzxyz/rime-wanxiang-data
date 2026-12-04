@@ -3748,7 +3748,7 @@ sort: by_weight
 经络瘀阻证	jīng luò yū zǔ zhèng	10
 静脉间结节	jìng mài jiān jié jié	10
 静脉内氧合	jìng mài nèi yǎng hé	10
-静脉曲张袜	jìng mài qǔ zhāng wà	10
+静脉曲张袜	jìng mài qū zhāng wà	10
 静脉韧带裂	jìng mài rèn dài liè	10
 静脉性坏疽	jìng mài xìng huài jū	10
 静脉压监测	jìng mài yā jiān cè	10
@@ -4134,7 +4134,7 @@ sort: by_weight
 眶蜂窝织炎	kuàng fēng wō zhī yán	10
 眶膈修补术	kuàng gé xiū bǔ shù	10
 眶尖综合征	kuàng jiān zōng hé zhēng	10
-眶静脉曲张	kuàng jìng mài qǔ zhāng	10
+眶静脉曲张	kuàng jìng mài qū zhāng	10
 眶内脑膜瘤	kuàng nèi nǎo mó liú	10
 眶内肉芽肿	kuàng nèi ròu yá zhǒng	10
 眶内血管瘤	kuàng nèi xuè guǎn liú	10
@@ -4677,7 +4677,6 @@ sort: by_weight
 免疫电镜法	miǎn yì diàn jìng fǎ	10
 免疫电镜术	miǎn yì diàn jìng shù	10
 免疫电吸附	miǎn yì diàn xī fù	10
-免疫调变剂	miǎn yì diào biàn jì	10
 免疫隔离室	miǎn yì gé lí shì	10
 免疫胶固素	miǎn yì jiāo gù sù	10
 免疫金染色	miǎn yì jīn rǎn sè	10
@@ -4686,6 +4685,7 @@ sort: by_weight
 免疫耐受期	miǎn yì nài shòu qī	10
 免疫缺陷病	miǎn yì quē xiàn bìng	10
 免疫特惠区	miǎn yì tè huì qū	10
+免疫调变剂	miǎn yì tiáo biàn jì	10
 免疫性不育	miǎn yì xìng bú yù	10
 免疫性不孕	miǎn yì xìng bú yùn	10
 灭活再植术	miè huó zài zhí shù	10
@@ -6678,7 +6678,7 @@ sort: by_weight
 双胎儿妊娠	shuāng tāi ér rèn shēn	10
 双虾标风湿	shuāng xiā biāo fēng shī	10
 双下肢水肿	shuāng xià zhī shuǐ zhǒng	10
-双相型障碍	shuāng xiāng xíng zhàng ài	10
+双相型障碍	shuāng xiàng xíng zhàng ài	10
 双辛鼻窦炎	shuāng xīn bí dòu yán	10
 双眼绷带法	shuāng yǎn bēng dài fǎ	10
 双阴茎畸形	shuāng yīn jīng jī xíng	10
@@ -7563,7 +7563,7 @@ sort: by_weight
 线状硬皮病	xiàn zhuàng yìng pí bìng	10
 线状摘除术	xiàn zhuàng zhāi chú shù	10
 项背强几几	xiàng bèi qiáng jǐ jǐ	10
-相地而衰征	xiāng dì ér shuāi zhēng	10
+相地而衰征	xiàng dì ér shuāi zhēng	10
 相对不应期	xiāng duì bù yīng qī	10
 相对面溃疡	xiāng duì miàn kuì yáng	10
 相火炽盛证	xiāng huǒ chì shèng zhèng	10
@@ -8581,7 +8581,7 @@ sort: by_weight
 抑郁或焦虑	yì yù huò jiāo lǜ	10
 抑郁性木僵	yì yù xìng mù jiāng	10
 抑郁性障碍	yì yù xìng zhàng ài	10
-抑郁症双相	yì yù zhèng shuāng xiāng	10
+抑郁症双相	yì yù zhèng shuāng xiàng	10
 异源嵌合体	yì yuán qiàn hé tǐ	10
 医源性传播	yī yuán xìng chuán bō	10
 胰源性腹水	yí yuán xìng fù shuǐ	10
@@ -10702,7 +10702,7 @@ sort: by_weight
 大细胞性贫血	dà xì bāo xìng pín xuè	10
 大型临床试验	dà xíng lín chuáng shì yàn	10
 大阴唇脂肪瘤	dà yīn chún zhī fáng liú	10
-大隐静脉曲张	dà yǐn jìng mài qǔ zhāng	10
+大隐静脉曲张	dà yǐn jìng mài qū zhāng	10
 大圆肌腱下囊	dà yuán jī jiàn xià náng	10
 大张皮移植术	dà zhāng pí yí zhí shù	10
 大直径股骨头	dà zhí jìng gǔ gǔ tóu	10
@@ -11511,7 +11511,7 @@ sort: by_weight
 腹壁表浅挫伤	fù bì biǎo qiǎn cuò shāng	10
 副鼻窦原位癌	fù bí dòu yuán wèi ái	10
 腹壁恶性肿瘤	fù bì è xìng zhǒng liú	10
-腹壁静脉曲张	fù bì jìng mài qǔ zhāng	10
+腹壁静脉曲张	fù bì jìng mài qū zhāng	10
 腹壁良性肿瘤	fù bì liáng xìng zhǒng liú	10
 腹壁皮肤松垂	fù bì pí fū sōng chuí	10
 腹壁疝切口疝	fù bì shàn qiē kǒu shàn	10
@@ -12016,7 +12016,7 @@ sort: by_weight
 鼓膜张肌神经	gǔ mó zhāng jī shén jīng	10
 骨囊肿切除术	gǔ náng zhǒng qiē chú shù	10
 股内侧浅静脉	gǔ nèi cè qiǎn jìng mài	10
-骨盆静脉曲张	gǔ pén jìng mài qǔ zhāng	10
+骨盆静脉曲张	gǔ pén jìng mài qū zhāng	10
 骨嵌入移植术	gǔ qiàn rù yí zhí shù	10
 股神经松解术	gǔ shén jīng sōng jiě shù	10
 股神经探查术	gǔ shén jīng tàn chá shù	10
@@ -12781,7 +12781,7 @@ sort: by_weight
 静脉回心血量	jìng mài huí xīn xuè liàng	10
 静脉机能不全	jìng mài jī néng bù quán	10
 静脉介入诊疗	jìng mài jiè rù zhěn liáo	10
-静脉曲张破裂	jìng mài qǔ zhāng pò liè	10
+静脉曲张破裂	jìng mài qū zhāng pò liè	10
 静脉肾盂造影	jìng mài shèn yú zào yǐng	10
 静脉输液治疗	jìng mài shū yè zhì liáo	10
 静脉性血管瘤	jìng mài xìng xuè guǎn liú	10
@@ -12825,7 +12825,7 @@ sort: by_weight
 胫神经探查术	jìng shén jīng tàn chá shù	10
 精神心理疾病	jīng shén xīn lǐ jí bìng	10
 精神性失用症	jīng shén xìng shī yòng zhèng	10
-精索静脉曲张	jīng suǒ jìng mài qǔ zhāng	10
+精索静脉曲张	jīng suǒ jìng mài qū zhāng	10
 精索皮样囊肿	jīng suǒ pí yàng náng zhǒng	10
 精索鞘膜积液	jīng suǒ qiào mó jī yè	10
 精索鞘膜囊肿	jīng suǒ qiào mó náng zhǒng	10
@@ -13563,7 +13563,7 @@ sort: by_weight
 膀胱颈重建术	páng guāng jǐng chóng jiàn shù	10
 膀胱颈电切术	páng guāng jǐng diàn qiè shù	10
 膀胱镜检查术	páng guāng jìng jiǎn chá shù	10
-膀胱静脉曲张	páng guāng jìng mài qǔ zhāng	10
+膀胱静脉曲张	páng guāng jìng mài qū zhāng	10
 膀胱颈切除术	páng guāng jǐng qiē chú shù	10
 膀胱镜取石术	páng guāng jìng qǔ shí shù	10
 膀胱镜碎石术	páng guāng jìng suì shí shù	10
@@ -13601,7 +13601,7 @@ sort: by_weight
 胚胎移植手术	pēi tāi yí zhí shǒu shù	10
 盆膈上下筋膜	pén gé shàng xià jīn mó	10
 盆腔动静脉瘘	pén qiāng dòng jìng mài lòu	10
-盆腔静脉曲张	pén qiāng jìng mài qǔ zhāng	10
+盆腔静脉曲张	pén qiāng jìng mài qū zhāng	10
 盆腔少量积液	pén qiāng shǎo liàng jī yè	10
 彭德莱综合征	péng dé lái zōng hé zhēng	10
 脾病害切除术	pí bìng hài qiē chú shù	10
@@ -13991,7 +13991,7 @@ sort: by_weight
 上肢单神经病	shàng zhī dān shén jīng bìng	10
 上肢骨骨髓炎	shàng zhī gǔ gǔ suǐ yán	10
 上肢骨植骨术	shàng zhī gǔ zhí gǔ shù	10
-上肢静脉曲张	shàng zhī jìng mài qǔ zhāng	10
+上肢静脉曲张	shàng zhī jìng mài qū zhāng	10
 上肢淋巴水肿	shàng zhī lín bā shuǐ zhǒng	10
 上肢血管畸形	shàng zhī xuè guǎn jī xíng	10
 少年胚胎性癌	shào nián pēi tāi xìng ái	10
@@ -14021,7 +14021,7 @@ sort: by_weight
 射频消融手术	shè pín xiāo róng shǒu shù	10
 舌切开引流术	shé qiē kāi yǐn liú shù	10
 舌全部切除术	shé quán bù qiē chú shù	10
-舌下静脉曲张	shé xià jìng mài qǔ zhāng	10
+舌下静脉曲张	shé xià jìng mài qū zhāng	10
 舌下良性肿瘤	shé xià liáng xìng zhǒng liú	10
 舌下神经麻痹	shé xià shén jīng má bì	10
 舌下神经三角	shé xià shén jīng sān jiǎo	10
@@ -14165,7 +14165,7 @@ sort: by_weight
 肾盂恶性肿瘤	shèn yú è xìng zhǒng liú	10
 肾盂镜检查术	shèn yú jìng jiǎn chá shù	10
 肾盂静脉反流	shèn yú jìng mài fǎn liú	10
-肾盂静脉曲张	shèn yú jìng mài qǔ zhāng	10
+肾盂静脉曲张	shèn yú jìng mài qū zhāng	10
 肾盂静脉造影	shèn yú jìng mài zào yǐng	10
 肾盂良性肿瘤	shèn yú liáng xìng zhǒng liú	10
 肾盂淋巴反流	shèn yú lín bā fǎn liú	10
@@ -14213,7 +14213,7 @@ sort: by_weight
 食管重复畸形	shí guǎn chóng fù jī xíng	10
 食管恶性肿瘤	shí guǎn è xìng zhǒng liú	10
 食管镜检查术	shí guǎn jìng jiǎn chá shù	10
-食管静脉曲张	shí guǎn jìng mài qǔ zhāng	10
+食管静脉曲张	shí guǎn jìng mài qū zhāng	10
 食管克隆氏病	shí guǎn kè lóng shì bìng	10
 食管良性肿瘤	shí guǎn liáng xìng zhǒng liú	10
 食管瘘清创术	shí guǎn lòu qīng chuàng shù	10
@@ -14495,7 +14495,7 @@ sort: by_weight
 外阴博温氏病	wài yīn bó wēn shì bìng	10
 外阴恶性肿瘤	wài yīn è xìng zhǒng liú	10
 外阴蜂窝织炎	wài yīn fēng wō zhī yán	10
-外阴静脉曲张	wài yīn jìng mài qǔ zhāng	10
+外阴静脉曲张	wài yīn jìng mài qū zhāng	10
 外阴良性肿瘤	wài yīn liáng xìng zhǒng liú	10
 外源性肺泡炎	wài yuán xìng fèi pào yán	10
 外眦部成形术	wài zì bù chéng xíng shù	10
@@ -14533,7 +14533,7 @@ sort: by_weight
 胃次全切除术	wèi cì quán qiē chú shù	10
 胃大部切除术	wèi dà bù qiē chú shù	10
 胃底恶性肿瘤	wèi dǐ è xìng zhǒng liú	10
-胃底静脉曲张	wèi dǐ jìng mài qǔ zhāng	10
+胃底静脉曲张	wèi dǐ jìng mài qū zhāng	10
 胃动脉结扎术	wèi dòng mài jié zā shù	10
 胃动脉切开术	wèi dòng mài qiē kāi shù	10
 胃窦恶性肿瘤	wèi dòu è xìng zhǒng liú	10
@@ -14697,7 +14697,7 @@ sort: by_weight
 下肢骨植骨术	xià zhī gǔ zhí gǔ shù	10
 下肢肌腱端病	xià zhī jī jiàn duān bìng	10
 下肢静脉梗阻	xià zhī jìng mài gěng zǔ	10
-下肢静脉曲张	xià zhī jìng mài qǔ zhāng	10
+下肢静脉曲张	xià zhī jìng mài qū zhāng	10
 下肢深静脉炎	xià zhī shēn jìng mài yán	10
 下肢下截骨术	xià zhī xià jié gǔ shù	10
 腺病毒性肺炎	xiàn bìng dú xìng fèi yán	10
@@ -14777,7 +14777,7 @@ sort: by_weight
 小型剖宫产术	xiǎo xíng pōu gōng chǎn shù	10
 小叶性原位癌	xiǎo yè xìng yuán wèi ái	10
 小叶性脂膜炎	xiǎo yè xìng zhī mó yán	10
-小隐静脉曲张	xiǎo yǐn jìng mài qǔ zhāng	10
+小隐静脉曲张	xiǎo yǐn jìng mài qū zhāng	10
 斜角肌综合征	xié jiǎo jī zōng hé zhēng	10
 心瓣膜置换术	xīn bàn mó zhì huàn shù	10
 心包恶性肿瘤	xīn bāo è xìng zhǒng liú	10
@@ -15168,7 +15168,7 @@ sort: by_weight
 阴囊蜂窝织炎	yīn náng fēng wō zhī yán	10
 阴囊睾丸手术	yīn náng gāo wán shǒu shù	10
 阴囊角化囊肿	yīn náng jiǎo huà náng zhǒng	10
-阴囊静脉曲张	yīn náng jìng mài qǔ zhāng	10
+阴囊静脉曲张	yīn náng jìng mài qū zhāng	10
 隐球菌性脑炎	yǐn qiú jūn xìng nǎo yán	10
 饮食性胃肠炎	yǐn shí xìng wèi cháng yán	10
 银屑病关节炎	yín xiè bìng guān jié yán	10
@@ -15323,7 +15323,7 @@ sort: by_weight
 直肠代膀胱术	zhí cháng dài páng guāng shù	10
 直肠恶性肿瘤	zhí cháng è xìng zhǒng liú	10
 直肠肛门手术	zhí cháng gāng mén shǒu shù	10
-直肠静脉曲张	zhí cháng jìng mài qǔ zhāng	10
+直肠静脉曲张	zhí cháng jìng mài qū zhāng	10
 直肠克隆氏病	zhí cháng kè lóng shì bìng	10
 直肠良性肿瘤	zhí cháng liáng xìng zhǒng liú	10
 直肠淋巴系统	zhí cháng lín bā xì tǒng	10
@@ -17890,10 +17890,10 @@ sort: by_weight
 静脉泌尿系造影	jìng mài mì niào xì zào yǐng	10
 静脉切开插管术	jìng mài qiē kāi chā guǎn shù	10
 静脉切开置管术	jìng mài qiē kāi zhì guǎn shù	10
-静脉曲张结扎术	jìng mài qǔ zhāng jié zā shù	10
-静脉曲张性溃疡	jìng mài qǔ zhāng xìng kuì yáng	10
-静脉曲张性皮炎	jìng mài qǔ zhāng xìng pí yán	10
-静脉曲张综合征	jìng mài qǔ zhāng zōng hé zhēng	10
+静脉曲张结扎术	jìng mài qū zhāng jié zā shù	10
+静脉曲张性溃疡	jìng mài qū zhāng xìng kuì yáng	10
+静脉曲张性皮炎	jìng mài qū zhāng xìng pí yán	10
+静脉曲张综合征	jìng mài qū zhāng zōng hé zhēng	10
 静脉肾盂造影术	jìng mài shèn yú zào yǐng shù	10
 静脉血栓栓塞症	jìng mài xuè shuān shuān sè zhèng	10
 静脉血氧饱和度	jìng mài xuè yǎng bǎo hé dù	10
@@ -19310,7 +19310,7 @@ sort: by_weight
 妊娠合并心脏病	rèn shēn hé bìng xīn zàng bìng	10
 妊娠急性脂肪肝	rèn shēn jí xìng zhī fáng gān	10
 妊娠期宫腔感染	rèn shēn qī gōng qiāng gǎn rǎn	10
-妊娠期静脉曲张	rèn shēn qī jìng mài qǔ zhāng	10
+妊娠期静脉曲张	rèn shēn qī jìng mài qū zhāng	10
 妊娠期尿道感染	rèn shēn qī niào dào gǎn rǎn	10
 妊娠丘疹性皮炎	rèn shēn qiū zhěn xìng pí yán	10
 妊娠试验假阳性	rèn shēn shì yàn jiǎ yáng xìng	10
@@ -19817,7 +19817,7 @@ sort: by_weight
 双腔支气管导管	shuāng qiāng zhī qì guǎn dǎo guǎn	10
 双球菌性脑膜炎	shuāng qiú jūn xìng nǎo mó yán	10
 双胎输血综合征	shuāng tāi shū xuè zōng hé zhēng	10
-双相情绪障碍症	shuāng xiāng qíng xù zhàng ài zhèng	10
+双相情绪障碍症	shuāng xiàng qíng xù zhàng ài zhèng	10
 水痘后脑脊髓炎	shuǐ dòu hòu nǎo jǐ suǐ yán	10
 水毒凌心犯肺证	shuǐ dú líng xīn fàn fèi zhèng	10
 水轮气虚血少证	shuǐ lún qì xū xuè shǎo zhèng	10

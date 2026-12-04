@@ -647,6 +647,7 @@ sort: by_weight
 吊钟	diào zhōng	79
 碟贝	dié bèi	79
 蝶参	dié cān	52
+螲蟷	dié dāng	88
 蝶豆	dié dòu	95
 蝶蝠	dié fú	88
 蝶兰	dié lán	66
@@ -3464,7 +3465,7 @@ sort: by_weight
 膝螨	xī mǎn	83
 觿茅	xī máo	76
 希鹛	xī méi	76
-菥蓂	xī míng	88
+菥蓂	xī mì	88
 犀貘	xī mò	84
 犀鸟	xī niǎo	124
 犀牛	xī niú	87
@@ -4264,7 +4265,6 @@ sort: by_weight
 脂鲿	zhī cháng	61
 直翅	zhí chì	173
 雉鹑	zhì chún	97
-螲蟷	zhì dāng	88
 织蛾	zhī é	71
 痣蛾	zhì é	55
 雉鸻	zhì héng	81
@@ -6805,6 +6805,7 @@ sort: by_weight
 大电鲼	dà diàn fèn	5
 大点鳟	dà diǎn zūn	76
 大雕鸮	dà diāo xiāo	279
+大螲蟷	dà dié dāng	117
 大丁草	dà dīng cǎo	351
 大兜虫	dà dōu chóng	446
 大豆蔻	dà dòu kòu	2
@@ -7219,7 +7220,6 @@ sort: by_weight
 大爪草	dà zhǎo cǎo	153
 大针茅	dà zhēn máo	144
 大榛子	dà zhēn zi	369
-大螲蟷	dà zhì dāng	117
 大指𬶮	dà zhǐ xǐ	6
 大钟花	dà zhōng huā	189
 大皱蝽	dà zhòu chūn	50
@@ -7339,7 +7339,6 @@ sort: by_weight
 淡水鱼	dàn shuǐ yú	603
 单体菌	dān tǐ jūn	5
 弹头螺	dàn tóu luó	248
-弹涂鱼	dàn tú yú	165
 单吻鱼	dān wěn yú	50
 丹霞兰	dān xiá lán	4
 单线鳚	dān xiàn wèi	6
@@ -8926,7 +8925,7 @@ sort: by_weight
 格特蛤	gé tè há	5
 葛万藻	gé wàn zǎo	4
 格西龙	gé xī lóng	7
-葛仙米	gé xiān mǐ	6
+葛仙米	gě xiān mǐ	6
 革蟹蛛	gé xiè zhū	4
 革叶荠	gé yè jì	12
 隔贻贝	gé yí bèi	7
@@ -9561,7 +9560,7 @@ sort: by_weight
 海盘车	hǎi pán chē	6
 海盘虫	hǎi pán chóng	5
 海蓬子	hǎi péng zǐ	266
-海螵蛸	hǎi piāo shāo	6
+海螵蛸	hǎi piāo xiāo	6
 海葡萄	hǎi pú tao	558
 亥普衣	hài pǔ yī	6
 海麒麟	hǎi qí lín	400
@@ -13435,11 +13434,11 @@ sort: by_weight
 龙溪蟹	lóng xī xiè	5
 龙隙蛛	lóng xì zhū	7
 龙线虫	lóng xiàn chóng	6
-龙血树	lóng xiě shù	27
 龙兴云	lóng xīng yún	1
 龙须菜	lóng xū cài	5
 龙须草	lóng xū cǎo	400
 龙须兰	lóng xū lán	6
+龙血树	lóng xuè shù	27
 龙牙草	lóng yá cǎo	310
 龙芽草	lóng yá cǎo	258
 龙牙刺	lóng yá cì	288
@@ -14258,7 +14257,6 @@ sort: by_weight
 眉眼蝶	méi yǎn dié	6
 美焰蛛	měi yàn zhū	7
 美杨桐	měi yáng tóng	6
-没药树	méi yào shù	320
 眉夜蛾	méi yè é	6
 美叶藻	měi yè zǎo	8
 美羽龙	měi yǔ lóng	7
@@ -14470,6 +14468,7 @@ sort: by_weight
 魔星花	mó xīng huā	6
 墨穴蛛	mò xué zhū	7
 墨蚜蝇	mò yá yíng	8
+没药树	mò yào shù	320
 陌夜蛾	mò yè é	7
 膜夜蛾	mó yè é	7
 墨指虫	mò zhǐ chóng	1
@@ -16672,7 +16671,7 @@ sort: by_weight
 山乌桕	shān wū jiù	320
 山西鳄	shān xī è	5
 山西龙	shān xī lóng	6
-山菥蓂	shān xī míng	6
+山菥蓂	shān xī mì	6
 山溪鲵	shān xī ní	6
 山西兽	shān xī shòu	7
 山香圆	shān xiāng yuán	382
@@ -17992,6 +17991,7 @@ sort: by_weight
 弹跳虫	tán tiào chóng	8
 弹跳鱼	tán tiào yú	91
 贪铜菌	tān tóng jūn	8
+弹涂鱼	tán tú yú	165
 炭团菌	tàn tuán jūn	194
 弹尾目	tán wěi mù	297
 檀香树	tán xiāng shù	315
@@ -20219,7 +20219,7 @@ sort: by_weight
 旋毛虫	xuán máo chóng	25
 旋木鹎	xuàn mù bēi	6
 宣木瓜	xuān mù guā	310
-旋木雀	xuàn mù què	27
+旋木雀	xuán mù què	27
 旋啮虫	xuán niè chóng	3
 旋鞘藻	xuán qiào zǎo	5
 旋鳃虫	xuán sāi chóng	5
@@ -24706,7 +24706,7 @@ sort: by_weight
 齿叶枇杷	chǐ yè pí pá	10
 齿叶溲疏	chǐ yè sōu shū	17
 齿叶橐吾	chǐ yè tuó wú	9
-齿叶菥蓂	chǐ yè xī míng	10
+齿叶菥蓂	chǐ yè xī mì	10
 齿缘牡蛎	chǐ yuán mǔ lì	1
 齿缘摄龟	chǐ yuán shè guī	194
 池沼公鱼	chí zhǎo gōng yú	7
@@ -25019,7 +25019,6 @@ sort: by_weight
 大刺儿菜	dà cì ér cài	50
 大刺蛇尾	dà cì shé wěi	1
 鞑靼忍冬	dá dá rěn dōng	117
-大弹涂鱼	dà dàn tú yú	11
 大刀螳螂	dà dāo táng láng	1
 大岛章鱼	dà dǎo zhāng yú	7
 大地老虎	dà dì lǎo hǔ	4
@@ -25177,6 +25176,7 @@ sort: by_weight
 大湿原藓	dà shī yuán xiǎn	1
 大树杜鹃	dà shù dù juān	320
 大穗苔草	dà suì tái cǎo	1
+大弹涂鱼	dà tán tú yú	11
 大头飞鱼	dà tóu fēi yú	5
 大头海蛇	dà tóu hǎi shé	1
 大头泥蜂	dà tóu ní fēng	1
@@ -32321,7 +32321,6 @@ sort: by_weight
 青翅飞虱	qīng chì fēi shī	1
 青川箭竹	qīng chuān jiàn zhú	99
 氢单胞菌	qīng dān bāo jūn	1
-青弹涂鱼	qīng dàn tú yú	23
 青岛藨草	qīng dǎo biāo cǎo	50
 清道夫鱼	qīng dào fū yú	24
 清炖甲鱼	qīng dùn jiǎ yú	17
@@ -32350,6 +32349,7 @@ sort: by_weight
 清水石楠	qīng shuǐ shí nán	50
 清水翔鱼	qīng shuǐ xiáng yú	7
 清水圆柏	qīng shuǐ yuán bǎi	117
+青弹涂鱼	qīng tán tú yú	23
 青头潜鸭	qīng tóu qián yā	468
 青头鹦鹉	qīng tóu yīng wǔ	52
 青阳苔草	qīng yáng tái cǎo	11
@@ -33032,7 +33032,7 @@ sort: by_weight
 上树南星	shàng shù nán xīng	1
 上树蜈蚣	shàng shù wú gōng	130
 上项鳍鲇	shàng xiàng qí nián	1
-上相手蟹	shàng xiàng shǒu xiè	1
+上相手蟹	shàng xiāng shǒu xiè	1
 上新海象	shàng xīn hǎi xiàng	1
 上新蹄兔	shàng xīn tí tù	1
 少耙白鱼	shǎo bà bái yú	6
@@ -35252,7 +35252,7 @@ sort: by_weight
 项链线虫	xiàng liàn xiàn chóng	1
 香鳞毛蕨	xiāng lín máo jué	117
 香鳞始蕨	xiāng lín shǐ jué	1
-香龙血树	xiāng lóng xiě shù	369
+香龙血树	xiāng lóng xuè shù	369
 响蜜䴕科	xiǎng mì liè kē	52
 响蜜䴕属	xiǎng mì liè shǔ	52
 香柠檬油	xiāng níng méng yóu	207
@@ -37243,7 +37243,7 @@ sort: by_weight
 云南卫矛	yún nán wèi máo	76
 云南五加	yún nán wǔ jiā	50
 云南梧桐	yún nán wú tóng	117
-云南菥蓂	yún nán xī míng	117
+云南菥蓂	yún nán xī mì	117
 云南香青	yún nán xiāng qīng	76
 云南香橼	yún nán xiāng yuán	50
 云南崖豆	yún nán yá dòu	76
@@ -39392,7 +39392,7 @@ sort: by_weight
 白色双珠螺	bái sè shuāng zhū luó	1
 白色玄珠螺	bái sè xuán zhū luó	1
 白色雪候鸟	bái sè xuě hòu niǎo	1
-白色知更鸟	bái sè zhī gèng niǎo	1
+白色知更鸟	bái sè zhī gēng niǎo	1
 百山祖冷杉	bǎi shān zǔ lěng shān	10
 白梢蝴蝶鱼	bái shāo hú dié yú	1
 白舌尾甲鲹	bái shé wěi jiǎ shēn	10
@@ -41060,7 +41060,7 @@ sort: by_weight
 长花蓝钟花	cháng huā lán zhōng huā	1
 长花链珠藤	cháng huā liàn zhū téng	1
 长花流苏树	cháng huā liú sū shù	1
-长花龙血树	cháng huā lóng xiě shù	1
+长花龙血树	cháng huā lóng xuè shù	1
 长花马先蒿	cháng huā mǎ xiān hāo	1
 长花牛鞭草	cháng huā niú biān cǎo	1
 长花鼠尾草	cháng huā shǔ wěi cǎo	1
@@ -42179,7 +42179,7 @@ sort: by_weight
 大鳍蠕蛇鳗	dà qí rú shé mán	1
 大鳍珍灯鱼	dà qí zhēn dēng yú	1
 大鳍锥首鱼	dà qí zhuī shǒu yú	1
-大青弹涂鱼	dà qīng dàn tú yú	1
+大青弹涂鱼	dà qīng tán tú yú	1
 大蠕形海葵	dà rú xíng hǎi kuí	1
 达氏蝙蝠鱼	dá shì biān fú yú	1
 达氏副丽鱼	dá shì fù lì yú	1
@@ -43509,7 +43509,7 @@ sort: by_weight
 短嘴金丝燕	duǎn zuǐ jīn sī yàn	10
 短嘴山椒鸟	duǎn zuǐ shān jiāo niǎo	1
 短嘴旋木鹎	duǎn zuǐ xuàn mù bēi	1
-短嘴旋木雀	duǎn zuǐ xuàn mù què	1
+短嘴旋木雀	duǎn zuǐ xuán mù què	1
 短嘴圆尾鹱	duǎn zuǐ yuán wěi hù	10
 对称丽脂鲤	duì chèn lì zhī lǐ	1
 对称曲腹蛛	duì chèn qǔ fù zhū	1
@@ -44458,7 +44458,7 @@ sort: by_weight
 分歧碘泡虫	fēn qí diǎn pào chóng	1
 粉髯林蜂鸟	fěn rán lín fēng niǎo	1
 粉软卧孔菌	fěn ruǎn wò kǒng jūn	1
-分散光毛蟹	fēn sǎn guāng máo xiè	1
+分散光毛蟹	fēn sàn guāng máo xiè	1
 分生孢子梗	fēn shēng bāo zǐ gěng	10
 芬氏慈丽鱼	fēn shì cí lì yú	1
 芬氏花仙螺	fēn shì huā xiān luó	1
@@ -44869,7 +44869,7 @@ sort: by_weight
 高山通泉草	gāo shān tōng quán cǎo	1
 高山勿忘草	gāo shān wù wàng cǎo	1
 高山小米草	gāo shān xiǎo mǐ cǎo	1
-高山旋木雀	gāo shān xuàn mù què	1
+高山旋木雀	gāo shān xuán mù què	1
 高山丫蕊花	gāo shān yā ruǐ huā	1
 高山鸭嘴鲶	gāo shān yā zuǐ nián	1
 高山野丁香	gāo shān yě dīng xiāng	10
@@ -45247,7 +45247,6 @@ sort: by_weight
 光刺兔唇花	guāng cì tù chún huā	1
 光带烛光鱼	guāng dài zhú guāng yú	1
 广德真厚螺	guǎng dé zhēn hòu luó	1
-广东弹涂鱼	guǎng dōng dàn tú yú	1
 广东凤尾蕨	guǎng dōng fèng wěi jué	1
 广东凤丫蕨	guǎng dōng fèng yā jué	1
 广东金钱草	guǎng dōng jīn qián cǎo	1
@@ -45258,6 +45257,7 @@ sort: by_weight
 广东清溪蟹	guǎng dōng qīng xī xiè	1
 广东球孢虫	guǎng dōng qiú bāo chóng	1
 广东水莎草	guǎng dōng shuǐ suō cǎo	1
+广东弹涂鱼	guǎng dōng tán tú yú	1
 广东团扇蕨	guǎng dōng tuán shàn jué	1
 广东万年青	guǎng dōng wàn nián qīng	1
 广东尾孢虫	guǎng dōng wěi bāo chóng	1
@@ -46468,7 +46468,7 @@ sort: by_weight
 红胸龙鳗鳅	hóng xiōng lóng mán qiū	1
 红胸秋沙鸭	hóng xiōng qiū shā yā	10
 红胸太阳鱼	hóng xiōng tài yáng yú	1
-红胸知更鸟	hóng xiōng zhī gèng niǎo	1
+红胸知更鸟	hóng xiōng zhī gēng niǎo	1
 红胸啄花鸟	hóng xiōng zhuó huā niǎo	1
 红袖凤凰螺	hóng xiù fèng huáng luó	1
 红牙棘茄鱼	hóng yá jí qié yú	1
@@ -47772,7 +47772,7 @@ sort: by_weight
 尖叶莲座蕨	jiān yè lián zuò jué	1
 剑叶鳞始蕨	jiàn yè lín shǐ jué	1
 箭叶陵齿蕨	jiàn yè líng chǐ jué	1
-剑叶龙血树	jiàn yè lóng xiě shù	1
+剑叶龙血树	jiàn yè lóng xuè shù	1
 尖叶螺序草	jiān yè luó xù cǎo	1
 尖叶拟绢藓	jiān yè nǐ juàn xiǎn	1
 尖叶拟蕨藓	jiān yè nǐ jué xiǎn	1
@@ -55812,7 +55812,7 @@ sort: by_weight
 线虫捕食菌	xiàn chóng bǔ shí jūn	10
 线虫动物门	xiàn chóng dòng wù mén	10
 腺刺马银花	xiàn cì mǎ yín huā	1
-仙达龙血树	xiān dá lóng xiě shù	10
+仙达龙血树	xiān dá lóng xuè shù	10
 线带天竺鲷	xiàn dài tiān zhú diāo	1
 线带鹦竺鲷	xiàn dài yīng zhú diāo	1
 腺顶突吸虫	xiàn dǐng tū xī chóng	1
@@ -57328,9 +57328,9 @@ sort: by_weight
 银色突吻鳗	yín sè tū wěn mán	1
 银色新银鱼	yín sè xīn yín yú	1
 银色耶光鱼	yín sè yé guāng yú	1
-银身弹涂鱼	yín shēn dàn tú yú	1
 银身红娘鱼	yín shēn hóng niáng yú	1
 银身蝴蝶鱼	yín shēn hú dié yú	1
+银身弹涂鱼	yín shēn tán tú yú	1
 荫生冷水花	yīn shēng lěng shuǐ huā	1
 荫生鼠尾草	yīn shēng shǔ wěi cǎo	1
 阴生沿阶草	yīn shēng yán jiē cǎo	1
@@ -57346,7 +57346,7 @@ sort: by_weight
 银纹红袖蝶	yín wén hóng xiù dié	1
 隐纹花松鼠	yǐn wén huā sōng shǔ	10
 蚓纹石斑鱼	yǐn wén shí bān yú	1
-银线弹涂鱼	yín xiàn dàn tú yú	1
+银线弹涂鱼	yín xiàn tán tú yú	1
 印小祈祷螳	yìn xiǎo qí dǎo táng	1
 银胸斧脂鲤	yín xiōng fǔ zhī lǐ	1
 银胸阔嘴鸟	yín xiōng kuò zuǐ niǎo	1
@@ -63261,7 +63261,7 @@ sort: by_weight
 盘肢非拟溪蟹	pán zhī fēi nǐ xī xiè	1
 鳑鲏心碘泡虫	páng pí xīn diǎn pào chóng	1
 旁遮普副南鳅	páng zhē pǔ fù nán qiū	1
-泡粒上相手蟹	pào lì shàng xiàng shǒu xiè	1
+泡粒上相手蟹	pào lì shàng xiāng shǒu xiè	1
 泡粒新相手蟹	pào lì xīn xiāng shǒu xiè	1
 泡囊狸殖吸虫	pào náng lí zhí xī chóng	1
 裴济小沙丁鱼	péi jì xiǎo shā dīng yú	1

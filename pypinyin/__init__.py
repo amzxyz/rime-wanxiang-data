@@ -26,6 +26,7 @@ from pypinyin.constants import (  # noqa
 from pypinyin.core import (     # noqa
     pinyin, lazy_pinyin, slug, load_single_dict, load_phrases_dict
 )
+from pypinyin.polyphonic_phrases import lookup_phrase_readings
 
 __title__ = 'pypinyin'
 __version__ = '0.53.0'
@@ -35,6 +36,7 @@ __copyright__ = 'Copyright (c) 2016 mozillazg, 闲耘'
 __all__ = [
     'pinyin', 'lazy_pinyin', 'slug',
     'load_single_dict', 'load_phrases_dict',
+    'lookup_phrase_readings',
     'Style',
     'STYLE_NORMAL', 'NORMAL',
     'STYLE_TONE', 'TONE',
