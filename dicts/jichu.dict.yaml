@@ -26242,6 +26242,7 @@ sort: by_weight
 低球	dī qiú	567
 低丘	dī qiū	504
 敌酋	dí qiú	384
+地区	dì qū	68797
 迪曲	dí qǔ	608
 低区	dī qū	466
 笛曲	dí qǔ	408
@@ -179859,6 +179860,7 @@ sort: by_weight
 按地点	àn dì diǎn	378
 按地段	àn dì duàn	351
 暗地里	àn dì lǐ	2198
+按地区	àn dì qū	160
 按地上	àn dì shàng	464
 安第斯	ān dì sī	345
 安迪苏	ān dí sū	47
@@ -183587,6 +183589,7 @@ sort: by_weight
 拔地起	bá dì qǐ	19
 把地契	bǎ dì qì	17
 把地球	bǎ dì qiú	868
+把地区	bǎ dì qū	382
 把敌人	bǎ dí rén	832
 把第三	bǎ dì sān	698
 把地上	bǎ dì shàng	765
@@ -204923,6 +204926,7 @@ sort: by_weight
 本地女	běn dì nǚ	621
 本地盘	běn dì pán	19
 本地球	běn dì qiú	698
+本地区	běn dì qū	958
 本地人	běn dì rén	8403
 本地上	běn dì shàng	688
 本地生	běn dì shēng	214
@@ -248206,6 +248210,7 @@ sort: by_weight
 此地了	cǐ dì le	450
 次低配	cì dī pèi	477
 次低频	cì dī pín	230
+此地区	cǐ dì qū	57
 此地人	cǐ dì rén	500
 此地时	cǐ dì shí	526
 词典啊	cí diǎn a	374
@@ -280060,6 +280065,7 @@ sort: by_weight
 的地步	de dì bù	1588
 的地点	de dì diǎn	1503
 的地方	de dì fāng	2866
+的地区	de dì qū	1800
 得第一	dé dì yī	135
 的地址	de dì zhǐ	1534
 的点啊	de diǎn a	792
@@ -1384915,7 +1384921,6 @@ sort: by_weight
 主播打赏	zhǔ bō dǎ shǎng	392
 主播大秀	zhǔ bō dà xiù	130
 筑波大学	zhù bō dà xué	113
-筑波大学	zhù bō dà xué	10
 主播等级	zhǔ bō děng jí	212
 逐波而去	zhú bō ér qù	45
 主播公会	zhǔ bō gōng huì	279
@@ -1411906,7 +1411911,6 @@ sort: by_weight
 充沛的动力	chōng pèi de dòng lì	10
 充沛的活力	chōng pèi de huó lì	10
 充沛的精力	chōng pèi de jīng lì	10
-充沛的精力	chōng pèi de jīng lì	10
 充沛的精神	chōng pèi de jīng shén	10
 充沛的情感	chōng pèi de qíng gǎn	10
 充沛的体力	chōng pèi de tǐ lì	10
@@ -1424513,7 +1424517,6 @@ sort: by_weight
 高脂肪食品	gāo zhī fáng shí pǐn	10
 高质量党建	gāo zhì liàng dǎng jiàn	10
 高质量发展	gāo zhì liàng fā zhǎn	10
-高质量发展	gāo zhì liàng fā zhǎn	10
 高质量见效	gāo zhì liàng jiàn xiào	10
 高职升本科	gāo zhí shēng běn kē	10
 高知识分子	gāo zhī shi fèn zǐ	10
@@ -1429118,7 +1429121,6 @@ sort: by_weight
 何当金络脑	hé dāng jīn luò nǎo	10
 河道保洁员	hé dào bǎo jié yuán	10
 河道管理处	hé dào guǎn lǐ chù	10
-河道管理处	hé dào guǎn lǐ chù	10
 喝倒是喝过	hē dào shì hē guò	10
 河道水环境	hé dào shuǐ huán jìng	10
 和道一文字	hé dào yì wén zì	10
@@ -1431046,7 +1431048,6 @@ sort: by_weight
 花江盾翅藤	huā jiāng dùn chì téng	10
 花椒和八角	huā jiāo hé bā jiǎo	10
 花椒和辣椒	huā jiāo hé là jiāo	10
-化进程加快	huà jìn chéng jiā kuài	10
 化进程加快	huà jìn chéng jiā kuài	10
 花京院典明	huā jīng yuàn diǎn míng	10
 花开彼岸天	huā kāi bǐ àn tiān	10
@@ -1433343,7 +1433344,6 @@ sort: by_weight
 积极的防守	jī jí de fáng shǒu	10
 积极的氛围	jī jí de fēn wéi	10
 积极的态度	jī jí de tài dù	10
-积极的态度	jī jí de tài dù	10
 积极的心态	jī jí de xīn tài	10
 积极地寻找	jī jí de xún zhǎo	10
 唧唧复唧唧	jī jī fù jī jī	10
@@ -1435465,7 +1435465,6 @@ sort: by_weight
 建设二路站	jiàn shè èr lù zhàn	10
 建设和改造	jiàn shè hé gǎi zào	10
 建设和管理	jiàn shè hé guǎn lǐ	10
-建设和管理	jiàn shè hé guǎn lǐ	10
 建设和经营	jiàn shè hé jīng yíng	10
 建设和维护	jiàn shè hé wéi hù	10
 建设和运行	jiàn shè hé yùn xíng	10
@@ -1436238,7 +1436237,6 @@ sort: by_weight
 教师休息室	jiào shī xiū xi shì	10
 教师与家长	jiào shī yǔ jiā zhǎng	10
 教师资格网	jiào shī zī gé wǎng	10
-教师资格证	jiào shī zī gé zhèng	10
 教师资格证	jiào shī zī gé zhèng	10
 教授的研究	jiào shòu de yán jiū	10
 教授级高工	jiào shòu jí gāo gōng	10
@@ -1438255,7 +1438253,6 @@ sort: by_weight
 精细化程度	jīng xì huà chéng dù	10
 精细化工品	jīng xì huà gōng pǐn	10
 精细化工展	jīng xì huà gōng zhǎn	10
-精细化管理	jīng xì huà guǎn lǐ	10
 精细化管理	jīng xì huà guǎn lǐ	10
 精细化落实	jīng xì huà luò shí	10
 精细化学品	jīng xì huà xué pǐn	10
@@ -1469811,7 +1469808,6 @@ sort: by_weight
 网盖红褶伞	wǎng gài hóng zhě sǎn	10
 网格管理员	wǎng gé guǎn lǐ yuán	10
 网格化管理	wǎng gé huà guǎn lǐ	10
-网格化管理	wǎng gé huà guǎn lǐ	10
 网格雷诺数	wǎng gé léi nuò shù	10
 王恭厂爆炸	wáng gōng chǎng bào zhà	10
 王恭厂事件	wáng gōng chǎng shì jiàn	10
@@ -1469946,7 +1469942,6 @@ sort: by_weight
 忘身于外者	wàng shēn yú wài zhě	10
 往深圳方向	wǎng shēn zhèn fāng xiàng	10
 旺盛的斗志	wàng shèng de dòu zhì	10
-旺盛的精力	wàng shèng de jīng lì	10
 旺盛的精力	wàng shèng de jīng lì	10
 往事不如烟	wǎng shì bù rú yān	10
 往事的回忆	wǎng shì de huí yì	10
@@ -1481604,7 +1481599,6 @@ sort: by_weight
 依克明安旗	yī kè míng ān qí	10
 一颗柠檬茶	yì kē níng méng chá	10
 一颗平常心	yì kē píng cháng xīn	10
-一颗平常心	yì kē píng cháng xīn	10
 一棵圣诞树	yì kē shèng dàn shù	10
 一颗手榴弹	yì kē shǒu liú dàn	10
 一颗无花果	yì kē wú huā guǒ	10
@@ -1485871,7 +1485865,6 @@ sort: by_weight
 愉悦的情绪	yú yuè de qíng xù	10
 愉悦的事情	yú yuè de shì qíng	10
 愉悦的体验	yú yuè de tǐ yàn	10
-愉悦的心情	yú yuè de xīn qíng	10
 愉悦的心情	yú yuè de xīn qíng	10
 愉悦了身心	yú yuè le shēn xīn	10
 与越人水战	yǔ yuè rén shuǐ zhàn	10
