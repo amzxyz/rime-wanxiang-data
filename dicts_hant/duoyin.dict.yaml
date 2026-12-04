@@ -24,15 +24,25 @@ sort: by_weight
 不落下	bú là xià	100
 橫行	héng háng	554
 轉轉	zhuǎn zhuǎn	100
+深得	shēn dé	3426
+在調	zài tiáo	411
+在調	zài diào	203
+兩相	liǎng xiàng	543
+卡緊	kǎ jǐn	35
+小曲	xiǎo qū	37
 轉一轉	zhuǎn yì zhuǎn	39
 倒數	dào shù	1010
 省得	xǐng de	100
 不省得	bù xǐng de	100
+賺我	zuàn wǒ	7
+賺他	zuàn tā	10
 長住	zhǎng zhù	330
 行行	háng háng	300
 行子	xíng zǐ	10
 行子	hàng zi	54
+系着	jì zhe	686
 滿血	mǎn xiě	386
+校時	xiào shí	76
 血腸	xiě cháng	226
 給付	jǐ fù	277
 水磨	shuǐ mó	100
@@ -42,6 +52,7 @@ sort: by_weight
 一場	yì cháng	17575
 事了	shì liǎo	337
 會得	huì dé	554
+小種	xiǎo zhǒng	34
 越長越	yuè zhǎng yuè	211
 哦哦	ò ò	1080
 吱吱	zī zī	100
@@ -138,6 +149,9 @@ sort: by_weight
 一本	yī běn	5395
 一線	yí xiàn	183
 一級	yī jí	6576
+大覺	dà jué	20
+都試	dū shì	16
+長於	cháng yú	600
 一級傷殘	yī jí shāng cán	516
 普通話一級	pǔ tōng huà yī jí	1
 一級字表	yī jí zì biǎo	32
@@ -195,7 +209,7 @@ sort: by_weight
 炸出來了	zhá chū lái le	583
 香炸	xiāng zhá	776
 還上	huán shàng	3527
-重重	zhòng zhòng	3624
+重重	zhòng zhòng	160
 還得了	huán de liǎo	556
 盡量	jìn liàng	355
 背上	bēi shàng	5496
@@ -264,13 +278,13 @@ sort: by_weight
 忒長了	tēi zhǎng le	60
 沒落到	méi luò dào	220
 沒落地	mò luò de	310
-血債血還	xuè zhài xiě huán
-血債血償	xuè zhài xiě cháng
+血債血還	xuè zhài xiě huán	71
+血債血償	xuè zhài xiě cháng	71
 難兄難弟	nán xiōng nàn dì	717
 卡在那裡	qiǎ zài nà lǐ	39
 卡在哪裡	qiǎ zài nǎ lǐ	32
 就卡在那裡了	jiù qiǎ zài nà lǐ le	1
-礙着您了	ài zháo nín le
+礙着您了	ài zháo nín le	4
 忒矮了吧	tēi ǎi le ba	43
 忒白了吧	tēi bái le ba	60
 忒薄了吧	tēi báo le ba	60
@@ -346,7 +360,7 @@ sort: by_weight
 看不了	kàn bù le	260
 卡住	qiǎ zhù	3355
 睡着	shuì zhe	664
-沒地	mò dì
+沒地	mò dì	12
 辦不了	bàn bù le	1213
 報不了	bào bù le	180
 軟彈	ruǎn tán	55
@@ -359,9 +373,9 @@ sort: by_weight
 不幹	bù gān	4362
 大夫	dà fū	1191
 薄膜	bó mó	858
-沒過了	mò guò le
-沒過我	mò guò wǒ
-沒過線	mò guò xiàn
+沒過了	mò guò le	121
+沒過我	mò guò wǒ	41
+沒過線	mò guò xiàn	12
 沒過	mò guò	1291
 摩挲	mó suō	14040
 公差	gōng chā	853
@@ -409,10 +423,13 @@ sort: by_weight
 多行	duō háng	1490
 不了了	bù liǎo liǎo	1622
 不了了	bù liǎo le	1081
-爿字旁	chuáng zì páng
-爿字旁	pán zì páng
+爿字旁	chuáng zì páng	13
+爿字旁	pán zì páng	13
+釘死	dīng sǐ	126
 肚子	dù zi	13420
 肚子	dǔ zi	597
+軀殼	qū ké	93
+姓種	xìng chóng	3
 落了	là le	6074
 落了	luò le	4731
 迫降	pò xiáng	290
@@ -478,6 +495,7 @@ sort: by_weight
 什麼時候還	shén me shí hòu huán	1
 下次一定還	xià cì yī dìng huán	1
 還都	huán dū	95
+彈彈	tán tán	163
 還都	hái dōu	2580
 重載	zhòng zài	472
 重載	chóng zài	808
@@ -4392,348 +4410,3 @@ sort: by_weight
 裝給誰看	zhuāng gěi shéi kàn	1
 準不準誰	zhǔn bù zhǔn shéi	1
 略長一些	lüè zhǎng yì xiē	372
-為一名	wéi yì míng	1956
-為一名	wèi yì míng	1926
-兩個八	liǎng gè bā	736
-兩個白	liǎng gè bái	781
-兩個百	liǎng gè bǎi	751
-兩個貝	liǎng gè bèi	1
-兩個比	liǎng gè bǐ	948
-兩個匕	liǎng gè bǐ	918
-兩個秉	liǎng gè bǐng	574
-兩個不	liǎng gè bù	1420
-兩個倉	liǎng gè cāng	1
-兩個昌	liǎng gè chāng	29
-兩個巢	liǎng gè cháo	1
-兩個屮	liǎng gè chè	934
-兩個車	liǎng gè chē	904
-兩個臣	liǎng gè chén	1
-兩個齒	liǎng gè chǐ	1
-兩個蟲	liǎng gè chóng	1
-兩個巛	liǎng gè chuān	457
-兩個串	liǎng gè chuàn	427
-兩個朿	liǎng gè cì	1446
-兩個大	liǎng gè dà	1455
-兩個歹	liǎng gè dǎi	1
-兩個呆	liǎng gè dāi	1
-兩個東	liǎng gè dōng	686
-兩個二	liǎng gè èr	758
-兩個而	liǎng gè ér	728
-兩個耳	liǎng gè ěr	698
-兩個凡	liǎng gè fán	1
-兩個飛	liǎng gè fēi	1
-兩個風	liǎng gè fēng	740
-兩個夫	liǎng gè fū	1
-兩個巿	liǎng gè fú	1
-兩個畐	liǎng gè fú	1
-兩個乾	liǎng gè gàn	668
-兩個戈	liǎng gè gē	1
-兩個弓	liǎng gè gōng	1
-兩個古	liǎng gè gǔ	1
-兩個瓜	liǎng gè guā	416
-兩個果	liǎng gè guǒ	754
-兩個𢎘	liǎng gè hàn	1
-兩個禾	liǎng gè hé	1
-兩個戶	liǎng gè hù	1
-兩個虎	liǎng gè hǔ	1
-兩個火	liǎng gè huǒ	736
-兩個彐	liǎng gè jì	601
-兩個吉	liǎng gè jí	571
-兩個幾	liǎng gè jǐ	541
-兩個旡	liǎng gè jì	511
-兩個見	liǎng gè jiàn	164
-兩個卪	liǎng gè jié	898
-兩個巾	liǎng gè jīn	781
-兩個金	liǎng gè jīn	751
-兩個斤	liǎng gè jīn	721
-兩個井	liǎng gè jǐng	1
-兩個竟	liǎng gè jìng	1
-兩個競	liǎng gè jìng	1
-兩個九	liǎng gè jiǔ	1
-兩個句	liǎng gè jù	498
-兩個口	liǎng gè kǒu	840
-兩個來	liǎng gè lái	894
-兩個來	liǎng gè lái	864
-兩個老	liǎng gè lǎo	1168
-兩個力	liǎng gè lì	660
-兩個立	liǎng gè lì	630
-兩個隸	liǎng gè lì	600
-兩個龍	liǎng gè lóng	1
-兩個龍	liǎng gè lóng	1
-兩個馬	liǎng gè mǎ	435
-兩個馬	liǎng gè mǎ	405
-兩個毛	liǎng gè máo	1
-兩個米	liǎng gè mǐ	560
-兩個麵	liǎng gè miàn	907
-兩個明	liǎng gè míng	1
-兩個牟	liǎng gè móu	1
-兩個母	liǎng gè mǔ	1
-兩個木	liǎng gè mù	1
-兩個目	liǎng gè mù	1
-兩個男	liǎng gè nán	1334
-兩個𡥦	liǎng gè nǐ	691
-兩個廿	liǎng gè niàn	1110
-兩個卄	liǎng gè niàn	1080
-兩個鳥	liǎng gè niǎo	1
-兩個牛	liǎng gè niú	650
-兩個女	liǎng gè nǚ	1542
-兩個𠂢	liǎng gè pài	696
-兩個片	liǎng gè piàn	1
-兩個啓	liǎng gè qǐ	502
-兩個桼	liǎng gè qī	472
-兩個奇	liǎng gè qí	442
-兩個乞	liǎng gè qǐ	412
-兩個欠	liǎng gè qiàn	606
-兩個僉	liǎng gè qiān	576
-兩個區	liǎng gè qū	979
-兩個犬	liǎng gè quǎn	660
-兩個夋	liǎng gè qūn	817
-兩個人	liǎng gè rén	52094
-兩個日	liǎng gè rì	817
-兩個入	liǎng gè rù	1
-兩個卅	liǎng gè sà	1
-兩個山	liǎng gè shān	655
-兩個善	liǎng gè shàn	625
-兩個舌	liǎng gè shé	1
-兩個申	liǎng gè shēn	583
-兩個生	liǎng gè shēng	202
-兩個屍	liǎng gè shī	804
-兩個石	liǎng gè shí	774
-兩個示	liǎng gè shì	744
-兩個豕	liǎng gè shǐ	714
-兩個手	liǎng gè shǒu	1074
-兩個束	liǎng gè shù	1200
-兩個水	liǎng gè shuǐ	826
-兩個厶	liǎng gè sī	718
-兩個田	liǎng gè tián	840
-兩個天	liǎng gè tiān	810
-兩個土	liǎng gè tǔ	844
-兩個罒	liǎng gè wǎng	727
-兩個王	liǎng gè wáng	697
-兩個兀	liǎng gè wù	812
-兩個㐅	liǎng gè wǔ	782
-兩個夕	liǎng gè xī	1
-兩個習	liǎng gè xí	1
-兩個昔	liǎng gè xī	1
-兩個喜	liǎng gè xǐ	1
-兩個㔾	liǎng gè xiān	682
-兩個先	liǎng gè xiān	652
-兩個香	liǎng gè xiāng	466
-兩個享	liǎng gè xiǎng	436
-兩個心	liǎng gè xīn	740
-兩個辛	liǎng gè xīn	710
-兩個兄	liǎng gè xiōng	1
-兩個玄	liǎng gè xuán	547
-兩個牙	liǎng gè yá	534
-兩個言	liǎng gè yán	812
-兩個炎	liǎng gè yán	782
-兩個羊	liǎng gè yáng	758
-兩個幺	liǎng gè yāo	1
-兩個堯	liǎng gè yáo	1
-兩個一	liǎng gè yī	350
-兩個乂	liǎng gè yì	320
-兩個乙	liǎng gè yǐ	290
-兩個亦	liǎng gè yì	260
-兩個易	liǎng gè yì	230
-兩個㣇	liǎng gè yì	200
-兩個邑	liǎng gè yì	170
-兩個音	liǎng gè yīn	902
-兩個尹	liǎng gè yǐn	872
-兩個永	liǎng gè yǒng	1
-兩個又	liǎng gè yòu	673
-兩個魚	liǎng gè yú	601
-兩個餘	liǎng gè yú	571
-兩個予	liǎng gè yǔ	541
-兩個禺	liǎng gè yú	511
-兩個曰	liǎng gè yuē	18817
-兩個真	liǎng gè zhēn	808
-兩個止	liǎng gè zhǐ	709
-兩個支	liǎng gè zhī	679
-兩個隻	liǎng gè zhī	649
-兩個至	liǎng gè zhì	619
-兩個隹	liǎng gè zhuī	1
-兩個子	liǎng gè zi	12734
-兩個走	liǎng gè zǒu	632
-兩個足	liǎng gè zú	920
-兩個左	liǎng gè zuǒ	1
-買了布	mǎi le bù	552
-那是蟬	nà shì chán	1
-跑了兔	pǎo le tù	1
-青葡萄	qīng pú táo	462
-認真學	rèn zhēn xué	1684
-如霧裏	rú wù lǐ	1
-軟舌頭	ruǎn shé tou	1
-三個白	sān gè bái	592
-三個百	sān gè bǎi	562
-三個寶	sān gè bǎo	718
-三個貝	sān gè bèi	1
-三個屮	sān gè chè	704
-三個車	sān gè chē	674
-三個蟲	sān gè chóng	1
-三個䖝	sān gè chóng	1
-三個朿	sān gè cì	453
-三個大	sān gè dà	1177
-三個刀	sān gè dāo	1
-三個動	sān gè dòng	570
-三個鬥	sān gè dòu	1020
-三個耳	sān gè ěr	556
-三個方	sān gè fāng	1
-三個飛	sān gè fēi	1
-三個風	sān gè fēng	1
-三個蓋	sān gè gài	1
-三個個	sān gè gè	628
-三個弓	sān gè gōng	376
-三個瓜	sān gè guā	1
-三個光	sān gè guāng	1
-三個果	sān gè guǒ	1
-三個寒	sān gè hán	1
-三個戶	sān gè hù	416
-三個火	sān gè huǒ	1
-三個吉	sān gè jí	1
-三個甲	sān gè jiǎ	624
-三個加	sān gè jiā	594
-三個介	sān gè jiè	1
-三個金	sān gè jīn	646
-三個九	sān gè jiǔ	1
-三個可	sān gè kě	912
-三個客	sān gè kè	882
-三個空	sān gè kōng	650
-三個口	sān gè kǒu	664
-三個老	sān gè lǎo	835
-三個了	sān gè le	786
-三個雷	sān gè léi	0
-三個立	sān gè lì	0
-三個林	sān gè lín	1
-三個龍	sān gè lóng	1
-三個鹿	sān gè lù	588
-三個圥	sān gè lù	558
-三個馬	sān gè mǎ	538
-三個亇	sān gè ma	508
-三個毛	sān gè máo	1
-三個門	sān gè mén	673
-三個米	sān gè mǐ	1
-三個麵	sān gè miàn	704
-三個木	sān gè mù	1
-三個目	sān gè mù	1
-三個男	sān gè nán	1051
-三個鳥	sān gè niǎo	1
-三個鳥	sān gè niǎo	1
-三個㖖	sān gè niè	1
-三個牛	sān gè niú	1
-三個女	sān gè nǚ	1244
-三個丿	sān gè piě	1
-三個七	sān gè qī	1
-三個企	sān gè qǐ	1
-三個欠	sān gè qiàn	1
-三個千	sān gè qiān	1
-三個羗	sān gè qiāng	1
-三個秦	sān gè qín	1
-三個去	sān gè qù	902
-三個泉	sān gè quán	458
-三個犬	sān gè quǎn	428
-三個全	sān gè quán	398
-三個𡿨	sān gè quǎn	368
-三個人	sān gè rén	13095
-三個日	sān gè rì	601
-三個若	sān gè ruò	1
-三個山	sān gè shān	466
-三個少	sān gè shǎo	1
-三個舌	sān gè shé	1
-三個舍	sān gè shě	1
-三個申	sān gè shēn	1
-三個生	sān gè shēng	76
-三個市	sān gè shì	568
-三個十	sān gè shí	538
-三個士	sān gè shì	508
-三個石	sān gè shí	478
-三個手	sān gè shǒu	1
-三個束	sān gè shù	948
-三個水	sān gè shuǐ	1
-三個朔	sān gè shuò	1
-三個厶	sān gè sī	606
-三個太	sān gè tài	1
-三個田	sān gè tián	290
-三個天	sān gè tiān	260
-三個𠧪	sān gè tiáo	1
-三個土	sān gè tǔ	1
-三個兔	sān gè tù	1
-三個妥	sān gè tuǒ	1
-三個罒	sān gè wǎng	601
-三個文	sān gè wén	1
-三個夏	sān gè xià	1
-三個㔾	sān gè xiān	1
-三個県	sān gè xiàn	1
-三個香	sān gè xiāng	380
-三個心	sān gè xīn	799
-三個興	sān gè xìng	1
-三個言	sān gè yán	457
-三個羊	sān gè yáng	1
-三個頁	sān gè yè	1
-三個也	sān gè yě	1
-三個宜	sān gè yí	48
-三個因	sān gè yīn	1
-三個用	sān gè yòng	1
-三個又	sān gè yòu	1
-三個魚	sān gè yú	1
-三個玉	sān gè yù	1
-三個原	sān gè yuán	606
-三個厡	sān gè yuán	576
-三個雲	sān gè yún	1
-三個爪	sān gè zhǎo	1
-三個止	sān gè zhǐ	664
-三個直	sān gè zhí	634
-三個𠙽	sān gè zhì	604
-三個𦉼	sān gè zhì	574
-四個曰	sì gè yuē	4614
-四個日	sì gè rì	1
-三個𣥚	sān gè zhì	544
-三個至	sān gè zhì	514
-三個丶	sān gè zhǔ	1105
-三個竹	sān gè zhú	1075
-三個隹	sān gè zhuī	1
-三個子	sān gè zi	5659
-三個足	sān gè zú	799
-十和四	shí hé sì	1
-十是十	shí shì shí	569
-史肖石	shǐ xiào shí	406
-石小四	shí xiǎo sì	1
-手指頭	shǒu zhǐ tou	2309
-四個匕	sì gè bǐ	1
-四個屮	sì gè chè	715
-四個車	sì gè chē	745
-四個春	sì gè chūn	1
-四個朿	sì gè cì	637
-四個風	sì gè fēng	1
-四個工	sì gè gōng	1
-四個果	sì gè guǒ	1
-四個火	sì gè huǒ	1
-四個甲	sì gè jiǎ	1
-四個金	sì gè jīn	1
-四個口	sì gè kǒu	583
-四個困	sì gè kùn	1
-四個老	sì gè lǎo	1
-四個雷	sì gè léi	0
-四個林	sì gè lín	1
-四個龍	sì gè lóng	1
-四個門	sì gè mén	588
-四個牛	sì gè niú	1
-四個且	sì gè qiě	1
-四個囚	sì gè qiú	610
-四個泉	sì gè quán	1082
-四個日	sì gè rì	1
-四個石	sì gè shí	520
-四個水	sì gè shuǐ	1
-四個厶	sì gè sī	552
-四個天	sì gè tiān	1
-四個田	sì gè tián	1
-四個土	sì gè tǔ	1
-四個先	sì gè xiān	1
-四個小	sì gè xiǎo	1280
-四個興	sì gè xìng	1
-四個言	sì gè yán	1
-四個乂	sì gè yì	73
-四個又	sì gè yòu	628
-四個魚	sì gè yú	1
-四個月	sì gè yuè	4584
-四個雲	sì gè yún	1
-四個竹	sì gè zhú	894

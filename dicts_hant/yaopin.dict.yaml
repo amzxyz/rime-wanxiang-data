@@ -2390,7 +2390,7 @@ sort: by_weight
 白蒲黃片	bái pú huáng piàn	45
 白牽牛散	bái qiān niú sàn	45
 白清胃散	bái qīng wèi sàn	4
-百日咳片	bǎi rì hāi piàn	45
+百日咳片	bǎi rì ké piàn	45
 百蕊含片	bǎi ruǐ hán piàn	45
 百蕊膠囊	bǎi ruǐ jiāo náng	45
 百蕊顆粒	bǎi ruǐ kē lì	189
@@ -3817,7 +3817,6 @@ sort: by_weight
 降鈣素原	jiàng gài sù yuán	25
 降酶膠囊	jiàng méi jiāo náng	45
 降酶顆粒	jiàng méi kē lì	45
-降粘膠囊	jiàng nián jiāo náng	45
 降舒靈片	jiàng shū líng piàn	45
 降糖甲片	jiàng táng jiǎ piàn	76
 降糖膠囊	jiàng táng jiāo náng	292
@@ -3827,6 +3826,7 @@ sort: by_weight
 降壓顆粒	jiàng yā kē lì	4
 降壓樂片	jiàng yā lè piàn	45
 降壓平片	jiàng yā píng piàn	189
+降粘膠囊	jiàng zhān jiāo náng	45
 降脂膠囊	jiàng zhī jiāo náng	76
 降脂膠丸	jiàng zhī jiāo wán	45
 降脂靈片	jiàng zhī líng piàn	4
@@ -4335,8 +4335,8 @@ sort: by_weight
 龍虎人丹	lóng hǔ rén dān	302
 龍鹿膠囊	lóng lù jiāo náng	4
 癃清膠囊	lóng qīng jiāo náng	45
-龍血竭片	lóng xiě jié piàn	4
-龍血竭散	lóng xiě jié sàn	45
+龍血竭片	lóng xuè jié piàn	4
+龍血竭散	lóng xuè jié sàn	45
 龍棗膠囊	lóng zǎo jiāo náng	45
 龍蛭膠囊	lóng zhì jiāo náng	45
 龍珠軟膏	lóng zhū ruǎn gāo	9
@@ -6555,6 +6555,7 @@ sort: by_weight
 壯血藥酒	zhuàng xuè yào jiǔ	45
 追風膠囊	zhuī fēng jiāo náng	4
 追風藥酒	zhuī fēng yào jiǔ	4
+紫參湯方	zǐ cān tāng fāng	45
 紫癜顆粒	zǐ diàn kē lì	45
 紫河車粉	zǐ hé chē fěn	207
 紫河車散	zǐ hé chē sàn	45
@@ -6562,7 +6563,6 @@ sort: by_weight
 自力黴素	zì lì méi sù	50
 紫苓膠囊	zǐ líng jiāo náng	117
 紫龍金片	zǐ lóng jīn piàn	76
-紫參湯方	zǐ shēn tāng fāng	45
 紫蘇霉素	zǐ sū méi sù	50
 自體菌苗	zì tǐ jūn miáo	45
 自體疫苗	zì tǐ yì miáo	162
@@ -6890,7 +6890,7 @@ sort: by_weight
 保幼化風丹	bǎo yòu huà fēng dān	10
 寶珍橡膠膏	bǎo zhēn xiàng jiāo gāo	10
 倍醋美沙朵	bèi cù měi shā duǒ	10
-倍恩分散片	bèi ēn fēn sǎn piàn	10
+倍恩分散片	bèi ēn fēn sàn piàn	10
 貝伐珠單抗	bèi fá zhū dān kàng	10
 貝卡普勒明	bèi kǎ pǔ lè míng	10
 倍美力軟膏	bèi měi lì ruǎn gāo	10
@@ -7068,8 +7068,6 @@ sort: by_weight
 參精固本丸	cān jīng gù běn wán	10
 參精止渴丸	cān jīng zhǐ kě wán	10
 參藍口服液	cān lán kǒu fú yè	10
-參苓健兒膏	cān líng jiàn ér gāo	10
-參苓健體粉	cān líng jiàn tǐ fěn	10
 參靈藍膠囊	cān líng lán jiāo náng	10
 參龍養血膏	cān lóng yǎng xuè gāo	10
 蠶鹿口服液	cán lù kǒu fú yè	10
@@ -7082,7 +7080,6 @@ sort: by_weight
 參杞降糖丸	cān qǐ jiàng táng wán	10
 參杞全鹿丸	cān qǐ quán lù wán	10
 參七散結丸	cān qī sàn jié wán	10
-參芪益肺丸	cān qí yì fèi wán	10
 參芩白朮散	cān qín bái zhú sǎn	10
 參蓉健腰酒	cān róng jiàn yāo jiǔ	10
 參三七傷藥	cān sān qī shāng yào	10
@@ -7208,7 +7205,7 @@ sort: by_weight
 沉香降氣丸	chén xiāng jiàng qì wán	10
 沉香利氣丸	chén xiāng lì qì wán	10
 沉香理氣丸	chén xiāng lǐ qì wán	10
-陳香露白露	chén xiāng lòu bái lù	10
+陳香露白露	chén xiāng lù bái lù	10
 沉香十七味	chén xiāng shí qī wèi	10
 沉香舒氣丸	chén xiāng shū qì wán	10
 沉香舒鬱片	chén xiāng shū yù piàn	10
@@ -8340,7 +8337,7 @@ sort: by_weight
 花芪芎顆粒	huā qí xiōng kē lì	10
 華容口服液	huá róng kǒu fú yè	10
 華沙利膽丸	huá shā lì dǎn wán	10
-華山參滴丸	huá shān shēn dī wán	10
+華山參滴丸	huà shān cān dī wán	10
 花生沙參湯	huā shēng shā shēn tāng	10
 花生棗蜜湯	huā shēng zǎo mì tāng	10
 滑石白魚散	huá shí bái yú sàn	10
@@ -8707,7 +8704,7 @@ sort: by_weight
 薑膽咳喘片	jiāng dǎn ké chuǎn piàn	10
 薑黃清脂片	jiāng huáng qīng zhī piàn	10
 降酶靈膠囊	jiàng méi líng jiāo náng	10
-江南卷柏片	jiāng nán juàn bǎi piàn	10
+江南卷柏片	jiāng nán juǎn bǎi piàn	10
 降氣定喘丸	jiàng qì dìng chuǎn wán	10
 絳糖寧膠囊	jiàng táng níng jiāo náng	10
 降糖寧膠囊	jiàng táng níng jiāo náng	10
@@ -9597,7 +9594,7 @@ sort: by_weight
 牡荊油滴丸	mǔ jīng yóu dī wán	10
 牡荊油膠丸	mǔ jīng yóu jiāo wán	10
 牡蠣澤瀉散	mǔ lì zé xiè sàn	10
-木香檳榔丸	mù xiāng bīn láng wán	10
+木香檳榔丸	mù xiāng bīng láng wán	10
 木香理氣片	mù xiāng lǐ qì piàn	10
 木香理氣丸	mù xiāng lǐ qì wán	10
 木香順氣丸	mù xiāng shùn qì wán	10
@@ -10310,7 +10307,7 @@ sort: by_weight
 三維制黴素	sān wéi zhì méi sù	10
 三物備急丸	sān wù bèi jí wán	10
 三鮮木樨湯	sān xiān mù xī tāng	10
-三相避孕片	sān xiāng bì yùn piàn	10
+三相避孕片	sān xiàng bì yùn piàn	10
 散血明目丸	sàn xuè míng mù wán	10
 三益利福平	sān yì lì fú píng	10
 三益牙痛水	sān yì yá tòng shuǐ	10
@@ -10463,8 +10460,10 @@ sort: by_weight
 參苓白朮散	shēn líng bái zhú sàn	10
 參苓白朮丸	shēn líng bái zhú wán	10
 參苓歸元膏	shēn líng guī yuán gāo	10
+參苓健兒膏	shēn líng jiàn ér gāo	10
 參苓健脾丸	shēn líng jiàn pí wán	10
 參苓健脾胃	shēn líng jiàn pí wèi	10
+參苓健體粉	shēn líng jiàn tǐ fěn	10
 參苓口服液	shēn líng kǒu fú yè	10
 參苓益腎酒	shēn líng yì shèn jiǔ	10
 腎寧散膠囊	shèn níng sàn jiāo náng	10
@@ -10481,6 +10480,7 @@ sort: by_weight
 參芪十一味	shēn qí shí yī wèi	10
 參芪溫陽栓	shēn qí wēn yáng shuān	10
 參芪五味子	shēn qí wǔ wèi zǐ	10
+參芪益肺丸	shēn qí yì fèi wán	10
 參芪益氣酒	shēn qí yì qì jiǔ	10
 參芪育發酊	shēn qí yù fā dīng	10
 參芪魚肝油	shēn qí yú gān yóu	10
@@ -10629,7 +10629,7 @@ sort: by_weight
 十三味紅花	shí sān wèi hóng huā	10
 十三味解鬱	shí sān wèi jiě yù	10
 十三味疏肝	shí sān wèi shū gān	10
-十三味菥蓂	shí sān wèi xī míng	10
+十三味菥蓂	shí sān wèi xī mì	10
 十三味辛夷	shí sān wèi xīn yí	10
 石杉鹼甲片	shí shān jiǎn jiǎ piàn	10
 史詩愛情片	shǐ shī ài qíng piàn	10
@@ -12147,7 +12147,7 @@ sort: by_weight
 右美沙芬片	yòu měi shā fēn piàn	10
 優泌林中效	yōu mì lín zhōng xiào	10
 郵票狀皮片	yóu piào zhuàng pí piàn	10
-有效成分片	yǒu xiào chéng fèn piàn	10
+有效成分片	yǒu xiào chéng fēn piàn	10
 幼瀉寧沖劑	yòu xiè níng chōng jì	10
 幼瀉寧顆粒	yòu xiè níng kē lì	10
 油性凝膠劑	yóu xìng níng jiāo jì	10
@@ -12173,7 +12173,7 @@ sort: by_weight
 魚金注射液	yú jīn zhù shè yè	10
 玉林清火片	yù lín qīng huǒ piàn	10
 玉苓消渴茶	yù líng xiāo kě chá	10
-愈美分散片	yù měi fēn sǎn piàn	10
+愈美分散片	yù měi fēn sàn piàn	10
 愈美緩釋片	yù měi huǎn shì piàn	10
 愈美甲麻敏	yù měi jiǎ má mǐn	10
 玉盤消渴片	yù pán xiāo kě piàn	10
@@ -12648,7 +12648,7 @@ sort: by_weight
 奧沙利鉑凍乾	ào shā lì bó dòng gān	10
 奧沙普嗪膠囊	ào shā pǔ qín jiāo náng	10
 奧司他韋膠囊	ào sī tā wéi jiāo náng	10
-奧硝唑分散片	ào xiāo zuò fēn sǎn piàn	10
+奧硝唑分散片	ào xiāo zuò fēn sàn piàn	10
 奧硝唑葡萄糖	ào xiāo zuò pú tao táng	10
 奧硝唑陰道栓	ào xiāo zuò yīn dào shuān	10
 奧硝唑注射液	ào xiāo zuò zhù shè yè	10
@@ -12743,7 +12743,7 @@ sort: by_weight
 貝莫蘇拜單抗	bèi mò sū bài dān kàng	10
 貝母花流浸膏	bèi mǔ huā liú jìn gāo	10
 倍諾喜滴眼液	bèi nuò xǐ dī yǎn yè	10
-貝諾酯分散片	bèi nuò zhǐ fēn sǎn piàn	10
+貝諾酯分散片	bèi nuò zhǐ fēn sàn piàn	10
 貝諾酯咀嚼片	bèi nuò zhǐ jǔ jué piàn	10
 貝諾酯維顆粒	bèi nuò zhǐ wéi kē lì	10
 北芪精口服液	běi qí jīng kǒu fú yè	10
@@ -12781,8 +12781,8 @@ sort: by_weight
 吡哌酸鋅軟膏	bǐ pài suān xīn ruǎn gāo	10
 鼻竅通口服液	bí qiào tōng kǒu fú yè	10
 吡嗪酰胺膠囊	bǐ qín xiān àn jiāo náng	10
-鼻塞通滴鼻劑	bí sāi tōng dī bí jì	10
-鼻塞通滴鼻液	bí sāi tōng dī bí yè	10
+鼻塞通滴鼻劑	bí sè tōng dī bí jì	10
+鼻塞通滴鼻液	bí sè tōng dī bí yè	10
 鼻咽解毒膠囊	bí yān jiě dú jiāo náng	10
 鼻炎康糖衣片	bí yán kāng táng yī piàn	10
 鼻炎靈丸水丸	bí yán líng wán shuǐ wán	10
@@ -12829,7 +12829,7 @@ sort: by_weight
 布桂嗪注射液	bù guì qín zhù shè yè	10
 不換金正氣散	bú huàn jīn zhèng qì sàn	10
 補黃鈉鋁膠囊	bǔ huáng nà lǚ jiāo náng	10
-布洛芬分散片	bù luò fēn fēn sǎn piàn	10
+布洛芬分散片	bù luò fēn fēn sàn piàn	10
 布洛芬緩釋片	bù luò fēn huǎn shì piàn	10
 布洛芬混懸劑	bù luò fēn hùn xuán jì	10
 布洛芬混懸液	bù luò fēn hùn xuán yè	10
@@ -12892,7 +12892,6 @@ sort: by_weight
 參南星口服液	cān nán xīng kǒu fú yè	10
 參七腦康膠囊	cān qī nǎo kāng jiāo náng	10
 參七心疏膠囊	cān qī xīn shū jiāo náng	10
-參芪益母顆粒	cān qí yì mǔ kē lì	10
 參杞益腦膠囊	cān qǐ yì nǎo jiāo náng	10
 參茜固經顆粒	cān qiàn gù jīng kē lì	10
 蠶茸柱天膠囊	cán róng zhù tiān jiāo náng	10
@@ -12950,7 +12949,7 @@ sort: by_weight
 車前番瀉顆粒	chē qián fān xiè kē lì	10
 陳夏六君子丸	chén xià liù jūn zǐ wán	10
 沉香化氣膠囊	chén xiāng huà qì jiāo náng	10
-陳香露白露片	chén xiāng lòu bái lù piàn	10
+陳香露白露片	chén xiāng lù bái lù piàn	10
 沉香十七味丸	chén xiāng shí qī wèi wán	10
 赤丹退黃顆粒	chì dān tuì huáng kē lì	10
 喫六味地黃丸	chī liù wèi dì huáng wán	10
@@ -13164,7 +13163,7 @@ sort: by_weight
 獨活止痛搽劑	dú huó zhǐ tòng chá jì	10
 肚痛健胃整腸	dù tòng jiàn wèi zhěng cháng	10
 毒性中藥飲片	dú xìng zhōng yào yǐn piàn	10
-獨一味分散片	dú yí wèi fēn sǎn piàn	10
+獨一味分散片	dú yí wèi fēn sàn piàn	10
 獨一味咀嚼片	dú yí wèi jǔ jué piàn	10
 獨一味軟膠囊	dú yí wèi ruǎn jiāo náng	10
 杜仲補天素片	dù zhòng bǔ tiān sù piàn	10
@@ -13688,7 +13687,7 @@ sort: by_weight
 婦康寶煎膏劑	fù kāng bǎo jiān gāo jì	10
 婦康寶口服液	fù kāng bǎo kǒu fú yè	10
 婦康丸水蜜丸	fù kāng wán shuǐ mì wán	10
-氟康唑分散片	fú kāng zuò fēn sǎn piàn	10
+氟康唑分散片	fú kāng zuò fēn sàn piàn	10
 氟康唑氣霧劑	fú kāng zuò qì wù jì	10
 氟康唑注射液	fú kāng zuò zhù shè yè	10
 婦科千金膠囊	fù kē qiān jīn jiāo náng	10
@@ -13721,7 +13720,7 @@ sort: by_weight
 呋塞米注射液	fū sāi mǐ zhù shè yè	10
 扶他林緩釋片	fú tā lín huǎn shì piàn	10
 扶他林乳膠劑	fú tā lín rǔ jiāo jì	10
-氟西汀分散片	fú xī tīng fēn sǎn piàn	10
+氟西汀分散片	fú xī tīng fēn sàn piàn	10
 腹瀉寧袋泡劑	fù xiè níng dài pào jì	10
 福辛普利鈉片	fú xīn pǔ lì nà piàn	10
 婦炎潔泡騰片	fù yán jié pào téng piàn	10
@@ -14016,7 +14015,7 @@ sort: by_weight
 華蟾素注射液	huá chán sù zhù shè yè	10
 花旗牌洋參丸	huā qí pái yáng shēn wán	10
 花蕊石止血散	huā ruǐ shí zhǐ xuè sàn	10
-華山參氣霧劑	huá shān shēn qì wù jì	10
+華山參氣霧劑	huà shān cān qì wù jì	10
 花蛇解癢膠囊	huā shé jiě yǎng jiāo náng	10
 化食丹笑食片	huà shí dān xiào shí piàn	10
 華佗風痛寶片	huà tuó fēng tòng bǎo piàn	10
@@ -14143,7 +14142,7 @@ sort: by_weight
 甲酚皁消毒液	jiǎ fēn zào xiāo dú yè	10
 甲碸黴素膠囊	jiǎ fēng méi sù jiāo náng	10
 甲碸黴素顆粒	jiǎ fēng méi sù kē lì	10
-甲鈷胺分散片	jiǎ gǔ àn fēn sǎn piàn	10
+甲鈷胺分散片	jiǎ gǔ àn fēn sàn piàn	10
 甲鈷胺片代芳	jiǎ gǔ àn piàn dài fāng	10
 甲鈷胺注射液	jiǎ gǔ àn zhù shè yè	10
 甲鈷銨注射液	jiǎ gǔ ǎn zhù shè yè	10
@@ -14316,7 +14315,7 @@ sort: by_weight
 今來利咽靈片	jīn lái lì yān líng piàn	10
 津力達口服液	jīn lì dá kǒu fú yè	10
 金利油軟膠囊	jīn lì yóu ruǎn jiāo náng	10
-金蓮花分散片	jīn lián huā fēn sǎn piàn	10
+金蓮花分散片	jīn lián huā fēn sàn piàn	10
 金蓮花咀嚼片	jīn lián huā jǔ jué piàn	10
 金蓮花口服液	jīn lián huā kǒu fú yè	10
 金蓮花軟膠囊	jīn lián huā ruǎn jiāo náng	10
@@ -14727,7 +14726,7 @@ sort: by_weight
 硫酸鋅口服液	liú suān xīn kǒu fú yè	10
 硫酸新黴素片	liú suān xīn méi sù piàn	10
 硫酸亞鐵含片	liú suān yà tiě hán piàn	10
-硫糖鋁分散片	liú táng lǚ fēn sǎn piàn	10
+硫糖鋁分散片	liú táng lǚ fēn sàn piàn	10
 硫糖鋁咀嚼片	liú táng lǚ jǔ jué piàn	10
 硫糖鋁口服液	liú táng lǚ kǒu fú yè	10
 硫糖鋁懸膠劑	liú táng lǚ xuán jiāo jì	10
@@ -14763,7 +14762,7 @@ sort: by_weight
 龍牡壯骨顆粒	lóng mǔ zhuàng gǔ kē lì	10
 龍芪溶栓膠囊	lóng qí róng shuān jiāo náng	10
 龍香平喘膠囊	lóng xiāng píng chuǎn jiāo náng	10
-龍血竭腸溶片	lóng xiě jié cháng róng piàn	10
+龍血竭腸溶片	lóng xuè jié cháng róng piàn	10
 龍牙肝泰膠囊	lóng yá gān tài jiāo náng	10
 鹿鞭回春膠囊	lù biān huí chūn jiāo náng	10
 潞黨參口服液	lù dǎng shēn kǒu fú yè	10
@@ -14783,7 +14782,7 @@ sort: by_weight
 羅布麻降壓片	luó bù má jiàng yā piàn	10
 羅布麻葉顆粒	luó bù má yè kē lì	10
 洛布桑口服液	luò bù sāng kǒu fú yè	10
-洛伐他汀分散	luò fá tā tīng fēn sǎn	10
+洛伐他汀分散	luò fá tā tīng fēn sàn	10
 洛伐他汀膠囊	luò fá tā tīng jiāo náng	10
 洛伐他汀顆粒	luò fá tā tīng kē lì	10
 洛芬葡鋅那敏	luò fēn pú xīn nà mǐn	10
@@ -14921,7 +14920,7 @@ sort: by_weight
 錳福地吡三鈉	měng fú dì bǐ sān nà	10
 蒙花錨肝寧片	méng huā máo gān níng piàn	10
 孟魯司特鈉片	mèng lǔ sī tè nà piàn	10
-蒙脫石分散片	méng tuō shí fēn sǎn piàn	10
+蒙脫石分散片	méng tuō shí fēn sàn piàn	10
 咪達唑侖注射	mī dá zuò lún zhù shè	10
 米非司酮膠囊	mǐ fēi sī tóng jiāo náng	10
 密蓋息鼻噴劑	mì gài xī bí pēn jì	10
@@ -15038,7 +15037,7 @@ sort: by_weight
 諾氟沙星軟膏	nuò fú shā xīng ruǎn gāo	10
 諾和靈注射液	nuò hé líng zhù shè yè	10
 諾和注射液頭	nuò hé zhù shè yè tóu	10
-諾孕酯三相片	nuò yùn zhǐ sān xiāng piàn	10
+諾孕酯三相片	nuò yùn zhǐ sān xiàng piàn	10
 女金丸大蜜丸	nǚ jīn wán dà mì wán	10
 女金丸水蜜丸	nǚ jīn wán shuǐ mì wán	10
 歐博士止咳露	ōu bó shì zhǐ ké lù	10
@@ -15223,7 +15222,7 @@ sort: by_weight
 清火養元膠囊	qīng huǒ yǎng yuán jiāo náng	10
 清火梔麥膠囊	qīng huǒ zhī mài jiāo náng	10
 清金飲口服液	qīng jīn yǐn kǒu fú yè	10
-清開靈分散片	qīng kāi líng fēn sǎn piàn	10
+清開靈分散片	qīng kāi líng fēn sàn piàn	10
 清開靈口服液	qīng kāi líng kǒu fú yè	10
 清開靈泡騰片	qīng kāi líng pào téng piàn	10
 清開靈軟膠囊	qīng kāi líng ruǎn jiāo náng	10
@@ -15530,6 +15529,7 @@ sort: by_weight
 參芪五味子片	shēn qí wǔ wèi zǐ piàn	10
 參芪消渴膠囊	shēn qí xiāo kě jiāo náng	10
 參芪消渴顆粒	shēn qí xiāo kě kē lì	10
+參芪益母顆粒	shēn qí yì mǔ kē lì	10
 參芪雲芝顆粒	shēn qí yún zhī kē lì	10
 神曲丸磁朱丸	shén qǔ wán cí zhū wán	10
 參茸蛤蚧保腎	shēn róng gé jiè bǎo shèn	10
@@ -15606,7 +15606,7 @@ sort: by_weight
 十三味紅花丸	shí sān wèi hóng huā wán	10
 十三味馬藺散	shí sān wèi mǎ lìn sàn	10
 十三味青蘭散	shí sān wèi qīng lán sàn	10
-十三味菥蓂丸	shí sān wèi xī míng wán	10
+十三味菥蓂丸	shí sān wèi xī mì wán	10
 石杉鹼甲膠囊	shí shān jiǎn jiǎ jiāo náng	10
 十味蒂達膠囊	shí wèi dì dá jiāo náng	10
 十味扶正顆粒	shí wèi fú zhèng kē lì	10
@@ -15972,7 +15972,7 @@ sort: by_weight
 維庫溴銨凍乾	wéi kù xiù ǎn dòng gān	10
 維拉帕樂膠囊	wéi lā pà lè jiāo náng	10
 胃樂舒口服液	wèi lè shū kǒu fú yè	10
-微粒狀態分散	wēi lì zhuàng tài fēn sǎn	10
+微粒狀態分散	wēi lì zhuàng tài fēn sàn	10
 維磷酸氫鈣片	wéi lín suān qīng gài piàn	10
 僞麻那敏膠囊	wěi má nà mǐn jiāo náng	10
 維泊妥珠單抗	wéi pō tuǒ zhū dān kàng	10
@@ -16049,9 +16049,9 @@ sort: by_weight
 無細胞百白破	wú xì bāo bǎi bái pò	10
 無錫透平葉片	wú xī tòu píng yè piàn	10
 烏陽補心糖漿	wū yáng bǔ xīn táng jiāng	10
-無着絲粒斷片	wú zhāo sī lì duàn piàn	10
 五指毛桃燉湯	wǔ zhǐ máo táo dùn tāng	10
 五中參蛤蚧精	wǔ zhōng cān gé jiè jīng	10
+無着絲粒斷片	wú zhuó sī lì duàn piàn	10
 五子降脂膠囊	wǔ zǐ jiàng zhī jiāo náng	10
 五子衍宗膠囊	wǔ zǐ yǎn zōng jiāo náng	10
 五子衍宗顆粒	wǔ zǐ yǎn zōng kē lì	10
@@ -16130,7 +16130,7 @@ sort: by_weight
 小兒氨酚僞麻	xiǎo ér ān fēn wěi má	10
 小兒白貝止咳	xiǎo ér bái bèi zhǐ ké	10
 小兒百部止咳	xiǎo ér bǎi bù zhǐ ké	10
-小兒百日咳散	xiǎo ér bǎi rì hāi sàn	10
+小兒百日咳散	xiǎo ér bǎi rì ké sàn	10
 小兒貝諾酯散	xiǎo ér bèi nuò zhǐ sàn	10
 小兒貝諾酯維	xiǎo ér bèi nuò zhǐ wéi	10
 小兒布洛芬栓	xiǎo ér bù luò fēn shuān	10
@@ -16259,8 +16259,8 @@ sort: by_weight
 瀉肝安神膠囊	xiè gān ān shén jiāo náng	10
 蟹黃膚寧軟膏	xiè huáng fū níng ruǎn gāo	10
 協日嘎四味湯	xié rì gā sì wèi tāng	10
-纈沙坦分散片	xié shā tǎn fēn sǎn piàn	10
-心達康分散片	xīn dá kāng fēn sǎn piàn	10
+纈沙坦分散片	xié shā tǎn fēn sàn piàn	10
+心達康分散片	xīn dá kāng fēn sàn piàn	10
 新地松滴眼液	xīn dì sōng dī yǎn yè	10
 新丁氏潤通茶	xīn dīng shì rùn tōng chá	10
 辛伐他汀滴丸	xīn fá tā tīng dī wán	10
@@ -16490,7 +16490,7 @@ sort: by_weight
 藥物液體製劑	yào wù yè tǐ zhì jì	10
 藥物製劑專業	yào wù zhì jì zhuān yè	10
 藥用印字色膏	yào yòng yìn zì sè gāo	10
-液滴狀態分散	yè dī zhuàng tài fēn sǎn	10
+液滴狀態分散	yè dī zhuàng tài fēn sàn	10
 射干麻黃湯方	yè gān má huáng tāng fāng	10
 射干鼠粘子湯	yè gān shǔ zhān zǐ tāng	10
 夜激情口服液	yè jī qíng kǒu fú yè	10
@@ -16529,7 +16529,7 @@ sort: by_weight
 益肝除濕合劑	yì gān chú shī hé jì	10
 乙肝解毒膠囊	yǐ gān jiě dú jiāo náng	10
 已肝解毒膠囊	yǐ gān jiě dú jiāo náng	10
-益肝靈分散片	yì gān líng fēn sǎn piàn	10
+益肝靈分散片	yì gān líng fēn sàn piàn	10
 益肝靈軟膠囊	yì gān líng ruǎn jiāo náng	10
 乙肝舒康膠囊	yǐ gān shū kāng jiāo náng	10
 頤和春口服液	yí hé chūn kǒu fú yè	10
@@ -16547,7 +16547,7 @@ sort: by_weight
 億利甘草潤咽	yì lì gān cǎo rùn yàn	10
 伊犁苦瓜清咽	yī lí kǔ guā qīng yàn	10
 宜麻黃附子湯	yí má huáng fù zǐ tāng	10
-益脈康分散片	yì mài kāng fēn sǎn piàn	10
+益脈康分散片	yì mài kāng fēn sàn piàn	10
 益脈康軟膠囊	yì mài kāng ruǎn jiāo náng	10
 胰酶腸溶膠囊	yí méi cháng róng jiāo náng	10
 胰酶大豆肉湯	yí méi dà dòu ròu tāng	10
@@ -16629,7 +16629,7 @@ sort: by_weight
 益心復脈顆粒	yì xīn fù mài kē lì	10
 益心健脾顆粒	yì xīn jiàn pí kē lì	10
 益心康泰膠囊	yì xīn kāng tài jiāo náng	10
-益心酮分散片	yì xīn tóng fēn sǎn piàn	10
+益心酮分散片	yì xīn tóng fēn sàn piàn	10
 益心通脈顆粒	yì xīn tōng mài kē lì	10
 益心酮軟膠囊	yì xīn tóng ruǎn jiāo náng	10
 益心陽口服液	yì xīn yáng kǒu fú yè	10
@@ -16683,7 +16683,7 @@ sort: by_weight
 茵桅黃注射液	yīn wéi huáng zhù shè yè	10
 銀杏洋參膠囊	yín xìng yáng shēn jiāo náng	10
 銀杏洋參顆粒	yín xìng yáng shēn kē lì	10
-銀杏葉分散片	yín xìng yè fēn sǎn piàn	10
+銀杏葉分散片	yín xìng yè fēn sàn piàn	10
 銀杏葉口服液	yín xìng yè kǒu fú yè	10
 銀杏葉軟膠囊	yín xìng yè ruǎn jiāo náng	10
 銀杏葉丸微丸	yín xìng yè wán wēi wán	10
@@ -16858,7 +16858,7 @@ sort: by_weight
 衆邦正骨痛貼	zhòng bāng zhèng gǔ tòng tiē	10
 中風安口服液	zhòng fēng ān kǒu fú yè	10
 中華肝靈膠囊	zhōng huá gān líng jiāo náng	10
-腫節風分散片	zhǒng jié fēng fēn sǎn piàn	10
+腫節風分散片	zhǒng jié fēng fēn sàn piàn	10
 腫節風軟膠囊	zhǒng jié fēng ruǎn jiāo náng	10
 腫節風注射液	zhǒng jié fēng zhù shè yè	10
 腫痛舒噴霧劑	zhǒng tòng shū pēn wù jì	10
@@ -16995,11 +16995,11 @@ sort: by_weight
 阿米卡星注射液	ā mǐ kǎ xīng zhù shè yè	10
 阿米三嗪蘿巴新	ā mǐ sān qín luó bā xīn	10
 阿米替林注射液	ā mǐ tì lín zhù shè yè	10
-阿莫西林分散片	ā mò xī lín fēn sǎn piàn	10
+阿莫西林分散片	ā mò xī lín fēn sàn piàn	10
 阿莫西林乾糖漿	ā mò xī lín gàn táng jiāng	10
 阿莫西林咀嚼片	ā mò xī lín jǔ jué piàn	10
 阿那日十四味散	ā nà rì shí sì wèi sàn	10
-阿尼西坦分散片	ā ní xī tǎn fēn sǎn piàn	10
+阿尼西坦分散片	ā ní xī tǎn fēn sàn piàn	10
 阿撲嗎啡注射液	ā pū mǎ fēi zhù shè yè	10
 阿奇黴素腸溶片	ā qí méi sù cháng róng piàn	10
 阿奇黴素分散片	ā qí méi sù fēn sàn piàn	10
@@ -17010,8 +17010,8 @@ sort: by_weight
 阿奇黴素細粒劑	ā qí méi sù xì lì jì	10
 阿奇黴素注射液	ā qí méi sù zhù shè yè	10
 阿司匹林腸溶片	ā sī pǐ lín cháng róng piàn	10
-阿司匹林分散片	ā sī pǐ lín fēn sǎn piàn	10
-阿斯匹林分散片	ā sī pǐ lín fēn sǎn piàn	10
+阿司匹林分散片	ā sī pǐ lín fēn sàn piàn	10
+阿斯匹林分散片	ā sī pǐ lín fēn sàn piàn	10
 阿司匹林鈣脲散	ā sī pǐ lín gài niào sàn	10
 阿斯匹林鈣尿素	ā sī pǐ lín gài niào sù	10
 阿司匹林緩釋片	ā sī pǐ lín huǎn shì piàn	10
@@ -17026,12 +17026,12 @@ sort: by_weight
 阿魏麝香化積膏	ā wèi shè xiāng huà jī gāo	10
 阿魏酸鈉注射液	ā wèi suān nà zhù shè yè	10
 阿昔洛韋滴眼液	ā xī luò wéi dī yǎn yè	10
-阿昔洛韋分散片	ā xī luò wéi fēn sǎn piàn	10
+阿昔洛韋分散片	ā xī luò wéi fēn sàn piàn	10
 阿昔洛韋緩釋片	ā xī luò wéi huǎn shì piàn	10
 阿昔洛韋咀嚼片	ā xī luò wéi jǔ jué piàn	10
 阿昔洛韋葡萄糖	ā xī luò wéi pú tao táng	10
 阿昔洛韋注射液	ā xī luò wéi zhù shè yè	10
-阿昔莫司分散片	ā xī mò sī fēn sǎn piàn	10
+阿昔莫司分散片	ā xī mò sī fēn sàn piàn	10
 阿珍養血口服液	ā zhēn yǎng xuè kǒu fú yè	10
 愛活尿通腸溶片	ài huó niào tōng cháng róng piàn	10
 艾司洛爾注射液	ài sī luò ěr zhù shè yè	10
@@ -17045,10 +17045,10 @@ sort: by_weight
 氨酚咖黃烷胺片	ān fēn kā huáng wán àn piàn	10
 氨酚拉明口服液	ān fēn lā míng kǒu fú yè	10
 氨酚氯汀僞麻片	ān fēn lǜ tīng wěi má piàn	10
-氨酚氯宗分散片	ān fēn lǜ zōng fēn sǎn piàn	10
+氨酚氯宗分散片	ān fēn lǜ zōng fēn sàn piàn	10
 氨酚匹林咖啡因	ān fēn pǐ lín kā fēi yīn	10
 氨酚羥考酮膠囊	ān fēn qiǎng kǎo tóng jiāo náng	10
-氨酚偽麻分散片	ān fēn wěi má fēn sǎn piàn	10
+氨酚偽麻分散片	ān fēn wěi má fēn sàn piàn	10
 氨酚偽麻咀嚼片	ān fēn wěi má jǔ jué piàn	10
 氨酚偽麻氯汀片	ān fēn wěi má lǜ tīng piàn	10
 氨酚偽麻美芬片	ān fēn wěi má měi fēn piàn	10
@@ -17081,7 +17081,7 @@ sort: by_weight
 氨溴索緩釋膠囊	ān xiù suǒ huǎn shì jiāo náng	10
 氨溴索口服溶液	ān xiù suǒ kǒu fú róng yè	10
 氨溴特羅口服液	ān xiù tè luó kǒu fú yè	10
-氨愈美麻分散片	ān yù měi má fēn sǎn piàn	10
+氨愈美麻分散片	ān yù měi má fēn sàn piàn	10
 安置精華散膠囊	ān zhì jīng huá sàn jiāo náng	10
 昂丹司瓊注射液	áng dān sī qióng zhù shè yè	10
 昂立一號口服液	áng lì yī hào kǒu fú yè	10
@@ -17095,8 +17095,8 @@ sort: by_weight
 奧沙利鉑注射液	ào shā lì bó zhù shè yè	10
 奧沙普嗪腸溶片	ào shā pǔ qín cháng róng piàn	10
 奧沙普秦腸溶片	ào shā pǔ qín cháng róng piàn	10
-奧沙普嗪分散片	ào shā pǔ qín fēn sǎn piàn	10
-奧沙普秦分散片	ào shā pǔ qín fēn sǎn piàn	10
+奧沙普嗪分散片	ào shā pǔ qín fēn sàn piàn	10
+奧沙普秦分散片	ào shā pǔ qín fēn sàn piàn	10
 奧硝唑薄膜衣片	ào xiāo zuò báo mó yī piàn	10
 拔都化腐生肌藥	bá dōu huà fǔ shēng jī yào	10
 疤痕止癢軟化膏	bā hén zhǐ yǎng ruǎn huà gāo	10
@@ -17157,7 +17157,7 @@ sort: by_weight
 苯酰甲硝唑膠囊	běn xiān jiǎ xiāo zuò jiāo náng	10
 苯唑西林鈉膠囊	běn zuò xī lín nà jiāo náng	10
 吡貝地爾緩釋片	bǐ bèi dì ěr huǎn shì piàn	10
-吡拉西坦分散片	bǐ lā xī tǎn fēn sǎn piàn	10
+吡拉西坦分散片	bǐ lā xī tǎn fēn sàn piàn	10
 吡拉西坦口服液	bǐ lā xī tǎn kǒu fú yè	10
 吡拉西坦葡萄糖	bǐ lā xī tǎn pú tao táng	10
 吡拉西坦注射液	bǐ lā xī tǎn zhù shè yè	10
@@ -17207,7 +17207,7 @@ sort: by_weight
 布洛芬乾混懸劑	bù luò fēn gàn hùn xuán jì	10
 布洛芬緩釋膠囊	bù luò fēn huǎn shì jiāo náng	10
 布洛芬混懸滴劑	bù luò fēn hùn xuán dī jì	10
-布洛偽麻分散片	bù luò wěi má fēn sǎn piàn	10
+布洛偽麻分散片	bù luò wěi má fēn sàn piàn	10
 布洛偽麻混懸液	bù luò wěi má hùn xuán yè	10
 布洛偽麻軟膠囊	bù luò wěi má ruǎn jiāo náng	10
 布美他尼注射液	bù měi tā ní zhù shè yè	10
@@ -17235,7 +17235,6 @@ sort: by_weight
 參龜補腎口服液	cān guī bǔ shèn kǒu fú yè	10
 參歸養血口服液	cān guī yǎng xuè kǒu fú yè	10
 參坤養血口服液	cān kūn yǎng xuè kǒu fú yè	10
-參苓健胃口服液	cān líng jiàn wèi kǒu fú yè	10
 參鹿扶正口服液	cān lù fú zhèng kǒu fú yè	10
 參鹿健腎口服液	cān lù jiàn shèn kǒu fú yè	10
 參三七傷藥膠囊	cān sān qī shāng yào jiāo náng	10
@@ -17256,7 +17255,7 @@ sort: by_weight
 草烏甲素注射液	cǎo wū jiǎ sù zhù shè yè	10
 茶鹼碘甘油酏劑	chá jiǎn diǎn gān yóu yǐ jì	10
 茶鹼麻黃鹼膠囊	chá jiǎn má huáng jiǎn jiāo náng	10
-柴胡桂枝乾薑湯	chái hú guì zhī gān jiāng tāng	10
+柴胡桂枝乾薑湯	chái hú guì zhī gàn jiāng tāng	10
 柴辛感冒注射液	chái xīn gǎn mào zhù shè yè	10
 蟾龍定喘口服液	chán lóng dìng chuǎn kǒu fú yè	10
 蟾麝救心丸水丸	chán shè jiù xīn wán shuǐ wán	10
@@ -17277,7 +17276,7 @@ sort: by_weight
 長效抗精神病藥	cháng xiào kàng jīng shén bìng yào	10
 長效口服避孕藥	cháng xiào kǒu fú bì yùn yào	10
 車前番瀉複合顆	chē qián fān xiè fù hé kē	10
-陳香露白露膠囊	chén xiāng lòu bái lù jiāo náng	10
+陳香露白露膠囊	chén xiāng lù bái lù jiāo náng	10
 赤石脂禹餘糧湯	chì shí zhī yǔ yú liáng tāng	10
 齒痛消炎靈顆粒	chǐ tòng xiāo yán líng kē lì	10
 赤痛消炎靈顆粒	chì tòng xiāo yán líng kē lì	10
@@ -17317,7 +17316,7 @@ sort: by_weight
 醋氨已酸鋅膠囊	cù ān yǐ suān xīn jiāo náng	10
 促肝細胞生長素	cù gān xì bāo shēng zhǎng sù	10
 醋氯芬酸腸溶片	cù lǜ fēn suān cháng róng piàn	10
-醋氯芬酸分散片	cù lǜ fēn suān fēn sǎn piàn	10
+醋氯芬酸分散片	cù lǜ fēn suān fēn sàn piàn	10
 醋酸地塞米松片	cù suān dì sāi mǐ sōng piàn	10
 醋酸氟輕鬆冰片	cù suān fú qīng sōng bīng piàn	10
 醋酸氟輕鬆搽劑	cù suān fú qīng sōng chá jì	10
@@ -17442,7 +17441,7 @@ sort: by_weight
 多聚糖制黴菌素	duō jù táng zhì méi jūn sù	10
 多抗甲素口服液	duō kàng jiǎ sù kǒu fú yè	10
 多庫酯鈉丹蒽醌	duō kù zhǐ nà dān ēn kūn	10
-多潘立酮分散片	duō pān lì tóng fēn sǎn piàn	10
+多潘立酮分散片	duō pān lì tóng fēn sàn piàn	10
 多柔比星注射液	duō róu bǐ xīng zhù shè yè	10
 多沙普侖注射液	duō shā pǔ lún zhù shè yè	10
 多索茶鹼口服液	duō suǒ chá jiǎn kǒu fú yè	10
@@ -17510,9 +17509,9 @@ sort: by_weight
 二維葡醛內酯片	èr wéi pú quán nèi zhǐ piàn	10
 二維三七桂利嗪	èr wéi sān qī guì lì qín	10
 二維魚肝油凝膠	èr wéi yú gān yóu níng jiāo	10
-二相氣霧劑氣相	èr xiāng qì wù jì qì xiàng	10
+二相氣霧劑氣相	èr xiàng qì wù jì qì xiàng	10
 二溴甘露醇膠囊	èr xiù gān lù chún jiāo náng	10
-法莫替丁分散片	fǎ mò tì dīng fēn sǎn piàn	10
+法莫替丁分散片	fǎ mò tì dīng fēn sàn piàn	10
 法莫替丁緩釋片	fǎ mò tì dīng huǎn shì piàn	10
 法莫替丁咀嚼片	fǎ mò tì dīng jǔ jué piàn	10
 法莫替丁葡萄糖	fǎ mò tì dīng pú tao táng	10
@@ -17535,8 +17534,8 @@ sort: by_weight
 非均質旋轉色散	fēi jūn zhì xuán zhuǎn sè sàn	10
 非洛地平緩釋片	fēi luò dì píng huǎn shì piàn	10
 非那根止咳糖漿	fēi nà gēn zhǐ ké táng jiāng	10
-非那雄胺分散片	fēi nà xióng àn fēn sǎn piàn	10
-非諾貝特分散片	fēi nuò bèi tè fēn sǎn piàn	10
+非那雄胺分散片	fēi nà xióng àn fēn sàn piàn	10
+非諾貝特分散片	fēi nuò bèi tè fēn sàn piàn	10
 非諾貝特咀嚼片	fēi nuò bèi tè jǔ jué piàn	10
 非諾洛芬鈣膠囊	fēi nuò luò fēn gài jiāo náng	10
 肺炎鏈球菌疫苗	fèi yán liàn qiú jūn yì miáo	10
@@ -17548,7 +17547,7 @@ sort: by_weight
 酚麻美敏咀嚼片	fēn má měi mǐn jǔ jué piàn	10
 酚麻美敏口服液	fēn má měi mǐn kǒu fú yè	10
 芬太尼透皮貼劑	fēn tài ní tòu pí tiē jì	10
-酚妥拉明分散片	fēn tuǒ lā míng fēn sǎn piàn	10
+酚妥拉明分散片	fēn tuǒ lā míng fēn sàn piàn	10
 酚妥拉明注射液	fēn tuǒ lā míng zhù shè yè	10
 風寒感冒寧顆粒	fēng hán gǎn mào níng kē lì	10
 風寒雙離拐膠囊	fēng hán shuāng lí guǎi jiāo náng	10
@@ -17932,7 +17931,7 @@ sort: by_weight
 婦科養榮濃縮丸	fù kē yǎng róng nóng suō wán	10
 氟喹諾酮類藥物	fú kuí nuò tóng lèi yào wù	10
 茯苓杏仁甘草湯	fú líng xìng rén gān cǎo tāng	10
-氟羅沙星分散片	fú luó shā xīng fēn sǎn piàn	10
+氟羅沙星分散片	fú luó shā xīng fēn sàn piàn	10
 氟羅沙星注射液	fú luó shā xīng zhù shè yè	10
 氟氯西林鈉膠囊	fú lǜ xī lín nà jiāo náng	10
 富馬酸喹硫平片	fù mǎ suān kuí liú píng piàn	10
@@ -17972,7 +17971,7 @@ sort: by_weight
 甘草小麥大棗湯	gān cǎo xiǎo mài dà zǎo tāng	10
 甘草小麥紅棗湯	gān cǎo xiǎo mài hóng zǎo tāng	10
 肝膽雙清口服液	gān dǎn shuāng qīng kǒu fú yè	10
-乾薑人參半夏丸	gān jiāng rén shēn bàn xià wán	10
+乾薑人參半夏丸	gān jiāng rén cān bàn xià wán	10
 甘露醇煙酸酯片	gān lù chún yān suān zhǐ piàn	10
 甘露解熱口服液	gān lù jiě rè kǒu fú yè	10
 甘露聚糖肽膠囊	gān lù jù táng tài jiāo náng	10
@@ -18004,10 +18003,10 @@ sort: by_weight
 葛根芩連口服液	gé gēn qín lián kǒu fú yè	10
 格拉司瓊注射液	gé lā sī qióng zhù shè yè	10
 葛蘭心寧軟膠囊	gé lán xīn níng ruǎn jiāo náng	10
-格列吡嗪分散片	gé liè bǐ qín fēn sǎn piàn	10
+格列吡嗪分散片	gé liè bǐ qín fēn sàn piàn	10
 格列吡嗪緩釋片	gé liè bǐ qín huǎn shì piàn	10
 格列吡嗪控釋片	gé liè bǐ qín kòng shì piàn	10
-格列齊特分散片	gé liè qí tè fēn sǎn piàn	10
+格列齊特分散片	gé liè qí tè fēn sàn piàn	10
 格列齊特緩釋片	gé liè qí tè huǎn shì piàn	10
 格列西隆注射液	gé liè xī lóng zhù shè yè	10
 根痛平薄膜衣片	gēn tòng píng báo mó yī piàn	10
@@ -18135,7 +18134,7 @@ sort: by_weight
 黃芪三七口服液	huáng qí sān qī kǒu fú yè	10
 磺酸氨氯地平片	huáng suān ān lǜ dì píng piàn	10
 磺溴酞鈉注射液	huáng xiù tài nà zhù shè yè	10
-茴拉西坦分散片	huí lā xī tǎn fēn sǎn piàn	10
+茴拉西坦分散片	huí lā xī tǎn fēn sàn piàn	10
 匯仁烏雞白鳳丸	huì rén wū jī bái fèng wán	10
 匯仁氧氟沙星片	huì rén yǎng fú shā xīng piàn	10
 回生第一丹膠囊	huí shēng dì yī dān jiāo náng	10
@@ -18162,7 +18161,7 @@ sort: by_weight
 甲苯咪唑咀嚼片	jiǎ běn mī zuò jǔ jué piàn	10
 加參安肺生化湯	jiā cān ān fèi shēng huà tāng	10
 假單胞菌注射液	jiǎ dān bāo jūn zhù shè yè	10
-甲地孕酮分散片	jiǎ dì yùn tóng fēn sǎn piàn	10
+甲地孕酮分散片	jiǎ dì yùn tóng fēn sàn piàn	10
 甲碸黴素腸溶片	jiǎ fēng méi sù cháng róng piàn	10
 甲磺酸溴隱亭片	jiǎ huáng suān xiù yǐn tíng piàn	10
 甲基苯丙胺片劑	jiǎ jī běn bǐng àn piàn jì	10
@@ -18188,7 +18187,7 @@ sort: by_weight
 家祕養脾消積丸	jiā mì yǎng pí xiāo jī wán	10
 家祕枳殼黃連湯	jiā mì zhǐ qiào huáng lián tāng	10
 甲潑尼龍注射液	jiǎ pō ní lóng zhù shè yè	10
-甲羥孕酮分散片	jiǎ qiǎng yùn tóng fēn sǎn piàn	10
+甲羥孕酮分散片	jiǎ qiǎng yùn tóng fēn sàn piàn	10
 甲羥孕酮注射液	jiǎ qiǎng yùn tóng zhù shè yè	10
 甲炔諾酮埋植劑	jiǎ quē nuò tóng mái zhí jì	10
 甲胂酸鈉注射液	jiǎ shèn suān nà zhù shè yè	10
@@ -18293,7 +18292,7 @@ sort: by_weight
 金梔潔齦含漱液	jīn zhī jié kěn hán shù yè	10
 金梔咽喉袋泡茶	jīn zhī yān hóu dài pào chá	10
 精蛋白鋅胰島素	jīng dàn bái xīn yí dǎo sù	10
-晶體心臟停搏液	jīng tǐ xīn zàng tíng bó yè	10
+晶體心臟停搏液	jīng tǐ xīn zāng tíng bó yè	10
 靜心助眠口服液	jìng xīn zhù mián kǒu fú yè	10
 精業本草素女散	jīng yè běn cǎo sù nǚ sàn	10
 經悅白鳳口服液	jīng yuè bái fèng kǒu fú yè	10
@@ -18441,7 +18440,7 @@ sort: by_weight
 利巴林韋注射液	lì bā lín wéi zhù shè yè	10
 利巴韋林滴鼻液	lì bā wéi lín dī bí yè	10
 利巴韋林滴眼液	lì bā wéi lín dī yǎn yè	10
-利巴韋林分散片	lì bā wéi lín fēn sǎn piàn	10
+利巴韋林分散片	lì bā wéi lín fēn sàn piàn	10
 利巴韋林口服液	lì bā wéi lín kǒu fú yè	10
 利巴韋林噴霧劑	lì bā wéi lín pēn wù jì	10
 利巴韋林葡萄糖	lì bā wéi lín pú tao táng	10
@@ -18541,14 +18540,14 @@ sort: by_weight
 龍黃補血口服液	lóng huáng bǔ xuè kǒu fú yè	10
 隴馬陸胃藥膠囊	lǒng mǎ lù wèi yào jiāo náng	10
 龍牡壯骨咀嚼片	lóng mǔ zhuàng gǔ jǔ jué piàn	10
-龍血竭腸溶膠囊	lóng xiě jié cháng róng jiāo náng	10
-龍血竭膠囊腸溶	lóng xiě jié jiāo náng cháng róng	10
+龍血竭腸溶膠囊	lóng xuè jié cháng róng jiāo náng	10
+龍血竭膠囊腸溶	lóng xuè jié jiāo náng cháng róng	10
 爐甘石樟腦洗劑	lú gān shí zhāng nǎo xǐ jì	10
 蘆根枇杷葉顆粒	lú gēn pí pá yè kē lì	10
 鹿瓜多肽注射液	lù guā duō tài zhù shè yè	10
 蘆薈康排毒膠囊	lú huì kāng pái dú jiāo náng	10
 蘆康沙妥珠單抗	lú kāng shā tuǒ zhū dān kàng	10
-鹿尾巴精口服液	lù wěi bā jīng kǒu fú yè	10
+鹿尾巴精口服液	lù wěi ba jīng kǒu fú yè	10
 鹿仙補腎口服液	lù xiān bǔ shèn kǒu fú yè	10
 卵巢顆粒細胞瘤	luǎn cháo kē lì xì bāo liú	10
 卵磷脂薄膜衣片	luǎn lín zhī báo mó yī piàn	10
@@ -18556,7 +18555,7 @@ sort: by_weight
 卵子體外成熟液	luǎn zǐ tǐ wài chéng shú yè	10
 羅補甫克比日丸	luó bǔ fǔ kè bǐ rì wán	10
 洛度沙胺滴眼液	luò dù shā àn dī yǎn yè	10
-洛伐他汀分散片	luò fá tā tīng fēn sǎn piàn	10
+洛伐他汀分散片	luò fá tā tīng fēn sàn piàn	10
 洛芬待因緩釋片	luò fēn dài yīn huǎn shì piàn	10
 洛芬葡鋅那敏片	luò fēn pú xīn nà mǐn piàn	10
 羅浮山風濕膏藥	luó fú shān fēng shī gāo yào	10
@@ -18566,7 +18565,7 @@ sort: by_weight
 羅漢果銀花含片	luó hàn guǒ yín huā hán piàn	10
 羅漢果玉竹顆粒	luó hàn guǒ yù zhú kē lì	10
 羅漢果止咳糖漿	luó hàn guǒ zhǐ ké táng jiāng	10
-羅紅黴素分散片	luó hóng méi sù fēn sǎn piàn	10
+羅紅黴素分散片	luó hóng méi sù fēn sàn piàn	10
 羅紅黴素緩釋片	luó hóng méi sù huǎn shì piàn	10
 羅紅黴素細粒劑	luó hóng méi sù xì lì jì	10
 裸花紫珠口服液	luǒ huā zǐ zhū kǒu fú yè	10
@@ -18595,7 +18594,7 @@ sort: by_weight
 氯膦酸二鈉膠囊	lǜ lìn suān èr nà jiāo náng	10
 氯黴素潑尼松片	lǜ méi sù pō ní sōng piàn	10
 氯米帕明注射液	lǜ mǐ pà míng zhù shè yè	10
-氯諾昔康分散片	lǜ nuò xī kāng fēn sǎn piàn	10
+氯諾昔康分散片	lǜ nuò xī kāng fēn sàn piàn	10
 氯普噻噸注射液	lǜ pǔ sāi dūn zhù shè yè	10
 氯屈膦酸二鈉片	lǜ qū lìn suān èr nà piàn	10
 鋁碳酸鎂混懸劑	lǚ tàn suān měi hùn xuán jì	10
@@ -18628,7 +18627,7 @@ sort: by_weight
 美寶濕潤燒傷膏	měi bǎo shī rùn shāo shāng gāo	10
 玫參補腎口服液	méi cān bǔ shèn kǒu fú yè	10
 美爾福血塞通片	měi ěr fú xuè sāi tōng piàn	10
-美洛昔康分散片	měi luò xī kāng fēn sǎn piàn	10
+美洛昔康分散片	měi luò xī kāng fēn sàn piàn	10
 美洛昔康注射液	měi luò xī kāng zhù shè yè	10
 美洛西林舒巴坦	měi luò xī lín shū bā tǎn	10
 美敏偽麻咀嚼片	měi mǐn wěi má jǔ jué piàn	10
@@ -18661,23 +18660,23 @@ sort: by_weight
 明目上清丸水丸	míng mù shàng qīng wán shuǐ wán	10
 名曰黃芪建中湯	míng yuē huáng qí jiàn zhōng tāng	10
 膜基材透氣膠帶	mó jī cái tòu qì jiāo dài	10
-莫沙必利分散片	mò shā bì lì fēn sǎn piàn	10
+莫沙必利分散片	mò shā bì lì fēn sàn piàn	10
 莫西沙星注射液	mò xī shā xīng zhù shè yè	10
 木瓜酶腸溶膠囊	mù guā méi cháng róng jiāo náng	10
 木香順氣丸水丸	mù xiāng shùn qì wán shuǐ wán	10
 納米銀抗菌凝膠	nà mǐ yín kàng jūn níng jiāo	10
 那如三味丸水丸	nà rú sān wèi wán shuǐ wán	10
-萘丁美酮分散片	nài dīng měi tóng fēn sǎn piàn	10
+萘丁美酮分散片	nài dīng měi tóng fēn sàn piàn	10
 萘甲唑啉滴鼻液	nài jiǎ zuò lín dī bí yè	10
 萘甲唑啉滴眼液	nài jiǎ zuò lín dī yǎn yè	10
-萘哌地爾分散片	nài pài dì ěr fēn sǎn piàn	10
+萘哌地爾分散片	nài pài dì ěr fēn sàn piàn	10
 萘哌地爾片博帝	nài pài dì ěr piàn bó dì	10
 奈普生緩釋膠囊	nài pǔ shēng huǎn shì jiāo náng	10
 萘普生緩釋膠囊	nài pǔ shēng huǎn shì jiāo náng	10
 萘普生鈉緩釋片	nài pǔ shēng nà huǎn shì piàn	10
 萘普生鈉注射液	nài pǔ shēng nà zhù shè yè	10
 奈替米星注射液	nài tì mǐ xīng zhù shè yè	10
-奈韋拉平分散片	nài wéi lā píng fēn sǎn piàn	10
+奈韋拉平分散片	nài wéi lā píng fēn sàn piàn	10
 南北杏仁鵪鶉湯	nán běi xìng rén ān chún tāng	10
 腦安顆粒無糖型	nǎo ān kē lì wú táng xíng	10
 腦蛋白水解物片	nǎo dàn bái shuǐ jiě wù piàn	10
@@ -18690,9 +18689,9 @@ sort: by_weight
 尼卡地平注射液	ní kǎ dì píng zhù shè yè	10
 尼可剎米注射液	ní kě shā mǐ zhù shè yè	10
 尼麥角林注射液	ní mài jiǎo lín zhù shè yè	10
-尼美舒利分散片	ní měi shū lì fēn sǎn piàn	10
+尼美舒利分散片	ní měi shū lì fēn sàn piàn	10
 尼美舒利顆粒劑	ní měi shū lì kē lì jì	10
-尼莫地平分散片	ní mò dì píng fēn sǎn piàn	10
+尼莫地平分散片	ní mò dì píng fēn sàn piàn	10
 尼莫地平緩釋片	ní mò dì píng huǎn shì piàn	10
 尼莫地平控釋片	ní mò dì píng kòng shì piàn	10
 尼莫地平軟膠囊	ní mò dì píng ruǎn jiāo náng	10
@@ -18749,7 +18748,7 @@ sort: by_weight
 硼酸甘油滴耳液	péng suān gān yóu dī ěr yè	10
 硼酸酒精滴耳液	péng suān jiǔ jīng dī ěr yè	10
 硼酸氧化鋅軟膏	péng suān yǎng huà xīn ruǎn gāo	10
-匹多莫德分散片	pǐ duō mò dé fēn sǎn piàn	10
+匹多莫德分散片	pǐ duō mò dé fēn sàn piàn	10
 匹多莫德口服液	pǐ duō mò dé kǒu fú yè	10
 皮膚代謝抑制劑	pí fū dài xiè yì zhì jì	10
 皮膚黏膜消毒液	pí fū nián mó xiāo dú yè	10
@@ -18873,7 +18872,7 @@ sort: by_weight
 清金止嗽西瓜霜	qīng jīn zhǐ sòu xī guā shuāng	10
 清涼鼻舒吸入劑	qīng liáng bí shū xī rù jì	10
 清淋顆粒無糖型	qīng lín kē lì wú táng xíng	10
-青黴素鉀分散片	qīng méi sù jiǎ fēn sǎn piàn	10
+青黴素鉀分散片	qīng méi sù jiǎ fēn sàn piàn	10
 清氣化痰濃縮丸	qīng qì huà tán nóng suō wán	10
 清熱二十三味散	qīng rè èr shí sān wèi sàn	10
 清熱二十五味丸	qīng rè èr shí wǔ wèi wán	10
@@ -18912,7 +18911,7 @@ sort: by_weight
 曲克蘆丁注射液	qǔ kè lú dīng zhù shè yè	10
 曲馬多緩釋膠囊	qǔ mǎ duō huǎn shì jiāo náng	10
 曲咪新複合乳膏	qǔ mī xīn fù hé rǔ gāo	10
-去羥肌苷分散片	qù qiǎng jī gān fēn sǎn piàn	10
+去羥肌苷分散片	qù qiǎng jī gān fēn sàn piàn	10
 去羥肌苷咀嚼片	qù qiǎng jī gān jǔ jué piàn	10
 去炎松尿素乳膏	qù yán sōng niào sù rǔ gāo	10
 去炎松尿素軟膏	qù yán sōng niào sù ruǎn gāo	10
@@ -18971,7 +18970,7 @@ sort: by_weight
 瑞康曲妥珠單抗	ruì kāng qǔ tuǒ zhū dān kàng	10
 瑞氏快速染色液	ruì shì kuài sù rǎn sè yè	10
 潤肺止咳口服液	rùn fèi zhǐ ké kǒu fú yè	10
-塞克硝唑分散片	sāi kè xiāo zuò fēn sǎn piàn	10
+塞克硝唑分散片	sāi kè xiāo zuò fēn sàn piàn	10
 賽力西洋參含片	sài lì xī yáng shēn hán piàn	10
 塞隆風濕軟膠囊	sāi lóng fēng shī ruǎn jiāo náng	10
 塞洛唑啉滴鼻液	sāi luò zuò lín dī bí yè	10
@@ -19063,6 +19062,7 @@ sort: by_weight
 參苓白朮口服液	shēn líng bái zhú kǒu fú yè	10
 參苓蛤蚧口服液	shēn líng gé jiè kǒu fú yè	10
 參苓健脾胃顆粒	shēn líng jiàn pí wèi kē lì	10
+參苓健胃口服液	shēn líng jiàn wèi kǒu fú yè	10
 腎脾雙補口服液	shèn pí shuāng bǔ kǒu fú yè	10
 參芪兒康口服液	shēn qí ér kāng kǒu fú yè	10
 參芪扶正注射液	shēn qí fú zhèng zhù shè yè	10
@@ -19158,10 +19158,10 @@ sort: by_weight
 雙氯芬酸鈉含片	shuāng lǜ fēn suān nà hán piàn	10
 雙氯芬酸鈉貼片	shuāng lǜ fēn suān nà tiē piàn	10
 雙氯青黴素鈉片	shuāng lǜ qīng méi sù nà piàn	10
-雙嘧達莫分散片	shuāng mì dá mò fēn sǎn piàn	10
+雙嘧達莫分散片	shuāng mì dá mò fēn sàn piàn	10
 雙嘧達膜注射液	shuāng mì dá mó zhù shè yè	10
 雙嘧達莫注射液	shuāng mì dá mò zhù shè yè	10
-雙撲偽麻分散片	shuāng pū wěi má fēn sǎn piàn	10
+雙撲偽麻分散片	shuāng pū wěi má fēn sàn piàn	10
 雙撲偽麻口服液	shuāng pū wěi má kǒu fú yè	10
 雙歧桿菌活菌制	shuāng qí gǎn jūn huó jūn zhì	10
 雙歧三聯活菌膠	shuāng qí sān lián huó jūn jiāo	10
@@ -19182,7 +19182,7 @@ sort: by_weight
 水楊酸複合洗劑	shuǐ yáng suān fù hé xǐ jì	10
 順氣消食化痰丸	shùn qì xiāo shí huà tán wán	10
 絲裂黴素注射液	sī liè méi sù zhù shè yè	10
-司帕沙星分散片	sī pà shā xīng fēn sǎn piàn	10
+司帕沙星分散片	sī pà shā xīng fēn sàn piàn	10
 四烏鰂骨一茹丸	sì wū zéi gǔ yī rú wán	10
 速效定喘口服液	sù xiào dìng chuǎn kǒu fú yè	10
 速效心痛氣霧劑	sù xiào xīn tòng qì wù jì	10
@@ -19203,7 +19203,7 @@ sort: by_weight
 特比萘芬噴霧劑	tè bǐ nài fēn pēn wù jì	10
 特布他林氣霧劑	tè bù tā lín qì wù jì	10
 特布他林霧化劑	tè bù tā lín wù huà jì	10
-特非那丁分散片	tè fēi nà dīng fēn sǎn piàn	10
+特非那丁分散片	tè fēi nà dīng fēn sàn piàn	10
 特效新膚松乳膏	tè xiào xīn fū sōng rǔ gāo	10
 替尼泊苷注射液	tì ní pō gān zhù shè yè	10
 體虛感冒口服液	tǐ xū gǎn mào kǒu fú yè	10
@@ -19215,18 +19215,18 @@ sort: by_weight
 頭孢氨苄緩釋片	tóu bāo ān biàn huǎn shì piàn	10
 頭孢氨苄甲氧苄	tóu bāo ān biàn jiǎ yǎng biàn	10
 頭孢氨苄泡騰片	tóu bāo ān biàn pào téng piàn	10
-頭孢丙烯分散片	tóu bāo bǐng xī fēn sǎn piàn	10
+頭孢丙烯分散片	tóu bāo bǐng xī fēn sàn piàn	10
 頭孢丙烯乾混懸	tóu bāo bǐng xī gàn hùn xuán	10
 頭孢丙烯咀嚼片	tóu bāo bǐng xī jǔ jué piàn	10
-頭孢地尼分散片	tóu bāo dì ní fēn sǎn piàn	10
+頭孢地尼分散片	tóu bāo dì ní fēn sàn piàn	10
 頭孢呋辛酯膠囊	tóu bāo fū xīn zhǐ jiāo náng	10
-頭孢克洛分散片	tóu bāo kè luò fēn sǎn piàn	10
+頭孢克洛分散片	tóu bāo kè luò fēn sàn piàn	10
 頭孢克洛緩釋片	tóu bāo kè luò huǎn shì piàn	10
 頭孢克洛混懸液	tóu bāo kè luò hùn xuán yè	10
 頭孢克洛咀嚼片	tóu bāo kè luò jǔ jué piàn	10
 頭孢克羅泡騰片	tóu bāo kè luó pào téng piàn	10
 頭孢克洛異構體	tóu bāo kè luò yì gòu tǐ	10
-頭孢克肟分散片	tóu bāo kè wò fēn sǎn piàn	10
+頭孢克肟分散片	tóu bāo kè wò fēn sàn piàn	10
 頭孢克肟咀嚼片	tóu bāo kè wò jǔ jué piàn	10
 頭孢拉定分散片	tóu bāo lā dìng fēn sàn piàn	10
 頭孢泊肟酯膠囊	tóu bāo pō wò zhǐ jiāo náng	10
@@ -19710,9 +19710,14 @@ sort: by_weight
 怡瑞西沙比利片	yí ruì xī shā bǐ lì piàn	10
 依沙吖啶注射液	yī shā ā dìng zhù shè yè	10
 異山梨醇口服液	yì shān lí chún kǒu fú yè	10
+異山梨醇口服液	yì shān lí chún kǒu fú yè	10
+異山梨酯緩釋片	yì shān lí zhǐ huǎn shì piàn	10
 異山梨酯緩釋片	yì shān lí zhǐ huǎn shì piàn	10
 異山梨酯噴霧劑	yì shān lí zhǐ pēn wù jì	10
+異山梨酯噴霧劑	yì shān lí zhǐ pēn wù jì	10
 異山梨酯氣霧劑	yì shān lí zhǐ qì wù jì	10
+異山梨酯氣霧劑	yì shān lí zhǐ qì wù jì	10
+異山梨酯注射液	yì shān lí zhǐ zhù shè yè	10
 異山梨酯注射液	yì shān lí zhǐ zhù shè yè	10
 益腎安神口服液	yì shèn ān shén kǒu fú yè	10
 益腎補骨口服液	yì shèn bǔ gǔ kǒu fú yè	10
@@ -19764,7 +19769,7 @@ sort: by_weight
 銀杏達莫注射液	yín xìng dá mò zhù shè yè	10
 銀杏磷脂軟膠囊	yín xìng lín zhī ruǎn jiāo náng	10
 銀杏蜜環口服液	yín xìng mì huán kǒu fú yè	10
-銀杏酮酯分散片	yín xìng tóng zhǐ fēn sǎn piàn	10
+銀杏酮酯分散片	yín xìng tóng zhǐ fēn sàn piàn	10
 銀杏葉薄膜衣片	yín xìng yè báo mó yī piàn	10
 銀杏葉提取物片	yín xìng yè tí qǔ wù piàn	10
 盈博頓克拉黴素	yíng bó dùn kè lā méi sù	10
@@ -19780,7 +19785,7 @@ sort: by_weight
 硬脂酸紅黴素片	yìng zhī suān hóng méi sù piàn	10
 蛹蟲草菌粉膠囊	yǒng chóng cǎo jūn fěn jiāo náng	10
 用六君子湯加減	yòng liù jūn zǐ tāng jiā jiǎn	10
-右美沙芬分散片	yòu měi shā fēn fēn sǎn piàn	10
+右美沙芬分散片	yòu měi shā fēn fēn sàn piàn	10
 右美沙芬緩釋片	yòu měi shā fēn huǎn shì piàn	10
 右美沙芬口服液	yòu měi shā fēn kǒu fú yè	10
 右美沙芬注射液	yòu měi shā fēn zhù shè yè	10
@@ -19804,17 +19809,17 @@ sort: by_weight
 魚石脂顛茄軟膏	yú shí zhī diān qié ruǎn gāo	10
 玉簪清咽十五味	yù zān qīng yàn shí wǔ wèi	10
 鳶都寒痹藥酒料	yuān dōu hán bì yào jiǔ liào	10
-元胡止痛分散片	yuán hú zhǐ tòng fēn sǎn piàn	10
+元胡止痛分散片	yuán hú zhǐ tòng fēn sàn piàn	10
 元胡止痛口服液	yuán hú zhǐ tòng kǒu fú yè	10
 元胡止痛軟膠囊	yuán hú zhǐ tòng ruǎn jiāo náng	10
 元秦止痛注射液	yuán qín zhǐ tòng zhù shè yè	10
 越婢加半夏湯方	yuè bì jiā bàn xià tāng fāng	10
-孕二烯酮三相片	yùn èr xī tóng sān xiāng piàn	10
+孕二烯酮三相片	yùn èr xī tóng sān xiàng piàn	10
 雲芝胞內糖肽片	yún zhī bāo nèi táng tài piàn	10
 棗仁安神口服液	zǎo rén ān shén kǒu fú yè	10
 棗椹安神口服液	zǎo shèn ān shén kǒu fú yè	10
 增智健腦口服液	zēng zhì jiàn nǎo kǒu fú yè	10
-扎來普隆分散片	zhā lái pǔ lóng fēn sǎn piàn	10
+扎來普隆分散片	zhā lái pǔ lóng fēn sàn piàn	10
 楂曲平胃口服液	zhā qǔ píng wèi kǒu fú yè	10
 張大寧精昂膠囊	zhāng dà níng jīng áng jiāo náng	10
 兆譽隆祛風止痛	zhào yù lóng qū fēng zhǐ tòng	10
@@ -19903,7 +19908,7 @@ sort: by_weight
 小兒氨酚烷胺顆粒	xiǎo ér ān fēn wán àn kē lì	10
 小兒化痰止咳顆粒	xiǎo ér huà tán zhǐ ké kē lì	10
 小兒四維葡鈣顆粒	xiǎo ér sì wéi pú gài kē lì	10
-元素的集中和分散	yuán sù de jí zhōng hé fēn sǎn	10
+元素的集中和分散	yuán sù de jí zhōng hé fēn sàn	10
 白頭翁加甘草阿膠湯	bái tóu wēng jiā gān cǎo ē jiāo tāng	10
 苯胺凸版印刷凝聚劑	běn àn tū bǎn yìn shuā níng jù jì	10
 茯苓桂枝白朮甘草湯	fú líng guì zhī bái zhú gān cǎo tāng	10

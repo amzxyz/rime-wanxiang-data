@@ -375,7 +375,7 @@ sort: by_weight
 鼻腔縮窄術	bí qiāng suō zhǎi shù	10
 鼻腔血管瘤	bí qiāng xuè guǎn liú	10
 鼻腔原位癌	bí qiāng yuán wèi ái	10
-鼻塞流鼻涕	bí sāi liú bí tì	10
+鼻塞流鼻涕	bí sè liú bí tì	10
 鼻傷衄血證	bí shāng nǜ xuè zhèng	10
 臂神經麻痹	bì shén jīng má bì	10
 鼻飼管置管	bí sì guǎn zhì guǎn	10
@@ -729,7 +729,7 @@ sort: by_weight
 尺側腕伸肌	chǐ cè wàn shēn jī	10
 齒顎矯正學	chǐ è jiǎo zhèng xué	10
 尺骨短縮術	chǐ gǔ duǎn suō shù	10
-恥骨後間隙	chǐ gǔ hòu jiān xì	10
+恥骨後間隙	chǐ gǔ hòu jiàn xì	10
 尺骨截骨術	chǐ gǔ jié gǔ shù	10
 恥骨聯合面	chǐ gǔ lián hé miàn	10
 恥骨膀胱肌	chǐ gǔ páng guāng jī	10
@@ -973,7 +973,7 @@ sort: by_weight
 蛋白質激酶	dàn bái zhì jī méi	10
 蛋白質降解	dàn bái zhì jiàng jiě	10
 蛋白質前體	dàn bái zhì qián tǐ	10
-單採血小板	dān cǎi xiě xiǎo bǎn	10
+單採血小板	dān cǎi xuè xiǎo bǎn	10
 單側面萎縮	dān cè miàn wěi suō	10
 單側軟齶裂	dān cè ruǎn è liè	10
 單側透明肺	dān cè tòu míng fèi	10
@@ -1894,7 +1894,7 @@ sort: by_weight
 腹膜切開術	fù mó qiē kāi shù	10
 腹膜透析管	fù mó tòu xī guǎn	10
 腹膜透析液	fù mó tòu xī yè	10
-腹膜外間隙	fù mó wài jiān xì	10
+腹膜外間隙	fù mó wài jiàn xì	10
 腹膜外筋膜	fù mó wài jīn mó	10
 腹膜外器官	fù mó wài qì guān	10
 腹膜修補術	fù mó xiū bǔ shù	10
@@ -2440,7 +2440,7 @@ sort: by_weight
 骨軟骨瘤病	gǔ ruǎn gǔ liú bìng	10
 骨軟骨瘤症	gǔ ruǎn gǔ liú zhèng	10
 骨軟骨肉瘤	gǔ ruǎn gǔ ròu liú	10
-骨三相顯像	gǔ sān xiāng xiǎn xiàng	10
+骨三相顯像	gǔ sān xiàng xiǎn xiàng	10
 股疝伴壞疽	gǔ shàn bàn huài jū	10
 骨閃爍測量	gǔ shǎn shuò cè liáng	10
 股疝修補術	gǔ shàn xiū bǔ shù	10
@@ -2711,7 +2711,7 @@ sort: by_weight
 虹膜後粘連	hóng mó hòu zhān lián	10
 虹膜角膜角	hóng mó jiǎo mó jiǎo	10
 虹膜睫狀體	hóng mó jié zhuàng tǐ	10
-虹膜捲縮輪	hóng mó juàn suō lún	10
+虹膜捲縮輪	hóng mó juǎn suō lún	10
 虹膜括約肌	hóng mó kuò yuē jī	10
 虹膜嵌頓術	hóng mó qiàn dùn shù	10
 虹膜切除術	hóng mó qiē chú shù	10
@@ -3004,7 +3004,7 @@ sort: by_weight
 肌壁間肌瘤	jī bì jiān jī liú	10
 吉伯特氏病	jí bó tè shì bìng	10
 記波照相術	jì bō zhào xiàng shù	10
-機採血小板	jī cǎi xiě xiǎo bǎn	10
+機採血小板	jī cǎi xuè xiǎo bǎn	10
 急促的呼吸	jí cù de hū xī	10
 繫帶成形術	jì dài chéng xíng shù	10
 繫帶矯正術	jì dài jiǎo zhèng shù	10
@@ -3710,6 +3710,7 @@ sort: by_weight
 脛骨交鎖釘	jìng gǔ jiāo suǒ dīng	10
 脛骨髁骨折	jìng gǔ kē gǔ zhé	10
 脛骨頭骨折	jìng gǔ tóu gǔ zhé	10
+經行口糜病	jīng háng kǒu mí bìng	10
 脛後返動脈	jìng hòu fǎn dòng mài	10
 脛後肌腱炎	jìng hòu jī jiàn yán	10
 脛後淋巴結	jìng hòu lín bā jié	10
@@ -3747,7 +3748,7 @@ sort: by_weight
 經絡瘀阻證	jīng luò yū zǔ zhèng	10
 靜脈間結節	jìng mài jiān jié jié	10
 靜脈內氧合	jìng mài nèi yǎng hé	10
-靜脈曲張襪	jìng mài qǔ zhāng wà	10
+靜脈曲張襪	jìng mài qū zhāng wà	10
 靜脈韌帶裂	jìng mài rèn dài liè	10
 靜脈性壞疽	jìng mài xìng huài jū	10
 靜脈壓監測	jìng mài yā jiān cè	10
@@ -3812,7 +3813,6 @@ sort: by_weight
 經行發熱病	jīng xíng fā rè bìng	10
 經行浮腫病	jīng xíng fú zhǒng bìng	10
 頸型頸椎病	jǐng xíng jǐng zhuī bìng	10
-經行口糜病	jīng xíng kǒu mí bìng	10
 經行身痛病	jīng xíng shēn tòng bìng	10
 晶形粟粒疹	jīng xíng sù lì zhěn	10
 經行頭痛病	jīng xíng tóu tòng bìng	10
@@ -3920,8 +3920,8 @@ sort: by_weight
 菌斑和牙石	jūn bān hé yá shí	10
 菌斑顯示劑	jūn bān xiǎn shì jì	10
 皸皮裂皮膚	jūn pí liè pí fū	10
-君相火動證	jūn xiāng huǒ dòng zhèng	10
-君相火旺證	jūn xiāng huǒ wàng zhèng	10
+君相火動證	jūn xiàng huǒ dòng zhèng	10
+君相火旺證	jūn xiàng huǒ wàng zhèng	10
 均質性白斑	jūn zhì xìng bái bān	10
 菌狀導尿管	jūn zhuàng dǎo niào guǎn	10
 卡愛二氏瓣	kǎ ài èr shì bàn	10
@@ -4134,7 +4134,7 @@ sort: by_weight
 眶蜂窩織炎	kuàng fēng wō zhī yán	10
 眶膈修補術	kuàng gé xiū bǔ shù	10
 眶尖綜合徵	kuàng jiān zōng hé zhēng	10
-眶靜脈曲張	kuàng jìng mài qǔ zhāng	10
+眶靜脈曲張	kuàng jìng mài qū zhāng	10
 眶內腦膜瘤	kuàng nèi nǎo mó liú	10
 眶內肉芽腫	kuàng nèi ròu yá zhǒng	10
 眶內血管瘤	kuàng nèi xuè guǎn liú	10
@@ -4240,7 +4240,7 @@ sort: by_weight
 肋間後靜脈	lèi jiān hòu jìng mài	10
 肋間前靜脈	lèi jiān qián jìng mài	10
 肋劍突韌帶	lèi jiàn tū rèn dài	10
-肋間隙增寬	lèi jiān xì zēng kuān	10
+肋間隙增寬	lèi jiàn xì zēng kuān	10
 肋間最內肌	lèi jiān zuì nèi jī	10
 累卡二氏病	lèi kǎ èr shì bìng	10
 累克二氏病	lèi kè èr shì bìng	10
@@ -4364,7 +4364,7 @@ sort: by_weight
 淋巴管畸形	lín bā guǎn jī xíng	10
 淋巴管曲張	lín bā guǎn qǔ zhāng	10
 淋巴活檢術	lín bā huó jiǎn shù	10
-淋巴結發炎	lín bā jié fà yán	10
+淋巴結發炎	lín bā jié fā yán	10
 淋巴結結核	lín bā jié jié hé	10
 淋巴結腫大	lín bā jié zhǒng dà	10
 淋巴瘤樣病	lín bā liú yàng bìng	10
@@ -4571,14 +4571,14 @@ sort: by_weight
 毛髮的生長	máo fà de shēng zhǎng	10
 毛髮紅糠疹	máo fà hóng kāng zhěn	10
 毛髮基質瘤	máo fà jī zhì liú	10
-毛髮毛囊瘤	máo fà máo náng liú	10
+毛髮毛囊瘤	máo fā máo náng liú	10
 毛髮稀少症	máo fà xī shǎo zhèng	10
 毛髮移植術	máo fà yí zhí shù	10
 毛髮縱裂病	máo fà zòng liè bìng	10
 毛髮縱裂症	máo fà zòng liè zhèng	10
 毛乾白節症	máo gān bái jié zhèng	10
 毛根鞘囊腫	máo gēn qiào náng zhǒng	10
-貓古丁中毒	māo gǔ dīng zhōng dú	10
+貓古丁中毒	māo gǔ dīng zhòng dú	10
 貓冠狀病毒	māo guān zhuàng bìng dú	10
 毛基母質瘤	máo jī mǔ zhì liú	10
 毛結節菌病	máo jié jié jūn bìng	10
@@ -4677,7 +4677,6 @@ sort: by_weight
 免疫電鏡法	miǎn yì diàn jìng fǎ	10
 免疫電鏡術	miǎn yì diàn jìng shù	10
 免疫電吸附	miǎn yì diàn xī fù	10
-免疫調變劑	miǎn yì diào biàn jì	10
 免疫隔離室	miǎn yì gé lí shì	10
 免疫膠固素	miǎn yì jiāo gù sù	10
 免疫金染色	miǎn yì jīn rǎn sè	10
@@ -4686,6 +4685,7 @@ sort: by_weight
 免疫耐受期	miǎn yì nài shòu qī	10
 免疫缺陷病	miǎn yì quē xiàn bìng	10
 免疫特惠區	miǎn yì tè huì qū	10
+免疫調變劑	miǎn yì tiáo biàn jì	10
 免疫性不育	miǎn yì xìng bú yù	10
 免疫性不孕	miǎn yì xìng bú yùn	10
 滅活再植術	miè huó zài zhí shù	10
@@ -6008,7 +6008,7 @@ sort: by_weight
 尚茨截骨術	shàng cí jié gǔ shù	10
 上段支氣管	shàng duàn zhī qì guǎn	10
 上顎穿刺術	shàng è chuān cì shù	10
-傷風鼻塞病	shāng fēng bí sāi bìng	10
+傷風鼻塞病	shāng fēng bí sè bìng	10
 上腹部不適	shàng fù bù bú shì	10
 上工治未病	shàng gōng zhì wèi bìng	10
 傷害感受器	shāng hài gǎn shòu qì	10
@@ -6072,7 +6072,7 @@ sort: by_weight
 蛇毒液中毒	shé dú yè zhòng dú	10
 舌惡性腫瘤	shé è xìng zhǒng liú	10
 舌發育不全	shé fā yù bù quán	10
-舌幹紅少苔	shé gān hóng shǎo tái	10
+舌乾紅少苔	shé gān hóng shǎo tái	10
 舌骨大小角	shé gǔ dà xiǎo jiǎo	10
 舌骨上肌羣	shé gǔ shàng jī qún	10
 舌骨下肌羣	shé gǔ xià jī qún	10
@@ -6124,6 +6124,9 @@ sort: by_weight
 腎激肽系統	shèn jī tài xì tǒng	10
 伸肌支持帶	shēn jī zhī chí dài	10
 腎精不足證	shèn jīng bù zú zhèng	10
+神經傳導物	shén jīng chuán dǎo wù	10
+神經傳遞素	shén jīng chuán dì sù	10
+神經傳遞物	shén jīng chuán dì wù	10
 神經典型者	shén jīng diǎn xíng zhě	10
 神經根性痛	shén jīng gēn xìng tòng	10
 神經管畸形	shén jīng guǎn jī xíng	10
@@ -6168,9 +6171,6 @@ sort: by_weight
 神經源性腸	shén jīng yuán xìng cháng	10
 神經元移植	shén jīng yuán yí zhí	10
 神經重症學	shén jīng zhòng zhèng xué	10
-神經傳導物	shén jīng zhuàn dǎo wù	10
-神經傳遞素	shén jīng zhuàn dì sù	10
-神經傳遞物	shén jīng zhuàn dì wù	10
 神經追蹤法	shén jīng zhuī zōng fǎ	10
 腎局部灌注	shèn jú bù guàn zhù	10
 腎窺鏡檢查	shèn kuī jìng jiǎn chá	10
@@ -6277,6 +6277,7 @@ sort: by_weight
 腎軸性旋轉	shèn zhóu xìng xuán zhuǎn	10
 腎主骨生髓	shèn zhǔ gǔ shēng suǐ	10
 聲襞前庭裂	shēng bì qián tíng liè	10
+生長軸激素	shēng cháng zhóu jī sù	10
 聲帶剝離術	shēng dài bō lí shù	10
 聲帶內移術	shēng dài nèi yí shù	10
 聲帶鬆弛術	shēng dài sōng chí shù	10
@@ -6299,7 +6300,6 @@ sort: by_weight
 生物遙測術	shēng wù yáo cè shù	10
 剩餘組織瘤	shèng yú zǔ zhī liú	10
 生長調節素	shēng zhǎng tiáo jié sù	10
-生長軸激素	shēng zhǎng zhóu jī sù	10
 生殖道畸形	shēng zhí dào jī xíng	10
 生殖道炎症	shēng zhí dào yán zhèng	10
 生殖股神經	shēng zhí gǔ shén jīng	10
@@ -6678,7 +6678,7 @@ sort: by_weight
 雙胎兒妊娠	shuāng tāi ér rèn shēn	10
 雙蝦標風濕	shuāng xiā biāo fēng shī	10
 雙下肢水腫	shuāng xià zhī shuǐ zhǒng	10
-雙相型障礙	shuāng xiāng xíng zhàng ài	10
+雙相型障礙	shuāng xiàng xíng zhàng ài	10
 雙辛鼻竇炎	shuāng xīn bí dòu yán	10
 雙眼繃帶法	shuāng yǎn bēng dài fǎ	10
 雙陰莖畸形	shuāng yīn jīng jī xíng	10
@@ -6891,7 +6891,7 @@ sort: by_weight
 痰塗片陽性	tán tú piàn yáng xìng	10
 痰塗片陰性	tán tú piàn yīn xìng	10
 痰涎壅盛證	tán xián yōng shèng zhèng	10
-彈性假牙齦	tán xìng jiǎ yá kěn	10
+彈性假牙齦	tán xìng jiǎ yá yín	10
 彈性纖維病	tán xìng xiān wéi bìng	10
 痰血瘀滯證	tán xuè yū zhì zhèng	10
 痰飲咳嗽病	tán yǐn ké sòu bìng	10
@@ -6908,7 +6908,7 @@ sort: by_weight
 痰瘀互結證	tán yū hù jié zhèng	10
 痰瘀化火證	tán yū huà huǒ zhèng	10
 痰瘀滯絡證	tán yū zhì luò zhèng	10
-痰中帶血絲	tán zhōng dài xiě sī	10
+痰中帶血絲	tán zhōng dài xuè sī	10
 痰濁閉塞證	tán zhuó bì sè zhèng	10
 痰濁閉阻證	tán zhuó bì zǔ zhèng	10
 痰濁化火證	tán zhuó huà huǒ zhèng	10
@@ -7563,7 +7563,7 @@ sort: by_weight
 線狀硬皮病	xiàn zhuàng yìng pí bìng	10
 線狀摘除術	xiàn zhuàng zhāi chú shù	10
 項背強幾幾	xiàng bèi qiáng jǐ jǐ	10
-相地而衰徵	xiāng dì ér shuāi zhēng	10
+相地而衰徵	xiàng dì ér shuāi zhēng	10
 相對不應期	xiāng duì bù yīng qī	10
 相對面潰瘍	xiāng duì miàn kuì yáng	10
 相火熾盛證	xiāng huǒ chì shèng zhèng	10
@@ -7825,7 +7825,7 @@ sort: by_weight
 心身醫學科	xīn shēn yī xué kē	10
 心腎陰虛證	xīn shèn yīn xū zhèng	10
 心腎綜合徵	xīn shèn zōng hé zhēng	10
-新生兒鼻塞	xīn shēng ér bí sāi	10
+新生兒鼻塞	xīn shēng ér bí sè	10
 新生兒撫觸	xīn shēng ér fǔ chù	10
 新生兒畸形	xīn shēng ér jī xíng	10
 新生兒癤腫	xīn shēng ér jiē zhǒng	10
@@ -8182,7 +8182,7 @@ sort: by_weight
 牙齒不整齊	yá chǐ bù zhěng qí	10
 牙齒骨質瘤	yá chǐ gǔ zhì liú	10
 牙齒矯正後	yá chǐ jiǎo zhèng hòu	10
-牙齒漂白術	yá chǐ piǎo bái shù	10
+牙齒漂白術	yá chǐ piāo bái zhú	10
 牙齒全掉光	yá chǐ quán diào guāng	10
 牙齒鬆動度	yá chǐ sōng dòng dù	10
 牙齒源性瘤	yá chǐ yuán xìng liú	10
@@ -8312,7 +8312,7 @@ sort: by_weight
 巖尖綜合徵	yán jiān zōng hé zhēng	10
 眼角膜移植	yǎn jiǎo mó yí zhí	10
 咽鏡檢查術	yàn jìng jiǎn chá shù	10
-菸卷式引流	yān juàn shì yǐn liú	10
+菸卷式引流	yān juǎn shì yǐn liú	10
 眼科手術巾	yǎn kē shǒu shù jīn	10
 眼眶穿透傷	yǎn kuàng chuān tòu shāng	10
 眼類天皰瘡	yǎn lèi tiān pào chuāng	10
@@ -8581,7 +8581,7 @@ sort: by_weight
 抑鬱或焦慮	yì yù huò jiāo lǜ	10
 抑鬱性木僵	yì yù xìng mù jiāng	10
 抑鬱性障礙	yì yù xìng zhàng ài	10
-抑鬱症雙相	yì yù zhèng shuāng xiāng	10
+抑鬱症雙相	yì yù zhèng shuāng xiàng	10
 異源嵌合體	yì yuán qiàn hé tǐ	10
 醫源性傳播	yī yuán xìng chuán bō	10
 胰源性腹水	yí yuán xìng fù shuǐ	10
@@ -9304,12 +9304,12 @@ sort: by_weight
 重度漏斗胸	zhòng dù lòu dǒu xiōng	10
 重度膿毒症	zhòng dù nóng dú zhèng	10
 重度拖延症	zhòng dù tuō yán zhèng	10
-中毒性肌病	zhòng dú xìng jī bìng	10
-中毒性口炎	zhòng dú xìng kǒu yán	10
-中毒性痢疾	zhòng dú xìng lì jí	10
-中毒性弱視	zhòng dú xìng ruò shì	10
-中毒性水腫	zhòng dú xìng shuǐ zhǒng	10
-中毒性紫癜	zhòng dú xìng zǐ diàn	10
+中毒性肌病	zhōng dú xìng jī bìng	10
+中毒性口炎	zhōng dú xìng kǒu yán	10
+中毒性痢疾	zhōng dú xìng lì jí	10
+中毒性弱視	zhōng dú xìng ruò shì	10
+中毒性水腫	zhōng dú xìng shuǐ zhǒng	10
+中毒性紫癜	zhōng dú xìng zǐ diàn	10
 重度抑鬱症	zhòng dù yì yù zhèng	10
 中度抑鬱症	zhōng dù yì yù zhèng	10
 重度憂鬱症	zhòng dù yōu yù zhèng	10
@@ -9604,7 +9604,7 @@ sort: by_weight
 左肺靜脈口	zuǒ fèi jìng mài kǒu	10
 左肺上靜脈	zuǒ fèi shàng jìng mài	10
 左肺下靜脈	zuǒ fèi xià jìng mài	10
-左肺心切跡	zuǒ fèi xīn qiè jì	10
+左肺心切跡	zuǒ fèi xīn qiē jì	10
 左腹下神經	zuǒ fù xià shén jīng	10
 左睾丸靜脈	zuǒ gāo wán jìng mài	10
 做根管治療	zuò gēn guǎn zhì liáo	10
@@ -9946,7 +9946,7 @@ sort: by_weight
 鼻鼻咽靜脈叢	bí bí yān jìng mài cóng	10
 鼻病害切除術	bí bìng hài qiē chú shù	10
 鼻病損切除術	bí bìng sǔn qiē chú shù	10
-鼻部分切除術	bí bù fèn qiē chú shù	10
+鼻部分切除術	bí bù fen qiē chú shù	10
 鼻部其他手術	bí bù qí tā shǒu shù	10
 鼻部特殊治療	bí bù tè shū zhì liáo	10
 鼻部腫物切除	bí bù zhǒng wù qiē chú	10
@@ -10702,7 +10702,7 @@ sort: by_weight
 大細胞性貧血	dà xì bāo xìng pín xuè	10
 大型臨床試驗	dà xíng lín chuáng shì yàn	10
 大陰唇脂肪瘤	dà yīn chún zhī fáng liú	10
-大隱靜脈曲張	dà yǐn jìng mài qǔ zhāng	10
+大隱靜脈曲張	dà yǐn jìng mài qū zhāng	10
 大圓肌腱下囊	dà yuán jī jiàn xià náng	10
 大張皮移植術	dà zhāng pí yí zhí shù	10
 大直徑股骨頭	dà zhí jìng gǔ gǔ tóu	10
@@ -11053,7 +11053,6 @@ sort: by_weight
 多鼻竇切開術	duō bí dòu qiē kāi shù	10
 多層色複色牙	duō céng sè fù sè yá	10
 多層色樹脂牙	duō céng sè shù zhī yá	10
-多重器官衰竭	duō chóng qì guān shuāi jié	10
 多重人格疾患	duō chóng rén gé jí huàn	10
 多處動物咬傷	duō chù dòng wù yǎo shāng	10
 多單位平滑肌	duō dān wèi píng huá jī	10
@@ -11070,7 +11069,7 @@ sort: by_weight
 多發性硬化症	duō fā xìng yìng huà zhèng	10
 多發性脂肪瘤	duō fā xìng zhī fáng liú	10
 多發性脂囊瘤	duō fā xìng zhī náng liú	10
-多個椎骨結核	duō gè zhuī gǔ jié hé	10
+多個椎骨結核	duō gè chuí gǔ jié hé	10
 多極有絲分裂	duō jí yǒu sī fēn liè	10
 多克隆發育區	duō kè lóng fā yù qū	10
 多克隆球蛋白	duō kè lóng qiú dàn bái	10
@@ -11093,6 +11092,7 @@ sort: by_weight
 多形性肉芽腫	duō xíng xìng ròu yá zhǒng	10
 多形性脂肪瘤	duō xíng xìng zhī fáng liú	10
 多餘指切除術	duō yú zhǐ qiē chú shù	10
+多重器官衰竭	duō zhòng qì guān shuāi jié	10
 額鼻發育不良	é bí fā yù bù liáng	10
 額鼻管重建術	é bí guǎn chóng jiàn shù	10
 齶部疤痕組織	è bù bā hén zǔ zhī	10
@@ -11260,8 +11260,8 @@ sort: by_weight
 泛自閉症光譜	fàn zì bì zhèng guāng pǔ	10
 泛自閉症障礙	fàn zì bì zhèng zhàng ài	10
 放大喉鼻咽鏡	fàng dà hóu bí yān jìng	10
-房間隔切除術	fáng jiān gé qiē chú shù	10
-房間隔修補術	fáng jiān gé xiū bǔ shù	10
+房間隔切除術	fáng jiàn gé qiē chú shù	10
+房間隔修補術	fáng jiàn gé xiū bǔ shù	10
 房角激光治療	fáng jiǎo jī guāng zhì liáo	10
 房內傳導阻滯	fáng nèi chuán dǎo zǔ zhì	10
 放射免疫顯像	fàng shè miǎn yì xiǎn xiàng	10
@@ -11411,7 +11411,7 @@ sort: by_weight
 肺泡性肺氣腫	fèi pào xìng fèi qì zhǒng	10
 肺脾腎陽虛證	fèi pí shèn yáng xū zhèng	10
 非破壞性檢查	fēi pò huài xìng jiǎn chá	10
-肺氣虛鼻塞證	fèi qì xū bí sāi zhèng	10
+肺氣虛鼻塞證	fèi qì xū bí sè zhèng	10
 肺氣陰兩虛證	fèi qì yīn liǎng xū zhèng	10
 肺球孢子菌病	fèi qiú bāo zǐ jūn bìng	10
 肺容量減少術	fèi róng liàng jiǎn shǎo shù	10
@@ -11511,7 +11511,7 @@ sort: by_weight
 腹壁表淺挫傷	fù bì biǎo qiǎn cuò shāng	10
 副鼻竇原位癌	fù bí dòu yuán wèi ái	10
 腹壁惡性腫瘤	fù bì è xìng zhǒng liú	10
-腹壁靜脈曲張	fù bì jìng mài qǔ zhāng	10
+腹壁靜脈曲張	fù bì jìng mài qū zhāng	10
 腹壁良性腫瘤	fù bì liáng xìng zhǒng liú	10
 腹壁皮膚鬆垂	fù bì pí fū sōng chuí	10
 腹壁疝切口疝	fù bì shàn qiē kǒu shàn	10
@@ -11589,7 +11589,7 @@ sort: by_weight
 福墨二氏療法	fú mò èr shì liáo fǎ	10
 弗莫二氏手術	fú mò èr shì shǒu shù	10
 腹膜後錯構瘤	fù mó hòu cuò gòu liú	10
-腹膜後間隙炎	fù mó hòu jiān xì yán	10
+腹膜後間隙炎	fù mó hòu jiàn xì yán	10
 腹膜後腔血腫	fù mó hòu qiāng xuè zhǒng	10
 腹膜後松解術	fù mó hòu sōng jiě shù	10
 腹膜後探查術	fù mó hòu tàn chá shù	10
@@ -11702,7 +11702,7 @@ sort: by_weight
 肝包膜下血腫	gān bāo mó xià xuè zhǒng	10
 疳病二十四候	gān bìng èr shí sì hòu	10
 肝病害切除術	gān bìng hài qiē chú shù	10
-肝部分切除術	gān bù fèn qiē chú shù	10
+肝部分切除術	gān bù fen qiē chú shù	10
 肝腸聯合移植	gān cháng lián hé yí zhí	10
 疳蟲蝕鼻生瘡	gān chóng shí bí shēng chuāng	10
 肝穿刺活檢術	gān chuān cì huó jiǎn shù	10
@@ -11900,7 +11900,7 @@ sort: by_weight
 高原性腦水腫	gāo yuán xìng nǎo shuǐ zhǒng	10
 高原性心臟病	gāo yuán xìng xīn zàng bìng	10
 高脂蛋白血症	gāo zhī dàn bái xuè zhèng	10
-膈部分切除術	gé bù fèn qiē chú shù	10
+膈部分切除術	gé bù fen qiē chú shù	10
 格杜二氏手術	gé dù èr shì shǒu shù	10
 格芬二氏手術	gé fēn èr shì shǒu shù	10
 格果胡三氏徵	gé guǒ hú sān shì zhēng	10
@@ -12016,7 +12016,7 @@ sort: by_weight
 鼓膜張肌神經	gǔ mó zhāng jī shén jīng	10
 骨囊腫切除術	gǔ náng zhǒng qiē chú shù	10
 股內側淺靜脈	gǔ nèi cè qiǎn jìng mài	10
-骨盆靜脈曲張	gǔ pén jìng mài qǔ zhāng	10
+骨盆靜脈曲張	gǔ pén jìng mài qū zhāng	10
 骨嵌入移植術	gǔ qiàn rù yí zhí shù	10
 股神經松解術	gǔ shén jīng sōng jiě shù	10
 股神經探查術	gǔ shén jīng tàn chá shù	10
@@ -12151,7 +12151,7 @@ sort: by_weight
 喉板片取除術	hóu bǎn piàn qǔ chú shù	10
 後鼻孔成形術	hòu bí kǒng chéng xíng shù	10
 喉病害切除術	hóu bìng hài qiē chú shù	10
-喉部分切除術	hóu bù fèn qiē chú shù	10
+喉部分切除術	hóu bù fen qiē chú shù	10
 後部眶骨膜炎	hòu bù kuàng gǔ mó yán	10
 後部葡萄膜炎	hòu bù pú tao mó yán	10
 喉次全切除術	hóu cì quán qiē chú shù	10
@@ -12309,7 +12309,7 @@ sort: by_weight
 霍姆斯綜合徵	huò mǔ sī zōng hé zhēng	10
 霍納氏綜合徵	huò nà shì zōng hé zhēng	10
 霍奇類肉芽腫	huò qí lèi ròu yá zhǒng	10
-活髓牙漂白術	huó suǐ yá piǎo bái shù	10
+活髓牙漂白術	huó suǐ yá piāo bái zhú	10
 吉巴氏綜合徵	jí bā shì zōng hé zhēng	10
 肌磁圖描記術	jī cí tú miáo jì shù	10
 基底細胞腺癌	jī dǐ xì bāo xiàn ái	10
@@ -12387,7 +12387,7 @@ sort: by_weight
 急性腎盂積膿	jí xìng shèn yú jī nóng	10
 急性腎盂腎炎	jí xìng shèn yú shèn yán	10
 急性時相蛋白	jí xìng shí xiāng dàn bái	10
-急性時相反應	jí xìng shí xiāng fǎn yīng	10
+急性時相反應	jí xìng shí xiāng fǎn yìng	10
 急性輸卵管炎	jí xìng shū luǎn guǎn yán	10
 急性輸尿管炎	jí xìng shū niào guǎn yán	10
 急性外耳道炎	jí xìng wài ěr dào yán	10
@@ -12781,7 +12781,7 @@ sort: by_weight
 靜脈回心血量	jìng mài huí xīn xuè liàng	10
 靜脈機能不全	jìng mài jī néng bù quán	10
 靜脈介入診療	jìng mài jiè rù zhěn liáo	10
-靜脈曲張破裂	jìng mài qǔ zhāng pò liè	10
+靜脈曲張破裂	jìng mài qū zhāng pò liè	10
 靜脈腎盂造影	jìng mài shèn yú zào yǐng	10
 靜脈輸液治療	jìng mài shū yè zhì liáo	10
 靜脈性血管瘤	jìng mài xìng xuè guǎn liú	10
@@ -12825,7 +12825,7 @@ sort: by_weight
 脛神經探查術	jìng shén jīng tàn chá shù	10
 精神心理疾病	jīng shén xīn lǐ jí bìng	10
 精神性失用症	jīng shén xìng shī yòng zhèng	10
-精索靜脈曲張	jīng suǒ jìng mài qǔ zhāng	10
+精索靜脈曲張	jīng suǒ jìng mài qū zhāng	10
 精索皮樣囊腫	jīng suǒ pí yàng náng zhǒng	10
 精索鞘膜積液	jīng suǒ qiào mó jī yè	10
 精索鞘膜囊腫	jīng suǒ qiào mó náng zhǒng	10
@@ -12874,7 +12874,7 @@ sort: by_weight
 聚氨酯預聚體	jù ān zhǐ yù jù tǐ	10
 居布勒綜合徵	jū bù lè zōng hé zhēng	10
 局部淋巴顯像	jú bù lín bā xiǎn xiàng	10
-拒不配合檢查	jù bù pèi hé jiǎn chá	10
+拒不配合檢查	jù bú pèi hé jiǎn chá	10
 巨大纖維腺瘤	jù dà xiān wéi xiàn liú	10
 巨大牙骨質瘤	jù dà yá gǔ zhì liú	10
 距骨良性腫瘤	jù gǔ liáng xìng zhǒng liú	10
@@ -13277,7 +13277,7 @@ sort: by_weight
 盲腸前淋巴結	máng cháng qián lín bā jié	10
 盲法氣管插管	máng fǎ qì guǎn chā guǎn	10
 貓傳染性腸炎	māo chuán rǎn xìng cháng yán	10
-毛髮神經膜瘤	máo fà shén jīng mó liú	10
+毛髮神經膜瘤	máo fā shén jīng mó liú	10
 毛髮移植手術	máo fà yí zhí shǒu shù	10
 毛囊性梅毒疹	máo náng xìng méi dú zhěn	10
 毛囊性膿皰瘡	máo náng xìng nóng pào chuāng	10
@@ -13563,7 +13563,7 @@ sort: by_weight
 膀胱頸重建術	páng guāng jǐng chóng jiàn shù	10
 膀胱頸電切術	páng guāng jǐng diàn qiè shù	10
 膀胱鏡檢查術	páng guāng jìng jiǎn chá shù	10
-膀胱靜脈曲張	páng guāng jìng mài qǔ zhāng	10
+膀胱靜脈曲張	páng guāng jìng mài qū zhāng	10
 膀胱頸切除術	páng guāng jǐng qiē chú shù	10
 膀胱鏡取石術	páng guāng jìng qǔ shí shù	10
 膀胱鏡碎石術	páng guāng jìng suì shí shù	10
@@ -13601,13 +13601,13 @@ sort: by_weight
 胚胎移植手術	pēi tāi yí zhí shǒu shù	10
 盆膈上下筋膜	pén gé shàng xià jīn mó	10
 盆腔動靜脈瘺	pén qiāng dòng jìng mài lòu	10
-盆腔靜脈曲張	pén qiāng jìng mài qǔ zhāng	10
+盆腔靜脈曲張	pén qiāng jìng mài qū zhāng	10
 盆腔少量積液	pén qiāng shǎo liàng jī yè	10
 彭德萊綜合徵	péng dé lái zōng hé zhēng	10
 脾病害切除術	pí bìng hài qiē chú shù	10
 脾病損切除術	pí bìng sǔn qiē chú shù	10
 脾病灶切除術	pí bìng zào qiē chú shù	10
-脾部分切除術	pí bù fèn qiē chú shù	10
+脾部分切除術	pí bù fen qiē chú shù	10
 脾穿刺活檢術	pí chuān cì huó jiǎn shù	10
 脾次全切除術	pí cì quán qiē chú shù	10
 脾動脈動脈瘤	pí dòng mài dòng mài liú	10
@@ -13991,7 +13991,7 @@ sort: by_weight
 上肢單神經病	shàng zhī dān shén jīng bìng	10
 上肢骨骨髓炎	shàng zhī gǔ gǔ suǐ yán	10
 上肢骨植骨術	shàng zhī gǔ zhí gǔ shù	10
-上肢靜脈曲張	shàng zhī jìng mài qǔ zhāng	10
+上肢靜脈曲張	shàng zhī jìng mài qū zhāng	10
 上肢淋巴水腫	shàng zhī lín bā shuǐ zhǒng	10
 上肢血管畸形	shàng zhī xuè guǎn jī xíng	10
 少年胚胎性癌	shào nián pēi tāi xìng ái	10
@@ -14004,7 +14004,7 @@ sort: by_weight
 少陰兼陽明證	shǎo yīn jiān yáng míng zhèng	10
 舌病害切除術	shé bìng hài qiē chú shù	10
 舌病損切除術	shé bìng sǔn qiē chú shù	10
-舌部分切除術	shé bù fèn qiē chú shù	10
+舌部分切除術	shé bù fen qiē chú shù	10
 舌動脈結紮術	shé dòng mài jié zā shù	10
 舌惡性淋巴瘤	shé è xìng lín bā liú	10
 舍格倫綜合徵	shě gé lún zōng hé zhēng	10
@@ -14021,7 +14021,7 @@ sort: by_weight
 射頻消融手術	shè pín xiāo róng shǒu shù	10
 舌切開引流術	shé qiē kāi yǐn liú shù	10
 舌全部切除術	shé quán bù qiē chú shù	10
-舌下靜脈曲張	shé xià jìng mài qǔ zhāng	10
+舌下靜脈曲張	shé xià jìng mài qū zhāng	10
 舌下良性腫瘤	shé xià liáng xìng zhǒng liú	10
 舌下神經麻痹	shé xià shén jīng má bì	10
 舌下神經三角	shé xià shén jīng sān jiǎo	10
@@ -14038,7 +14038,7 @@ sort: by_weight
 腎病害切除術	shèn bìng hài qiē chú shù	10
 腎病損切除術	shèn bìng sǔn qiē chú shù	10
 腎病竈清除術	shèn bìng zào qīng chú shù	10
-腎部分切除術	shèn bù fèn qiē chú shù	10
+腎部分切除術	shèn bù fen qiē chú shù	10
 深部樹膠樣腫	shēn bù shù jiāo yàng zhǒng	10
 滲出性胸膜炎	shèn chū xìng xiōng mó yán	10
 滲出性中耳炎	shèn chū xìng zhōng ěr yán	10
@@ -14058,6 +14058,11 @@ sort: by_weight
 神經變性疾病	shén jīng biàn xìng jí bìng	10
 神經病學分會	shén jīng bìng xué fēn huì	10
 神經病學教授	shén jīng bìng xué jiào shòu	10
+神經傳達物質	shén jīng chuán dá wù zhì	10
+神經傳導物質	shén jīng chuán dǎo wù zhì	10
+神經傳導阻滯	shén jīng chuán dǎo zǔ zhì	10
+神經傳遞介質	shén jīng chuán dì jiè zhì	10
+神經傳遞物質	shén jīng chuán dì wù zhì	10
 神經叢封閉術	shén jīng cóng fēng bì shù	10
 神經遞質受體	shén jīng dì zhì shòu tǐ	10
 神經遞質系統	shén jīng dì zhì xì tǒng	10
@@ -14113,11 +14118,6 @@ sort: by_weight
 神經原性休克	shén jīng yuán xìng xiū kè	10
 神經源性腫瘤	shén jīng yuán xìng zhǒng liú	10
 神經重症協會	shén jīng zhòng zhèng xié huì	10
-神經傳達物質	shén jīng zhuàn dá wù zhì	10
-神經傳導物質	shén jīng zhuàn dǎo wù zhì	10
-神經傳導阻滯	shén jīng zhuàn dǎo zǔ zhì	10
-神經傳遞介質	shén jīng zhuàn dì jiè zhì	10
-神經傳遞物質	shén jīng zhuàn dì wù zhì	10
 神經滋養血管	shén jīng zī yǎng xuè guǎn	10
 神經阻滯麻醉	shén jīng zǔ zhì má zuì	10
 神經阻滯治療	shén jīng zǔ zhì zhì liáo	10
@@ -14165,7 +14165,7 @@ sort: by_weight
 腎盂惡性腫瘤	shèn yú è xìng zhǒng liú	10
 腎盂鏡檢查術	shèn yú jìng jiǎn chá shù	10
 腎盂靜脈反流	shèn yú jìng mài fǎn liú	10
-腎盂靜脈曲張	shèn yú jìng mài qǔ zhāng	10
+腎盂靜脈曲張	shèn yú jìng mài qū zhāng	10
 腎盂靜脈造影	shèn yú jìng mài zào yǐng	10
 腎盂良性腫瘤	shèn yú liáng xìng zhǒng liú	10
 腎盂淋巴反流	shèn yú lín bā fǎn liú	10
@@ -14213,7 +14213,7 @@ sort: by_weight
 食管重複畸形	shí guǎn chóng fù jī xíng	10
 食管惡性腫瘤	shí guǎn è xìng zhǒng liú	10
 食管鏡檢查術	shí guǎn jìng jiǎn chá shù	10
-食管靜脈曲張	shí guǎn jìng mài qǔ zhāng	10
+食管靜脈曲張	shí guǎn jìng mài qū zhāng	10
 食管克隆氏病	shí guǎn kè lóng shì bìng	10
 食管良性腫瘤	shí guǎn liáng xìng zhǒng liú	10
 食管瘺清創術	shí guǎn lòu qīng chuàng shù	10
@@ -14355,7 +14355,7 @@ sort: by_weight
 四庫提要辨證	sì kù tí yào biàn zhèng	10
 思念是一種病	sī niàn shì yì zhǒng bìng	10
 死髓牙拔除術	sǐ suǐ yá bá chú shù	10
-死髓牙漂白術	sǐ suǐ yá piǎo bái shù	10
+死髓牙漂白術	sǐ suǐ yá piāo bái zhú	10
 斯塔夫尼囊腫	sī tǎ fū ní náng zhǒng	10
 死亡的原因是	sǐ wáng de yuán yīn shì	10
 四維彩超檢查	sì wéi cǎi chāo jiǎn chá	10
@@ -14495,7 +14495,7 @@ sort: by_weight
 外陰博溫氏病	wài yīn bó wēn shì bìng	10
 外陰惡性腫瘤	wài yīn è xìng zhǒng liú	10
 外陰蜂窩織炎	wài yīn fēng wō zhī yán	10
-外陰靜脈曲張	wài yīn jìng mài qǔ zhāng	10
+外陰靜脈曲張	wài yīn jìng mài qū zhāng	10
 外陰良性腫瘤	wài yīn liáng xìng zhǒng liú	10
 外源性肺泡炎	wài yuán xìng fèi pào yán	10
 外眥部成形術	wài zì bù chéng xíng shù	10
@@ -14520,7 +14520,7 @@ sort: by_weight
 胃病竈電烙術	wèi bìng zào diàn lào shù	10
 胃病竈切除術	wèi bìng zào qiē chú shù	10
 韋伯氏綜合徵	wéi bó shì zōng hé zhēng	10
-胃部分切除術	wèi bù fèn qiē chú shù	10
+胃部分切除術	wèi bù fen qiē chú shù	10
 胃腸道傳染病	wèi cháng dào chuán rǎn bìng	10
 胃腸道過敏症	wèi cháng dào guò mǐn zhèng	10
 胃腸放線菌病	wèi cháng fàng xiàn jūn bìng	10
@@ -14533,7 +14533,7 @@ sort: by_weight
 胃次全切除術	wèi cì quán qiē chú shù	10
 胃大部切除術	wèi dà bù qiē chú shù	10
 胃底惡性腫瘤	wèi dǐ è xìng zhǒng liú	10
-胃底靜脈曲張	wèi dǐ jìng mài qǔ zhāng	10
+胃底靜脈曲張	wèi dǐ jìng mài qū zhāng	10
 胃動脈結紮術	wèi dòng mài jié zā shù	10
 胃動脈切開術	wèi dòng mài qiē kāi shù	10
 胃竇惡性腫瘤	wèi dòu è xìng zhǒng liú	10
@@ -14697,7 +14697,7 @@ sort: by_weight
 下肢骨植骨術	xià zhī gǔ zhí gǔ shù	10
 下肢肌腱端病	xià zhī jī jiàn duān bìng	10
 下肢靜脈梗阻	xià zhī jìng mài gěng zǔ	10
-下肢靜脈曲張	xià zhī jìng mài qǔ zhāng	10
+下肢靜脈曲張	xià zhī jìng mài qū zhāng	10
 下肢深靜脈炎	xià zhī shēn jìng mài yán	10
 下肢下截骨術	xià zhī xià jié gǔ shù	10
 腺病毒性肺炎	xiàn bìng dú xìng fèi yán	10
@@ -14777,7 +14777,7 @@ sort: by_weight
 小型剖宮產術	xiǎo xíng pōu gōng chǎn shù	10
 小葉性原位癌	xiǎo yè xìng yuán wèi ái	10
 小葉性脂膜炎	xiǎo yè xìng zhī mó yán	10
-小隱靜脈曲張	xiǎo yǐn jìng mài qǔ zhāng	10
+小隱靜脈曲張	xiǎo yǐn jìng mài qū zhāng	10
 斜角肌綜合徵	xié jiǎo jī zōng hé zhēng	10
 心瓣膜置換術	xīn bàn mó zhì huàn shù	10
 心包惡性腫瘤	xīn bāo è xìng zhǒng liú	10
@@ -14982,7 +14982,7 @@ sort: by_weight
 眼鼻區綜合徵	yǎn bí qū zōng hé zhēng	10
 咽病損切除術	yàn bìng sǔn qiē chú shù	10
 眼部帶狀皰疹	yǎn bù dài zhuàng pào zhěn	10
-咽部分切除術	yān bù fēn qiē chú shù	10
+咽部分切除術	yàn bù fen qiē chú shù	10
 延長接管靜脈	yán cháng jiē guǎn jìng mài	10
 咽澱粉樣變性	yàn diàn fěn yàng biàn xìng	10
 眼動脈動脈瘤	yǎn dòng mài dòng mài liú	10
@@ -15055,7 +15055,7 @@ sort: by_weight
 胰包膜松解術	yí bāo mó sōng jiě shù	10
 疑病性神經症	yí bìng xìng shén jīng zhèng	10
 疑病症綜合徵	yí bìng zhèng zōng hé zhēng	10
-胰部分切除術	yí bù fèn qiē chú shù	10
+胰部分切除術	yí bù fen qiē chú shù	10
 異常毒性檢查	yì cháng dú xìng jiǎn chá	10
 胰腸管吻合術	yí cháng guǎn wěn hé shù	10
 遺傳性並指症	yí chuán xìng bìng zhǐ zhèng	10
@@ -15168,7 +15168,7 @@ sort: by_weight
 陰囊蜂窩織炎	yīn náng fēng wō zhī yán	10
 陰囊睾丸手術	yīn náng gāo wán shǒu shù	10
 陰囊角化囊腫	yīn náng jiǎo huà náng zhǒng	10
-陰囊靜脈曲張	yīn náng jìng mài qǔ zhāng	10
+陰囊靜脈曲張	yīn náng jìng mài qū zhāng	10
 隱球菌性腦炎	yǐn qiú jūn xìng nǎo yán	10
 飲食性胃腸炎	yǐn shí xìng wèi cháng yán	10
 銀屑病關節炎	yín xiè bìng guān jié yán	10
@@ -15283,7 +15283,7 @@ sort: by_weight
 掌殘端修整術	zhǎng cán duān xiū zhěng shù	10
 掌長肌切取術	zhǎng cháng jī qiè qǔ shù	10
 掌骨良性腫瘤	zhǎng gǔ liáng xìng zhǒng liú	10
-掌骨頭間靜脈	zhǎng gǔ tóu jiān jìng mài	10
+掌骨頭間靜脈	zhǎng gǔ tou jiān jìng mài	10
 掌腱膜切除術	zhǎng jiàn mó qiē chú shù	10
 掌腱膜切開術	zhǎng jiàn mó qiē kāi shù	10
 掌筋膜攣縮症	zhǎng jīn mó luán suō zhèng	10
@@ -15323,7 +15323,7 @@ sort: by_weight
 直腸代膀胱術	zhí cháng dài páng guāng shù	10
 直腸惡性腫瘤	zhí cháng è xìng zhǒng liú	10
 直腸肛門手術	zhí cháng gāng mén shǒu shù	10
-直腸靜脈曲張	zhí cháng jìng mài qǔ zhāng	10
+直腸靜脈曲張	zhí cháng jìng mài qū zhāng	10
 直腸克隆氏病	zhí cháng kè lóng shì bìng	10
 直腸良性腫瘤	zhí cháng liáng xìng zhǒng liú	10
 直腸淋巴系統	zhí cháng lín bā xì tǒng	10
@@ -15345,9 +15345,9 @@ sort: by_weight
 蹠骨間神經瘤	zhí gǔ jiān shén jīng liú	10
 指骨良性腫瘤	zhǐ gǔ liáng xìng zhǒng liú	10
 趾骨良性腫瘤	zhǐ gǔ liáng xìng zhǒng liú	10
-蹠骨頭間靜脈	zhí gǔ tóu jiān jìng mài	10
-蹠骨頭截斷術	zhí gǔ tóu jié duàn shù	10
-蹠骨頭切除術	zhí gǔ tóu qiē chú shù	10
+蹠骨頭間靜脈	zhí gǔ tou jiān jìng mài	10
+蹠骨頭截斷術	zhí gǔ tou jié duàn shù	10
+蹠骨頭切除術	zhí gǔ tou qiē chú shù	10
 指關節成形術	zhǐ guān jié chéng xíng shù	10
 指關節緊縮術	zhǐ guān jié jǐn suō shù	10
 指關節鏡檢查	zhǐ guān jié jìng jiǎn chá	10
@@ -15385,7 +15385,7 @@ sort: by_weight
 支氣管內插管	zhī qì guǎn nèi chā guǎn	10
 支氣管內出血	zhī qì guǎn nèi chū xiě	10
 支氣管內麻醉	zhī qì guǎn nèi má zuì	10
-支氣管內臟瘻	zhī qì guǎn nèi zāng lòu	10
+支氣管內臟瘻	zhī qì guǎn nèi zàng lòu	10
 支氣管內注藥	zhī qì guǎn nèi zhù yào	10
 支氣管軟骨瘤	zhī qì guǎn ruǎn gǔ liú	10
 支氣管食管肌	zhī qì guǎn shí guǎn jī	10
@@ -15424,21 +15424,21 @@ sort: by_weight
 重大動物疫病	zhòng dà dòng wù yì bìng	10
 種痘性薔薇疹	zhòng dòu xìng qiáng wēi zhěn	10
 種痘樣水疱病	zhòng dòu yàng shuǐ pào bìng	10
-中毒性卟啉症	zhòng dú xìng bǔ lín zhèng	10
-中毒性膽管炎	zhòng dú xìng dǎn guǎn yán	10
-中毒性肺水腫	zhòng dú xìng fèi shuǐ zhǒng	10
-中毒性滑膜炎	zhòng dú xìng huá mó yán	10
-中毒性黃斑病	zhòng dú xìng huáng bān bìng	10
-中毒性脊髓病	zhòng dú xìng jǐ suǐ bìng	10
-中毒性結腸炎	zhòng dú xìng jié cháng yán	10
-中毒性精神病	zhòng dú xìng jīng shén bìng	10
-中毒性腦膜炎	zhòng dú xìng nǎo mó yán	10
-中毒性膿皮病	zhòng dú xìng nóng pí bìng	10
-中毒性皮膚疹	zhòng dú xìng pí fū zhěn	10
-中毒性神經病	zhòng dú xìng shén jīng bìng	10
-中毒性神經炎	zhòng dú xìng shén jīng yán	10
-中毒性胃腸炎	zhòng dú xìng wèi cháng yán	10
-中毒性心肌炎	zhòng dú xìng xīn jī yán	10
+中毒性卟啉症	zhōng dú xìng bǔ lín zhèng	10
+中毒性膽管炎	zhōng dú xìng dǎn guǎn yán	10
+中毒性肺水腫	zhōng dú xìng fèi shuǐ zhǒng	10
+中毒性滑膜炎	zhōng dú xìng huá mó yán	10
+中毒性黃斑病	zhōng dú xìng huáng bān bìng	10
+中毒性脊髓病	zhōng dú xìng jǐ suǐ bìng	10
+中毒性結腸炎	zhōng dú xìng jié cháng yán	10
+中毒性精神病	zhōng dú xìng jīng shén bìng	10
+中毒性腦膜炎	zhōng dú xìng nǎo mó yán	10
+中毒性膿皮病	zhōng dú xìng nóng pí bìng	10
+中毒性皮膚疹	zhōng dú xìng pí fū zhěn	10
+中毒性神經病	zhōng dú xìng shén jīng bìng	10
+中毒性神經炎	zhōng dú xìng shén jīng yán	10
+中毒性胃腸炎	zhōng dú xìng wèi cháng yán	10
+中毒性心肌炎	zhōng dú xìng xīn jī yán	10
 中耳癌切除術	zhōng ěr ái qiē chú shù	10
 中二的神經病	zhōng èr de shén jīng bìng	10
 中耳惡性腫瘤	zhōng ěr è xìng zhǒng liú	10
@@ -15714,7 +15714,7 @@ sort: by_weight
 白化病血小板病	bái huà bìng xuè xiǎo bǎn bìng	10
 白介素受體缺陷	bái jiè sù shòu tǐ quē xiàn	10
 白內障復明手術	bái nèi zhàng fù míng shǒu shù	10
-百日咳合併肺炎	bǎi rì hāi hé bìng fèi yán	10
+百日咳合併肺炎	bǎi rì ké hé bìng fèi yán	10
 白色毛結節菌病	bái sè máo jié jié jūn bìng	10
 白血病性關節病	bái xuè bìng xìng guān jié bìng	10
 白質灰質性腦病	bái zhì huī zhì xìng nǎo bìng	10
@@ -15795,14 +15795,14 @@ sort: by_weight
 鼻惡性黑色素瘤	bí è xìng hēi sè sù liú	10
 比格二氏綜合徵	bǐ gé èr shì zōng hé zhēng	10
 鼻骨閉合復位術	bí gǔ bì hé fù wèi shù	10
-鼻骨部分切除術	bí gǔ bù fèn qiē chú shù	10
+鼻骨部分切除術	bí gǔ bù fen qiē chú shù	10
 鼻骨骨折整復術	bí gǔ gǔ zhé zhěng fù shù	10
 鼻骨開放性骨折	bí gǔ kāi fàng xìng gǔ zhé	10
 鼻骨切開復位術	bí gǔ qiē kāi fù wèi shù	10
 鼻後滴流綜合徵	bí hòu dī liú zōng hé zhēng	10
 鼻後孔良性腫瘤	bí hòu kǒng liáng xìng zhǒng liú	10
 臂急性淋巴管炎	bì jí xìng lín bā guǎn yán	10
-鼻甲部分切除術	bí jiǎ bù fèn qiē chú shù	10
+鼻甲部分切除術	bí jiǎ bù fen qiē chú shù	10
 鼻甲激光燒灼術	bí jiǎ jī guāng shāo zhuó shù	10
 鼻甲射頻消融術	bí jiǎ shè pín xiāo róng shù	10
 鼻甲粘連分離術	bí jiǎ zhān lián fēn lí shù	10
@@ -15877,7 +15877,7 @@ sort: by_weight
 別赫捷列夫氏病	bié hè jié liè fū shì bìng	10
 別施二氏綜合徵	bié shī èr shì zōng hé zhēng	10
 髕骨病損切除術	bìn gǔ bìng sǔn qiē chú shù	10
-髕骨部分切除術	bìn gǔ bù fèn qiē chú shù	10
+髕骨部分切除術	bìn gǔ bù fen qiē chú shù	10
 髕骨前黏液囊炎	bìn gǔ qián nián yè náng yán	10
 髕骨全部切除術	bìn gǔ quán bù qiē chú shù	10
 髕骨軟骨軟化症	bìn gǔ ruǎn gǔ ruǎn huà zhèng	10
@@ -16044,7 +16044,7 @@ sort: by_weight
 成釉細胞牙肉瘤	chéng yòu xì bāo yá ròu liú	10
 尺側腕伸肌腱鞘	chǐ cè wàn shēn jī jiàn qiào	10
 遲發性尺神經炎	chí fā xìng chǐ shén jīng yán	10
-尺骨部分切除術	chǐ gǔ bù fèn qiē chú shù	10
+尺骨部分切除術	chǐ gǔ bù fen qiē chú shù	10
 尺骨開放性骨折	chǐ gǔ kāi fàng xìng gǔ zhé	10
 恥骨開放性骨折	chǐ gǔ kāi fàng xìng gǔ zhé	10
 尺骨取骨植骨術	chǐ gǔ qǔ gǔ zhí gǔ shù	10
@@ -16108,7 +16108,7 @@ sort: by_weight
 椎基底動脈硬化	chuí jī dǐ dòng mài yìng huà	10
 吹口哨狀脣畸形	chuī kǒu shào zhuàng chún jī xíng	10
 椎內靜脈叢盆部	chuí nèi jìng mài cóng pén bù	10
-垂體部分切除術	chuí tǐ bù fèn qiē chú shù	10
+垂體部分切除術	chuí tǐ bù fen qiē chú shù	10
 垂體蝶骨綜合徵	chuí tǐ dié gǔ zōng hé zhēng	10
 垂體功能減退症	chuí tǐ gōng néng jiǎn tuì zhèng	10
 垂體囊腫切除術	chuí tǐ náng zhǒng qiē chú shù	10
@@ -16151,7 +16151,7 @@ sort: by_weight
 脆性染色體檢查	cuì xìng rǎn sè tǐ jiǎn chá	10
 存餘卵巢切除術	cún yú luǎn cháo qiē chú shù	10
 大斑塊副銀屑病	dà bān kuài fù yín xiè bìng	10
-大腸部分切除術	dà cháng bù fèn qiē chú shù	10
+大腸部分切除術	dà cháng bù fen qiē chú shù	10
 大腸大腸吻合術	dà cháng dà cháng wěn hé shù	10
 大腸桿菌性肺炎	dà cháng gǎn jūn xìng fèi yán	10
 大腸固定至腹壁	dà cháng gù dìng zhì fù bì	10
@@ -16228,7 +16228,7 @@ sort: by_weight
 丹迪沃克綜合徵	dān dí wò kè zōng hé zhēng	10
 丹毒菌絲敗血病	dān dú jūn sī bài xuè bìng	10
 膽管病損切除術	dǎn guǎn bìng sǔn qiē chú shù	10
-膽管部分切除術	dǎn guǎn bù fèn qiē chú shù	10
+膽管部分切除術	dǎn guǎn bù fen qiē chú shù	10
 膽管空腸吻合術	dǎn guǎn kōng cháng wěn hé shù	10
 膽管囊腫切除術	dǎn guǎn náng zhǒng qiē chú shù	10
 膽管修補成形術	dǎn guǎn xiū bǔ chéng xíng shù	10
@@ -16239,7 +16239,7 @@ sort: by_weight
 單克隆球蛋白病	dān kè lóng qiú dàn bái bìng	10
 單孔腹腔鏡手術	dān kǒng fù qiāng jìng shǒu shù	10
 丹馬二氏綜合徵	dān mǎ èr shì zōng hé zhēng	10
-膽囊部分切除術	dǎn náng bù fèn qiē chú shù	10
+膽囊部分切除術	dǎn náng bù fen qiē chú shù	10
 膽囊膽管吻合術	dǎn náng dǎn guǎn wěn hé shù	10
 膽囊動脈結紮術	dǎn náng dòng mài jié zā shù	10
 膽囊肝管吻合術	dǎn náng gān guǎn wěn hé shù	10
@@ -16299,7 +16299,7 @@ sort: by_weight
 地方性甲狀腺腫	dì fāng xìng jiǎ zhuàng xiàn zhǒng	10
 骶副交感神經核	dǐ fù jiāo gǎn shén jīng hé	10
 低鈣腹膜透析液	dī gài fù mó tòu xī yè	10
-骶骨部分切除術	dǐ gǔ bù fèn qiē chú shù	10
+骶骨部分切除術	dǐ gǔ bù fen qiē chú shù	10
 骶骨開放性骨折	dǐ gǔ kāi fàng xìng gǔ zhé	10
 骶骨腫瘤栓塞術	dǐ gǔ zhǒng liú shuān sè shù	10
 低凝血酶原血癥	dī níng xuè méi yuán xuè zhèng	10
@@ -16561,7 +16561,7 @@ sort: by_weight
 非肺炎的軍團病	fēi fèi yán de jūn tuán bìng	10
 肺副球孢子菌病	fèi fù qiú bāo zǐ jūn bìng	10
 腓骨病損切除術	féi gǔ bìng sǔn qiē chú shù	10
-腓骨部分切除術	féi gǔ bù fèn qiē chú shù	10
+腓骨部分切除術	féi gǔ bù fen qiē chú shù	10
 非骨化性纖維瘤	fēi gǔ huà xìng xiān wéi liú	10
 腓骨肌代跟腱術	féi gǔ jī dài gēn jiàn shù	10
 腓骨開放性骨折	féi gǔ kāi fàng xìng gǔ zhé	10
@@ -16627,7 +16627,7 @@ sort: by_weight
 肺炎球菌性疾病	fèi yán qiú jūn xìng jí bìng	10
 肺炎衣原體肺炎	fèi yán yī yuán tǐ fèi yán	10
 肺炎支原體肺炎	fèi yán zhī yuán tǐ fèi yán	10
-肺葉部分切除術	fèi yè bù fèn qiē chú shù	10
+肺葉部分切除術	fèi yè bù fen qiē chú shù	10
 費伊二氏綜合徵	fèi yī èr shì zōng hé zhēng	10
 肺原發性淋巴瘤	fèi yuán fā xìng lín bā liú	10
 肺臟胸膜剝除術	fèi zàng xiōng mó bāo chú shù	10
@@ -16725,7 +16725,7 @@ sort: by_weight
 福福代斯二氏病	fú fú dài sī èr shì bìng	10
 弗蓋頓二氏手術	fú gài dùn èr shì shǒu shù	10
 附睾病損切除術	fù gāo bìng sǔn qiē chú shù	10
-附睾部分切除術	fù gāo bù fèn qiē chú shù	10
+附睾部分切除術	fù gāo bù fen qiē chú shù	10
 附睾精子肉芽腫	fù gāo jīng zǐ ròu yá zhǒng	10
 附睾囊腫切除術	fù gāo náng zhǒng qiē chú shù	10
 附睾腫瘤切除術	fù gāo zhǒng liú qiē chú shù	10
@@ -16869,7 +16869,7 @@ sort: by_weight
 感染切口擴創術	gǎn rǎn qiē kǒu kuò chuàng shù	10
 感染性唇部皮炎	gǎn rǎn xìng chún bù pí yán	10
 感染性心內膜炎	gǎn rǎn xìng xīn nèi mó yán	10
-感染中毒性腦病	gǎn rǎn zhòng dú xìng nǎo bìng	10
+感染中毒性腦病	gǎn rǎn zhōng dú xìng nǎo bìng	10
 肝輸注泵安置術	gān shū zhù bèng ān zhì shù	10
 肝素輔因子測定	gān sù fǔ yīn zǐ cè dìng	10
 肝糖原貯積症病	gān táng yuán zhù jī zhèng bìng	10
@@ -16886,18 +16886,29 @@ sort: by_weight
 肛腸病混合痔病	gāng cháng bìng hùn hé zhì bìng	10
 肛管皮膚移植術	gāng guǎn pí fū yí zhí shù	10
 肛管缺損修補術	gāng guǎn quē sǔn xiū bǔ shù	10
+肛括約肌撕裂傷	gāng kuò yuē jī sī liè shāng	10
+肛門閉鎖會陰瘻	gāng mén bì suǒ huì yīn lòu	10
 肛門閉鎖減壓術	gāng mén bì suǒ jiǎn yā shù	10
+肛門閉鎖尿道瘻	gāng mén bì suǒ niào dào lòu	10
+肛門閉鎖前庭瘻	gāng mén bì suǒ qián tíng lòu	10
 肛門閉鎖修復術	gāng mén bì suǒ xiū fù shù	10
+肛門閉鎖陰道瘻	gāng mén bì suǒ yīn dào lòu	10
 肛門病損切除術	gāng mén bìng sǔn qiē chú shù	10
 肛門隔膜切開術	gāng mén gé mó qiē kāi shù	10
 肛門活組織檢查	gāng mén huó zǔ zhī jiǎn chá	10
+肛門及外生殖器	gāng mén jí wài shēng zhí qì	10
+肛門括約肌失禁	gāng mén kuò yuē jī shī jìn	10
+肛門括約肌松馳	gāng mén kuò yuē jī sōng chí	10
 肛門裂傷縫合術	gāng mén liè shāng féng hé shù	10
+肛門淋菌球感染	gāng mén lín jùn qiú gǎn rǎn	10
 肛門瘻管閉合術	gāng mén lòu guǎn bì hé shù	10
+肛門內外括約肌	gāng mén nèi wài kuò yuē jī	10
 肛門內痔枯痔術	gāng mén nèi zhì kū zhì shù	10
 肛門旁皮下膿腫	gāng mén páng pí xià nóng zhǒng	10
 肛門皮膚原位癌	gāng mén pí fū yuán wèi ái	10
 肛門生殖器皰疹	gāng mén shēng zhí qì pào zhěn	10
 肛門脫垂復位術	gāng mén tuō chuí fù wèi shù	10
+肛門衣原體感染	gāng mén yī yuán tǐ gǎn rǎn	10
 肛門腫瘤切除術	gāng mén zhǒng liú qiē chú shù	10
 肛門腫物切除術	gāng mén zhǒng wù qiē chú shù	10
 肛旁竇道切除術	gāng páng dòu dào qiē chú shù	10
@@ -16919,7 +16930,7 @@ sort: by_weight
 睾丸表皮樣囊腫	gāo wán biǎo pí yàng náng zhǒng	10
 睾丸病害切除術	gāo wán bìng hài qiē chú shù	10
 睾丸病損切除術	gāo wán bìng sǔn qiē chú shù	10
-睾丸部分切除術	gāo wán bù fèn qiē chú shù	10
+睾丸部分切除術	gāo wán bù fen qiē chú shù	10
 睾丸惡性淋巴瘤	gāo wán è xìng lín bā liú	10
 睾丸惡性胚胎瘤	gāo wán è xìng pēi tāi liú	10
 睾丸間質細胞瘤	gāo wán jiān zhì xì bāo liú	10
@@ -17012,7 +17023,7 @@ sort: by_weight
 宮頸癌前期病變	gōng jǐng ái qián qī bìng biàn	10
 宮頸閉鎖切開術	gōng jǐng bì suǒ qiē kāi shù	10
 宮頸病害切除術	gōng jǐng bìng hài qiē chú shù	10
-宮頸部分切除術	gōng jǐng bù fèn qiē chú shù	10
+宮頸部分切除術	gōng jǐng bù fen qiē chú shù	10
 宮頸殘端切除術	gōng jǐng cán duān qiē chú shù	10
 宮頸殘體切除術	gōng jǐng cán tǐ qiē chú shù	10
 宮頸椎形切除術	gōng jǐng chuí xíng qiē chú shù	10
@@ -17103,7 +17114,7 @@ sort: by_weight
 股內收肌松解術	gǔ nèi shōu jī sōng jiě shù	10
 骨膿腫病灶清除	gǔ nóng zhǒng bìng zào qīng chú	10
 骨盆病損切除術	gǔ pén bìng sǔn qiē chú shù	10
-骨盆部分切除術	gǔ pén bù fèn qiē chú shù	10
+骨盆部分切除術	gǔ pén bù fen qiē chú shù	10
 骨盆骨良性腫瘤	gǔ pén gǔ liáng xìng zhǒng liú	10
 骨盆截骨延長術	gǔ pén jié gǔ yán cháng shù	10
 骨盆結核刮除術	gǔ pén jié hé guā chú shù	10
@@ -17249,7 +17260,7 @@ sort: by_weight
 黑威二氏綜合徵	hēi wēi èr shì zōng hé zhēng	10
 亨丁頓氏舞蹈症	hēng dīng dùn shì wǔ dǎo zhèng	10
 橫膈病損切除術	héng gé bìng sǔn qiē chú shù	10
-橫膈部分切除術	héng gé bù fèn qiē chú shù	10
+橫膈部分切除術	héng gé bù fen qiē chú shù	10
 橫膈裂傷縫合術	héng gé liè shāng féng hé shù	10
 橫膈腫瘤切除術	héng gé zhǒng liú qiē chú shù	10
 橫結腸惡性腫瘤	héng jié cháng è xìng zhǒng liú	10
@@ -17371,7 +17382,7 @@ sort: by_weight
 黃斑破孔填塞術	huáng bān pò kǒng tián sè shù	10
 黃斑下膜取出術	huáng bān xià mó qǔ chū shù	10
 荒東二氏綜合徵	huāng dōng èr shì zōng hé zhēng	10
-迴腸部分切除術	huí cháng bù fèn qiē chú shù	10
+迴腸部分切除術	huí cháng bù fen qiē chú shù	10
 迴腸側側吻合術	huí cháng cè cè wěn hé shù	10
 迴腸代膀胱造影	huí cháng dài páng guāng zào yǐng	10
 迴腸代輸尿管術	huí cháng dài shū niào guǎn shù	10
@@ -17602,8 +17613,8 @@ sort: by_weight
 急性硬膜外血腫	jí xìng yìng mó wài xuè zhǒng	10
 急性硬膜下血腫	jí xìng yìng mó xià xuè zhǒng	10
 急性增殖腺體炎	jí xìng zēng zhí xiàn tǐ yán	10
-急性中毒性腦病	jí xìng zhòng dú xìng nǎo bìng	10
-急性中毒性腦炎	jí xìng zhòng dú xìng nǎo yán	10
+急性中毒性腦病	jí xìng zhōng dú xìng nǎo bìng	10
+急性中毒性腦炎	jí xìng zhōng dú xìng nǎo yán	10
 急性重症心肌炎	jí xìng zhòng zhèng xīn jī yán	10
 急性重症胰腺炎	jí xìng zhòng zhèng yí xiàn yán	10
 急性子宮內膜炎	jí xìng zi gōng nèi mó yán	10
@@ -17750,7 +17761,7 @@ sort: by_weight
 膠原病性神經炎	jiāo yuán bìng xìng shén jīng yán	10
 膠質惡性細胞瘤	jiāo zhì è xìng xì bāo liú	10
 結腸病損切除術	jié cháng bìng sǔn qiē chú shù	10
-結腸部分切除術	jié cháng bù fèn qiē chú shù	10
+結腸部分切除術	jié cháng bù fen qiē chú shù	10
 結腸次全切除術	jié cháng cì quán qiē chú shù	10
 結腸惡性淋巴瘤	jié cháng è xìng lín bā liú	10
 結腸腹壁造口術	jié cháng fù bì zào kǒu shù	10
@@ -17840,7 +17851,7 @@ sort: by_weight
 經腹胃鏡檢查術	jīng fù wèi jìng jiǎn chá shù	10
 經宮腔鏡取環術	jīng gōng qiāng jìng qǔ huán shù	10
 脛骨病損切除術	jìng gǔ bìng sǔn qiē chú shù	10
-脛骨部分切除術	jìng gǔ bù fèn qiē chú shù	10
+脛骨部分切除術	jìng gǔ bù fen qiē chú shù	10
 脛骨側黏液囊炎	jìng gǔ cè nián yè náng yán	10
 脛骨高位截骨術	jìng gǔ gāo wèi jié gǔ shù	10
 脛骨骨母細胞瘤	jìng gǔ gǔ mǔ xì bāo liú	10
@@ -17852,6 +17863,7 @@ sort: by_weight
 脛骨上端截骨術	jìng gǔ shàng duān jié gǔ shù	10
 脛骨上段截肢術	jìng gǔ shàng duàn jié zhī shù	10
 脛骨上端切骨術	jìng gǔ shàng duān qiè gǔ shù	10
+經行情志異常病	jīng háng qíng zhì yì cháng bìng	10
 脛後肌代跟腱術	jìng hòu jī dài gēn jiàn shù	10
 脛後肌腱吻合術	jìng hòu jī jiàn wěn hé shù	10
 脛後神經松解術	jìng hòu shén jīng sōng jiě shù	10
@@ -17878,10 +17890,10 @@ sort: by_weight
 靜脈泌尿系造影	jìng mài mì niào xì zào yǐng	10
 靜脈切開插管術	jìng mài qiē kāi chā guǎn shù	10
 靜脈切開置管術	jìng mài qiē kāi zhì guǎn shù	10
-靜脈曲張結紮術	jìng mài qǔ zhāng jié zā shù	10
-靜脈曲張性潰瘍	jìng mài qǔ zhāng xìng kuì yáng	10
-靜脈曲張性皮炎	jìng mài qǔ zhāng xìng pí yán	10
-靜脈曲張綜合徵	jìng mài qǔ zhāng zōng hé zhēng	10
+靜脈曲張結紮術	jìng mài qū zhāng jié zā shù	10
+靜脈曲張性潰瘍	jìng mài qū zhāng xìng kuì yáng	10
+靜脈曲張性皮炎	jìng mài qū zhāng xìng pí yán	10
+靜脈曲張綜合徵	jìng mài qū zhāng zōng hé zhēng	10
 靜脈腎盂造影術	jìng mài shèn yú zào yǐng shù	10
 靜脈血栓栓塞症	jìng mài xuè shuān shuān sè zhèng	10
 靜脈血氧飽和度	jìng mài xuè yǎng bǎo hé dù	10
@@ -17928,13 +17940,12 @@ sort: by_weight
 精索粘連鬆懈術	jīng suǒ zhān lián sōng xiè shù	10
 精索腫物切除術	jīng suǒ zhǒng wù qiē chú shù	10
 晶體鐵鏽沉着症	jīng tǐ tiě xiù chén zhuó zhèng	10
-莖突部分切除術	jīng tū bù fèn qiē chú shù	10
+莖突部分切除術	jīng tū bù fen qiē chú shù	10
 莖突過長綜合徵	jīng tū guò cháng zōng hé zhēng	10
 頸外側淺淋巴結	jǐng wài cè qiǎn lín bā jié	10
 頸外動脈結紮術	jǐng wài dòng mài jié zā shù	10
 頸外靜脈靜脈瘤	jǐng wài jìng mài jìng mài liú	10
 頸項開放性傷口	jǐng xiàng kāi fàng xìng shāng kǒu	10
-經行情志異常病	jīng xíng qíng zhì yì cháng bìng	10
 經行乳房脹痛病	jīng xíng rǔ fáng zhàng tòng bìng	10
 經胸膈疝修補術	jīng xiōng gé shàn xiū bǔ shù	10
 經胸剖腹探查術	jīng xiōng pōu fù tàn chá shù	10
@@ -17960,7 +17971,7 @@ sort: by_weight
 頸總動脈造影術	jǐng zǒng dòng mài zào yǐng shù	10
 經足中部截斷術	jīng zú zhōng bù jié duàn shù	10
 酒精戒斷綜合徵	jiǔ jīng jiè duàn zōng hé zhēng	10
-酒精中毒性腦病	jiǔ jīng zhòng dú xìng nǎo bìng	10
+酒精中毒性腦病	jiǔ jīng zhōng dú xìng nǎo bìng	10
 酒渣鼻樣結核疹	jiǔ zhā bí yàng jié hé zhěn	10
 居阿二氏綜合徵	jū ā èr shì zōng hé zhēng	10
 局部迴路神經元	jú bù huí lù shén jīng yuán	10
@@ -18069,7 +18080,7 @@ sort: by_weight
 頦下腫物切除術	kē xià zhǒng wù qiē chú shù	10
 克雅二氏綜合徵	kè yǎ èr shì zōng hé zhēng	10
 肯卡二氏綜合徵	kěn kǎ èr shì zōng hé zhēng	10
-空腸部分切除術	kōng cháng bù fèn qiē chú shù	10
+空腸部分切除術	kōng cháng bù fen qiē chú shù	10
 空腸側側吻合術	kōng cháng cè cè wěn hé shù	10
 空腸穿孔修補術	kōng cháng chuān kǒng xiū bǔ shù	10
 空腸迴腸旁路術	kōng cháng huí cháng páng lù shù	10
@@ -18101,9 +18112,13 @@ sort: by_weight
 口腔病害切除術	kǒu qiāng bìng hài qiē chú shù	10
 口腔病損切除術	kǒu qiāng bìng sǔn qiē chú shù	10
 口腔關節病檢查	kǒu qiāng guān jié bìng jiǎn chá	10
+口腔關節病治療	kǒu qiāng guān jié bìng zhì liáo	10
 口腔頜面部囊腫	kǒu qiāng hé miàn bù náng zhǒng	10
 口腔頜面部腫瘤	kǒu qiāng hé miàn bù zhǒng liú	10
+口腔頜面解剖學	kǒu qiāng hé miàn jiě pōu xué	10
+口腔解剖生理學	kǒu qiāng jiě pōu shēng lǐ xué	10
 口腔開放性傷口	kǒu qiāng kāi fàng xìng shāng kǒu	10
+口腔麻醉注射器	kǒu qiāng má zuì zhù shè qì	10
 口腔囊腫摘除術	kǒu qiāng náng zhǒng zhāi chú shù	10
 口腔內淋巴管瘤	kǒu qiāng nèi lín bā guǎn liú	10
 口腔黏膜白斑病	kǒu qiāng nián mó bái bān bìng	10
@@ -18112,7 +18127,10 @@ sort: by_weight
 口腔黏膜移植術	kǒu qiāng nián mó yí zhí shù	10
 口腔黏液腺囊腫	kǒu qiāng nián yè xiàn náng zhǒng	10
 口腔前庭成形術	kǒu qiāng qián tíng chéng xíng shù	10
+口腔體腔攝影機	kǒu qiāng tǐ qiāng shè yǐng jī	10
+口腔線一次成像	kǒu qiāng xiàn yí cì chéng xiàng	10
 口腔異物取出術	kǒu qiāng yì wù qǔ chū shù	10
+口腔正畸點焊機	kǒu qiāng zhèng jī diǎn hàn jī	10
 口下頜耳綜合徵	kǒu xià hé ěr zōng hé zhēng	10
 庫阿加萊綜合徵	kù ā jiā lái zōng hé zhēng	10
 庫波史三氏手術	kù bō shǐ sān shì shǒu shù	10
@@ -18200,7 +18218,7 @@ sort: by_weight
 類風濕性血管炎	lèi fēng shī xìng xuè guǎn yán	10
 類風濕因子測定	lèi fēng shī yīn zǐ cè dìng	10
 雷夫敘姆綜合徵	léi fū xù mǔ zōng hé zhēng	10
-肋骨部分切除術	lèi gǔ bù fèn qiē chú shù	10
+肋骨部分切除術	lèi gǔ bù fen qiē chú shù	10
 肋骨骨膜剝脫術	lèi gǔ gǔ mó bāo tuō shù	10
 肋骨橫突切除術	lèi gǔ héng tū qiē chú shù	10
 肋骨局部切除術	lèi gǔ jú bù qiē chú shù	10
@@ -18230,7 +18248,7 @@ sort: by_weight
 雷塞二氏綜合徵	léi sāi èr shì zōng hé zhēng	10
 淚腺病害切除術	lèi xiàn bìng hài qiē chú shù	10
 淚腺病損切除術	lèi xiàn bìng sǔn qiē chú shù	10
-淚腺部分切除術	lèi xiàn bù fèn qiē chú shù	10
+淚腺部分切除術	lèi xiàn bù fen qiē chú shù	10
 淚腺活組織檢查	lèi xiàn huó zǔ zhī jiǎn chá	10
 淚腺腫瘤切除術	lèi xiàn zhǒng liú qiē chú shù	10
 類脂蛋白沉着症	lèi zhī dàn bái chén zhuó zhèng	10
@@ -18339,7 +18357,7 @@ sort: by_weight
 顱底開放性骨折	lú dǐ kāi fàng xìng gǔ zhé	10
 顱底腫瘤切除術	lú dǐ zhǒng liú qiē chú shù	10
 顱骨病損切除術	lú gǔ bìng sǔn qiē chú shù	10
-顱骨部分切除術	lú gǔ bù fèn qiē chú shù	10
+顱骨部分切除術	lú gǔ bù fen qiē chú shù	10
 顱骨骨瓣修正術	lú gǔ gǔ bàn xiū zhèng shù	10
 顱骨骨瘤切除術	lú gǔ gǔ liú qiē chú shù	10
 顱骨骨折復位術	lú gǔ gǔ zhé fù wèi shù	10
@@ -18389,7 +18407,7 @@ sort: by_weight
 路易氏體失智症	lù yì shì tǐ shī zhì zhèng	10
 顱周圍神經損傷	lú zhōu wéi shén jīng sǔn shāng	10
 卵巢病損切除術	luǎn cháo bìng sǔn qiē chú shù	10
-卵巢部分切除術	luǎn cháo bù fèn qiē chú shù	10
+卵巢部分切除術	luǎn cháo bù fen qiē chú shù	10
 卵巢抽吸活檢術	luǎn cháo chōu xī huó jiǎn shù	10
 卵巢穿刺抽液術	luǎn cháo chuān cì chōu yè shù	10
 卵巢單純縫合術	luǎn cháo dān chún féng hé shù	10
@@ -18591,7 +18609,7 @@ sort: by_weight
 面膈神經吻合術	miàn gé shén jīng wěn hé shù	10
 面骨病害切除術	miàn gǔ bìng hài qiē chú shù	10
 面骨病竈清除術	miàn gǔ bìng zào qīng chú shù	10
-面骨部分切除術	miàn gǔ bù fèn qiē chú shù	10
+面骨部分切除術	miàn gǔ bù fen qiē chú shù	10
 面骨死骨切除術	miàn gǔ sǐ gǔ qiē chú shù	10
 面骨死骨取出術	miàn gǔ sǐ gǔ qǔ chū shù	10
 面頰腫塊切除術	miàn jiá zhǒng kuài qiē chú shù	10
@@ -18620,7 +18638,7 @@ sort: by_weight
 拇指植骨延長術	mǔ zhǐ zhí gǔ yán cháng shù	10
 納爾遜氏綜合徵	nà ěr xùn shì zōng hé zhēng	10
 奈澤洛夫綜合徵	nài zé luò fū zōng hé zhēng	10
-難梳頭髮綜合徵	nán shū tóu fā zōng hé zhēng	10
+難梳頭髮綜合徵	nán shū tóu fa zōng hé zhēng	10
 男性的精子質量	nán xìng de jīng zǐ zhì liàng	10
 男性骨質疏鬆症	nán xìng gǔ zhì shū sōng zhèng	10
 男性假兩性畸形	nán xìng jiǎ liǎng xìng jī xíng	10
@@ -18650,7 +18668,7 @@ sort: by_weight
 腦膜膨出還納術	nǎo mó péng chū hái nà shù	10
 腦膜膨出修補術	nǎo mó péng chū xiū bǔ shù	10
 腦膜血管結紮術	nǎo mó xuè guǎn jié zā shù	10
-腦膜炎球菌血癥	nǎo mó yán qiú jūn xuè zhèng	10
+腦膜炎球菌血癥	nǎo mó yán qiú jūn xiě zhèng	10
 腦膜腫瘤切除術	nǎo mó zhǒng liú qiē chú shù	10
 腦腦膜瘤切除術	nǎo nǎo mó liú qiē chú shù	10
 腦內血腫清除術	nǎo nèi xuè zhǒng qīng chú shù	10
@@ -18732,7 +18750,7 @@ sort: by_weight
 尿道閉合壓力圖	niào dào bì hé yā lì tú	10
 尿道病害切除術	niào dào bìng hài qiē chú shù	10
 尿道病損切除術	niào dào bìng sǔn qiē chú shù	10
-尿道部分切除術	niào dào bù fèn qiē chú shù	10
+尿道部分切除術	niào dào bù fen qiē chú shù	10
 尿道海綿體白膜	niào dào hǎi mián tǐ bái mó	10
 尿道海綿體小梁	niào dào hǎi mián tǐ xiǎo liáng	10
 尿道會陰造口術	niào dào huì yīn zào kǒu shù	10
@@ -18796,7 +18814,7 @@ sort: by_weight
 尿轉鐵蛋白測定	niào zhuǎn tiě dàn bái cè dìng	10
 顳部病損切除術	niè bù bìng sǔn qiē chú shù	10
 顳部腫物切除術	niè bù zhǒng wù qiē chú shù	10
-顳骨部分切除術	niè gǔ bù fèn qiē chú shù	10
+顳骨部分切除術	niè gǔ bù fen qiē chú shù	10
 顳骨次全切除術	niè gǔ cì quán qiē chú shù	10
 顳骨開放性骨折	niè gǔ kāi fàng xìng gǔ zhé	10
 顳頜關節成形術	niè hé guān jié chéng xíng shù	10
@@ -18864,7 +18882,7 @@ sort: by_weight
 排泄性膀胱造影	pái xiè xìng páng guāng zào yǐng	10
 袢式結腸造口術	pàn shì jié cháng zào kǒu shù	10
 膀胱病損切除術	páng guāng bìng sǔn qiē chú shù	10
-膀胱部分切除術	páng guāng bù fèn qiē chú shù	10
+膀胱部分切除術	páng guāng bù fen qiē chú shù	10
 膀胱腸瘻修補術	páng guāng cháng lòu xiū bǔ shù	10
 膀胱穿刺造瘻術	páng guāng chuān cì zào lòu shù	10
 膀胱穿刺針滅菌	páng guāng chuān cì zhēn miè jūn	10
@@ -19084,7 +19102,7 @@ sort: by_weight
 器質性精神障礙	qì zhì xìng jīng shén zhàng ài	10
 器質性腦綜合徵	qì zhì xìng nǎo zōng hé zhēng	10
 髂動脈後輸尿管	qià dòng mài hòu shū niào guǎn	10
-髂骨部分切除術	qià gǔ bù fèn qiē chú shù	10
+髂骨部分切除術	qià gǔ bù fen qiē chú shù	10
 髂骨動脈成型術	qià gǔ dòng mài chéng xíng shù	10
 髂骨取骨植骨術	qià gǔ qǔ gǔ zhí gǔ shù	10
 髂骨緻密性骨炎	qià gǔ zhì mì xìng gǔ yán	10
@@ -19148,7 +19166,7 @@ sort: by_weight
 腔隙中間淋巴結	qiāng xì zhōng jiān lín bā jié	10
 橋本氏甲狀腺炎	qiáo běn shì jiǎ zhuàng xiàn yán	10
 橋本式甲狀腺炎	qiáo běn shì jiǎ zhuàng xiàn yán	10
-鞘膜部分切除術	qiào mó bù fèn qiē chú shù	10
+鞘膜部分切除術	qiào mó bù fen qiē chú shù	10
 鞘膜穿刺抽液術	qiào mó chuān cì chōu yè shù	10
 鞘膜積液切除術	qiào mó jī yè qiē chú shù	10
 鞘膜囊腫切除術	qiào mó náng zhǒng qiē chú shù	10
@@ -19201,7 +19219,7 @@ sort: by_weight
 顴弓骨折復位術	quán gōng gǔ zhé fù wèi shù	10
 顴弓截骨縮小術	quán gōng jié gǔ suō xiǎo shù	10
 犬鉤端螺旋體病	quǎn gōu duān luó xuán tǐ bìng	10
-顴骨部分切除術	quán gǔ bù fèn qiē chú shù	10
+顴骨部分切除術	quán gǔ bù fen qiē chú shù	10
 顴骨開放性骨折	quán gǔ kāi fàng xìng gǔ zhé	10
 顴骨顴弓成型術	quán gǔ quán gōng chéng xíng shù	10
 顴骨腫塊切除術	quán gǔ zhǒng kuài qiē chú shù	10
@@ -19292,12 +19310,12 @@ sort: by_weight
 妊娠合併心臟病	rèn shēn hé bìng xīn zàng bìng	10
 妊娠急性脂肪肝	rèn shēn jí xìng zhī fáng gān	10
 妊娠期宮腔感染	rèn shēn qī gōng qiāng gǎn rǎn	10
-妊娠期靜脈曲張	rèn shēn qī jìng mài qǔ zhāng	10
+妊娠期靜脈曲張	rèn shēn qī jìng mài qū zhāng	10
 妊娠期尿道感染	rèn shēn qī niào dào gǎn rǎn	10
 妊娠丘疹性皮炎	rèn shēn qiū zhěn xìng pí yán	10
 妊娠試驗假陽性	rèn shēn shì yàn jiǎ yáng xìng	10
 妊娠糖尿病患者	rèn shēn táng niào bìng huàn zhě	10
-妊娠中毒性紅斑	rèn shēn zhòng dú xìng hóng bān	10
+妊娠中毒性紅斑	rèn shēn zhōng dú xìng hóng bān	10
 人獸共患傳染病	rén shòu gòng huàn chuán rǎn bìng	10
 人為甲狀腺毒症	rén wéi jiǎ zhuàng xiàn dú zhèng	10
 任意皮瓣形成術	rèn yì pí bàn xíng chéng shù	10
@@ -19309,7 +19327,7 @@ sort: by_weight
 冗餘縮寫綜合徵	rǒng yú suō xiě zōng hé zhēng	10
 肉輪熱阻血瘀證	ròu lún rè zǔ xuè yū zhèng	10
 乳兒肝炎綜合徵	rǔ ér gān yán zōng hé zhēng	10
-乳房部分切除術	rǔ fáng bù fèn qiē chú shù	10
+乳房部分切除術	rǔ fáng bù fen qiē chú shù	10
 乳房次全切除術	rǔ fáng cì quán qiē chú shù	10
 乳房導管原位癌	rǔ fáng dǎo guǎn yuán wèi ái	10
 乳房改良根治術	rǔ fáng gǎi liáng gēn zhì shù	10
@@ -19365,7 +19383,7 @@ sort: by_weight
 乳突腫瘤切除術	rǔ tū zhǒng liú qiē chú shù	10
 乳腺表皮樣囊腫	rǔ xiàn biǎo pí yàng náng zhǒng	10
 乳腺病損切除術	rǔ xiàn bìng sǔn qiē chú shù	10
-乳腺部分切除術	rǔ xiàn bù fèn qiē chú shù	10
+乳腺部分切除術	rǔ xiàn bù fen qiē chú shù	10
 乳腺單純切除術	rǔ xiàn dān chún qiē chú shù	10
 乳腺導管造影術	rǔ xiàn dǎo guǎn zào yǐng shù	10
 乳腺惡性腫瘤史	rǔ xiàn è xìng zhǒng liú shǐ	10
@@ -19395,7 +19413,7 @@ sort: by_weight
 鰓裂腫物切除術	sāi liè zhǒng wù qiē chú shù	10
 塞隆風濕軟膠嚇	sāi lóng fēng shī ruǎn jiāo xià	10
 腮腺病損切除術	sāi xiàn bìng sǔn qiē chú shù	10
-腮腺部分切除術	sāi xiàn bù fèn qiē chú shù	10
+腮腺部分切除術	sāi xiàn bù fen qiē chú shù	10
 腮腺聯合根治術	sāi xiàn lián hé gēn zhì shù	10
 腮腺淺葉切除術	sāi xiàn qiǎn yè qiē chú shù	10
 腮腺同位素檢查	sāi xiàn tóng wèi sù jiǎn chá	10
@@ -19444,7 +19462,7 @@ sort: by_weight
 沙眼性角膜潰瘍	shā yǎn xìng jiǎo mó kuì yáng	10
 沙眼性眼乾燥症	shā yǎn xìng yǎn gān zào zhèng	10
 篩竇病損切除術	shāi dòu bìng sǔn qiē chú shù	10
-篩竇部分切除術	shāi dòu bù fèn qiē chú shù	10
+篩竇部分切除術	shāi dòu bù fen qiē chú shù	10
 篩竇囊腫切除術	shāi dòu náng zhǒng qiē chú shù	10
 篩竇腫物切除術	shāi dòu zhǒng wù qiē chú shù	10
 篩前神經切斷術	shāi qián shén jīng qiē duàn shù	10
@@ -19512,7 +19530,7 @@ sort: by_weight
 舌齶弓惡性腫瘤	shé è gōng è xìng zhǒng liú	10
 舌腹面惡性腫瘤	shé fù miàn è xìng zhǒng liú	10
 舌根治性切除術	shé gēn zhì xìng qiē chú shù	10
-舌骨部分切除術	shé gǔ bù fèn qiē chú shù	10
+舌骨部分切除術	shé gǔ bù fen qiē chú shù	10
 舌骨上頸清掃術	shé gǔ shàng jǐng qīng sǎo shù	10
 舌骨下嚥切開術	shé gǔ xià yàn qiē kāi shù	10
 舌頜突擊切除術	shé hé tū jī qiē chú shù	10
@@ -19609,7 +19627,7 @@ sort: by_weight
 深血栓性靜脈炎	shēn xuè shuān xìng jìng mài yán	10
 腎炎腎小球腎炎	shèn yán shèn xiǎo qiú shèn yán	10
 腎異種組織腫瘤	shèn yì zhǒng zǔ zhī zhǒng liú	10
-腎盂部分切除術	shèn yú bù fèn qiē chú shù	10
+腎盂部分切除術	shèn yú bù fen qiē chú shù	10
 腎盂根治切除術	shèn yú gēn zhì qiē chú shù	10
 腎盂靜脈造影術	shèn yú jìng mài zào yǐng shù	10
 腎盂鱗狀細胞癌	shèn yú lín zhuàng xì bāo ái	10
@@ -19633,7 +19651,7 @@ sort: by_weight
 腎周圍粘連松解	shèn zhōu wéi zhān lián sōng jiě	10
 腎綜合徵出血熱	shèn zōng hé zhēng chū xiě rè	10
 聲帶病損切除術	shēng dài bìng sǔn qiē chú shù	10
-聲帶部分切除術	shēng dài bù fèn qiē chú shù	10
+聲帶部分切除術	shēng dài bù fen qiē chú shù	10
 聲帶惡性肉芽腫	shēng dài è xìng ròu yá zhǒng	10
 聲帶結節切除術	shēng dài jié jié qiē chú shù	10
 聲帶外移固定術	shēng dài wài yí gù dìng shù	10
@@ -19672,7 +19690,7 @@ sort: by_weight
 食管鋇餐造影術	shí guǎn bèi cān zào yǐng shù	10
 食管閉鎖造瘻術	shí guǎn bì suǒ zào lòu shù	10
 食管病損切除術	shí guǎn bìng sǔn qiē chú shù	10
-食管部分切除術	shí guǎn bù fèn qiē chú shù	10
+食管部分切除術	shí guǎn bù fen qiē chú shù	10
 食管腸上皮化生	shí guǎn cháng shàng pí huà shēng	10
 食管叢神經損傷	shí guǎn cóng shén jīng sǔn shāng	10
 食管腐蝕性灼傷	shí guǎn fǔ shí xìng zhuó shāng	10
@@ -19799,7 +19817,7 @@ sort: by_weight
 雙腔支氣管導管	shuāng qiāng zhī qì guǎn dǎo guǎn	10
 雙球菌性腦膜炎	shuāng qiú jūn xìng nǎo mó yán	10
 雙胎輸血綜合徵	shuāng tāi shū xuè zōng hé zhēng	10
-雙相情緒障礙症	shuāng xiāng qíng xù zhàng ài zhèng	10
+雙相情緒障礙症	shuāng xiàng qíng xù zhàng ài zhèng	10
 水痘後腦脊髓炎	shuǐ dòu hòu nǎo jǐ suǐ yán	10
 水毒凌心犯肺證	shuǐ dú líng xīn fàn fèi zhèng	10
 水輪氣虛血少證	shuǐ lún qì xū xuè shǎo zhèng	10
@@ -19981,7 +19999,7 @@ sort: by_weight
 外路小梁切開術	wài lù xiǎo liáng qiē kāi shù	10
 外傷性表皮囊腫	wài shāng xìng biǎo pí náng zhǒng	10
 外陰病損切除術	wài yīn bìng sǔn qiē chú shù	10
-外陰部分切除術	wài yīn bù fèn qiē chú shù	10
+外陰部分切除術	wài yīn bù fen qiē chú shù	10
 外陰單純切除術	wài yīn dān chún qiē chú shù	10
 外陰竇道切除術	wài yīn dòu dào qiē chú shù	10
 外陰根治切除術	wài yīn gēn zhì qiē chú shù	10
@@ -20032,7 +20050,7 @@ sort: by_weight
 完全臀位牽引術	wán quán tún wèi qiān yǐn shù	10
 腕橈關節融合術	wàn ráo guān jié róng hé shù	10
 網膜病損切除術	wǎng mó bìng sǔn qiē chú shù	10
-網膜部分切除術	wǎng mó bù fèn qiē chú shù	10
+網膜部分切除術	wǎng mó bù fen qiē chú shù	10
 網膜惡性間皮瘤	wǎng mó è xìng jiān pí liú	10
 網織紅細胞計數	wǎng zhī hóng xì bāo jì shù	10
 網狀色素失禁症	wǎng zhuàng sè sù shī jìn zhèng	10
@@ -20229,7 +20247,7 @@ sort: by_weight
 小腸病害切除術	xiǎo cháng bìng hài qiē chú shù	10
 小腸病損切除術	xiǎo cháng bìng sǔn qiē chú shù	10
 小腸病灶切除術	xiǎo cháng bìng zào qiē chú shù	10
-小腸部分切除術	xiǎo cháng bù fèn qiē chú shù	10
+小腸部分切除術	xiǎo cháng bù fen qiē chú shù	10
 小腸側側吻合術	xiǎo cháng cè cè wěn hé shù	10
 小腸穿孔修補術	xiǎo cháng chuān kǒng xiū bǔ shù	10
 小腸大腸吻合術	xiǎo cháng dà cháng wěn hé shù	10
@@ -20294,7 +20312,7 @@ sort: by_weight
 斜疝高位結紮術	xié shàn gāo wèi jié zā shù	10
 泄殖腔孔源性癌	xiè zhí qiāng kǒng yuán xìng ái	10
 心包病損切除術	xīn bāo bìng sǔn qiē chú shù	10
-心包部分切除術	xīn bāo bù fèn qiē chú shù	10
+心包部分切除術	xīn bāo bù fen qiē chú shù	10
 心包惡性間皮瘤	xīn bāo è xìng jiān pí liú	10
 心包積液穿刺術	xīn bāo jī yè chuān cì shù	10
 心包開窗引流術	xīn bāo kāi chuāng yǐn liú shù	10
@@ -20320,7 +20338,7 @@ sort: by_weight
 心內血回收管路	xīn nèi xuè huí shōu guǎn lù	10
 心內血回收濾器	xīn nèi xuè huí shōu lǜ qì	10
 心內異物取出術	xīn nèi yì wù qǔ chū shù	10
-心脾氣血兩虛證	xīn pí qi xuè liǎng xū zhèng	10
+心脾氣血兩虛證	xīn pí qì xuè liǎng xū zhèng	10
 心腔外傷修補術	xīn qiāng wài shāng xiū bǔ shù	10
 新生兒單純皰疹	xīn shēng ér dān chún pào zhěn	10
 心室病損切除術	xīn shì bìng sǔn qiē chú shù	10
@@ -20389,7 +20407,7 @@ sort: by_weight
 胸悶口膩最有靈	xiōng mēn kǒu nì zuì yǒu líng	10
 胸膜病害切除術	xiōng mó bìng hài qiē chú shù	10
 胸膜病損切除術	xiōng mó bìng sǔn qiē chú shù	10
-胸膜部分切除術	xiōng mó bù fèn qiē chú shù	10
+胸膜部分切除術	xiōng mó bù fen qiē chú shù	10
 胸膜惡性間皮瘤	xiōng mó è xìng jiān pí liú	10
 胸膜肺全切除術	xiōng mó fèi quán qiē chú shù	10
 胸膜交界性腫瘤	xiōng mó jiāo jiè xìng zhǒng liú	10
@@ -20420,7 +20438,7 @@ sort: by_weight
 胸外心臟按摩術	xiōng wài xīn zàng àn mó shù	10
 胸腺白血病抗原	xiōng xiàn bái xuè bìng kàng yuán	10
 胸腺病損切除術	xiōng xiàn bìng sǔn qiē chú shù	10
-胸腺部分切除術	xiōng xiàn bù fèn qiē chú shù	10
+胸腺部分切除術	xiōng xiàn bù fen qiē chú shù	10
 胸腺發育不全症	xiōng xiàn fā yù bù quán zhèng	10
 胸腺嘧啶二聚體	xiōng xiàn mì dìng èr jù tǐ	10
 胸腺囊腫切除術	xiōng xiàn náng zhǒng qiē chú shù	10
@@ -20458,7 +20476,7 @@ sort: by_weight
 旋律辨識障礙症	xuán lǜ biàn shí zhàng ài zhèng	10
 懸雍垂惡性腫瘤	xuán yōng chuí è xìng zhǒng liú	10
 懸雍垂良性腫瘤	xuán yōng chuí liáng xìng zhǒng liú	10
-眩暈頭痛風痰證	xuàn yùn tóu tòng fēng tán zhèng	10
+眩暈頭痛風痰證	xuàn yūn tóu tòng fēng tán zhèng	10
 選擇性觀看檢查	xuǎn zé xìng guān kàn jiǎn chá	10
 血管病害切除術	xuè guǎn bìng hài qiē chú shù	10
 血管病損切除術	xuè guǎn bìng sǔn qiē chú shù	10
@@ -20571,7 +20589,7 @@ sort: by_weight
 牙本質發育不全	yá běn zhì fā yù bù quán	10
 牙本質鈣化不全	yá běn zhì gài huà bù quán	10
 牙本質牙骨質界	yá běn zhì yá gǔ zhì jiè	10
-牙槽部分切除術	yá cáo bù fèn qiē chú shù	10
+牙槽部分切除術	yá cáo bù fen qiē chú shù	10
 牙槽骨齒槽骨折	yá cáo gǔ chǐ cáo gǔ zhé	10
 牙槽活組織檢查	yá cáo huó zǔ zhī jiǎn chá	10
 牙槽開放性骨折	yá cáo kāi fàng xìng gǔ zhé	10
@@ -20641,7 +20659,7 @@ sort: by_weight
 咽喉鼻腔血管瘤	yān hóu bí qiāng xuè guǎn liú	10
 眼黃斑後極變性	yǎn huáng bān hòu jí biàn xìng	10
 眼活體組織檢查	yǎn huó tǐ zǔ zhī jiǎn chá	10
-眼肌部分切除術	yǎn jī bù fèn qiē chú shù	10
+眼肌部分切除術	yǎn jī bù fen qiē chú shù	10
 咽繼發惡性腫瘤	yàn jì fā è xìng zhǒng liú	10
 眼肌攣縮性斜視	yǎn jī luán suō xìng xié shì	10
 眼肌縮短前徙術	yǎn jī suō duǎn qián xǐ shù	10
@@ -20814,7 +20832,7 @@ sort: by_weight
 異位胰腺切除術	yì wèi yí xiàn qiē chú shù	10
 異位胰腺移植術	yì wèi yí xiàn yí zhí shù	10
 胰腺病損切除術	yí xiàn bìng sǔn qiē chú shù	10
-胰腺部分切除術	yí xiàn bù fèn qiē chú shù	10
+胰腺部分切除術	yí xiàn bù fen qiē chú shù	10
 胰腺穿刺活檢術	yí xiàn chuān cì huó jiǎn shù	10
 胰腺根治切除術	yí xiàn gēn zhì qiē chú shù	10
 胰腺壺腹部腺癌	yí xiàn hú fù bù xiàn ái	10
@@ -20873,7 +20891,7 @@ sort: by_weight
 陰道閉鎖切開術	yīn dào bì suǒ qiē kāi shù	10
 陰道病害切除術	yīn dào bìng hài qiē chú shù	10
 陰道病損切除術	yīn dào bìng sǔn qiē chú shù	10
-陰道部分切除術	yīn dào bù fèn qiē chú shù	10
+陰道部分切除術	yīn dào bù fen qiē chú shù	10
 陰道側壁切開術	yīn dào cè bì qiē kāi shù	10
 陰道非炎性疾患	yīn dào fēi yán xìng jí huàn	10
 陰道分泌物檢查	yīn dào fēn mì wù jiǎn chá	10
@@ -20915,7 +20933,7 @@ sort: by_weight
 陰莖癌前期病變	yīn jīng ái qián qī bìng biàn	10
 陰莖病害切除術	yīn jīng bìng hài qiē chú shù	10
 陰莖病損切除術	yīn jīng bìng sǔn qiē chú shù	10
-陰莖部分切除術	yīn jīng bù fèn qiē chú shù	10
+陰莖部分切除術	yīn jīng bù fen qiē chú shù	10
 陰莖重建成形術	yīn jīng chóng jiàn chéng xíng shù	10
 陰莖創傷性切斷	yīn jīng chuāng shāng xìng qiē duàn	10
 陰莖動脈測壓術	yīn jīng dòng mài cè yā shù	10
@@ -20949,7 +20967,7 @@ sort: by_weight
 陰囊包塊切除術	yīn náng bāo kuài qiē chú shù	10
 陰囊病害切除術	yīn náng bìng hài qiē chú shù	10
 陰囊病損切除術	yīn náng bìng sǔn qiē chú shù	10
-陰囊部分切除術	yīn náng bù fèn qiē chú shù	10
+陰囊部分切除術	yīn náng bù fen qiē chú shù	10
 陰囊創傷性切斷	yīn náng chuāng shāng xìng qiē duàn	10
 陰囊橫紋肌肉瘤	yīn náng héng wén jī ròu liú	10
 陰囊壞死擴創術	yīn náng huài sǐ kuò chuàng shù	10
@@ -21091,7 +21109,7 @@ sort: by_weight
 增殖性心內膜炎	zēng zhí xìng xīn nèi mó yán	10
 粘連性關節囊炎	zhān lián xìng guān jié náng yán	10
 丈夫得了抑鬱症	zhàng fū dé le yì yù zhèng	10
-掌骨部分切除術	zhǎng gǔ bù fèn qiē chú shù	10
+掌骨部分切除術	zhǎng gǔ bù fen qiē chú shù	10
 掌骨多發性骨折	zhǎng gǔ duō fā xìng gǔ zhé	10
 掌骨截骨矯形術	zhǎng gǔ jié gǔ jiǎo xíng shù	10
 掌骨開放性骨折	zhǎng gǔ kāi fàng xìng gǔ zhé	10
@@ -21128,7 +21146,7 @@ sort: by_weight
 蹠部溝狀角化病	zhí bù gōu zhuàng jiǎo huà bìng	10
 直腸癌前切除術	zhí cháng ái qián qiē chú shù	10
 直腸病損切除術	zhí cháng bìng sǔn qiē chú shù	10
-直腸部分切除術	zhí cháng bù fèn qiē chú shù	10
+直腸部分切除術	zhí cháng bù fen qiē chú shù	10
 直腸出血縫扎術	zhí cháng chū xiě fèng zhā shù	10
 直腸惡性淋巴瘤	zhí cháng è xìng lín bā liú	10
 直腸惡性腫瘤史	zhí cháng è xìng zhǒng liú shǐ	10
@@ -21224,8 +21242,8 @@ sort: by_weight
 中東呼吸綜合徵	zhōng dōng hū xī zōng hé zhēng	10
 重度低蛋白血癥	zhòng dù dī dàn bái xuè zhèng	10
 中度妊娠中毒症	zhōng dù rèn shēn zhòng dú zhèng	10
-中毒性多神經病	zhòng dú xìng duō shén jīng bìng	10
-中毒性心內膜炎	zhòng dú xìng xīn nèi mó yán	10
+中毒性多神經病	zhōng dú xìng duō shén jīng bìng	10
+中毒性心內膜炎	zhōng dú xìng xīn nèi mó yán	10
 中耳病損切除術	zhōng ěr bìng sǔn qiē chú shù	10
 中耳病灶清除術	zhōng ěr bìng zào qīng chú shù	10
 中耳繼發性腫瘤	zhōng ěr jì fā xìng zhǒng liú	10
@@ -21257,7 +21275,7 @@ sort: by_weight
 椎骨死骨切除術	zhuī gǔ sǐ gǔ qiē chú shù	10
 椎骨修補整形術	zhuī gǔ xiū bǔ zhěng xíng shù	10
 椎體病害切除術	zhuī tǐ bìng hài qiē chú shù	10
-椎體部分切除術	zhuī tǐ bù fèn qiē chú shù	10
+椎體部分切除術	zhuī tǐ bù fen qiē chú shù	10
 椎體成形術系統	zhuī tǐ chéng xíng shù xì tǒng	10
 椎體後緣減壓術	zhuī tǐ hòu yuán jiǎn yā shù	10
 錐體外束綜合徵	zhuī tǐ wài shù zōng hé zhēng	10
@@ -21273,7 +21291,7 @@ sort: by_weight
 自發性側腹壁疝	zì fā xìng cè fù bì shàn	10
 子宮病害切除術	zǐ gōng bìng hài qiē chú shù	10
 子宮病損切除術	zǐ gōng bìng sǔn qiē chú shù	10
-子宮部分切除術	zǐ gōng bù fèn qiē chú shù	10
+子宮部分切除術	zǐ gōng bù fen qiē chú shù	10
 子宮不規則出血	zǐ gōng bù guī zé chū xiě	10
 子宮抽吸刮宮術	zǐ gōng chōu xī guā gōng shù	10
 子宮次全切除術	zǐ gōng cì quán qiē chú shù	10

@@ -418,6 +418,9 @@ sort: by_weight
 付滃	fù wēng	1
 富妍	fù yán	4
 嘎子	gǎ zi	747
+蓋博	gài bó	671
+蓋克	gài kè	189
+蓋美	gài měi	5115
 甘龍	gān lóng	422
 甘露	gān lù	511
 甘寧	gān níng	1400
@@ -452,10 +455,7 @@ sort: by_weight
 高葉	gāo yè	1022
 高奕	gāo yì	54
 高媛	gāo yuàn	386
-蓋博	gě bó	671
-蓋克	gě kè	189
 葛蘭	gé lán	1048
-蓋美	gě měi	5115
 葛平	gé píng	57
 葛帥	gé shuài	15
 葛天	gé tiān	2828
@@ -929,7 +929,6 @@ sort: by_weight
 廖娟	liào juān	126
 列儂	liè nóng	1048
 林澄	lín chéng	71
-林丹	lín dān	2336
 林峰	lín fēng	1058
 林好	lín hǎo	1335
 林慧	lín huì	806
@@ -1400,7 +1399,6 @@ sort: by_weight
 蘇芮	sū ruì	710
 蘇銳	sū ruì	66
 蘇偉	sū wěi	1206
-甦醒	sū xǐng	3291
 蘇岩	sū yán	491
 蘇翼	sū yì	4
 粟奕	sù yì	1
@@ -1436,7 +1434,6 @@ sort: by_weight
 孫韶	sūn sháo	1212
 孫爽	sūn shuǎng	35
 孫濤	sūn tāo	706
-孫雯	sūn wén	759
 孫熙	sūn xī	215
 孫祥	sūn xiáng	796
 孫馨	sūn xīn	10
@@ -1882,6 +1879,7 @@ sort: by_weight
 玄彬	xuán bīn	170
 宣璐	xuān lù	7
 宣美	xuān měi	92
+玄觴	xuán shāng	218
 絢香	xuàn xiāng	575
 萱萱	xuān xuān	487
 宣萱	xuān xuān	244
@@ -2207,13 +2205,13 @@ sort: by_weight
 趙讓	zhào ràng	435
 趙衰	zhào shuāi	1522
 趙爽	zhào shuǎng	1135
-趙思	zhào sī	1441
+趙思	zhào sī	455
 趙四	zhào sì	364
 趙濤	zhào tāo	792
 趙庭	zhào tíng	618
 趙薇	zhào wēi	2606
 趙昕	zhào xīn	182
-趙軒	zhào xuān	7726
+趙軒	zhào xuān	772
 趙煊	zhào xuān	18
 趙荀	zhào xún	8
 趙陽	zhào yáng	163
@@ -2310,8 +2308,6 @@ sort: by_weight
 朱琳	zhū lín	711
 朱銳	zhū ruì	191
 朱鐵	zhū tiě	86
-朱婷	zhū tíng	1233
-朱熹	zhū xī	2166
 朱迅	zhū xùn	4
 朱晏	zhū yàn	1
 朱軼	zhū yì	38
@@ -3690,6 +3686,13 @@ sort: by_weight
 傅園慧	fù yuán huì	402
 福原遙	fú yuán yáo	3
 傅子恩	fù zǐ ēn	333
+蓋叫天	gài jiào tiān	28
+蓋勒特	gài lè tè	16
+蓋麗麗	gài lì lì	3
+蓋裏奇	gài lǐ qí	60
+蓋鳴暉	gài míng huī	410
+蓋瑞桑	gài ruì sāng	279
+蓋玥希	gài yuè xī	15
 甘國亮	gān guó liàng	504
 甘利明	gān lì míng	446
 干露露	gān lù lù	662
@@ -3828,24 +3831,18 @@ sort: by_weight
 戈蒂耶	gē dì yé	450
 葛薈婕	gé huì jié	85
 葛慧君	gé huì jūn	392
-蓋叫天	gě jiào tiān	28
 戈金斯	gē jīn sī	328
 格蘭傑	gé lán jié	277
-蓋勒特	gě lè tè	16
 葛蕾塔	gé lěi tǎ	99
-蓋麗麗	gě lì lì	3
-蓋裏奇	gě lǐ qí	608
 格里森	gé lǐ sēn	100
 格列柯	gé liè kē	432
 格盧克	gé lú kè	136
 葛曼棋	gé màn qí	9
 戈梅茲	gē méi zī	544
 葛民輝	gé mín huī	50
-蓋鳴暉	gě míng huī	410
 葛姆雷	gé mǔ léi	288
 葛珮帆	gé pèi fān	482
 哥普拉	gē pǔ lā	346
-蓋瑞桑	gě ruì sāng	279
 葛瑞絲	gé ruì sī	544
 葛珊珊	gé shān shān	116
 葛斯林	gé sī lín	464
@@ -3859,7 +3856,6 @@ sort: by_weight
 葛鑫怡	gé xīn yí	15
 葛奕德	gé yì dé	12
 歌浴森	gē yù sēn	364
-蓋玥希	gě yuè xī	15
 葛昀珀	gé yún pò	12
 戈治均	gē zhì jūn	15
 葛仲珊	gé zhòng shān	382
@@ -4103,7 +4099,7 @@ sort: by_weight
 哈迪倫	hǎ dí lún	225
 哈爾賈	hǎ ěr jiǎ	288
 哈克曼	hǎ kè màn	31
-哈拉德	hǎ la dé	603
+哈拉德	hǎ lā dé	603
 哈梅斯	hǎ méi sī	558
 哈佩爾	hǎ pèi ěr	52
 哈耶斯	hǎ yé sī	252
@@ -9794,7 +9790,7 @@ sort: by_weight
 薛澤源	xuē zé yuán	12
 薛之謙	xuē zhī qiān	2898
 荀慧生	xún huì shēng	41
-丫蛋兒	yā dàn ér	9
+丫蛋兒	yā dàn er	9
 芽森滴	yá sēn dī	10
 亞樹直	yà shù zhí	194
 押尾學	yā wěi xué	243
@@ -10209,7 +10205,7 @@ sort: by_weight
 游鴻明	yóu hóng míng	31
 尤景達	yóu jǐng dá	12
 尤靖茹	yóu jìng rú	218
-遊樂兒	yóu lè ér	315
+遊樂兒	yóu lè er	315
 友梨奈	yǒu lí nài	508
 悠木碧	yōu mù bì	19
 尤憲超	yóu xiàn chāo	3
@@ -11176,6 +11172,7 @@ sort: by_weight
 鍾佳宜	zhōng jiā yí	117
 鍾潔希	zhōng jié xī	333
 鍾君揚	zhōng jūn yáng	310
+鍾嵐珠	zhōng lán zhū	34
 鍾立風	zhōng lì fēng	88
 鍾麗麗	zhōng lì lì	18
 鍾麗淇	zhōng lì qí	3
@@ -12155,6 +12152,8 @@ sort: by_weight
 福圓美里	fú yuán měi lǐ	504
 福原美穗	fú yuán měi suì	279
 福原香織	fú yuán xiāng zhī	405
+蓋爾蓋伊	gài ěr gài yī	320
+蓋爾克奇	gài ěr kè qí	306
 甘利虎泰	gān lì hǔ tài	320
 岡本多緒	gāng běn duō xù	3
 岡本夏美	gāng běn xià měi	252
@@ -12213,8 +12212,6 @@ sort: by_weight
 隔壁老樊	gé bì lǎo fán	181
 葛城美里	gé chéng měi lǐ	242
 戈德芬格	gē dé fēn gé	220
-蓋爾蓋伊	gě ěr gài yī	320
-蓋爾克奇	gě ěr kè qí	306
 格萊姆斯	gé lái mǔ sī	490
 格蘭姆斯	gé lán mǔ sī	52
 格里傑夫	gé lǐ jié fū	202
@@ -12361,7 +12358,6 @@ sort: by_weight
 荷莉貝瑞	hé lì bèi ruì	369
 何廖侶勻	hé liào lǚ yún	1
 河毛雅妃	hé máo yǎ fēi	171
-河南實裏	hé nán shí lǐ	10
 和泉紗霧	hé quán shā wù	356
 和泉紫乃	hé quán zǐ nǎi	4
 何塞利托	hé sāi lì tuō	180
@@ -12703,7 +12699,6 @@ sort: by_weight
 辣目洋子	là mù yáng zǐ	17
 拉姆卓瑪	lā mǔ zhuó mǎ	76
 拉帕杜拉	lā pà dù lā	504
-拉塞爾湖	lā sāi ěr hú	212
 拉舒福特	lā shū fú tè	356
 拉央拉央	lā yāng lā yāng	315
 瀨戶朝香	lài hù cháo xiāng	382
@@ -12719,7 +12714,6 @@ sort: by_weight
 瀨亞美莉	lài yà měi lì	10
 藍芽水月	lán yá shuǐ yuè	10
 浪川大輔	làng chuān dà fǔ	19
-老公張傑	lǎo gōng zhāng jié	310
 勞拉琳妮	láo lā lín nī	266
 勞倫花戀	láo lún huā liàn	10
 勞倫緹娜	láo lún tí nà	45
@@ -13738,7 +13732,6 @@ sort: by_weight
 土屋太鳳	tǔ wū tài fèng	6
 托雷基亞	tuō léi jī yà	428
 托尼巴蒂	tuō ní bā dì	171
-托斯卡納	tuō sī kǎ nà	358
 托斯卡尼	tuō sī kǎ ní	3
 瓦爾韋德	wǎ ěr wéi dé	52
 窪田正孝	wā tián zhèng xiào	500
@@ -14262,6 +14255,7 @@ sort: by_weight
 至上勵合	zhì shàng lì hé	35
 志田未來	zhì tián wèi lái	3
 織田真子	zhī tián zhēn zǐ	10
+指原莉乃	zhǐ yuán lì nǎi	13
 植芝理一	zhí zhī lǐ yī	207
 塚本高史	zhǒng běn gāo shǐ	423
 塚本晉也	zhǒng běn jìn yě	364
@@ -14416,6 +14410,8 @@ sort: by_weight
 木村穗乃香	mù cūn suì nǎi xiāng	10
 木下凜凜子	mù xià lǐn lǐn zǐ	10
 七瀨愛麗絲	qī lài ài lì sī	10
+仁後真耶子	rén hòu zhēn yé zǐ	10
+仁科沙也加	rén kē shā yě jiā	10
 紗紗原百合	shā shā yuán bǎi hé	10
 神宮寺奈緒	shén gōng sì nài xù	10
 時代少年團	shí dài shào nián tuán	56
@@ -14429,6 +14425,7 @@ sort: by_weight
 桃尻香名芽	táo kāo xiāng míng yá	10
 桃瀨友梨奈	táo lài yǒu lí nài	10
 桃乃木香奈	táo nǎi mù xiāng nài	10
+田井中彩智	tián jǐng zhòng cǎi zhì	10
 天音真比奈	tiān yīn zhēn bǐ nài	10
 五十嵐裕美	wǔ shí lán yù měi	32
 希崎傑西卡	xī qí jié xī kǎ	10
