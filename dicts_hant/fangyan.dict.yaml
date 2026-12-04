@@ -2,7 +2,7 @@
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
 # ------- 方言-------
-# 詞庫維護中避免當成爛詞刪除，獨立維護，以明確用途
+# 词库维护中避免当成烂词删除，独立维护，以明确用途
 ---
 name: fangyan
 version: "LTS"
@@ -10,7 +10,7 @@ sort: by_weight
 ...
 嗍粉克不咯	suō fěn kè bù gē
 嬎蛋	fàn dàn
-#北方方言-晉方言-大包片-大同小片
+#北方方言-晋方言-大包片-大同小片
 紅話	hóng huà
 勾留	gōu liú
 呱嗒	guā dā
@@ -27,7 +27,7 @@ sort: by_weight
 嫌吱	xián zhī
 各揪	gè jiū
 疙塌	gē tā
-磋着	cuō zhe
+磋著	cuō zhe
 溶噶	róng gá
 乃心	nǎi xīn
 噶切	gá qiè
@@ -173,7 +173,7 @@ sort: by_weight
 慈眉善眼	cí méi shàn yǎn
 夾瘋楞症	jiā fēng léng zhèng
 愣七砍八	lèng qī kǎn bā
-陳裏圪色	chén lǐ gē sè
+陳裡圪色	chén lǐ gē sè
 精說白道	jīng shuō bái dào
 跌東舀西	diē dōng yǎo xī
 仄愣散偏	zè lèng sàn piān
@@ -188,14 +188,14 @@ sort: by_weight
 撩貓戲狗	liāo māo xì gǒu
 白皮泛臉	bái pí fàn liǎn
 平不呀查	píng bù ya chá
-虛棱凳架	xū léng dèng jià
+虛稜凳架	xū léng dèng jià
 齜牙打調	zī yá dǎ diào
 吐天窪地	tǔ tiān wā dì
 打牙訕嘴	dǎ yá shàn zuǐ
 嘴尖毛長	zuǐ jiān máo cháng
 閃深踏淺	shǎn shēn tà qiǎn
 橫攪順說	héng jiǎo shùn shuō
-成裏八色	chéng lǐ bā sè
+成裡八色	chéng lǐ bā sè
 變眉失臉	biàn méi shī liǎn
 歪三仄愣	wāi sān zè lèng
 哇嘰吵鬧	wa jī chǎo nào
@@ -226,10 +226,10 @@ sort: by_weight
 本不牙叉	běn bù yá chā
 不由分水	bù yóu fēn shuǐ
 大口馬牙	dà kǒu mǎ yá
-點着吹美	diǎn zháo chuī měi
+點著吹美	diǎn zháo chuī měi
 厾幾厾達	dū jǐ dū dá
 鬼聲夜氣	guǐ shēng yè qì
-憨喫愣害	hān chī lèng hài
+憨吃愣害	hān chī lèng hài
 哼五喝六	hēng wǔ hē liù
 胡支也扯	hú zhī yě chě
 急刁瓦搶	jí diāo wǎ qiǎng
@@ -264,7 +264,7 @@ sort: by_weight
 窩嘰圪囊	wō jī gē náng
 孤獨流細	gū dú liú xì
 小家瓦氣	xiǎo jiā wǎ qì
-翻裏折外	fān lǐ zhé wài
+翻裡折外	fān lǐ zhé wài
 酸文假醋	suān wén jiǎ cù
 浮皮了草	fú pí le cǎo
 小眼簿皮	xiǎo yǎn bù pí
@@ -282,7 +282,7 @@ sort: by_weight
 抽柚抽柚	chōu yòu chōu yòu
 錯前摸後	cuò qián mō hòu
 打雜烙毛	dǎ zá lào máo
-#北方方言-西南官話
+#北方方言-西南官话
 㮟㮟角角	kā kā jiǎo jiǎo
 日白	rì bái	3
 廝兒	sī ér	54
@@ -291,10 +291,10 @@ sort: by_weight
 耳矢	ěr shǐ
 𢱟耳矢	chǎn ěr shǐ
 𬲹𬲹	māng māng
-#吳方言
+#吴方言
 交春	jiāo chūn
 交秋	jiāo qiū
-借手	jiè shǒu
+藉手	jiè shǒu
 濟手	jì shǒu
 順手	shùn shǒu
 借眼	jiè yǎn
@@ -303,7 +303,7 @@ sort: by_weight
 借腳	jiè jiǎo
 濟腳	jì jiǎo
 順腳	shùn jiǎo
-借手面	jiè shǒu miàn
+藉手面	jiè shǒu miàn
 濟手面	jì shǒu miàn
 順手面	shùn shǒu miàn
 姆媽	mǔ mā
@@ -334,7 +334,7 @@ sort: by_weight
 恰得苦	qià dé kǔ
 恰點酒	qià diǎn jiǔ
 恰點東西	qià diǎn dōng xi
-#粵方言
+#粤方言
 飽咗	bǎo zuo
 睇戲	dì xì
 埋數	mái shù

@@ -1,8 +1,8 @@
 # encoding utf-8
 # rime dictionary
 #https://github.com/amzxyz/rime-wanxiang-data
-# ------藝人詞庫-------
-# --目前加入的與主詞庫不構成干擾--
+# ------艺人词库-------
+# --目前加入的与主词库不构成干扰--
 ---
 name: yiren
 version: "LTS"
@@ -174,7 +174,7 @@ sort: by_weight
 陳燃	chén rán	1730
 陳蓉	chén róng	473
 陳瑞	chén ruì	339
-陳升	chén shēng	1341
+陳昇	chén shēng	1341
 陳數	chén shù	131
 陳舒	chén shū	104
 陳爍	chén shuò	115
@@ -276,7 +276,7 @@ sort: by_weight
 鄧競	dèng jìng	26
 鄧倫	dèng lún	603
 鄧莎	dèng shā	516
-鄧爲	dèng wéi	60
+鄧為	dèng wéi	60
 鄧嬉	dèng xī	1
 鄧英	dèng yīng	117
 狄傑	dí jié	15
@@ -320,7 +320,7 @@ sort: by_weight
 東神	dōng shén	599
 董帥	dǒng shuài	437
 董瑋	dǒng wěi	276
-董嫺	dǒng xián	4
+董嫻	dǒng xián	4
 董馨	dǒng xīn	18
 董璇	dǒng xuán	13
 董顏	dǒng yán	1
@@ -334,7 +334,7 @@ sort: by_weight
 竇驍	dòu xiāo	313
 杜淳	dù chún	53
 杜鋒	dù fēng	644
-杜峯	dù fēng	242
+杜峰	dù fēng	242
 杜歌	dù gē	7
 杜江	dù jiāng	1102
 杜夔	dù kuí	115
@@ -390,7 +390,7 @@ sort: by_weight
 費翔	fèi xiáng	110
 馮兵	féng bīng	31
 馮聰	féng cōng	74
-馮峯	féng fēng	45
+馮峰	féng fēng	45
 馮鞏	féng gǒng	656
 馮暉	féng huī	649
 馮婧	féng jìng	819
@@ -482,7 +482,7 @@ sort: by_weight
 宮政	gōng zhèng	67
 苟偉	gǒu wěi	22
 古晨	gǔ chén	422
-顧峯	gù fēng	58
+顧峰	gù fēng	58
 鼓鼓	gǔ gǔ	609
 顧靖	gù jìng	6338
 谷洋	gǔ yáng	13
@@ -821,7 +821,7 @@ sort: by_weight
 藍燕	lán yàn	133
 蘭雨	lán yǔ	30
 藍禹	lán yǔ	2
-郎峯	láng fēng	230
+郎峰	láng fēng	230
 郎朗	láng lǎng	4924
 郎雄	láng xióng	495
 老臭	lǎo chòu	46
@@ -1345,7 +1345,7 @@ sort: by_weight
 勝仔	shèng zǎi	6
 是安	shì ān	855
 史策	shǐ cè	114
-石峯	shí fēng	13
+石峰	shí fēng	13
 史航	shǐ háng	175
 石揮	shí huī	41
 石凱	shí kǎi	51
@@ -1395,7 +1395,7 @@ sort: by_weight
 蘇秦	sū qín	135
 蘇青	sū qīng	241
 蘇晴	sū qíng	122
-蘇羣	sū qún	2335
+蘇群	sū qún	2335
 蘇芮	sū ruì	710
 蘇銳	sū ruì	66
 蘇偉	sū wěi	1206
@@ -1481,7 +1481,7 @@ sort: by_weight
 湯敏	tāng mǐn	376
 唐納	táng nà	1308
 唐寧	táng níng	126
-唐羣	táng qún	1015
+唐群	táng qún	1015
 唐菀	táng wǎn	41
 湯唯	tāng wéi	1347
 唐薇	táng wēi	411
@@ -1495,7 +1495,7 @@ sort: by_weight
 陶虹	táo hóng	307
 陶紅	táo hóng	271
 陶慧	táo huì	154
-陶爲	táo wéi	175
+陶為	táo wéi	175
 陶陽	táo yáng	3026
 陶喆	táo zhé	1011
 陶子	táo zǐ	474
@@ -1609,7 +1609,7 @@ sort: by_weight
 王喬	wáng qiáo	577
 王清	wáng qīng	76
 王晴	wáng qíng	48
-王羣	wáng qún	6335
+王群	wáng qún	6335
 王蓉	wáng róng	150
 汪睿	wāng ruì	49
 王聲	wáng shēng	214
@@ -1936,7 +1936,7 @@ sort: by_weight
 楊鳴	yáng míng	156
 楊默	yáng mò	31
 楊倩	yáng qiàn	531
-楊羣	yáng qún	143
+楊群	yáng qún	143
 楊蓉	yáng róng	502
 楊舒	yáng shū	169
 楊爍	yáng shuò	870
@@ -2035,7 +2035,7 @@ sort: by_weight
 羽凡	yǔ fán	432
 餘楓	yú fēng	41
 於海	yú hǎi	1476
-於慧	yú huì	340
+于慧	yú huì	340
 虞姬	yú jī	766
 于禁	yú jìn	248
 餘晉	yú jìn	13
@@ -2044,7 +2044,7 @@ sort: by_weight
 於莉	yú lì	97
 俞明	yú míng	135
 於娜	yú nà	9
-餘男	yú nán	64
+余男	yú nán	64
 于謙	yú qiān	2449
 羽泉	yǔ quán	1806
 於適	yú shì	361
@@ -2056,7 +2056,7 @@ sort: by_weight
 于洋	yú yáng	333
 於毅	yú yì	60
 俞穎	yú yǐng	4
-於越	yú yuè	580
+于越	yú yuè	580
 餘玥	yú yuè	8
 于震	yú zhèn	119
 於貞	yú zhēn	48
@@ -2323,7 +2323,7 @@ sort: by_weight
 子瑜	zǐ yú	166
 鄒娜	zōu nà	5
 鄒楊	zōu yáng	60
-祖峯	zǔ fēng	5415
+祖峰	zǔ fēng	5415
 祖庚	zǔ gēng	637
 祖海	zǔ hǎi	16
 祖晴	zǔ qíng	35
@@ -2466,7 +2466,7 @@ sort: by_weight
 白雪仙	bái xuě xiān	554
 白岩峰	bái yán fēng	342
 白燕升	bái yàn shēng	324
-白巖松	bái yán sōng	584
+白岩松	bái yán sōng	584
 白一弘	bái yī hóng	225
 白乙一	bái yǐ yī	357
 白宇帆	bái yǔ fān	12
@@ -3689,7 +3689,7 @@ sort: by_weight
 蓋叫天	gài jiào tiān	28
 蓋勒特	gài lè tè	16
 蓋麗麗	gài lì lì	3
-蓋裏奇	gài lǐ qí	60
+蓋裡奇	gài lǐ qí	60
 蓋鳴暉	gài míng huī	410
 蓋瑞桑	gài ruì sāng	279
 蓋玥希	gài yuè xī	15
@@ -3787,7 +3787,7 @@ sort: by_weight
 高偉光	gāo wěi guāng	22
 高維蔓	gāo wéi màn	12
 高蔚然	gāo wèi rán	12
-高文峯	gāo wén fēng	226
+高文峰	gāo wén fēng	226
 高希希	gāo xī xī	166
 高曉攀	gāo xiǎo pān	41
 高曉松	gāo xiǎo sōng	4019
@@ -3918,7 +3918,7 @@ sort: by_weight
 古谷徹	gǔ gǔ chè	9
 顧冠忠	gù guān zhōng	396
 古廣明	gǔ guǎng míng	346
-谷昊峯	gǔ hào fēng	12
+谷昊峰	gǔ hào fēng	12
 古賀淳	gǔ hè chún	180
 古賀葵	gǔ hè kuí	410
 谷花音	gǔ huā yīn	360
@@ -4024,7 +4024,7 @@ sort: by_weight
 郭昊文	guō hào wén	26
 郭鶴鳴	guō hè míng	622
 郭慧敏	guō huì mǐn	26
-郭嘉峯	guō jiā fēng	52
+郭嘉峰	guō jiā fēng	52
 郭家豪	guō jiā háo	49
 郭家銘	guō jiā míng	49
 郭迦南	guō jiā nán	12
@@ -4427,7 +4427,7 @@ sort: by_weight
 胡嗎個	hú ma gè	35
 虎美玲	hǔ měi líng	243
 胡美儀	hú měi yí	3
-胡啓志	hú qǐ zhì	22
+胡啟志	hú qǐ zhì	22
 胡倩琳	hú qiàn lín	12
 胡清藍	hú qīng lán	266
 胡蓉蓉	hú róng róng	333
@@ -4792,7 +4792,7 @@ sort: by_weight
 黃宥傑	huáng yòu jié	279
 黃宥明	huáng yòu míng	202
 黃又南	huáng yòu nán	9
-黃由啓	huáng yóu qǐ	15
+黃由啟	huáng yóu qǐ	15
 黃宥天	huáng yòu tiān	12
 皇柚子	huáng yòu zi	10
 黃譽博	huáng yù bó	76
@@ -5016,7 +5016,7 @@ sort: by_weight
 姜冠南	jiāng guān nán	12
 蔣光太	jiǎng guāng tài	233
 姜廣濤	jiāng guǎng tāo	254
-姜桂成	jiāng guì chéng	26
+薑桂成	jiāng guì chéng	26
 姜皓文	jiāng hào wén	9
 姜宏波	jiāng hóng bō	1430
 江宏恩	jiāng hóng ēn	400
@@ -5343,7 +5343,7 @@ sort: by_weight
 金太妍	jīn tài yán	57
 金泰宇	jīn tài yǔ	6
 近藤隆	jìn téng lóng	513
-金鐵峯	jīn tiě fēng	12
+金鐵峰	jīn tiě fēng	12
 金鐵銷	jīn tiě xiāo	90
 金婷婷	jīn tíng tíng	202
 金桐俊	jīn tóng jùn	6
@@ -5566,7 +5566,7 @@ sort: by_weight
 康姆士	kāng mǔ shì	44
 康納利	kāng nà lì	333
 康納莉	kāng nà lì	300
-康啓軒	kāng qǐ xuān	12
+康啟軒	kāng qǐ xuān	12
 康逸琨	kāng yì kūn	270
 康永哥	kāng yǒng gē	19
 康祐碩	kāng yòu shuò	274
@@ -5753,7 +5753,7 @@ sort: by_weight
 李常超	lǐ cháng chāo	116
 李晨浩	lǐ chén hào	515
 李晨語	lǐ chén yǔ	12
-李丞峯	lǐ chéng fēng	26
+李丞峰	lǐ chéng fēng	26
 李誠儒	lǐ chéng rú	1033
 李丞汐	lǐ chéng xī	12
 李承鉉	lǐ chéng xuàn	94
@@ -5770,7 +5770,7 @@ sort: by_weight
 李大光	lǐ dà guāng	726
 李大美	lǐ dà měi	512
 李大雙	lǐ dà shuāng	515
-李大爲	lǐ dà wéi	300
+李大為	lǐ dà wéi	300
 李大霄	lǐ dà xiāo	53
 李岱昆	lǐ dài kūn	18
 李代沫	lǐ dài mò	201
@@ -5841,10 +5841,10 @@ sort: by_weight
 李佳璇	lǐ jiā xuán	216
 李建衡	lǐ jiàn héng	18
 李建華	lǐ jiàn huá	38
-李建羣	lǐ jiàn qún	116
+李建群	lǐ jiàn qún	116
 李建義	lǐ jiàn yì	33
 李金斗	lǐ jīn dòu	31
-李勁峯	lǐ jìn fēng	1515
+李勁峰	lǐ jìn fēng	1515
 李金輝	lǐ jīn huī	75
 黎錦暉	lí jǐn huī	35
 李金江	lǐ jīn jiāng	12
@@ -5911,7 +5911,7 @@ sort: by_weight
 李明翰	lǐ míng hàn	15
 李明峻	lǐ míng jùn	1
 李明霖	lǐ míng lín	316
-李明啓	lǐ míng qǐ	2033
+李明啟	lǐ míng qǐ	2033
 李明軒	lǐ míng xuān	1326
 李鳴宇	lǐ míng yǔ	35
 李默然	lǐ mò rán	218
@@ -6070,7 +6070,7 @@ sort: by_weight
 李宜儒	lǐ yí rú	17
 李一桐	lǐ yī tóng	63
 李藝彤	lǐ yì tóng	57
-李奕嫺	lǐ yì xián	16
+李奕嫻	lǐ yì xián	16
 李依曉	lǐ yī xiǎo	562
 李羿瑄	lǐ yì xuān	12
 李依伊	lǐ yī yī	326
@@ -6136,7 +6136,7 @@ sort: by_weight
 李卓釗	lǐ zhuó zhāo	12
 黎灼灼	lí zhuó zhuó	15
 栗子兒	lì zi ér	15
-李子峯	lǐ zi fēng	154
+李子峰	lǐ zi fēng	154
 李子柒	lǐ zǐ qī	907
 李子璇	lǐ zi xuán	216
 李子軒	lǐ zi xuān	215
@@ -6177,7 +6177,7 @@ sort: by_weight
 梁佳玉	liáng jiā yù	130
 梁靖崑	liáng jìng kūn	1126
 梁靜茹	liáng jìng rú	4069
-梁婧嫺	liáng jìng xián	316
+梁婧嫻	liáng jìng xián	316
 梁林琳	liáng lín lín	15
 梁洛施	liáng luò shī	28
 梁敏儀	liáng mǐn yí	346
@@ -6400,7 +6400,7 @@ sort: by_weight
 劉廣厚	liú guǎng hòu	15
 劉廣楠	liú guǎng nán	12
 劉國華	liú guó huá	1215
-劉國樑	liú guó liáng	691
+劉國梁	liú guó liáng	691
 劉國正	liú guó zhèng	63
 劉海波	liú hǎi bō	2233
 劉海藍	liú hǎi lán	12
@@ -6410,7 +6410,7 @@ sort: by_weight
 劉杭麗	liú háng lì	12
 劉航宇	liú háng yǔ	26
 劉浩存	liú hào cún	590
-劉浩羣	liú hào qún	12
+劉浩群	liú hào qún	12
 劉昊然	liú hào rán	911
 劉顥玥	liú hào yuè	12
 劉和剛	liú hé gāng	1030
@@ -6501,7 +6501,7 @@ sort: by_weight
 劉若英	liú ruò yīng	744
 劉薩薩	liú sà sà	12
 劉三木	liú sān mù	30
-劉尚嫺	liú shàng xián	12
+劉尚嫻	liú shàng xián	12
 劉少林	liú shǎo lín	237
 劉適蘭	liú shì lán	118
 劉十六	liú shí liù	13
@@ -6576,7 +6576,7 @@ sort: by_weight
 劉雅瑟	liú yǎ sè	633
 劉雅婷	liú yǎ tíng	1222
 劉衍辰	liú yǎn chén	16
-劉豔峯	liú yàn fēng	35
+劉豔峰	liú yàn fēng	35
 劉晏含	liú yàn hán	633
 劉燕銘	liú yàn míng	935
 劉彥卿	liú yàn qīng	115
@@ -6606,7 +6606,7 @@ sort: by_weight
 劉宥暢	liú yòu chàng	12
 劉雨辰	liú yǔ chén	1733
 劉玉棟	liú yù dòng	4137
-劉瑜峯	liú yú fēng	15
+劉瑜峰	liú yú fēng	15
 劉昱晗	liú yù hán	12
 劉宇航	liú yǔ háng	415
 劉虞佳	liú yú jiā	2
@@ -6706,7 +6706,7 @@ sort: by_weight
 盧敬堯	lú jìng yáo	374
 盧凱彤	lú kǎi tóng	75
 陸柯燃	lù kē rán	141
-盧力峯	lú lì fēng	15
+盧力峰	lú lì fēng	15
 陸梅芳	lù méi fāng	12
 盧夢琳	lú mèng lín	12
 盧覓雪	lú mì xuě	382
@@ -6848,7 +6848,7 @@ sort: by_weight
 呂星辰	lǚ xīng chén	212
 呂一丁	lǚ yī dīng	18
 呂聿來	lǚ yù lái	212
-呂昀峯	lǚ yún fēng	12
+呂昀峰	lǚ yún fēng	12
 呂澤先	lǚ zé xiān	12
 呂卓燃	lǚ zhuó rán	12
 呂梓航	lǚ zǐ háng	12
@@ -6902,7 +6902,7 @@ sort: by_weight
 馬夢喬	mǎ mèng qiáo	12
 馬夢唯	mǎ mèng wéi	12
 馬明宇	mǎ míng yǔ	85
-馬啓越	mǎ qǐ yuè	12
+馬啟越	mǎ qǐ yuè	12
 馬秋子	mǎ qiū zǐ	30
 馬日磾	mǎ rì dī	133
 馬睿瀚	mǎ ruì hàn	12
@@ -7105,7 +7105,7 @@ sort: by_weight
 閔孝琳	mǐn xiào lín	31
 名井南	míng jǐng nán	6
 明俊臣	míng jùn chén	12
-明裏紬	míng lǐ chōu	10
+明裡紬	míng lǐ chōu	10
 明世彬	míng shì bīn	310
 莫安琪	mò ān qí	9
 末廣純	mò guǎng chún	10
@@ -7291,7 +7291,7 @@ sort: by_weight
 潘美辰	pān měi chén	9
 潘美燁	pān měi yè	12
 潘銘允	pān míng yǔn	12
-潘啓言	pān qǐ yán	12
+潘啟言	pān qǐ yán	12
 潘倩倩	pān qiàn qiàn	266
 潘紹聰	pān shào cōng	356
 潘時七	pān shí qī	37
@@ -8041,7 +8041,7 @@ sort: by_weight
 史派西	shǐ pài xī	274
 石橋凌	shí qiáo líng	3
 辻親八	shí qīn bā	418
-師清峯	shī qīng fēng	12
+師清峰	shī qīng fēng	12
 史芮伊	shǐ ruì yī	12
 十三狼	shí sān láng	209
 師勝傑	shī shèng jié	69
@@ -8177,7 +8177,7 @@ sort: by_weight
 宋銘宇	sòng míng yǔ	12
 宋木子	sòng mù zǐ	112
 宋楠惜	sòng nán xī	22
-宋寧峯	sòng níng fēng	12
+宋寧峰	sòng níng fēng	12
 宋佩澤	sòng pèi zé	12
 宋淑鑫	sòng shū xīn	16
 宋威龍	sòng wēi lóng	933
@@ -8188,7 +8188,7 @@ sort: by_weight
 宋纖璇	sòng xiān xuán	12
 宋小寶	sòng xiǎo bǎo	311
 宋小川	sòng xiǎo chuān	118
-宋曉峯	sòng xiǎo fēng	922
+宋曉峰	sòng xiǎo fēng	922
 宋曉軍	sòng xiǎo jūn	414
 宋小睿	sòng xiǎo ruì	15
 宋曉英	sòng xiǎo yīng	222
@@ -8310,7 +8310,7 @@ sort: by_weight
 孫明明	sūn míng míng	1815
 孫鵬濱	sūn péng bīn	12
 孫飄揚	sūn piāo yáng	733
-孫啓恆	sūn qǐ héng	15
+孫啟恆	sūn qǐ héng	15
 孫僑潞	sūn qiáo lù	16
 孫如雲	sūn rú yún	12
 孫若淇	sūn ruò qí	333
@@ -8846,7 +8846,7 @@ sort: by_weight
 王詩晴	wáng shī qíng	5
 汪詩詩	wāng shī shī	598
 汪世偉	wāng shì wěi	1
-王適嫺	wáng shì xián	19
+王適嫻	wáng shì xián	19
 王抒丹	wáng shū dān	12
 王姝允	wáng shū yǔn	12
 王帥博	wáng shuài bó	135
@@ -8992,7 +8992,7 @@ sort: by_weight
 王影璐	wáng yǐng lù	12
 王迎奇	wáng yíng qí	12
 王瑛瑛	wáng yīng yīng	112
-王永峯	wáng yǒng fēng	115
+王永峰	wáng yǒng fēng	115
 王永會	wáng yǒng huì	337
 王永珀	wáng yǒng pò	144
 王宥霽	wáng yòu jì	12
@@ -9193,7 +9193,7 @@ sort: by_weight
 吳昊澤	wú hào zé	315
 伍晃榮	wǔ huǎng róng	396
 伍慧珊	wǔ huì shān	284
-吳季峯	wú jì fēng	12
+吳季峰	wú jì fēng	12
 伍嘉成	wǔ jiā chéng	418
 伍家輝	wǔ jiā huī	328
 吳嘉輝	wú jiā huī	1
@@ -9583,7 +9583,7 @@ sort: by_weight
 熊黛林	xióng dài lín	31
 熊敦瀚	xióng dūn hàn	9
 熊乃瑾	xióng nǎi jǐn	3
-熊沁嫺	xióng qìn xián	12
+熊沁嫻	xióng qìn xián	12
 熊汝霖	xióng rǔ lín	387
 熊睿玲	xióng ruì líng	326
 熊天平	xióng tiān píng	50
@@ -9603,7 +9603,7 @@ sort: by_weight
 徐百慧	xú bǎi huì	30
 徐柏文	xú bǎi wén	12
 許鉑岑	xǔ bó cén	12
-徐鉢瓶	xú bō píng	12
+徐缽瓶	xú bō píng	12
 許不了	xǔ bù liǎo	508
 徐晨辰	xú chén chén	30
 栩晨昱	xǔ chén yù	12
@@ -10241,7 +10241,7 @@ sort: by_weight
 於海洋	yú hǎi yáng	44
 余函彌	yú hán mí	288
 俞灝明	yú hào míng	305
-於浩然	yú hào rán	320
+于浩然	yú hào rán	320
 於和偉	yú hé wěi	584
 于紅梅	yú hóng méi	310
 喻虹淵	yù hóng yuān	369
@@ -10458,7 +10458,7 @@ sort: by_weight
 曾一萱	zēng yī xuān	126
 曾泳醍	zēng yǒng tí	30
 曾譽嘉	zēng yù jiā	12
-曾毓羣	zēng yù qún	3633
+曾毓群	zēng yù qún	3633
 曾昭娟	zēng zhāo juān	122
 曾昭瑋	zēng zhāo wěi	112
 曾之喬	zēng zhī qiáo	22
@@ -10514,7 +10514,7 @@ sort: by_weight
 張踩鈴	zhāng cǎi líng	16
 張層層	zhāng céng céng	26
 張常寧	zhāng cháng níng	5433
-張超峯	zhāng chāo fēng	226
+張超峰	zhāng chāo fēng	226
 張朝陽	zhāng cháo yáng	2198
 張成成	zhāng chéng chéng	118
 張誠航	zhāng chéng háng	115
@@ -10815,7 +10815,7 @@ sort: by_weight
 張一鐸	zhāng yī duó	30
 張藝凡	zhāng yì fán	212
 張逸凡	zhāng yì fán	35
-張翊峯	zhāng yì fēng	12
+張翊峰	zhāng yì fēng	12
 張已桂	zhāng yǐ guì	318
 張怡涵	zhāng yí hán	12
 張洢豪	zhāng yī háo	12
@@ -11248,7 +11248,7 @@ sort: by_weight
 周開開	zhōu kāi kāi	18
 周立波	zhōu lì bō	414
 周禮虎	zhōu lǐ hǔ	22
-周歷傑	zhōu lì jié	12
+周曆傑	zhōu lì jié	12
 周里京	zhōu lǐ jīng	30
 周麗欣	zhōu lì xīn	18
 周琳皓	zhōu lín hào	135
@@ -11261,7 +11261,7 @@ sort: by_weight
 周培巖	zhōu péi yán	16
 周鵬雨	zhōu péng yǔ	12
 周品睿	zhōu pǐn ruì	15
-周啓豪	zhōu qǐ háo	826
+周啟豪	zhōu qǐ háo	826
 洲崎綾	zhōu qí líng	459
 周奇墨	zhōu qí mò	16
 周奇奇	zhōu qí qí	737
@@ -11736,7 +11736,7 @@ sort: by_weight
 本田仁美	běn tián rén měi	6
 本條二亞	běn tiáo èr yà	162
 本鄉奏多	běn xiāng zòu duō	3
-本真友裏	běn zhēn yǒu lǐ	10
+本真友裡	běn zhēn yǒu lǐ	10
 本莊優花	běn zhuāng yōu huā	171
 畢比瓊斯	bì bǐ qióng sī	45
 比爾海利	bǐ ěr hǎi lì	266
@@ -11807,10 +11807,10 @@ sort: by_weight
 布雷吉特	bù léi jí tè	144
 布雷內特	bù léi nèi tè	220
 布蕾斯琳	bù lěi sī lín	238
-布里吉斯	bù lǐ jí sī	495
+布裡吉斯	bù lǐ jí sī	495
 布麗吉塔	bù lì jí tǎ	202
-布里吉塔	bù lǐ jí tǎ	171
-布里奇斯	bù lǐ qí sī	1561
+布裡吉塔	bù lǐ jí tǎ	171
+布裡奇斯	bù lǐ qí sī	1561
 布麗特妮	bù lì tè nī	2
 布莉特妮	bù lì tè nī	1
 布琳克莉	bù lín kè lì	153
@@ -11899,7 +11899,7 @@ sort: by_weight
 種田梨沙	chóng tián lí shā	6
 沖田杏梨	chōng tián xìng lí	16
 初音未來	chū yīn wèi lái	440
-川北裏菜	chuān běi lǐ cài	10
+川北里菜	chuān běi lǐ cài	10
 川北明沙	chuān běi míng shā	10
 川村真矢	chuān cūn zhēn shǐ	10
 川島得愛	chuān dǎo dé ài	0
@@ -12088,7 +12088,7 @@ sort: by_weight
 範佩爾特	fàn pèi ěr tè	52
 飯田道朗	fàn tián dào lǎng	14
 飯田圭織	fàn tián guī zhī	2
-飯田裏穗	fàn tián lǐ suì	36
+飯田裡穗	fàn tián lǐ suì	36
 飯田利信	fàn tián lì xìn	27
 繁田美貴	fán tián měi guì	144
 范田紗紗	fàn tián shā shā	230
@@ -12147,7 +12147,7 @@ sort: by_weight
 富田望生	fù tián wàng shēng	266
 福田信昭	fú tián xìn zhāo	292
 福田雄一	fú tián xióng yī	16
-富永啓生	fù yǒng qǐ shēng	52
+富永啟生	fù yǒng qǐ shēng	52
 福原綾香	fú yuán líng xiāng	3
 福圓美里	fú yuán měi lǐ	504
 福原美穗	fú yuán měi suì	279
@@ -12167,7 +12167,7 @@ sort: by_weight
 岡崎美女	gāng qí měi nǚ	194
 岡崎紗繪	gāng qí shā huì	266
 岡崎友紀	gāng qí yǒu jì	153
-岡田麿裏	gāng tián mí lǐ	52
+岡田麿裡	gāng tián mí lǐ	52
 高坂篤志	gāo bǎn dǔ zhì	261
 高坂桐乃	gāo bǎn tóng nǎi	28
 高城元氣	gāo chéng yuán qì	346
@@ -12175,7 +12175,7 @@ sort: by_weight
 高島奈月	gāo dǎo nài yuè	76
 高島雅羅	gāo dǎo yǎ luó	378
 高島政宏	gāo dǎo zhèng hóng	144
-高峯圭二	gāo fēng guī èr	288
+高峰圭二	gāo fēng guī èr	288
 高峰秀子	gāo fēng xiù zǐ	19
 高宮俊介	gāo gōng jùn jiè	153
 高宮沙織	gāo gōng shā zhī	153
@@ -12222,7 +12222,7 @@ sort: by_weight
 格桑多吉	gé sāng duō jí	1
 格溫妮絲	gé wēn nī sī	66
 葛優大爺	gé yōu dà ye	243
-根尾明裏	gēn wěi míng lǐ	10
+根尾明裡	gēn wěi míng lǐ	10
 宮坂香帆	gōng bǎn xiāng fān	162
 宮本笑里	gōng běn xiào lǐ	261
 宮本信子	gōng běn xìn zi	364
@@ -12235,7 +12235,7 @@ sort: by_weight
 宮村優子	gōng cūn yōu zǐ	486
 宮島芽衣	gōng dǎo yá yī	76
 宮地真緒	gōng dì zhēn xù	288
-宮瀨裏子	gōng lài lǐ zi	10
+宮瀨裡子	gōng lài lǐ zi	10
 宮崎美穗	gōng qí měi suì	446
 宮崎美子	gōng qí měi zǐ	364
 宮崎吾朗	gōng qí wú lǎng	44
@@ -12290,7 +12290,7 @@ sort: by_weight
 卦者靈風	guà zhě líng fēng	230
 關根明子	guān gēn míng zǐ	225
 關根信昭	guān gēn xìn zhāo	194
-關谷神奇	guān gǔ shén qí	60
+關穀神奇	guān gǔ shén qí	60
 管虎導演	guǎn hǔ dǎo yǎn	522
 關妮薇爾	guān nī wēi ěr	180
 觀月雛乃	guān yuè chú nǎi	256
@@ -12484,7 +12484,7 @@ sort: by_weight
 加拉格爾	jiā lā gé ěr	513
 加瀨充子	jiā lài chōng zǐ	144
 加萊拉尼	jiā lái lā ní	162
-加利納裏	jiā lì nà lǐ	52
+加利納裡	jiā lì nà lǐ	52
 加里亞尼	jiā lǐ yà ní	52
 賈洛維奇	jiǎ luò wéi qí	162
 佳苗琉花	jiā miáo liú huā	10
@@ -12540,7 +12540,7 @@ sort: by_weight
 結城美佐	jié chéng měi zuǒ	162
 傑夫代特	jié fū dài tè	194
 傑克懷特	jié kè huái tè	387
-皆瀨明裏	jiē lài míng lǐ	10
+皆瀨明裡	jiē lài míng lǐ	10
 傑利內克	jié lì nèi kè	52
 傑西達邦	jié xī dá bāng	234
 結衣美沙	jié yī měi shā	202
@@ -12788,7 +12788,7 @@ sort: by_weight
 鈴原美蘭	líng yuán měi lán	10
 鈴置洋孝	líng zhì yáng xiào	428
 劉巴特爾	liú bā tè ěr	1
-瑠川裏菜	liú chuān lǐ cài	10
+瑠川裡菜	liú chuān lǐ cài	10
 六角承禎	liù jiǎo chéng zhēn	189
 六角精兒	liù jiǎo jīng ér	328
 柳俊太郎	liǔ jùn tài láng	274
@@ -12870,7 +12870,7 @@ sort: by_weight
 梅花十三	méi huā shí sān	189
 梅津泰臣	méi jīn tài chén	52
 美空雲雀	měi kōng yún què	69
-美裏有紗	měi lǐ yǒu shā	10
+美里有紗	měi lǐ yǒu shā	10
 美輪明宏	měi lún míng hóng	405
 美內鈴惠	měi nèi líng huì	3
 梅瑞爾斯	méi ruì ěr sī	76
@@ -12992,13 +12992,13 @@ sort: by_weight
 尼格買提	ní gé mǎi tí	44
 尼克弗瑞	ní kè fú ruì	554
 尼克斯隊	ní kè sī duì	493
-鮎川太陽	nián chuān tài yáng	248
-鮎川亞美	nián chuān yà měi	99
+鯰川太陽	nián chuān tài yáng	248
+鯰川亞美	nián chuān yà měi	99
 鳥海浩輔	niǎo hǎi hào fǔ	6
 鳥海勝美	niǎo hǎi shèng měi	234
 鳥居花音	niǎo jū huā yīn	212
 鳥居清長	niǎo jū qīng cháng	52
-鳥棲沙巖	niǎo qī shā yán	334
+鳥棲沙岩	niǎo qī shā yán	334
 寧科維奇	níng kē wéi qí	302
 牛島若利	niú dǎo ruò lì	212
 牛尾憲輔	niú wěi xiàn fǔ	52
@@ -13194,7 +13194,7 @@ sort: by_weight
 榮倉奈奈	róng cāng nài nài	9
 榮川乃亞	róng chuān nǎi yà	10
 容中爾甲	róng zhōng ěr jiǎ	6
-宍戶裏帆	ròu hù lǐ fān	10
+宍戶裡帆	ròu hù lǐ fān	10
 入江陵介	rù jiāng líng jiè	315
 入江紗綾	rù jiāng shā líng	220
 入江甚儀	rù jiāng shèn yí	364
@@ -13443,7 +13443,7 @@ sort: by_weight
 矢井田瞳	shǐ jǐng tián tóng	225
 石井杏奈	shí jǐng xìng nài	351
 石井優希	shí jǐng yōu xī	338
-矢口真裏	shǐ kǒu zhēn lǐ	16
+矢口真裡	shǐ kǒu zhēn lǐ	16
 市來光弘	shì lái guāng hóng	369
 世良真純	shì liáng zhēn chún	504
 施邁歇爾	shī mài xiē ěr	52
@@ -13505,14 +13505,14 @@ sort: by_weight
 水川麻美	shuǐ chuān má měi	450
 水島大宙	shuǐ dǎo dà zhòu	468
 水島津實	shuǐ dǎo jīn shí	10
-水谷雅子	shuǐ gǔ yǎ zǐ	396
-水谷優子	shuǐ gǔ yōu zǐ	454
+水穀雅子	shuǐ gǔ yǎ zǐ	396
+水穀優子	shuǐ gǔ yōu zǐ	454
 水戶香奈	shuǐ hù xiāng nài	50
 水晶男孩	shuǐ jīng nán hái	38
 水木年華	shuǐ mù nián huá	427
 水木一郎	shuǐ mù yī láng	3
 水樹奈奈	shuǐ shù nài nài	50
-水稀美裏	shuǐ xī měi lǐ	10
+水稀美里	shuǐ xī měi lǐ	10
 水野愛理	shuǐ yě ài lǐ	0
 水野朝陽	shuǐ yě cháo yáng	10
 水野美紀	shuǐ yě měi jì	19
@@ -13607,7 +13607,7 @@ sort: by_weight
 速水重道	sù shuǐ zhòng dào	6
 穗高結花	suì gāo jié huā	10
 穗高有紀	suì gāo yǒu jì	45
-穗花愛裏	suì huā ài lǐ	10
+穗花愛裡	suì huā ài lǐ	10
 索朗美淇	suǒ lǎng měi qí	1
 索朗旺姆	suǒ lǎng wàng mǔ	3
 索朗扎西	suǒ lǎng zhā xī	24
@@ -13699,7 +13699,7 @@ sort: by_weight
 田中涼子	tián zhōng liáng zǐ	60
 田中美海	tián zhōng měi hǎi	6
 田中美久	tián zhōng měi jiǔ	0
-田中美裏	tián zhōng měi lǐ	2
+田中美里	tián zhōng měi lǐ	2
 田中檸檬	tián zhōng níng méng	10
 田中寧寧	tián zhōng níng níng	10
 田中千繪	tián zhōng qiān huì	18
@@ -13845,7 +13845,7 @@ sort: by_weight
 希志愛野	xī zhì ài yě	10
 夏八木勳	xià bā mù xūn	315
 夏川結衣	xià chuān jié yī	1
-夏川裏美	xià chuān lǐ měi	10
+夏川里美	xià chuān lǐ měi	10
 夏侯雲姍	xià hóu yún shān	1
 夏目彩春	xià mù cǎi chūn	180
 夏目理緒	xià mù lǐ xù	171
@@ -14266,7 +14266,7 @@ sort: by_weight
 中村倫也	zhōng cūn lún yě	3
 中村梅雀	zhōng cūn méi què	0
 仲村美羽	zhòng cūn měi yǔ	10
-中村啓子	zhōng cūn qǐ zǐ	0
+中村啟子	zhōng cūn qǐ zǐ	0
 中村獅童	zhōng cūn shī tóng	5
 中村雅俊	zhōng cūn yǎ jùn	5
 中村悠一	zhōng cūn yōu yī	37
@@ -14383,23 +14383,23 @@ sort: by_weight
 佐野量子	zuǒ yě liàng zǐ	0
 佐野由真	zuǒ yě yóu zhēn	10
 佐佐木希	zuǒ zuǒ mù xī	200
-愛音麻裏亞	ài yīn má lǐ yà	10
+愛音麻里亞	ài yīn má lǐ yà	10
 巴音額日樂	bā yīn é rì lè	140
-百永紗裏奈	bǎi yǒng shā lǐ nài	10
+百永紗裡奈	bǎi yǒng shā lǐ nài	10
 寶田萌奈美	bǎo tián méng nài měi	10
 北川愛莉香	běi chuān ài lì xiāng	10
 波多野結衣	bō duō yě jié yī	10
 長谷川理穗	cháng gǔ chuān lǐ suì	10
-達來哈裏呼	dá lái hā lǐ hū	1
+達來哈里呼	dá lái hā lǐ hū	1
 飯岡佳奈子	fàn gāng jiā nài zǐ	10
-飛鳥裏伊奈	fēi niǎo lǐ yī nài	10
+飛鳥裡伊奈	fēi niǎo lǐ yī nài	10
 富安玲於奈	fù ān líng yú nài	10
 古川登志夫	gǔ chuān dēng zhì fū	10
 廣瀨里緒菜	guǎng lài lǐ xù cài	10
 哈斯其其格	hǎ sī qí qí gé	3
 河合明日菜	hé hé míng rì cài	10
 吉根柚莉愛	jí gēn yòu lì ài	10
-裏美尤利婭	lǐ měi yóu lì yà	10
+里美尤利婭	lǐ měi yóu lì yà	10
 蓮實克蕾兒	lián shí kè lěi ér	10
 鈴原愛蜜莉	líng yuán ài mì lì	10
 蘆名尤莉亞	lú míng yóu lì yà	10
@@ -14429,7 +14429,7 @@ sort: by_weight
 天音真比奈	tiān yīn zhēn bǐ nài	10
 五十嵐裕美	wǔ shí lán yù měi	32
 希崎傑西卡	xī qí jié xī kǎ	10
-希咲亞裏子	xī xiào yà lǐ zi	10
+希咲亞里子	xī xiào yà lǐ zi	10
 小川阿佐美	xiǎo chuān ā zuǒ měi	10
 小澤瑪利亞	xiǎo zé mǎ lì yà	10
 星名美津紀	xīng míng měi jīn jì	3
@@ -14442,11 +14442,11 @@ sort: by_weight
 櫻木優希音	yīng mù yōu xī yīn	10
 永井瑪利亞	yǒng jǐng mǎ lì yà	10
 宇都宮紫苑	yǔ dū gōng zǐ yuàn	10
-早川瀨裏奈	zǎo chuān lài lǐ nài	10
+早川瀨裡奈	zǎo chuān lài lǐ nài	10
 早乙女露依	zǎo yǐ nǚ lù yī	10
-齋藤亞美裏	zhāi téng yà měi lǐ	10
+齋藤亞美里	zhāi téng yà měi lǐ	10
 朝比奈七瀨	zhāo bǐ nài qī lài	10
 朝日奈花戀	zhāo rì nài huā liàn	10
 朝日奈可憐	zhāo rì nài kě lián	10
-置鮎龍太郎	zhì nián lóng tài láng	10
+置鯰龍太郎	zhì nián lóng tài láng	10
 佐佐木明希	zuǒ zuǒ mù míng xī	10

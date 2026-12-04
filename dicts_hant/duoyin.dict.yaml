@@ -1,7 +1,7 @@
 # Rime dictionary
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
-#兼容詞庫，對於多字詞匯兩種讀音的場景，手動維護到本表以及一些其他的雜項
+#兼容词库，对于多字词汇两种读音的场景，手动维护到本表以及一些其他的杂项
 ---
 name: duoyin
 version: "LTS"
@@ -19,7 +19,7 @@ sort: by_weight
 可得勁兒	kě dé jìn er	178
 樂山樂水	yào shān yào shuǐ	12
 於思於思	yú sāi yú sāi	144
-傷着了	shāng zhe le	130
+傷著了	shāng zhe le	130
 可能得	kě néng děi	67
 不落下	bú là xià	100
 橫行	héng háng	554
@@ -40,7 +40,7 @@ sort: by_weight
 行行	háng háng	300
 行子	xíng zǐ	10
 行子	hàng zi	54
-系着	jì zhe	686
+繫著	jì zhe	686
 滿血	mǎn xiě	386
 校時	xiào shí	76
 血腸	xiě cháng	226
@@ -74,7 +74,7 @@ sort: by_weight
 經常流鼻血	jīng cháng liú bí xuè	10
 抽空	chōu kòng	2528
 調到了	diào dào le	95
-着了	zháo le	522
+著了	zháo le	522
 那天	nèi tiān	1053
 坐騎	zuò jì	796
 曾參	zēng shēn	32
@@ -85,7 +85,7 @@ sort: by_weight
 一來	yī lái	11920
 呦呵	yō hē	1930
 不落	bú là	1395
-並着手	bìng zhe shǒu	98
+並著手	bìng zhe shǒu	98
 一戰	yī zhàn	2136
 一戰前	yī zhàn qián	714
 一戰中	yī zhàn zhōng	858
@@ -98,10 +98,10 @@ sort: by_weight
 輕薄	qīng báo	9145
 強人	qiáng rén	855
 天雨	tiān yù	264
-逮着	dǎi zhe	31
+逮著	dǎi zhe	31
 臨了	lín liǎo	411
 臨了了	lín liǎo le	143
-空着	kòng zhe	2177
+空著	kòng zhe	2177
 大夫們	dà fū men	194
 校本	xiào běn	868
 特調	tè diào	500
@@ -140,7 +140,7 @@ sort: by_weight
 好事	hào shì	2155
 勒腳	lè jiǎo	1303
 調了	tiáo le	3948
-支着	zhī zhāo	500
+支著	zhī zhāo	500
 一朝	yì cháo	95
 特勒	tè lēi	310
 大汗	dà hán	1558
@@ -178,8 +178,8 @@ sort: by_weight
 卡住	kǎ zhù	442
 本事	běn shi	2337
 還上了	huán shàng le	1813
-她穿着	tā chuān zhuó	394
-他穿着	tā chuān zhuó	416
+她穿著	tā chuān zhuó	394
+他穿著	tā chuān zhuó	416
 一定還	yí dìng huán	531
 將進酒	jiāng jìn jiǔ	169
 調了吧	tiáo le ba	354
@@ -198,7 +198,7 @@ sort: by_weight
 炸好	zhá hǎo	1141
 炸成	zhá chéng	142
 炸起	zhá qǐ	720
-炸着	zhá zhe	89
+炸著	zhá zhe	89
 炸起了	zhá qǐ le	295
 炸起來	zhá qǐ lái	111
 炸好的	zhá hǎo de	146
@@ -231,7 +231,7 @@ sort: by_weight
 糖色	táng shǎi	369
 又得	yòu děi	4202
 拂過	bì guò	406
-粘着	zhān zhe	1677
+粘著	zhān zhe	1677
 當時	dàng shí	1103
 當日	dàng rì	7440
 當年	dàng nián	170745
@@ -249,7 +249,7 @@ sort: by_weight
 沒入了	mò rù le	156
 卡在	qiǎ zài	6149
 卡在了	qiǎ zài le	161
-睡着覺	shuì zhe jiào	136
+睡著覺	shuì zhe jiào	136
 他卡在	tā kǎ zài	344
 我卡在	wǒ kǎ zài	444
 還不還	huán bù huán	331
@@ -284,7 +284,7 @@ sort: by_weight
 卡在那裡	qiǎ zài nà lǐ	39
 卡在哪裡	qiǎ zài nǎ lǐ	32
 就卡在那裡了	jiù qiǎ zài nà lǐ le	1
-礙着您了	ài zháo nín le	4
+礙著您了	ài zháo nín le	4
 忒矮了吧	tēi ǎi le ba	43
 忒白了吧	tēi bái le ba	60
 忒薄了吧	tēi báo le ba	60
@@ -359,14 +359,14 @@ sort: by_weight
 結果	jiē guǒ	374
 看不了	kàn bù le	260
 卡住	qiǎ zhù	3355
-睡着	shuì zhe	664
+睡著	shuì zhe	664
 沒地	mò dì	12
 辦不了	bàn bù le	1213
 報不了	bào bù le	180
 軟彈	ruǎn tán	55
 露出	lù chū	883
 丁丁	zhēng zhēng	274
-沒看着	méi kàn zháo	140
+沒看著	méi kàn zháo	140
 下不了	xià bù liǎo	295
 有多重	yǒu duō chóng	250
 多重	duō zhòng	36513
@@ -383,7 +383,7 @@ sort: by_weight
 好強	hào qiáng	2692
 攢個	cuán gè	390
 攢個	zǎn gè	921
-背着	bēi zhe	1323
+揹著	bēi zhe	1323
 外傳	wài chuán	3753
 長點兒	cháng diǎn er	290
 長點兒	zhǎng diǎn er	264
@@ -438,13 +438,13 @@ sort: by_weight
 淺淺	qiǎn qiǎn	447
 不了	bù liǎo	45439
 不了	bù le	45437
-着人	zhuó rén	149
-閒着	xián zhāo	555
+著人	zhuó rén	149
+閒著	xián zhāo	555
 琢磨	zuó mo	13214
 琢磨	zhuó mó	13214
 線長	xiàn zhǎng	192
 看好	kān hǎo	18643
-看着	kān zhe	2226
+看著	kān zhe	2226
 好這口	hào zhè kǒu	490
 好這口	hào zhèi kǒu	490
 不得	bù dé	25935
@@ -544,7 +544,7 @@ sort: by_weight
 一點	yī diǎn	1087
 湯湯	tāng tāng	164
 貼吧	tiē bā	19915
-找着	zhǎo zhe	830
+找著	zhǎo zhe	830
 再長	zài cháng	333
 行道	háng dào	1394
 重讀	zhòng dú	2836
@@ -557,13 +557,13 @@ sort: by_weight
 打了個冷戰	dǎ le gè lěng zhan	1
 重活	chóng huó	609
 重天	chóng tiān	459
-穿着	chuān zhuó	640
-穿着清涼	chuān zhe qīng liáng	23
+穿著	chuān zhuó	640
+穿著清涼	chuān zhe qīng liáng	23
 趕場	gǎn cháng	126
 調配	diào pèi	690
-更爲	gèng wèi	1313
+更為	gèng wèi	1313
 可調	kě diào	268
-更爲	gēng wéi	143
+更為	gēng wéi	143
 行長	háng zhǎng	470
 見長	jiàn cháng	851
 見長	jiàn zhǎng	428
@@ -591,8 +591,8 @@ sort: by_weight
 調配	tiáo pèi	620
 調為	tiáo wéi	5995
 都為	dōu wéi	999
-我爲	wǒ wèi	2042
-我爲	wǒ wéi	1612
+我為	wǒ wèi	2042
+我為	wǒ wéi	1612
 五行	wǔ háng	3367
 五行	wǔ xíng	3367
 相稱	xiāng chèn	827
@@ -964,8 +964,8 @@ sort: by_weight
 愛這樣	ài zhèi yàng	310
 按這個	àn zhèi ge	530
 俺這個	ǎn zhèi ge	350
-按這裏	àn zhèi lǐ	280
-俺這裏	ǎn zhèi lǐ	240
+按這裡	àn zhèi lǐ	280
+俺這裡	ǎn zhèi lǐ	240
 按這樣	àn zhèi yàng	330
 按這種	àn zhèi zhǒng	400
 把這次	bǎ zhèi cì	410
@@ -985,7 +985,7 @@ sort: by_weight
 被這樣	bèi zhèi yàng	480
 被這種	bèi zhèi zhǒng	490
 比這個	bǐ zhèi ge	590
-比這裏	bǐ zhèi lǐ	490
+比這裡	bǐ zhèi lǐ	490
 表這樣	biǎo zhèi yàng	260
 別這樣	bié zhèi yàng	450
 別這種	bié zhèi zhǒng	100
@@ -1009,9 +1009,9 @@ sort: by_weight
 穿這件	chuān zhèi jiàn	390
 次這樣	cì zhèi yàng	340
 從這個	cóng zhèi ge	680
-從這裏	cóng zhèi lǐ	640
+從這裡	cóng zhèi lǐ	640
 打這個	dǎ zhèi ge	440
-打這裏	dǎ zhèi lǐ	220
+打這裡	dǎ zhèi lǐ	220
 帶這裡	dài zhèi lǐ	250
 但這次	dàn zhèi cì	590
 但這都	dàn zhèi dōu	370
@@ -1037,13 +1037,13 @@ sort: by_weight
 對這幫	duì zhèi bāng	250
 對這次	duì zhèi cì	510
 對這個	duì zhèi ge	720
-對這裏	duì zhèi lǐ	510
+對這裡	duì zhèi lǐ	510
 對這沒	duì zhèi méi	70
 對這種	duì zhèi zhǒng	630
 多這裡	duō zhèi lǐ	360
 而這次	ér zhèi cì	560
 而這個	ér zhèi ge	670
-而這裏	ér zhèi lǐ	500
+而這裡	ér zhèi lǐ	500
 而這時	ér zhèi shí	480
 而這些	ér zhèi xiē	690
 而這樣	ér zhèi yàng	480
@@ -1109,11 +1109,11 @@ sort: by_weight
 看這樣	kàn zhèi yàng	420
 靠這個	kào zhèi ge	520
 考這個	kǎo zhèi ge	420
-考這裏	kǎo zhèi lǐ	150
+考這裡	kǎo zhèi lǐ	150
 可這次	kě zhèi cì	430
 可這錢	kě zhèi qián	190
 可這種	kě zhèi zhǒng	410
-快這裏	kuài zhèi lǐ	140
+快這裡	kuài zhèi lǐ	140
 來這吧	lái zhèi ba	310
 來這邊	lái zhèi biān	590
 來這點	lái zhèi diǎn	270
@@ -1460,7 +1460,7 @@ sort: by_weight
 這代表	zhèi dài biǎo	490
 這代碼	zhèi dài mǎ	290
 這代人	zhèi dài rén	510
-這呆着	zhèi dāi zhe	210
+這呆著	zhèi dāi zhe	210
 這當口	zhèi dāng kǒu	270
 這當然	zhèi dāng rán	550
 這當中	zhèi dāng zhōng	500
@@ -1685,7 +1685,7 @@ sort: by_weight
 這給我	zhèi gěi wǒ	380
 這根本	zhèi gēn běn	540
 這根刺	zhèi gēn cì	260
-這根樑	zhèi gēn liáng	170
+這根梁	zhèi gēn liáng	170
 這跟我	zhèi gēn wǒ	390
 這根弦	zhèi gēn xián	420
 這根線	zhèi gēn xiàn	360
@@ -1875,8 +1875,8 @@ sort: by_weight
 這老些	zhèi lǎo xiē	170
 這類詞	zhèi lèi cí	150
 這類人	zhèi lèi rén	600
-這裏啊	zhèi lǐ a	420
-這裏吧	zhèi lǐ ba	520
+這裡啊	zhèi lǐ a	420
+這裡吧	zhèi lǐ ba	520
 這裡邊	zhèi lǐ biān	480
 這裡曾	zhèi lǐ céng	420
 這裡的	zhèi lǐ de	850
@@ -1893,19 +1893,19 @@ sort: by_weight
 這裡嗎	zhèi lǐ ma	390
 這裡買	zhèi lǐ mǎi	570
 這裡沒	zhèi lǐ méi	460
-這裏面	zhèi lǐ miàn	670
+這裡面	zhèi lǐ miàn	670
 這裡木	zhèi lǐ mù	160
 這裡那	zhèi lǐ nà	310
-這裏能	zhèi lǐ néng	430
-這裏是	zhèi lǐ shì	720
+這裡能	zhèi lǐ néng	430
+這裡是	zhèi lǐ shì	720
 這裡耍	zhèi lǐ shuǎ	150
-這裏我	zhèi lǐ wǒ	600
-這裏雪	zhèi lǐ xuě	150
-這裏也	zhèi lǐ yě	610
-這裏有	zhèi lǐ yǒu	710
+這裡我	zhèi lǐ wǒ	600
+這裡雪	zhèi lǐ xuě	150
+這裡也	zhèi lǐ yě	610
+這裡有	zhèi lǐ yǒu	710
 這理由	zhèi lǐ yóu	350
-這裏找	zhèi lǐ zhǎo	380
-這裏住	zhèi lǐ zhù	380
+這裡找	zhèi lǐ zhǎo	380
+這裡住	zhèi lǐ zhù	380
 這倆地	zhèi liǎ dì	220
 這倆隊	zhèi liǎ duì	200
 這倆個	zhèi liǎ gè	360
@@ -2348,7 +2348,7 @@ sort: by_weight
 這一層	zhèi yì céng	510
 這一茬	zhèi yì chá	300
 這一場	zhèi yì chǎng	540
-這一齣	zhèi yì chū	410
+這一出	zhèi yì chū	410
 這一處	zhèi yí chù	390
 這一串	zhèi yí chuàn	390
 這一次	zhèi yí cì	700
@@ -2486,7 +2486,7 @@ sort: by_weight
 這張臉	zhèi zhāng liǎn	470
 這張牌	zhèi zhāng pái	460
 這張圖	zhèi zhāng tú	650
-着這座	zhe zhèi zuò	380
+著這座	zhe zhèi zuò	380
 這陣容	zhèi zhèn róng	360
 這真是	zhèi zhēn shì	590
 這陣子	zhèi zhèn zi	440
@@ -2712,7 +2712,7 @@ sort: by_weight
 還不熟	hái bù shóu	161
 還算熟	hái suàn shóu	100
 好耳熟	hǎo ěr shóu	120
-好面熟	hǎo miàn shóu	140
+好麵熟	hǎo miàn shóu	140
 好熟悉	hǎo shóu xī	190
 好眼熟	hǎo yǎn shóu	190
 很純熟	hěn chún shóu	230
@@ -3108,7 +3108,7 @@ sort: by_weight
 愛上誰	ài shàng shéi	340
 愛誰啊	ài shéi a	110
 愛誰誰	ài shéi shéi	420
-愛着誰	ài zhe shéi	280
+愛著誰	ài zhe shéi	280
 把誰誰	bǎ shéi shéi	110
 幫助誰	bāng zhù shéi	260
 比誰差	bǐ shéi chà	270
@@ -3167,7 +3167,7 @@ sort: by_weight
 跟誰姓	gēn shéi xìng	320
 跟誰也	gēn shéi yě	160
 跟誰走	gēn shéi zǒu	290
-跟着誰	gēn zhe shéi	260
+跟著誰	gēn zhe shéi	260
 更像誰	gèng xiàng shéi	130
 勾引誰	gōu yǐn shéi	190
 關於誰	guān yú shéi	280
@@ -3461,7 +3461,7 @@ sort: by_weight
 誰會想	shéi huì xiǎng	310
 誰會信	shéi huì xìn	250
 誰記得	shéi jì de	320
-誰家裏	shéi jiā lǐ	330
+誰家裡	shéi jiā lǐ	330
 誰家去	shéi jiā qù	110
 誰家有	shéi jiā yǒu	370
 誰家做	shéi jiā zuò	190
@@ -3518,7 +3518,7 @@ sort: by_weight
 誰來演	shéi lái yǎn	350
 誰來養	shéi lái yǎng	230
 誰來找	shéi lái zhǎo	180
-誰來着	shéi lái zhe	290
+誰來著	shéi lái zhe	290
 誰來做	shéi lái zuò	390
 誰了麼	shéi le me	150
 誰了呢	shéi le ne	200
@@ -3629,7 +3629,7 @@ sort: by_weight
 誰維修	shéi wéi xiū	130
 誰為主	shéi wéi zhǔ	230
 誰問的	shéi wèn de	230
-誰污染	shéi wū rǎn	320
+誰汙染	shéi wū rǎn	320
 誰侮辱	shéi wǔ rǔ	160
 誰稀罕	shéi xī hǎn	340
 誰喜歡	shéi xǐ huān	400
@@ -3793,7 +3793,7 @@ sort: by_weight
 向誰訴	xiàng shéi sù	210
 相信誰	xiāng xìn shéi	380
 想要誰	xiǎng yào shéi	190
-想着誰	xiǎng zhe shéi	250
+想著誰	xiǎng zhe shéi	250
 寫給誰	xiě gěi shéi	310
 需要誰	xū yào shéi	250
 選擇誰	xuǎn zé shéi	440
@@ -4010,7 +4010,7 @@ sort: by_weight
 人在誰邊	rén zài shéi biān	12
 捨你其誰	shě nǐ qí shéi	1
 捨他其誰	shě tā qí shéi	25
-舍我復誰	shě wǒ fù shéi	1
+捨我復誰	shě wǒ fù shéi	1
 捨我其誰	shě wǒ qí shéi	54
 生父是誰	shēng fù shì shéi	27
 生母是誰	shēng mǔ shì shéi	24
@@ -4037,7 +4037,7 @@ sort: by_weight
 誰不是有	shéi bú shì yǒu	1
 誰不信呢	shéi bú xìn ne	1
 誰不要臉	shéi bú yào liǎn	1
-誰不着覺	shéi bù zhuó jué	8
+誰不著覺	shéi bù zhuó jué	8
 誰曾想到	shéi céng xiǎng dào	36
 誰曾想過	shéi céng xiǎng guò	22
 誰唱的了	shéi chàng de le	13
@@ -4125,7 +4125,7 @@ sort: by_weight
 誰更優秀	shéi gèng yōu xiù	38
 誰更重要	shéi gèng zhòng yào	41
 誰攻誰受	shéi gōng shéi shòu	25
-誰管得着	shéi guǎn de zháo	20
+誰管得著	shéi guǎn de zháo	20
 誰規定的	shéi guī dìng de	42
 誰還打牌	shéi hái dǎ pái	1
 誰還以為	shéi hái yǐ wéi	4
@@ -4307,7 +4307,7 @@ sort: by_weight
 誰知道的	shéi zhī dào de	46
 誰知道來	shéi zhī dào lái	13
 誰知道了	shéi zhī dào le	28
-誰知道裏	shéi zhī dào lǐ	13
+誰知道裡	shéi zhī dào lǐ	13
 誰知道吶	shéi zhī dào nà	15
 誰知到那	shéi zhī dào nà	14
 誰知道囊	shéi zhī dào náng	1
@@ -4408,5 +4408,5 @@ sort: by_weight
 主人是誰	zhǔ rén shì shéi	38
 賺誰的錢	zhuàn shéi de qián	39
 裝給誰看	zhuāng gěi shéi kàn	1
-準不準誰	zhǔn bù zhǔn shéi	1
+准不准誰	zhǔn bù zhǔn shéi	1
 略長一些	lüè zhǎng yì xiē	372

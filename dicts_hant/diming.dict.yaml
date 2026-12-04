@@ -1,7 +1,7 @@
 # Rime dictionary
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
-#------行政區劃
+#------行政区划
 ---
 name: diming
 version: "LTS"
@@ -63,7 +63,7 @@ sort: by_weight
 崔湖	cuī hú	152
 崔莊	cuī zhuāng	482
 錯那	cuò nà	51
-大裏	dà lǐ	96
+大里	dà lǐ	96
 大理	dà lǐ	10
 大寮	dà liáo	331
 大埤	dà pí	293
@@ -99,9 +99,9 @@ sort: by_weight
 法鎮	fǎ zhèn	896
 樊城	fán chéng	197
 范湖	fàn hú	513
-範縣	fàn xiàn	141
+范縣	fàn xiàn	141
 范陽	fàn yáng	825
-範鎮	fàn zhèn	930
+范鎮	fàn zhèn	930
 房縣	fáng xiàn	298
 坊鎮	fāng zhèn	580
 費縣	fèi xiàn	739
@@ -111,7 +111,7 @@ sort: by_weight
 豐縣	fēng xiàn	232
 鳳縣	fèng xiàn	185
 馮莊	féng zhuāng	433
-富裏	fù lǐ	131
+富里	fù lǐ	131
 福綿	fú mián	116
 富縣	fù xiàn	82
 高縣	gāo xiàn	593
@@ -142,7 +142,7 @@ sort: by_weight
 和縣	hé xiàn	134
 何園	hé yuán	308
 紅河	hóng hé	10
-後裏	hòu lǐ	171
+后里	hòu lǐ	171
 後龍	hòu lóng	6203
 侯鎮	hóu zhèn	127
 厚鎮	hòu zhèn	97
@@ -304,7 +304,7 @@ sort: by_weight
 朗縣	lǎng xiàn	374
 朗鎮	lǎng zhèn	10
 李村	lǐ cūn	1080
-裏港	lǐ gǎng	122
+里港	lǐ gǎng	122
 李橋	lǐ qiáo	49
 理縣	lǐ xiàn	77
 蠡縣	lǐ xiàn	61
@@ -659,7 +659,7 @@ sort: by_weight
 薛河	xuē hé	258
 雪鄉	xuě xiāng	238
 薛鎮	xuē zhèn	10
-浚縣	xùn xiàn	69
+濬縣	xùn xiàn	69
 鹽場	yán chǎng	163
 鹽埕	yán chéng	175
 閆村	yán cūn	804
@@ -875,7 +875,7 @@ sort: by_weight
 安墩鎮	ān dūn zhèn	10
 安多縣	ān duō xiàn	138
 安豐鄉	ān fēng xiāng	10
-安峯鎮	ān fēng zhèn	10
+安峰鎮	ān fēng zhèn	10
 安豐鎮	ān fēng zhèn	10
 安福寺	ān fú sì	65
 安福縣	ān fú xiàn	198
@@ -932,7 +932,7 @@ sort: by_weight
 安樂寺	ān lè sì	387
 安樂鄉	ān lè xiāng	10
 安樂鎮	ān lè zhèn	10
-安裏鎮	ān lǐ zhèn	10
+安裡鎮	ān lǐ zhèn	10
 安良鎮	ān liáng zhèn	10
 安嶺鄉	ān lǐng xiāng	10
 安陵鎮	ān líng zhèn	10
@@ -1519,7 +1519,7 @@ sort: by_weight
 白崖鄉	bái yá xiāng	10
 柏埡鎮	bǎi yā zhèn	10
 白岩村	bái yán cūn	228
-白巖寺	bái yán sì	441
+白岩寺	bái yán sì	441
 白彥鎮	bái yàn zhèn	10
 白岩鎮	bái yán zhèn	10
 白洋村	bái yáng cūn	206
@@ -1600,7 +1600,7 @@ sort: by_weight
 班卡鄉	bān kǎ xiāng	10
 板欖鎮	bǎn lǎn zhèn	10
 班老鄉	bān lǎo xiāng	10
-坂裏鄉	bǎn lǐ xiāng	466
+坂裡鄉	bǎn lǐ xiāng	466
 板利鄉	bǎn lì xiāng	436
 板栗鎮	bǎn lì zhèn	10
 板嶺鄉	bǎn lǐng xiāng	10
@@ -1732,7 +1732,7 @@ sort: by_weight
 寶庫鄉	bǎo kù xiāng	10
 包括縣	bāo kuò xiàn	128
 寶力鎮	bǎo lì zhèn	10
-堡裏鎮	bǎo lǐ zhèn	10
+堡裡鎮	bǎo lǐ zhèn	10
 寶蓮寺	bǎo lián sì	513
 寶林寺	bǎo lín sì	9
 寶琳站	bǎo lín zhàn	508
@@ -1917,7 +1917,7 @@ sort: by_weight
 北流鎮	běi liú zhèn	10
 北樓鄉	běi lóu xiāng	10
 北爐鄉	běi lú xiāng	10
-北崙區	běi lún qū	331
+北侖區	běi lún qū	331
 北崙站	běi lún zhàn	288
 北羅鎮	běi luó zhèn	10
 北馬鎮	běi mǎ zhèn	10
@@ -2054,7 +2054,7 @@ sort: by_weight
 碧津站	bì jīn zhàn	207
 碧口鎮	bì kǒu zhèn	10
 比利時	bǐ lì shí	305
-碧裏鄉	bì lǐ xiāng	10
+碧裡鄉	bì lǐ xiāng	10
 碧蓮鎮	bì lián zhèn	10
 碧落寺	bì luò sì	117
 必姆鎮	bì mǔ zhèn	10
@@ -2078,7 +2078,7 @@ sort: by_weight
 碧土鄉	bì tǔ xiāng	10
 碧溪鄉	bì xī xiāng	10
 碧溪鎮	bì xī zhèn	10
-碧巖寺	bì yán sì	180
+碧岩寺	bì yán sì	180
 碧岩鎮	bì yán zhèn	10
 泌陽縣	bì yáng xiàn	182
 碧陽鎮	bì yáng zhèn	10
@@ -2116,7 +2116,7 @@ sort: by_weight
 蔈草鎮	biāo cǎo zhèn	10
 彪角鎮	biāo jiǎo zhèn	10
 俵口鎮	biào kǒu zhèn	10
-標裏鎮	biāo lǐ zhèn	10
+標里鎮	biāo lǐ zhèn	10
 標溪鄉	biāo xī xiāng	10
 別府市	bié fǔ shì	504
 別口鎮	bié kǒu zhèn	10
@@ -2199,7 +2199,7 @@ sort: by_weight
 玻璃市	bō li shì	3
 勃利縣	bó lì xiàn	596
 勃利鎮	bó lì zhèn	313
-博裏鎮	bó lǐ zhèn	283
+博裡鎮	bó lǐ zhèn	283
 波蓮鎮	bō lián zhèn	10
 柏林村	bó lín cūn	52
 柏林市	bó lín shì	28
@@ -2413,12 +2413,12 @@ sort: by_weight
 曹東村	cáo dōng cūn	52
 曹東莊	cáo dōng zhuāng	31
 曹娥江	cáo é jiāng	16
-曹範鎮	cáo fàn zhèn	191
+曹范鎮	cáo fàn zhèn	191
 曹坊村	cáo fāng cūn	82
 草房站	cǎo fáng zhàn	310
 曹坊鎮	cáo fāng zhèn	10
 曹妃甸	cáo fēi diān	392
-草峯鎮	cǎo fēng zhèn	10
+草峰鎮	cǎo fēng zhèn	10
 曹崗村	cáo gǎng cūn	185
 曹崗鄉	cáo gǎng xiāng	10
 曹公村	cáo gōng cūn	94
@@ -2462,7 +2462,7 @@ sort: by_weight
 漕涇鎮	cáo jīng zhèn	10
 操軍鎮	cāo jūn zhèn	10
 草卡鎮	cǎo kǎ zhèn	10
-曹裏鄉	cáo lǐ xiāng	10
+曹里鄉	cáo lǐ xiāng	10
 草林鎮	cǎo lín zhèn	10
 曹樓村	cáo lóu cūn	103
 曹路鎮	cáo lù zhèn	255
@@ -2709,7 +2709,7 @@ sort: by_weight
 昌東鎮	chāng dōng zhèn	10
 昌都縣	chāng dōu xiàn	119
 昌都市	chāng dū shì	628
-長髮鎮	cháng fà zhèn	10
+長發鎮	cháng fà zhèn	10
 常墳鎮	cháng fén zhèn	10
 長豐縣	cháng fēng xiàn	216
 長風鄉	cháng fēng xiāng	10
@@ -3201,7 +3201,7 @@ sort: by_weight
 稱多縣	chēng duō xiàn	154
 承恩寺	chéng ēn sì	6
 城發鄉	chéng fā xiāng	10
-城峯鎮	chéng fēng zhèn	10
+城峰鎮	chéng fēng zhèn	10
 城父鎮	chéng fù zhèn	10
 稱杆鄉	chēng gān xiāng	10
 城崗鎮	chéng gǎng zhèn	10
@@ -3309,7 +3309,7 @@ sort: by_weight
 赤城縣	chì chéng xiàn	175
 赤城鎮	chì chéng zhèn	10
 池袋站	chí dài zhàn	729
-喫德莊	chī dé zhuāng	215
+吃德莊	chī dé zhuāng	215
 池店鎮	chí diàn zhèn	10
 赤東鎮	chì dōng zhèn	10
 池洞鎮	chí dòng zhèn	10
@@ -3393,7 +3393,7 @@ sort: by_weight
 崇禮縣	chóng lǐ xiàn	196
 崇禮鄉	chóng lǐ xiāng	10
 崇禮鎮	chóng lǐ zhèn	10
-衝蔞鎮	chōng lóu zhèn	10
+沖蔞鎮	chōng lóu zhèn	10
 崇雒鄉	chóng luò xiāng	10
 衝脈鎮	chōng mài zhèn	10
 崇明區	chóng míng qū	190
@@ -3495,7 +3495,7 @@ sort: by_weight
 川口市	chuān kǒu shì	572
 川口鄉	chuān kǒu xiāng	10
 川口鎮	chuān kǒu zhèn	10
-川裏鎮	chuān lǐ zhèn	10
+川裡鎮	chuān lǐ zhèn	10
 船寮鎮	chuán liáo zhèn	10
 釧路市	chuàn lù shì	819
 船埔鎮	chuán pǔ zhèn	10
@@ -4010,7 +4010,7 @@ sort: by_weight
 大荔站	dà lì zhàn	94
 大瀝鎮	dà lì zhèn	325
 大黎鎮	dà lí zhèn	90
-大裏鎮	dà lǐ zhèn	74
+大里鎮	dà lǐ zhèn	74
 大曆鎮	dà lì zhèn	70
 大理鎮	dà lǐ zhèn	10
 大連市	dà lián shì	295
@@ -4348,7 +4348,7 @@ sort: by_weight
 大英鎮	dà yīng zhèn	70
 大營鎮	dà yíng zhèn	10
 大庸縣	dà yōng xiàn	119
-大涌站	dà yǒng zhàn	162
+大湧站	dà yǒng zhàn	162
 大用站	dà yòng zhàn	84
 大庸站	dà yōng zhàn	44
 大用鎮	dà yòng zhèn	50
@@ -4357,7 +4357,7 @@ sort: by_weight
 大有鄉	dà yǒu xiāng	422
 大有鎮	dà yǒu zhèn	87
 大玉村	dà yù cūn	189
-大餘縣	dà yú xiàn	74
+大余縣	dà yú xiàn	74
 大禹鄉	dà yǔ xiāng	150
 大餘站	dà yú zhàn	99
 大漁鎮	dà yú zhèn	100
@@ -4634,7 +4634,7 @@ sort: by_weight
 稻澤市	dào zé shì	428
 到趙縣	dào zhào xiàn	53
 道真縣	dào zhēn xiàn	136
-盜蹠莊	dào zhí zhuāng	251
+盜跖莊	dào zhí zhuāng	251
 稻莊鎮	dào zhuāng zhèn	10
 道字鄉	dào zì xiāng	10
 導子鎮	dǎo zǐ zhèn	10
@@ -4836,9 +4836,9 @@ sort: by_weight
 店子鎮	diàn zi zhèn	10
 調兵山	diào bīng shān	144
 調布市	diào bù shì	540
-雕鶚鎮	diāo è zhèn	10
+鵰鶚鎮	diāo è zhèn	10
 刁坊鎮	diāo fāng zhèn	10
-釣峯鄉	diào fēng xiāng	10
+釣峰鄉	diào fēng xiāng	10
 調風鎮	diào fēng zhèn	10
 調關鎮	diào guān zhèn	10
 刁家鄉	diāo jiā xiāng	10
@@ -4914,7 +4914,7 @@ sort: by_weight
 定結鄉	dìng jié xiāng	10
 丁坑村	dīng kēng cūn	69
 丁口村	dīng kǒu cūn	52
-丁裏鎮	dīng lǐ zhèn	139
+丁里鎮	dīng lǐ zhèn	139
 定林寺	dìng lín sì	16
 鼎龍鄉	dǐng lóng xiāng	10
 丁樓村	dīng lóu cūn	206
@@ -5155,12 +5155,12 @@ sort: by_weight
 東樂鎮	dōng lè zhèn	10
 東雷鄉	dōng léi xiāng	10
 東麗區	dōng lì qū	7
-東裏鎮	dōng lǐ zhèn	100
+東里鎮	dōng lǐ zhèn	100
 東聯村	dōng lián cūn	100
 東聯鎮	dōng lián zhèn	10
-東樑鄉	dōng liáng xiāng	10
+東梁鄉	dōng liáng xiāng	10
 東良鎮	dōng liáng zhèn	10
-東樑鎮	dōng liáng zhèn	10
+東梁鎮	dōng liáng zhèn	10
 東遼縣	dōng liáo xiàn	163
 東林寺	dōng lín sì	38
 東林鄉	dōng lín xiāng	10
@@ -5240,7 +5240,7 @@ sort: by_weight
 東勝縣	dōng shèng xiàn	92
 東勝鄉	dōng shèng xiāng	10
 東升鄉	dōng shēng xiāng	10
-東昇站	dōng shēng zhàn	238
+東升站	dōng shēng zhàn	238
 東升鎮	dōng shēng zhèn	326
 東石村	dōng shí cūn	100
 東勢區	dōng shì qū	570
@@ -5377,8 +5377,8 @@ sort: by_weight
 都結鄉	dōu jié xiāng	10
 都康鄉	dōu kāng xiāng	10
 豆蔻寺	dòu kòu sì	212
-都裏鎮	dōu lǐ zhèn	10
-鬥裏鎮	dòu lǐ zhèn	10
+都裡鎮	dōu lǐ zhèn	10
+鬥裡鎮	dòu lǐ zhèn	10
 斗六市	dǒu liù shì	686
 都龍鎮	dōu lóng zhèn	10
 豆羅鎮	dòu luó zhèn	10
@@ -5651,7 +5651,7 @@ sort: by_weight
 鵝城鎮	é chéng zhèn	10
 鵝池鎮	é chí zhèn	10
 俄爾鎮	é ěr zhèn	10
-鵝峯鄉	é fēng xiāng	10
+鵝峰鄉	é fēng xiāng	10
 鵝公村	é gōng cūn	251
 鵝公鎮	é gōng zhèn	10
 鵝湖鎮	é hú zhèn	10
@@ -5785,48 +5785,48 @@ sort: by_weight
 發展鄉	fā zhǎn xiāng	10
 法中鄉	fǎ zhōng xiāng	10
 法住寺	fǎ zhù sì	414
-範壩鎮	fàn bà zhèn	10
+范壩鎮	fàn bà zhèn	10
 繁昌區	fán chāng qū	10
 繁昌縣	fán chāng xiàn	171
 樊城區	fán chéng qū	172
 繁城鎮	fán chéng zhèn	10
 樊川鎮	fán chuān zhèn	10
-範村鄉	fàn cūn xiāng	10
-範村鎮	fàn cūn zhèn	10
+范村鄉	fàn cūn xiāng	10
+范村鎮	fàn cūn zhèn	10
 樊村鎮	fán cūn zhèn	10
 范達湖	fàn dá hú	130
-範登堡	fàn dēng bǎo	375
+范登堡	fàn dēng bǎo	375
 樊東區	fán dōng qū	50
-範崗鄉	fàn gǎng xiāng	10
-範崗鎮	fàn gǎng zhèn	10
-範各莊	fàn gè zhuāng	199
+范崗鄉	fàn gǎng xiāng	10
+范崗鎮	fàn gǎng zhèn	10
+范各莊	fàn gè zhuāng	199
 范公祠	fàn gōng cí	194
 凡河鎮	fán hé zhèn	10
 范湖鄉	fàn hú xiāng	10
 范湖站	fàn hú zhàn	297
 樊集鄉	fán jí xiāng	10
-範集鎮	fàn jí zhèn	10
+范集鎮	fàn jí zhèn	10
 范家店	fàn jiā diàn	270
 范家山	fàn jiā shān	238
 范家田	fàn jiā tián	4
 范家屯	fàn jiā tún	6
 范家灣	fàn jiā wān	225
 范家園	fàn jiā yuán	238
-範家鎮	fàn jiā zhèn	10
+范家鎮	fàn jiā zhèn	10
 樊江關	fán jiāng guān	6
 翻江鎮	fān jiāng zhèn	10
 範坑鄉	fàn kēng xiāng	10
 樊噲鎮	fán kuài zhèn	10
 范蠡湖	fàn lǐ hú	234
 范蠡墓	fàn lǐ mù	202
-範裏鎮	fàn lǐ zhèn	10
+范里鎮	fàn lǐ zhèn	10
 樊良湖	fán liáng hú	45
-範樓鎮	fàn lóu zhèn	10
+范樓鎮	fàn lóu zhèn	10
 番路鄉	fān lù xiāng	10
 范念湖	fàn niàn hú	45
 飯坡鎮	fàn pō zhèn	10
 範坡鎮	fàn pō zhèn	10
-範橋鎮	fàn qiáo zhèn	10
+范橋鎮	fàn qiáo zhèn	10
 繁榮鄉	fán róng xiāng	10
 飯山市	fàn shān shì	342
 礬山鎮	fán shān zhèn	10
@@ -5844,10 +5844,10 @@ sort: by_weight
 繁陽鎮	fán yáng zhèn	10
 番陽鎮	fān yáng zhèn	10
 梵音寺	fàn yīn sì	351
-範營鄉	fàn yíng xiāng	10
+范營鄉	fàn yíng xiāng	10
 梵魚寺	fàn yú sì	315
 范增墓	fàn zēng mù	200
-範寨鎮	fàn zhài zhèn	10
+范寨鎮	fàn zhài zhèn	10
 飯塚市	fàn zhǒng shì	441
 范莊鎮	fàn zhuāng zhèn	10
 防城港	fáng chéng gǎng	477
@@ -5981,7 +5981,7 @@ sort: by_weight
 豐城站	fēng chéng zhàn	297
 鳳城鎮	fèng chéng zhèn	296
 奉城鎮	fèng chéng zhèn	10
-峯城鎮	fēng chéng zhèn	10
+峰城鎮	fēng chéng zhèn	10
 豐川市	fēng chuān shì	490
 豐川站	fēng chuān zhàn	405
 馮川鎮	féng chuān zhèn	215
@@ -5992,10 +5992,10 @@ sort: by_weight
 馮店鄉	féng diàn xiāng	145
 豐店鎮	fēng diàn zhèn	10
 馮店鎮	féng diàn zhèn	10
-峯迭鎮	fēng dié zhèn	10
+峰迭鎮	fēng dié zhèn	10
 鳳都鎮	fèng dōu zhèn	10
 豐都縣	fēng dū xiàn	201
-峯堆鄉	fēng duī xiāng	10
+峰堆鄉	fēng duī xiāng	10
 奉恩寺	fèng ēn sì	328
 峰峰鎮	fēng fēng zhèn	10
 馮崗村	féng gǎng cūn	10
@@ -6048,7 +6048,7 @@ sort: by_weight
 楓涇鎮	fēng jīng zhèn	10
 封開縣	fēng kāi xiàn	168
 奉科鎮	fèng kē zhèn	10
-峯口鎮	fēng kǒu zhèn	10
+峰口鎮	fēng kǒu zhèn	10
 鳳來鎮	fèng lái zhèn	10
 楓朗鎮	fēng lǎng zhèn	10
 豐樂鄉	fēng lè xiāng	10
@@ -6062,7 +6062,7 @@ sort: by_weight
 風陵渡	fēng líng dù	310
 鳳嶺鄉	fèng lǐng xiāng	10
 馮瓴鎮	féng líng zhèn	10
-峯靈鎮	fēng líng zhèn	10
+峰靈鎮	fēng líng zhèn	10
 馮樓村	féng lóu cūn	159
 馮馬村	féng mǎ cūn	52
 豐滿區	fēng mǎn qū	154
@@ -6113,7 +6113,7 @@ sort: by_weight
 豐山鎮	fēng shān zhèn	10
 奉聖寺	fèng shèng sì	200
 豐盛鎮	fēng shèng zhèn	10
-峯市鎮	fēng shì zhèn	277
+峰市鎮	fēng shì zhèn	277
 豐收村	fēng shōu cūn	100
 豐收鄉	fēng shōu xiāng	10
 豐收鎮	fēng shōu zhèn	10
@@ -6121,9 +6121,9 @@ sort: by_weight
 風水鎮	fēng shuǐ zhèn	364
 豐順縣	fēng shùn xiàn	188
 楓順鄉	fēng shùn xiāng	10
-豐台區	fēng tái qū	43
-鳳台縣	fèng tái xiàn	188
-豐臺站	fēng tái zhàn	3
+豐臺區	fēng tái qū	43
+鳳臺縣	fèng tái xiàn	188
+豐台站	fēng tái zhàn	3
 豐台鎮	fēng tái zhèn	100
 馮塘村	féng táng cūn	210
 馮塘鄉	féng táng xiāng	10
@@ -6145,7 +6145,7 @@ sort: by_weight
 楓灣鎮	fēng wān zhèn	10
 馮王村	féng wáng cūn	31
 豐望鄉	fēng wàng xiāng	10
-峯尾鎮	fēng wěi zhèn	10
+峰尾鎮	fēng wěi zhèn	10
 鳳尾鎮	fèng wěi zhèn	10
 鳳臥鎮	fèng wò zhèn	10
 馮屋村	féng wū cūn	258
@@ -6166,33 +6166,33 @@ sort: by_weight
 楓香鎮	fēng xiāng zhèn	13
 奉新縣	fèng xīn xiàn	184
 風穴寺	fēng xué sì	31
-峯巖鄉	fēng yán xiāng	10
+峰巖鄉	fēng yán xiāng	10
 蜂巖鎮	fēng yán zhèn	10
 鳳陽縣	fèng yáng xiàn	203
 鳳垟鄉	fèng yáng xiāng	10
 鳳陽站	fèng yáng zhàn	202
 豐陽鎮	fēng yáng zhèn	100
 鳳陽鎮	fèng yáng zhèn	10
-峯陽鎮	fēng yáng zhèn	10
+峰陽鎮	fēng yáng zhèn	10
 鳳儀鄉	fèng yí xiāng	10
 豐宜鎮	fēng yí zhèn	117
 鳳儀鎮	fèng yí zhèn	87
-豐儀鎮	fēng yí zhèn	57
+丰儀鎮	fēng yí zhèn	57
 馮營村	féng yíng cūn	52
 馮營鄉	féng yíng xiāng	145
 馮營鎮	féng yíng zhèn	10
 豐裕口	fēng yù kǒu	117
-峯峪鄉	fēng yù xiāng	1643
+峰峪鄉	fēng yù xiāng	1643
 豐裕鎮	fēng yù zhèn	10
 鳳羽鎮	fèng yǔ zhèn	10
 豐原區	fēng yuán qū	686
 豐原市	fēng yuán shì	490
-峯源鄉	fēng yuán xiāng	10
+峰源鄉	fēng yuán xiāng	10
 馮原鎮	féng yuán zhèn	193
 豐原鎮	fēng yuán zhèn	10
 豐澤區	fēng zé qū	192
 馮寨村	féng zhài cūn	10
-峯佔鄉	fēng zhàn xiāng	10
+峰佔鄉	fēng zhàn xiāng	10
 豐鎮市	fēng zhèn shì	498
 豐鎮縣	fēng zhèn xiàn	78
 豐鎮站	fēng zhèn zhàn	324
@@ -6277,7 +6277,7 @@ sort: by_weight
 福渡鎮	fú dù zhèn	10
 傅坊鄉	fù fāng xiāng	466
 扶風縣	fú fēng xiàn	194
-鳧峯鎮	fú fēng zhèn	10
+鳧峰鎮	fú fēng zhèn	10
 富岡市	fù gāng shì	914
 福岡市	fú gāng shì	300
 福岡縣	fú gāng xiàn	39
@@ -6332,9 +6332,9 @@ sort: by_weight
 伏口鎮	fú kǒu zhèn	10
 富樂鎮	fù lè zhèn	10
 弗雷堡	fú léi bǎo	220
-弗裏堡	fú lǐ bǎo	678
+弗裡堡	fú lǐ bǎo	678
 富里市	fù lǐ shì	266
-富裏鄉	fù lǐ xiāng	10
+富里鄉	fù lǐ xiāng	10
 福利鎮	fú lì zhèn	10
 符離鎮	fú lí zhèn	10
 富利鎮	fù lì zhèn	10
@@ -6632,7 +6632,7 @@ sort: by_weight
 甘巖鄉	gān yán xiāng	10
 幹窯鎮	gàn yáo zhèn	10
 感業寺	gǎn yè sì	173
-幹驛鎮	gàn yì zhèn	10
+乾驛鎮	gàn yì zhèn	10
 感應寺	gǎn yìng sì	230
 贛榆區	gàn yú qū	180
 贛榆縣	gàn yú xiàn	185
@@ -6779,7 +6779,7 @@ sort: by_weight
 高朗鄉	gāo lǎng xiāng	10
 高黎貢	gāo lí gòng	356
 高麗寺	gāo lí sì	400
-高裏鎮	gāo lǐ zhèn	10
+高裡鎮	gāo lǐ zhèn	10
 高良澗	gāo liáng jiàn	333
 高梁市	gāo liáng shì	418
 高良鎮	gāo liáng zhèn	10
@@ -7079,7 +7079,7 @@ sort: by_weight
 工卡鎮	gōng kǎ zhèn	10
 公郎鎮	gōng láng zhèn	10
 共樂鎮	gòng lè zhèn	10
-宮裏鎮	gōng lǐ zhèn	10
+宮裡鎮	gōng lǐ zhèn	10
 貢寮區	gòng liáo qū	556
 公嶺鎮	gōng lǐng zhèn	10
 鞏留縣	gǒng liú xiàn	204
@@ -7149,7 +7149,7 @@ sort: by_weight
 苟角鎮	gǒu jiǎo zhèn	10
 狗街鎮	gǒu jiē zhèn	10
 溝口鎮	gōu kǒu zhèn	10
-溝裏鄉	gōu lǐ xiāng	10
+溝裡鄉	gōu lǐ xiāng	10
 構林鎮	gòu lín zhèn	10
 岣嶁鄉	gǒu lǒu xiāng	10
 溝門鎮	gōu mén zhèn	10
@@ -7174,7 +7174,7 @@ sort: by_weight
 古城村	gǔ chéng cūn	349
 古城區	gǔ chéng qū	230
 故城縣	gù chéng xiàn	196
-谷城縣	gǔ chéng xiàn	184
+穀城縣	gǔ chéng xiàn	184
 古城鄉	gǔ chéng xiāng	10
 固城鄉	gù chéng xiāng	10
 古城站	gǔ chéng zhàn	468
@@ -7184,7 +7184,7 @@ sort: by_weight
 古川市	gǔ chuān shì	522
 顧村鎮	gù cūn zhèn	10
 固村鎮	gù cūn zhèn	10
-谷旦鎮	gǔ dàn zhèn	10
+穀旦鎮	gǔ dàn zhèn	10
 孤島鎮	gū dǎo zhèn	10
 古德寺	gǔ dé sì	66
 谷登堡	gǔ dēng bǎo	295
@@ -7200,7 +7200,7 @@ sort: by_weight
 穀堆鄉	gǔ duī xiāng	10
 古堆鄉	gǔ duī xiāng	10
 古坊鄉	gǔ fāng xiāng	10
-古峯鎮	gǔ fēng zhèn	10
+古峰鎮	gǔ fēng zhèn	10
 古豐鎮	gǔ fēng zhèn	10
 古佛寺	gǔ fó sì	292
 古佛鎮	gǔ fó zhèn	10
@@ -7245,8 +7245,8 @@ sort: by_weight
 古浪鎮	gǔ làng zhèn	10
 古勞鎮	gǔ láo zhèn	10
 古雷鎮	gǔ léi zhèn	10
-古裏鄉	gǔ lǐ xiāng	178
-古裏鎮	gǔ lǐ zhèn	10
+古裡鄉	gǔ lǐ xiāng	178
+古裡鎮	gǔ lǐ zhèn	10
 谷里鎮	gǔ lǐ zhèn	10
 古蓮鎮	gǔ lián zhèn	10
 古藺縣	gǔ lìn xiàn	188
@@ -7343,7 +7343,7 @@ sort: by_weight
 古學鄉	gǔ xué xiāng	10
 固陽縣	gù yáng xiàn	183
 古陽鎮	gǔ yáng zhèn	10
-谷陽鎮	gǔ yáng zhèn	10
+穀陽鎮	gǔ yáng zhèn	10
 鼓揚鎮	gǔ yáng zhèn	10
 堌陽鎮	gù yáng zhèn	10
 古冶區	gǔ yě qū	152
@@ -7357,7 +7357,7 @@ sort: by_weight
 固原縣	gù yuán xiàn	124
 古源鎮	gǔ yuán zhèn	444
 古月鎮	gǔ yuè zhèn	10
-古云鎮	gǔ yún zhèn	10
+古雲鎮	gǔ yún zhèn	10
 姑咱鎮	gū zán zhèn	10
 古灶村	gǔ zào cūn	52
 古寨鎮	gǔ zhài zhèn	10
@@ -7374,7 +7374,7 @@ sort: by_weight
 掛川市	guà chuān shì	459
 寡婦村	guǎ fù cūn	25
 掛甲寺	guà jiǎ sì	333
-瓜裏鄉	guā lǐ xiāng	10
+瓜裡鄉	guā lǐ xiāng	10
 瓜瀝鎮	guā lì zhèn	10
 瓜坡鎮	guā pō zhèn	10
 瓜畲鄉	guā shē xiāng	10
@@ -7431,7 +7431,7 @@ sort: by_weight
 灌口鎮	guàn kǒu zhèn	10
 關口鎮	guān kǒu zhèn	10
 關累鎮	guān lèi zhèn	10
-觀裏鎮	guān lǐ zhèn	264
+觀裡鎮	guān lǐ zhèn	264
 官蓮鄉	guān lián xiāng	10
 館林市	guǎn lín shì	414
 關林站	guān lín zhàn	256
@@ -7724,7 +7724,7 @@ sort: by_weight
 歸雲莊	guī yún zhuāng	220
 貴州站	guì zhōu zhàn	320
 歸州鎮	guī zhōu zhèn	10
-貴築縣	guì zhù xiàn	132
+貴筑縣	guì zhù xiàn	132
 貴子鎮	guì zǐ zhèn	10
 滾馬鄉	gǔn mǎ xiāng	10
 國寶鄉	guó bǎo xiāng	10
@@ -7768,10 +7768,10 @@ sort: by_weight
 國境站	guó jìng zhàn	310
 郭坑鎮	guō kēng zhèn	10
 果樂鄉	guǒ lè xiāng	10
-果裏鎮	guǒ lǐ zhèn	10
-郭裏鎮	guō lǐ zhèn	10
+果裡鎮	guǒ lǐ zhèn	10
+郭裡鎮	guō lǐ zhèn	10
 郭連鎮	guō lián zhèn	10
-國樑鎮	guó liáng zhèn	10
+國梁鎮	guó liáng zhèn	10
 果林場	guǒ lín chǎng	56
 郭樓鎮	guō lóu zhèn	10
 國貿站	guó mào zhàn	585
@@ -8045,7 +8045,7 @@ sort: by_weight
 涵水鎮	hán shuǐ zhèn	10
 韓寺鎮	hán sì zhèn	10
 韓臺村	hán tái cūn	171
-漢台區	hàn tái qū	182
+漢臺區	hàn tái qū	182
 邯邰鎮	hán tái zhèn	10
 罕臺鎮	hǎn tái zhèn	10
 翰堂鎮	hàn táng zhèn	10
@@ -8340,7 +8340,7 @@ sort: by_weight
 和舍鎮	hé shě zhèn	10
 和勝鄉	hé shèng xiāng	10
 和盛鄉	hé shèng xiāng	10
-河升鎮	hé shēng zhèn	205
+河昇鎮	hé shēng zhèn	205
 鶴盛鎮	hè shèng zhèn	10
 和盛鎮	hé shèng zhèn	10
 河師大	hé shī dà	99
@@ -8843,7 +8843,7 @@ sort: by_weight
 胡坊鎮	hú fāng zhèn	10
 湖坊鎮	hú fāng zhèn	10
 湖豐鎮	hú fēng zhèn	10
-虎峯鎮	hǔ fēng zhèn	10
+虎峰鎮	hǔ fēng zhèn	10
 湖㳇鎮	hú fù zhèn	10
 湖崗鄉	hú gǎng xiāng	10
 虎崗鄉	hǔ gǎng xiāng	10
@@ -8884,7 +8884,7 @@ sort: by_weight
 呼蘭鎮	hū lán zhèn	10
 胡樂鎮	hú lè zhèn	10
 湖雷鎮	hú léi zhèn	10
-湖裏區	hú lǐ qū	416
+湖裡區	hú lǐ qū	416
 湖寮鎮	hú liáo zhèn	10
 虎林市	hǔ lín shì	444
 虎林縣	hǔ lín xiàn	110
@@ -9213,7 +9213,7 @@ sort: by_weight
 華寨村	huá zhài cūn	52
 花寨鄉	huā zhài xiāng	10
 華中村	huá zhōng cūn	133
-華中裏	huá zhōng lǐ	194
+華中裡	huá zhōng lǐ	194
 華中橋	huá zhōng qiáo	346
 華中區	huá zhōng qū	598
 華洲城	huá zhōu chéng	171
@@ -9257,7 +9257,7 @@ sort: by_weight
 槐埝鄉	huái niàn xiāng	10
 懷寧縣	huái níng xiàn	195
 槐橋鎮	huái qiáo zhèn	10
-懷羣鎮	huái qún zhèn	10
+懷群鎮	huái qún zhèn	10
 懷仁市	huái rén shì	444
 懷仁縣	huái rén xiàn	186
 懷仁鎮	huái rén zhèn	10
@@ -9292,7 +9292,7 @@ sort: by_weight
 環城鎮	huán chéng zhèn	10
 環翠區	huán cuì qū	180
 桓洞鎮	huán dòng zhèn	10
-環峯鎮	huán fēng zhèn	10
+環峰鎮	huán fēng zhèn	10
 郇封鎮	huán fēng zhèn	10
 煥古鎮	huàn gǔ zhèn	10
 環江縣	huán jiāng xiàn	134
@@ -9305,7 +9305,7 @@ sort: by_weight
 桓仁鎮	huán rén zhèn	10
 環山鄉	huán shān xiāng	10
 歡勝鄉	huān shèng xiāng	10
-桓台縣	huán tái xiàn	186
+桓臺縣	huán tái xiàn	186
 澴潭鎮	huán tán zhèn	10
 環通鄉	huán tōng xiāng	10
 環衛站	huán wèi zhàn	432
@@ -9481,7 +9481,7 @@ sort: by_weight
 黃琅鎮	huáng láng zhèn	10
 黃里村	huáng lǐ cūn	103
 黃李村	huáng lǐ cūn	10
-湟裏鎮	huáng lǐ zhèn	286
+湟裡鎮	huáng lǐ zhèn	286
 黃連村	huáng lián cūn	204
 黃蓮村	huáng lián cūn	31
 黃蓮鄉	huáng lián xiāng	10
@@ -9653,7 +9653,7 @@ sort: by_weight
 黃雁村	huáng yàn cūn	204
 黃岩村	huáng yán cūn	139
 黃堰村	huáng yàn cūn	52
-黃岩區	huáng yán qū	172
+黃巖區	huáng yán qū	172
 黃岩縣	huáng yán xiàn	162
 幌延站	huǎng yán zhàn	338
 黃洋村	huáng yáng cūn	127
@@ -9741,7 +9741,7 @@ sort: by_weight
 會理市	huì lǐ shì	1348
 惠力寺	huì lì sì	225
 會理縣	huì lǐ xiàn	169
-回裏鎮	huí lǐ zhèn	10
+回里鎮	huí lǐ zhèn	10
 回龍觀	huí lóng guān	639
 回龍寺	huí lóng sì	9
 回龍鄉	huí lóng xiāng	10
@@ -9917,9 +9917,9 @@ sort: by_weight
 吉多鄉	jí duō xiāng	10
 己斐站	jǐ fěi zhàn	153
 雞飛鎮	jī fēi zhèn	10
-稷峯鎮	jì fēng zhèn	10
+稷峰鎮	jì fēng zhèn	10
 集鳳鎮	jí fèng zhèn	10
-雞峯鎮	jī fēng zhèn	10
+雞峰鎮	jī fēng zhèn	10
 基輔市	jī fǔ shì	452
 集福寺	jí fú sì	256
 吉呷鎮	jí gā zhèn	10
@@ -9928,7 +9928,7 @@ sort: by_weight
 雞冠鄉	jī guān xiāng	10
 繼光鎮	jì guāng zhèn	300
 吉河鎮	jí hé zhèn	10
-計畫鄉	jì huà xiāng	10
+計劃鄉	jì huà xiāng	10
 級及縣	jí jí xiàn	488
 集集鎮	jí jí zhèn	10
 紀家鎮	jì jiā zhèn	10
@@ -10088,7 +10088,7 @@ sort: by_weight
 加定鎮	jiā dìng zhèn	10
 佳冬鄉	jiā dōng xiāng	10
 甲東鎮	jiǎ dōng zhèn	10
-加鬥鎮	jiā dòu zhèn	10
+加斗鎮	jiā dòu zhèn	10
 家發鎮	jiā fā zhèn	10
 加方鄉	jiā fāng xiāng	10
 甲斐市	jiǎ fěi shì	324
@@ -10517,7 +10517,7 @@ sort: by_weight
 蔣口鎮	jiǎng kǒu zhèn	276
 江郎山	jiāng láng shān	19
 將樂縣	jiāng lè xiàn	172
-江裏村	jiāng lǐ cūn	31
+江里村	jiāng lǐ cūn	31
 姜里湖	jiāng lǐ hú	50
 江林村	jiāng lín cūn	120
 江嶺北	jiāng lǐng běi	464
@@ -10737,7 +10737,7 @@ sort: by_weight
 交口鄉	jiāo kǒu xiāng	10
 滘口站	jiào kǒu zhàn	292
 交口鎮	jiāo kǒu zhèn	10
-交裏鄉	jiāo lǐ xiāng	111
+交裡鄉	jiāo lǐ xiāng	111
 蕉嶺縣	jiāo lǐng xiàn	182
 蛟龍鎮	jiāo lóng zhèn	10
 角美站	jiǎo měi zhàn	230
@@ -11325,7 +11325,7 @@ sort: by_weight
 京都市	jīng dū shì	129
 京都站	jīng dū zhàn	151
 景鳳鎮	jǐng fèng zhèn	10
-淨峯鎮	jìng fēng zhèn	10
+淨峰鎮	jìng fēng zhèn	10
 景福鎮	jǐng fú zhèn	10
 井岡山	jǐng gāng shān	621
 靜岡市	jìng gāng shì	720
@@ -11691,7 +11691,7 @@ sort: by_weight
 卡麥鄉	kǎ mài xiāng	10
 喀納斯	kā nà sī	410
 卡娘鄉	kǎ niáng xiāng	10
-喀羣鄉	kā qún xiāng	10
+喀群鄉	kā qún xiāng	10
 卡熱鄉	kǎ rè xiāng	10
 卡如鄉	kǎ rú xiāng	10
 卡若區	kǎ ruò qū	131
@@ -12150,7 +12150,7 @@ sort: by_weight
 蘭巨鄉	lán jù xiāng	10
 蘭考縣	lán kǎo xiàn	204
 藍口鎮	lán kǒu zhèn	10
-蘭裏鎮	lán lǐ zhèn	10
+蘭裡鎮	lán lǐ zhèn	10
 蘭陵縣	lán líng xiàn	209
 蘭嶺鄉	lán lǐng xiāng	2
 蘭陵鎮	lán líng zhèn	10
@@ -12257,7 +12257,7 @@ sort: by_weight
 老東門	lǎo dōng mén	220
 勞動鎮	láo dòng zhèn	10
 勞恩堡	láo ēn bǎo	345
-老峯鎮	lǎo fēng zhèn	10
+老峰鎮	lǎo fēng zhèn	10
 老福山	lǎo fú shān	130
 老府鎮	lǎo fǔ zhèn	10
 老港鎮	lǎo gǎng zhèn	10
@@ -12327,7 +12327,7 @@ sort: by_weight
 樂都區	lè dū qū	200
 樂都縣	lè dū xiàn	151
 樂豐鄉	lè fēng xiāng	10
-樂峯鎮	lè fēng zhèn	10
+樂峰鎮	lè fēng zhèn	10
 樂豐鎮	lè fēng zhèn	10
 樂港鎮	lè gǎng zhèn	10
 勒功鄉	lè gōng xiāng	10
@@ -12340,7 +12340,7 @@ sort: by_weight
 樂江鎮	lè jiāng zhèn	10
 樂居鎮	lè jū zhèn	10
 樂客城	lè kè chéng	76
-樂裏鎮	lè lǐ zhèn	10
+樂里鎮	lè lǐ zhèn	10
 勒馬鄉	lè mǎ xiāng	10
 樂民鎮	lè mín zhèn	10
 樂平市	lè píng shì	10
@@ -12454,7 +12454,7 @@ sort: by_weight
 李壩村	lǐ bà cūn	133
 黎巴嫩	lí bā nèn	91
 籬笆鎮	lí ba zhèn	10
-裏壩鎮	lǐ bà zhèn	10
+裡壩鎮	lǐ bà zhèn	10
 黎壩鎮	lí bà zhèn	10
 禮拜寺	lǐ bài sì	45
 李堡村	lǐ bǎo cūn	145
@@ -12471,7 +12471,7 @@ sort: by_weight
 立倉鎮	lì cāng zhèn	10
 李曹鎮	lǐ cáo zhèn	103
 李岔村	lǐ chà cūn	133
-裏岔鎮	lǐ chà zhèn	10
+裡岔鎮	lǐ chà zhèn	10
 李場村	lǐ chǎng cūn	133
 黎場鄉	lí chǎng xiāng	10
 李城村	lǐ chéng cūn	69
@@ -12496,7 +12496,7 @@ sort: by_weight
 麗村鎮	lì cūn zhèn	10
 黎村鎮	lí cūn zhèn	10
 李厝村	lǐ cuò cūn	120
-裏達鎮	lǐ dá zhèn	10
+裡達鎮	lǐ dá zhèn	10
 李道村	lǐ dào cūn	69
 離島區	lí dǎo qū	10
 俚島鎮	lǐ dǎo zhèn	10
@@ -12509,13 +12509,13 @@ sort: by_weight
 李洞村	lǐ dòng cūn	570
 李東村	lǐ dōng cūn	540
 利東鎮	lì dōng zhèn	10
-裏洞鎮	lǐ dòng zhèn	10
+裡洞鎮	lǐ dòng zhèn	10
 歷洞鎮	lì dòng zhèn	10
 李渡鎮	lǐ dù zhèn	245
 李端鎮	lǐ duān zhèn	10
 李墩鎮	lǐ dūn zhèn	150
 里爾市	lǐ ěr shì	468
-李範村	lǐ fàn cūn	133
+李范村	lǐ fàn cūn	133
 李畈村	lǐ fàn cūn	10
 李坊村	lǐ fāng cūn	82
 李坊鄉	lǐ fāng xiāng	974
@@ -12524,11 +12524,11 @@ sort: by_weight
 李垓村	lǐ gāi cūn	10
 李崗村	lǐ gǎng cūn	127
 笠岡市	lì gāng shì	312
-裏港鄉	lǐ gǎng xiāng	10
+里港鄉	lǐ gǎng xiāng	10
 麗崗鎮	lì gǎng zhèn	10
 立崗鎮	lì gǎng zhèn	10
 李高鄉	lǐ gāo xiāng	94
-裏高鎮	lǐ gāo zhèn	10
+裡高鎮	lǐ gāo zhèn	10
 李閣村	lǐ gé cūn	354
 李閣鎮	lǐ gé zhèn	10
 李哥莊	lǐ gē zhuāng	381
@@ -12549,7 +12549,7 @@ sort: by_weight
 黎侯鎮	lí hóu zhèn	10
 李湖村	lǐ hú cūn	10
 李胡村	lǐ hú cūn	10
-裏湖鎮	lǐ hú zhèn	10
+裡湖鎮	lǐ hú zhèn	10
 李華村	lǐ huá cūn	112
 李花村	lǐ huā cūn	89
 梨花鎮	lí huā zhèn	10
@@ -12617,7 +12617,7 @@ sort: by_weight
 李口鎮	lǐ kǒu zhèn	213
 歷口鎮	lì kǒu zhèn	10
 李朗村	lǐ lǎng cūn	10
-裏老鄉	lǐ lǎo xiāng	10
+里老鄉	lǐ lǎo xiāng	10
 黎里鎮	lí lǐ zhèn	202
 李林村	lǐ lín cūn	103
 禮林鎮	lǐ lín zhèn	10
@@ -12626,7 +12626,7 @@ sort: by_weight
 醴陵市	lǐ líng shì	655
 醴陵縣	lǐ líng xiàn	144
 醴陵站	lǐ líng zhàn	234
-裏龍鄉	lǐ lóng xiāng	10
+裡龍鄉	lǐ lóng xiāng	10
 李樓村	lǐ lóu cūn	237
 李樓鄉	lǐ lóu xiāng	155
 李樓鎮	lǐ lóu zhèn	204
@@ -12682,7 +12682,7 @@ sort: by_weight
 厲山鎮	lì shān zhèn	10
 立山鎮	lì shān zhèn	10
 栗山鎮	lì shān zhèn	10
-裏商鄉	lǐ shāng xiāng	10
+裡商鄉	lǐ shāng xiāng	10
 黎少鎮	lí shǎo zhèn	10
 李市村	lǐ shì cūn	94
 李石村	lǐ shí cūn	69
@@ -12710,28 +12710,28 @@ sort: by_weight
 麗水縣	lí shuǐ xiàn	146
 溧水站	lì shuǐ zhàn	382
 麗水站	lí shuǐ zhàn	232
-裏水鎮	lǐ shuǐ zhèn	10
+裡水鎮	lǐ shuǐ zhèn	10
 黎水鎮	lí shuǐ zhèn	10
 利斯堡	lì sī bǎo	278
 里斯本	lǐ sī běn	148
 李寺村	lǐ sì cūn	10
-裏松鎮	lǐ sōng zhèn	10
+裡松鎮	lǐ sōng zhèn	10
 李遂鎮	lǐ suì zhèn	234
-裏塔鎮	lǐ tǎ zhèn	10
+裡塔鎮	lǐ tǎ zhèn	10
 李臺村	lǐ tái cūn	69
 李臺鎮	lǐ tái zhèn	10
-裏潭鄉	lǐ tán xiāng	10
-裏坦鎮	lǐ tǎn zhèn	10
+裡潭鄉	lǐ tán xiāng	10
+裡坦鎮	lǐ tǎn zhèn	10
 李堂村	lǐ táng cūn	69
 李塘村	lǐ táng cūn	10
 理塘縣	lǐ táng xiàn	182
 黎塘鎮	lí táng zhèn	10
 利特村	lì tè cūn	52
 李田村	lǐ tián cūn	10
-裏田鄉	lǐ tián xiāng	10
+裡田鄉	lǐ tián xiāng	10
 浬田鎮	lǐ tián zhèn	10
 澧田鎮	lǐ tián zhèn	10
-裏田鎮	lǐ tián zhèn	10
+裡田鎮	lǐ tián zhèn	10
 李畋鎮	lǐ tián zhèn	10
 李廷鎮	lǐ tíng zhèn	289
 利通區	lì tōng qū	156
@@ -12742,7 +12742,7 @@ sort: by_weight
 李灣村	lǐ wān cūn	263
 荔灣區	lì wān qū	247
 李王村	lǐ wáng cūn	10
-裏望鄉	lǐ wàng xiāng	10
+里望鄉	lǐ wàng xiāng	10
 李旺鎮	lǐ wàng zhèn	10
 李圩村	lǐ wéi cūn	10
 李維縣	lǐ wéi xiàn	56
@@ -12771,11 +12771,11 @@ sort: by_weight
 李辛村	lǐ xīn cūn	82
 利辛縣	lì xīn xiàn	187
 立新鄉	lì xīn xiāng	434
-裏心鎮	lǐ xīn zhèn	10
+裡心鎮	lǐ xīn zhèn	10
 立新鎮	lì xīn zhèn	10
 禮辛鎮	lǐ xīn zhèn	10
 李興鎮	lǐ xīng zhèn	52
-裏亞縣	lǐ yà xiàn	98
+里亞縣	lǐ yà xiàn	98
 黎雅鎮	lí yǎ zhèn	10
 李陽村	lǐ yáng cūn	10
 李楊村	lǐ yáng cūn	10
@@ -12791,11 +12791,11 @@ sort: by_weight
 李窯村	lǐ yáo cūn	394
 李堯村	lǐ yáo cūn	364
 利業鎮	lì yè zhèn	10
-裏耶鎮	lǐ yé zhèn	10
+裡耶鎮	lǐ yé zhèn	10
 禮義鎮	lǐ yì zhèn	10
 李營村	lǐ yíng cūn	226
 李營站	lǐ yíng zhàn	9
-裏雍鎮	lǐ yōng zhèn	10
+裡雍鎮	lǐ yōng zhèn	10
 李峪村	lǐ yù cūn	155
 李宇鎮	lǐ yǔ zhèn	145
 李園村	lǐ yuán cūn	488
@@ -12815,7 +12815,7 @@ sort: by_weight
 李寨鄉	lǐ zhài xiāng	221
 李宅鄉	lǐ zhái xiāng	10
 李寨鎮	lǐ zhài zhèn	139
-裏砦鎮	lǐ zhài zhèn	10
+裡砦鎮	lǐ zhài zhèn	10
 李張村	lǐ zhāng cūn	10
 李振村	lǐ zhèn cūn	196
 李中鎮	lǐ zhōng zhèn	155
@@ -12902,7 +12902,7 @@ sort: by_weight
 漣水縣	lián shuǐ xiàn	209
 濂水鎮	lián shuǐ zhèn	10
 練寺鎮	liàn sì zhèn	10
-蓮臺寺	lián tái sì	338
+蓮台寺	lián tái sì	338
 連灘鎮	lián tān zhèn	10
 蓮塘站	lián táng zhàn	378
 練塘鎮	liàn táng zhèn	250
@@ -12937,8 +12937,8 @@ sort: by_weight
 蓮莊鎮	lián zhuāng zhèn	10
 蓮宗寺	lián zōng sì	351
 良安鎮	liáng ān zhèn	10
-樑板鄉	liáng bǎn xiāng	159
-樑板鎮	liáng bǎn zhèn	10
+梁板鄉	liáng bǎn xiāng	159
+梁板鎮	liáng bǎn zhèn	10
 梁北鎮	liáng běi zhèn	10
 亮兵鎮	liàng bīng zhèn	10
 兩岔鄉	liǎng chà xiāng	10
@@ -13012,7 +13012,7 @@ sort: by_weight
 良平鎮	liáng píng zhèn	10
 梁坡村	liáng pō cūn	94
 梁前村	liáng qián cūn	10
-樑橋村	liáng qiáo cūn	10
+梁橋村	liáng qiáo cūn	10
 良慶區	liáng qìng qū	207
 良慶鎮	liáng qìng zhèn	10
 梁邱鎮	liáng qiū zhèn	10
@@ -13468,9 +13468,9 @@ sort: by_weight
 六墩鎮	liù dūn zhèn	10
 劉畈鄉	liú fàn xiāng	10
 流芳鄉	liú fāng xiāng	10
-柳峯鄉	liǔ fēng xiāng	10
-流峯鎮	liú fēng zhèn	10
-六峯鎮	liù fēng zhèn	10
+柳峰鄉	liǔ fēng xiāng	10
+流峰鎮	liú fēng zhèn	10
+六峰鎮	liù fēng zhèn	10
 劉府鎮	liú fǔ zhèn	10
 留福鎮	liú fú zhèn	10
 劉崗鎮	liú gǎng zhèn	10
@@ -13810,7 +13810,7 @@ sort: by_weight
 龍口市	lóng kǒu shì	4
 龍口鎮	lóng kǒu zhèn	10
 龍里縣	lóng lǐ xiàn	172
-隆裏鄉	lóng lǐ xiāng	10
+隆裡鄉	lóng lǐ xiāng	10
 龍里站	lóng lǐ zhàn	266
 隆林縣	lóng lín xiàn	139
 龍臨鎮	lóng lín zhèn	10
@@ -13945,7 +13945,7 @@ sort: by_weight
 龍野市	lóng yě shì	477
 龍隱寺	lóng yǐn sì	225
 龍吟鎮	lóng yín zhèn	10
-龍遊縣	lóng yóu xiàn	191
+龍游縣	lóng yóu xiàn	191
 龍遊站	lóng yóu zhàn	351
 龍源湖	lóng yuán hú	50
 龍源鎮	lóng yuán zhèn	10
@@ -14039,7 +14039,7 @@ sort: by_weight
 祿豐市	lù fēng shì	10
 祿豐縣	lù fēng xiàn	448
 陸豐縣	lù fēng xiàn	418
-盧峯鎮	lú fēng zhèn	10
+盧峰鎮	lú fēng zhèn	10
 魯崗村	lǔ gǎng cūn	10
 鹿岡鄉	lù gāng xiāng	10
 蘆崗鄉	lú gǎng xiāng	10
@@ -14271,7 +14271,7 @@ sort: by_weight
 倫敦站	lún dūn zhàn	486
 倫河鎮	lún hé zhèn	10
 輪南鎮	lún nán zhèn	10
-輪台縣	lún tái xiàn	157
+輪臺縣	lún tái xiàn	157
 輪台鎮	lún tái zhèn	10
 倫掌鎮	lún zhǎng zhèn	10
 羅坳鎮	luó ào zhèn	199
@@ -14421,7 +14421,7 @@ sort: by_weight
 羅藍縣	luó lán xiàn	70
 羅李村	luó lǐ cūn	103
 羅里村	luó lǐ cūn	31
-羅裏鄉	luó lǐ xiāng	10
+羅裡鄉	luó lǐ xiāng	10
 羅聯鄉	luó lián xiāng	191
 羅林村	luó lín cūn	10
 洛林鄉	luò lín xiāng	10
@@ -14848,7 +14848,7 @@ sort: by_weight
 馬頸村	mǎ jǐng cūn	82
 馬徑寮	mǎ jìng liáo	45
 馬井鎮	mǎ jǐng zhèn	234
-馬廄裏	mǎ jiù lǐ	644
+馬廄裡	mǎ jiù lǐ	644
 馬咀村	mǎ jǔ cūn	255
 馬駒村	mǎ jū cūn	10
 馬駒橋	mǎ jū qiáo	189
@@ -14890,7 +14890,7 @@ sort: by_weight
 馬蓮村	mǎ lián cūn	82
 馬連道	mǎ lián dào	19
 馬蓮道	mǎ lián dào	17
-馬蓮臺	mǎ lián tái	266
+馬蓮台	mǎ lián tái	266
 馬連窪	mǎ lián wā	13
 麻蓮鄉	má lián xiāng	10
 馬蓮鄉	mǎ lián xiāng	10
@@ -14967,7 +14967,7 @@ sort: by_weight
 馬刨泉	mǎ páo quán	428
 馬跑泉	mǎ pǎo quán	217
 馬棚村	mǎ péng cūn	10
-馬棚裏	mǎ péng lǐ	486
+馬棚裡	mǎ péng lǐ	486
 馬皮鄉	mǎ pí xiāng	10
 馬坪村	mǎ píng cūn	181
 馬平階	mǎ píng jiē	45
@@ -15603,7 +15603,7 @@ sort: by_weight
 汨羅站	mì luó zhàn	189
 汨羅鎮	mì luó zhèn	10
 米籮鎮	mǐ luó zhèn	10
-祕密寺	mì mì sì	200
+秘密寺	mì mì sì	200
 米廟鎮	mǐ miào zhèn	10
 彌牟鎮	mí móu zhèn	10
 米坪鄉	mǐ píng xiāng	10
@@ -15855,7 +15855,7 @@ sort: by_weight
 魔界村	mó jiè cūn	282
 磨街鄉	mó jiē xiāng	10
 默勒鎮	mò lè zhèn	10
-磨裏鎮	mó lǐ zhèn	10
+磨裡鎮	mó lǐ zhèn	10
 秣陵縣	mò líng xiàn	124
 秣陵鎮	mò líng zhèn	2
 默倫站	mò lún zhàn	194
@@ -15895,7 +15895,7 @@ sort: by_weight
 牟子鎮	móu zǐ zhèn	10
 沐愛鎮	mù ài zhèn	10
 睦壩鎮	mù bà zhèn	10
-木鉢鎮	mù bō zhèn	10
+木缽鎮	mù bō zhèn	10
 木場鄉	mù chǎng xiāng	10
 木廠鎮	mù chǎng zhèn	10
 木城鎮	mù chéng zhèn	10
@@ -16245,7 +16245,7 @@ sort: by_weight
 南撈鄉	nán lāo xiāng	10
 南樂縣	nán lè xiàn	178
 南理工	nán lǐ gōng	396
-南裏鎮	nán lǐ zhèn	10
+南里鎮	nán lǐ zhèn	10
 南梁鎮	nán liáng zhèn	10
 南林鄉	nán lín xiāng	10
 南嶺村	nán lǐng cūn	312
@@ -16437,7 +16437,7 @@ sort: by_weight
 囊謙縣	náng qiān xiàn	178
 鬧村鄉	nào cūn xiāng	10
 鬧店鎮	nào diàn zhèn	10
-惱裏鎮	nǎo lǐ zhèn	10
+惱裡鎮	nǎo lǐ zhèn	10
 瑙姆堡	nǎo mǔ bǎo	234
 鬧枝鎮	nào zhī zhèn	10
 硇洲鎮	náo zhōu zhèn	10
@@ -16688,7 +16688,7 @@ sort: by_weight
 漚江鎮	ōu jiāng zhèn	10
 歐拉鎮	ōu lā zhèn	10
 歐樂堡	ōu lè bǎo	332
-偶裏鄉	ǒu lǐ xiāng	10
+偶裡鄉	ǒu lǐ xiāng	10
 歐里鎮	ōu lǐ zhèn	10
 歐廟鎮	ōu miào zhèn	10
 鷗浦鄉	ōu pǔ xiāng	10
@@ -16703,7 +16703,7 @@ sort: by_weight
 帕古鄉	pà gǔ xiāng	10
 帕江鄉	pà jiāng xiāng	10
 帕克縣	pà kè xiàn	136
-帕裏鎮	pà lǐ zhèn	10
+帕裡鎮	pà lǐ zhèn	10
 帕那鎮	pà nà zhèn	10
 帕羊鎮	pà yáng zhèn	10
 琶洲站	pá zhōu zhàn	382
@@ -16735,7 +16735,7 @@ sort: by_weight
 潘村鎮	pān cūn zhèn	10
 潘店鎮	pān diàn zhèn	10
 潘渡鎮	pān dù zhèn	10
-盤峯鄉	pán fēng xiāng	10
+盤峰鄉	pán fēng xiāng	10
 盤谷寺	pán gǔ sì	238
 盤谷鄉	pán gǔ xiāng	10
 盤古鄉	pán gǔ xiāng	10
@@ -16918,7 +16918,7 @@ sort: by_weight
 片馬鎮	piàn mǎ zhèn	10
 漂河鎮	piāo hé zhèn	10
 瓢井鎮	piáo jǐng zhèn	10
-瓢裏鎮	piáo lǐ zhèn	10
+瓢裡鎮	piáo lǐ zhèn	10
 朴子市	piáo zǐ shì	634
 朴子溪	piáo zǐ xī	446
 品川站	pǐn chuān zhàn	706
@@ -17020,7 +17020,7 @@ sort: by_weight
 平樂鎮	píng lè zhèn	10
 坪樂鎮	píng lè zhèn	10
 平利縣	píng lì xiàn	194
-平裏鎮	píng lǐ zhèn	10
+平裡鎮	píng lǐ zhèn	10
 平涼市	píng liáng shì	35
 平良市	píng liáng shì	32
 平涼縣	píng liáng xiàn	97
@@ -17394,7 +17394,7 @@ sort: by_weight
 奇克鎮	qí kè zhèn	10
 磧口鎮	qì kǒu zhèn	10
 旗口鎮	qí kǒu zhèn	10
-啓浪鄉	qǐ làng xiāng	10
+啟浪鄉	qǐ làng xiāng	10
 齊老鄉	qí lǎo xiāng	10
 齊樂鎮	qí lè zhèn	10
 七里堡	qī lǐ bǎo	165
@@ -17450,7 +17450,7 @@ sort: by_weight
 七塔寺	qī tǎ sì	351
 其他縣	qí tā xiàn	848
 七台河	qī tái hé	248
-奇台縣	qí tái xiàn	174
+奇臺縣	qí tái xiàn	174
 七台鎮	qī tái zhèn	10
 起臺鎮	qǐ tái zhèn	10
 奇台鎮	qí tái zhèn	10
@@ -17800,7 +17800,7 @@ sort: by_weight
 溱東鎮	qín dōng zhèn	10
 秦都區	qín dū qū	170
 秦渡鎮	qín dù zhèn	224
-秦峯鎮	qín fēng zhèn	10
+秦峰鎮	qín fēng zhèn	10
 勤豐鎮	qín fēng zhèn	10
 欽工鎮	qīn gōng zhèn	10
 秦古鎮	qín gǔ zhèn	139
@@ -17829,7 +17829,7 @@ sort: by_weight
 勤勞鎮	qín láo zhèn	10
 秦林村	qín lín cūn	139
 秦嶺村	qín lǐng cūn	31
-秦嶺裏	qín lǐng lǐ	338
+秦嶺裡	qín lǐng lǐ	338
 秦嶺梁	qín lǐng liáng	274
 秦嶺山	qín lǐng shān	693
 秦嶺上	qín lǐng shàng	266
@@ -18230,7 +18230,7 @@ sort: by_weight
 全椒縣	quán jiāo xiàn	189
 全軍鄉	quán jūn xiāng	10
 泉口鎮	quán kǒu zhèn	10
-圈裏鄉	quān lǐ xiāng	10
+圈裡鄉	quān lǐ xiāng	10
 泉林鎮	quán lín zhèn	10
 泉嶺鄉	quán lǐng xiāng	10
 全茗鎮	quán míng zhèn	10
@@ -18278,15 +18278,15 @@ sort: by_weight
 確山縣	què shān xiàn	188
 雀塘鎮	què táng zhèn	10
 群峰鄉	qún fēng xiāng	10
-羣豐鎮	qún fēng zhèn	10
-羣科鎮	qún kē zhèn	10
+群豐鎮	qún fēng zhèn	10
+群科鎮	qún kē zhèn	10
 群樂鎮	qún lè zhèn	10
 群力鎮	qún lì zhèn	10
-羣利鎮	qún lì zhèn	10
+群利鎮	qún lì zhèn	10
 群馬縣	qún mǎ xiàn	247
 群山市	qún shān shì	396
 群山鄉	qún shān xiāng	10
-羣勝鄉	qún shèng xiāng	10
+群勝鄉	qún shèng xiāng	10
 群益村	qún yì cūn	163
 群英鄉	qún yīng xiāng	10
 然巴鄉	rán bā xiāng	10
@@ -18308,7 +18308,7 @@ sort: by_weight
 饒埠鎮	ráo bù zhèn	10
 繞二鎮	rào èr zhèn	10
 饒豐鎮	ráo fēng zhèn	10
-饒峯鎮	ráo fēng zhèn	10
+饒峰鎮	ráo fēng zhèn	10
 饒河縣	ráo hé xiàn	152
 饒河鎮	ráo hé zhèn	10
 繞金鄉	rào jīn xiāng	10
@@ -18407,7 +18407,7 @@ sort: by_weight
 日東鄉	rì dōng xiāng	10
 日多鄉	rì duō xiāng	10
 日爾鄉	rì ěr xiāng	10
-日峯鎮	rì fēng zhèn	10
+日峰鎮	rì fēng zhèn	10
 日高市	rì gāo shì	364
 日光市	rì guāng shì	258
 日哈鄉	rì hā xiāng	10
@@ -18533,7 +18533,7 @@ sort: by_weight
 瑞山市	ruì shān shì	302
 瑞穗鄉	ruì suì xiāng	353
 瑞溪鎮	ruì xī zhèn	10
-瑞巖寺	ruì yán sì	338
+瑞岩寺	ruì yán sì	338
 瑞應寺	ruì yìng sì	428
 瑞雲寺	ruì yún sì	356
 潤城鎮	rùn chéng zhèn	10
@@ -18738,10 +18738,10 @@ sort: by_weight
 三塔寺	sān tǎ sì	3
 三塔鎮	sān tǎ zhèn	10
 三台村	sān tái cūn	100
-三台縣	sān tái xiàn	189
+三臺縣	sān tái xiàn	189
 三台鄉	sān tái xiāng	10
 三台鎮	sān tái zhèn	100
-三臺子	sān tái zi	284
+三台子	sān tái zi	284
 三灘鎮	sān tān zhèn	10
 三塘村	sān táng cūn	100
 三塘鄉	sān táng xiāng	10
@@ -19006,7 +19006,7 @@ sort: by_weight
 山店鄉	shān diàn xiāng	10
 山東堡	shān dōng bǎo	217
 山東站	shān dōng zhàn	536
-山鬥鄉	shān dòu xiāng	10
+山斗鄉	shān dòu xiāng	10
 膳房堡	shàn fáng bǎo	120
 山佛寺	shān fó sì	346
 善福寺	shàn fú sì	418
@@ -19041,7 +19041,7 @@ sort: by_weight
 山梨市	shān lí shì	382
 山梨縣	shān lí xiàn	242
 山裡鄉	shān lǐ xiāng	10
-閃裏鎮	shǎn lǐ zhèn	10
+閃裡鎮	shǎn lǐ zhèn	10
 善璉鎮	shàn liǎn zhèn	10
 山林場	shān lín chǎng	729
 杉林區	shān lín qū	516
@@ -19193,7 +19193,7 @@ sort: by_weight
 上口鎮	shàng kǒu zhèn	100
 上栗縣	shàng lì xiàn	170
 上栗鎮	shàng lì zhèn	10
-上裏鎮	shàng lǐ zhèn	10
+上裡鎮	shàng lǐ zhèn	10
 上蓮鄉	shàng lián xiāng	10
 上良鎮	shàng liáng zhèn	10
 上林縣	shàng lín xiàn	190
@@ -19437,7 +19437,7 @@ sort: by_weight
 神宮寺	shén gōng sì	657
 深溝寺	shēn gōu sì	153
 深溝鄉	shēn gōu xiāng	10
-沈河區	shěn hé qū	254
+瀋河區	shěn hé qū	254
 深河鄉	shēn hé xiāng	10
 神河鎮	shén hé zhèn	10
 神垕鎮	shén hòu zhèn	10
@@ -19786,7 +19786,7 @@ sort: by_weight
 十里河	shí lǐ hé	405
 十里鋪	shí lǐ pù	261
 十里鄉	shí lǐ xiāng	17
-石裏鄉	shí lǐ xiāng	16
+石裡鄉	shí lǐ xiāng	16
 詩禮鄉	shī lǐ xiāng	10
 十里站	shí lǐ zhàn	289
 十里鎮	shí lǐ zhèn	10
@@ -20048,7 +20048,7 @@ sort: by_weight
 束城鎮	shù chéng zhèn	10
 淑村鎮	shū cūn zhèn	10
 書坊鄉	shū fāng xiāng	10
-書峯鄉	shū fēng xiāng	10
+書峰鄉	shū fēng xiāng	10
 疏附縣	shū fù xiàn	174
 豎崗鎮	shù gǎng zhèn	10
 書古鎮	shū gǔ zhèn	10
@@ -20246,7 +20246,7 @@ sort: by_weight
 水城縣	shuǐ chéng xiàn	196
 水城站	shuǐ chéng zhàn	189
 水川鎮	shuǐ chuān zhèn	10
-水脣鎮	shuǐ chún zhèn	10
+水唇鎮	shuǐ chún zhèn	10
 水稻鄉	shuǐ dào xiāng	10
 水道鎮	shuǐ dào zhèn	10
 水定鎮	shuǐ dìng zhèn	10
@@ -20274,7 +20274,7 @@ sort: by_weight
 水口鎮	shuǐ kǒu zhèn	355
 水寬鄉	shuǐ kuān xiāng	10
 水立方	shuǐ lì fāng	364
-水裡鄉	shuǐ lǐ xiāng	10
+水里鄉	shuǐ lǐ xiāng	10
 水利站	shuǐ lì zhàn	500
 水林鄉	shuǐ lín xiāng	336
 水嶺鄉	shuǐ lǐng xiāng	10
@@ -20312,7 +20312,7 @@ sort: by_weight
 水西門	shuǐ xī mén	306
 水西鎮	shuǐ xī zhèn	10
 水秀鎮	shuǐ xiù zhèn	10
-水巖寺	shuǐ yán sì	225
+水岩寺	shuǐ yán sì	225
 水岩鄉	shuǐ yán xiāng	10
 水陽鎮	shuǐ yáng zhèn	10
 水冶鎮	shuǐ yě zhèn	10
@@ -20340,7 +20340,7 @@ sort: by_weight
 順德站	shùn dé zhàn	315
 順店鎮	shùn diàn zhèn	10
 順峰鄉	shùn fēng xiāng	10
-舜峯鎮	shùn fēng zhèn	10
+舜峰鎮	shùn fēng zhèn	10
 舜耕鎮	shùn gēng zhèn	10
 順河鎮	shùn hé zhèn	10
 順和鎮	shùn hé zhèn	10
@@ -20361,7 +20361,7 @@ sort: by_weight
 順州鎮	shùn zhōu zhèn	10
 朔城區	shuò chéng qū	178
 碩督鎮	shuò dū zhèn	10
-朔裏鎮	shuò lǐ zhèn	10
+朔里鎮	shuò lǐ zhèn	10
 朔良鎮	shuò liáng zhèn	10
 碩龍鎮	shuò lóng zhèn	10
 朔州市	shuò zhōu shì	16
@@ -20431,7 +20431,7 @@ sort: by_weight
 思勞鎮	sī láo zhèn	10
 思禮鎮	sī lǐ zhèn	113
 泗瀝鎮	sì lì zhèn	10
-四裏鎮	sì lǐ zhèn	10
+四里鎮	sì lǐ zhèn	10
 思練鎮	sī liàn zhèn	10
 思林鎮	sī lín zhèn	10
 思靈鎮	sī líng zhèn	10
@@ -20535,7 +20535,7 @@ sort: by_weight
 宋店鄉	sòng diàn xiāng	226
 宋店鎮	sòng diàn zhèn	10
 松多鄉	sōng duō xiāng	10
-嵩峯鄉	sōng fēng xiāng	10
+嵩峰鄉	sōng fēng xiāng	10
 松溉鎮	sōng gài zhèn	10
 宋崗村	sòng gǎng cūn	94
 宋崗鄉	sòng gǎng xiāng	10
@@ -20767,8 +20767,8 @@ sort: by_weight
 綏化市	suí huà shì	6
 綏化縣	suí huà xiàn	70
 綏江縣	suí jiāng xiàn	118
-綏棱縣	suí líng xiàn	126
-綏棱鎮	suí líng zhèn	10
+綏稜縣	suí líng xiàn	126
+綏稜鎮	suí líng zhèn	10
 遂寧市	suì níng shì	3
 睢寧縣	suī níng xiàn	250
 綏寧縣	suí níng xiàn	170
@@ -21008,13 +21008,13 @@ sort: by_weight
 臺嶺鄉	tái lǐng xiāng	10
 太龍鎮	tài lóng zhèn	10
 苔菉鎮	tái lù zhèn	10
-太麻裏	tài má lǐ	10
+太麻里	tài má lǐ	10
 泰美鎮	tài měi zhèn	10
 臺南市	tái nán shì	86
 臺南縣	tái nán xiàn	259
 泰寧縣	tài níng xiàn	178
 泰寧鎮	tài níng zhèn	10
-臺盤鄉	tái pán xiāng	10
+檯盤鄉	tái pán xiāng	10
 太蓬鄉	tài péng xiāng	10
 太平堡	tài píng bǎo	98
 太平川	tài píng chuān	113
@@ -21029,7 +21029,7 @@ sort: by_weight
 太平鎮	tài píng zhèn	441
 太平莊	tài píng zhuāng	359
 太僕寺	tài pú sì	113
-台前縣	tái qián xiàn	168
+臺前縣	tái qián xiàn	168
 太丘鎮	tài qiū zhèn	10
 泰山區	tài shān qū	197
 臺山市	tái shān shì	560
@@ -21077,7 +21077,7 @@ sort: by_weight
 太原鎮	tài yuán zhèn	10
 太真鄉	tài zhēn xiāng	10
 台中市	tái zhōng shì	293
-台中縣	tái zhōng xiàn	250
+臺中縣	tái zhōng xiàn	250
 台中站	tái zhōng zhàn	3
 太忠鎮	tài zhōng zhèn	10
 台州市	tāi zhōu shì	139
@@ -21122,7 +21122,7 @@ sort: by_weight
 譚家鎮	tán jiā zhèn	4
 潭江鎮	tán jiāng zhèn	10
 潭口鎮	tán kǒu zhèn	10
-灘裏鎮	tān lǐ zhèn	10
+灘裡鎮	tān lǐ zhèn	10
 檀林鎮	tán lín zhèn	10
 壇洛鎮	tán luò zhèn	10
 潭門鎮	tán mén zhèn	10
@@ -21417,7 +21417,7 @@ sort: by_weight
 特茲鄉	tè zī xiāng	10
 騰鰲鎮	téng áo zhèn	10
 騰沖市	téng chōng shì	565
-騰沖縣	téng chōng xiàn	198
+騰衝縣	téng chōng xiàn	198
 騰達鎮	téng dá zhèn	10
 藤岡市	téng gāng shì	356
 滕家鎮	téng jiā zhèn	10
@@ -21898,7 +21898,7 @@ sort: by_weight
 頭陀鎮	tóu tuó zhèn	10
 頭屋鄉	tóu wū xiāng	10
 頭營鎮	tóu yíng zhèn	10
-頭竈鎮	tóu zào zhèn	10
+頭灶鎮	tóu zào zhèn	10
 頭閘鎮	tóu zhá zhèn	10
 頭站鎮	tóu zhàn zhèn	10
 兔坂鎮	tù bǎn zhèn	10
@@ -21976,7 +21976,7 @@ sort: by_weight
 團結鎮	tuán jié zhèn	10
 團街鎮	tuán jiē zhèn	10
 湍口鎮	tuān kǒu zhèn	10
-疃裏鎮	tuǎn lǐ zhèn	10
+疃裡鎮	tuǎn lǐ zhèn	10
 團林鄉	tuán lín xiāng	10
 團林鎮	tuán lín zhèn	10
 團泊鎮	tuán pō zhèn	10
@@ -21995,7 +21995,7 @@ sort: by_weight
 屯光鎮	tún guāng zhèn	10
 屯腳鎮	tún jiǎo zhèn	10
 屯墾鎮	tún kěn zhèn	10
-屯裡鎮	tún lǐ zhèn	10
+屯里鎮	tún lǐ zhèn	10
 屯留區	tún liú qū	92
 屯留縣	tún liú xiàn	228
 屯門區	tún mén qū	10
@@ -22024,7 +22024,7 @@ sort: by_weight
 托口鎮	tuō kǒu zhèn	10
 托里縣	tuō lǐ xiàn	144
 托里鄉	tuō lǐ xiāng	10
-坨裏鎮	tuó lǐ zhèn	10
+坨里鎮	tuó lǐ zhèn	10
 托里鎮	tuō lǐ zhèn	10
 托林寺	tuō lín sì	9
 托林鎮	tuō lín zhèn	10
@@ -22060,8 +22060,8 @@ sort: by_weight
 瓦官寺	wǎ guān sì	396
 瓦候鄉	wǎ hòu xiāng	10
 瓦卡鎮	wǎ kǎ zhèn	10
-窪裏鄉	wā lǐ xiāng	10
-窪裏鎮	wā lǐ zhèn	10
+窪裡鄉	wā lǐ xiāng	10
+窪裡鎮	wā lǐ zhèn	10
 瓦洛鄉	wǎ luò xiāng	10
 瓦廟鎮	wǎ miào zhèn	10
 瓦恰鄉	wǎ qià xiāng	10
@@ -22288,7 +22288,7 @@ sort: by_weight
 王垛村	wáng duǒ cūn	188
 汪二鎮	wāng èr zhèn	10
 王畈村	wáng fàn cūn	139
-王範鄉	wáng fàn xiāng	10
+王范鄉	wáng fàn xiāng	10
 王坊村	wáng fāng cūn	112
 王墳村	wáng fén cūn	112
 王墳鎮	wáng fén zhèn	188
@@ -22410,7 +22410,7 @@ sort: by_weight
 王蘭莊	wáng lán zhuāng	234
 王里村	wáng lǐ cūn	69
 王李村	wáng lǐ cūn	10
-望裏鎮	wàng lǐ zhèn	10
+望裡鎮	wàng lǐ zhèn	10
 王梁村	wáng liáng cūn	31
 王良村	wáng liáng cūn	10
 王林村	wáng lín cūn	94
@@ -23019,7 +23019,7 @@ sort: by_weight
 五峰縣	wǔ fēng xiàn	1800
 五峰鄉	wǔ fēng xiāng	10
 五峰鎮	wǔ fēng zhèn	174
-吾峯鎮	wú fēng zhèn	144
+吾峰鎮	wú fēng zhèn	144
 五豐鎮	wǔ fēng zhèn	114
 五鳳鎮	wǔ fèng zhèn	84
 五佛鄉	wǔ fó xiāng	10
@@ -23150,7 +23150,7 @@ sort: by_weight
 五蓮站	wǔ lián zhàn	99
 武連鎮	wǔ lián zhèn	10
 無量寺	wú liàng sì	52
-無樑鎮	wú liáng zhèn	10
+無梁鎮	wú liáng zhèn	10
 五烈鎮	wǔ liè zhèn	10
 烏烈鎮	wū liè zhèn	10
 武林門	wǔ lín mén	310
@@ -23271,9 +23271,9 @@ sort: by_weight
 五塔寺	wǔ tǎ sì	44
 吳臺村	wú tái cūn	10
 五台山	wǔ tái shān	612
-五台縣	wǔ tái xiàn	197
+五臺縣	wǔ tái xiàn	197
 五台鄉	wǔ tái xiāng	10
-霧台鄉	wù tái xiāng	10
+霧臺鄉	wù tái xiāng	10
 武臺鎮	wǔ tái zhèn	10
 吳臺鎮	wú tái zhèn	10
 吳灘鎮	wú tān zhèn	196
@@ -23528,7 +23528,7 @@ sort: by_weight
 錫勒鄉	xī lè xiāng	10
 西麗站	xī lì zhàn	482
 西里站	xī lǐ zhàn	239
-西裏鎮	xī lǐ zhèn	10
+西里鎮	xī lǐ zhèn	10
 西聯鄉	xī lián xiāng	10
 西聯鎮	xī lián zhèn	10
 西連鎮	xī lián zhèn	10
@@ -23761,7 +23761,7 @@ sort: by_weight
 夏畈鎮	xià fàn zhèn	10
 夏坊鄉	xià fāng xiāng	907
 下肥鎮	xià féi zhèn	10
-霞峯鎮	xiá fēng zhèn	10
+霞峰鎮	xiá fēng zhèn	10
 夏富村	xià fù cūn	159
 遐福寺	xiá fú sì	225
 夏崗村	xià gǎng cūn	69
@@ -23817,7 +23817,7 @@ sort: by_weight
 下雷鎮	xià léi zhèn	10
 下李鄉	xià lǐ xiāng	10
 夏李鄉	xià lǐ xiāng	10
-夏裏鄉	xià lǐ xiāng	10
+夏裡鄉	xià lǐ xiāng	10
 下良鎮	xià liáng zhèn	10
 下兩鎮	xià liǎng zhèn	10
 下梁鎮	xià liáng zhèn	10
@@ -23957,7 +23957,7 @@ sort: by_weight
 仙峰寺	xiān fēng sì	198
 咸豐縣	xián fēng xiàn	162
 先鋒鄉	xiān fēng xiāng	10
-先峯鄉	xiān fēng xiāng	10
+先峰鄉	xiān fēng xiāng	10
 先鋒站	xiān fēng zhàn	418
 先鋒鎮	xiān fēng zhèn	10
 仙佛寺	xiān fó sì	252
@@ -24316,7 +24316,7 @@ sort: by_weight
 小寬鎮	xiǎo kuān zhèn	10
 小欖鎮	xiǎo lǎn zhèn	45
 小浪底	xiǎo làng dǐ	180
-小裏鎮	xiǎo lǐ zhèn	10
+小裡鎮	xiǎo lǐ zhèn	10
 小梁鄉	xiǎo liáng xiāng	10
 肖良鄉	xiāo liáng xiāng	10
 小良鎮	xiǎo liáng zhèn	10
@@ -24484,7 +24484,7 @@ sort: by_weight
 謝橋鎮	xiè qiáo zhèn	10
 協神鄉	xié shén xiāng	10
 協稅鎮	xié shuì zhèn	10
-泄灘鄉	xiè tān xiāng	10
+洩灘鄉	xiè tān xiāng	10
 斜灘鎮	xié tān zhèn	10
 謝塘鎮	xiè táng zhèn	10
 謝眺樓	xiè tiào lóu	270
@@ -24686,7 +24686,7 @@ sort: by_weight
 新立村	xīn lì cūn	264
 新立鄉	xīn lì xiāng	736
 新立鎮	xīn lì zhèn	10
-新裏鎮	xīn lǐ zhèn	10
+新裡鎮	xīn lǐ zhèn	10
 新寮鎮	xīn liáo zhèn	10
 新林區	xīn lín qū	117
 新林站	xīn lín zhàn	212
@@ -24843,7 +24843,7 @@ sort: by_weight
 新塬鎮	xīn yuán zhèn	10
 新造站	xīn zào zhàn	338
 新造鎮	xīn zào zhèn	10
-新皁鎮	xīn zào zhèn	10
+新皂鎮	xīn zào zhèn	10
 新澤西	xīn zé xī	69
 辛榨鄉	xīn zhà xiāng	10
 新寨鄉	xīn zhài xiāng	10
@@ -24902,7 +24902,7 @@ sort: by_weight
 興德寺	xīng dé sì	225
 興東鎮	xīng dōng zhèn	10
 杏兒鄉	xìng ér xiāng	10
-興峯鄉	xīng fēng xiāng	10
+興峰鄉	xīng fēng xiāng	10
 興豐鎮	xīng fēng zhèn	10
 興福寺	xīng fú sì	528
 幸福鄉	xìng fú xiāng	250
@@ -25078,7 +25078,7 @@ sort: by_weight
 修文鎮	xiū wén zhèn	10
 修武縣	xiū wǔ xiàn	180
 修溪鎮	xiū xī zhèn	10
-岫岩縣	xiù yán xiàn	148
+岫巖縣	xiù yán xiàn	148
 秀英區	xiù yīng qū	215
 秀嶼區	xiù yǔ qū	185
 秀鍾鄉	xiù zhōng xiāng	10
@@ -25395,7 +25395,7 @@ sort: by_weight
 雅拉鄉	yǎ lā xiāng	10
 亞拉鎮	yà lā zhèn	10
 亞來鄉	yà lái xiāng	10
-牙裏鎮	yá lǐ zhèn	10
+牙裡鎮	yá lǐ zhèn	10
 亞練鄉	yà liàn xiāng	10
 鴉嶺鎮	yā lǐng zhèn	10
 亞龍灣	yà lóng wān	472
@@ -25500,7 +25500,7 @@ sort: by_weight
 雁峰區	yàn fēng qū	149
 雁峰寺	yàn fēng sì	544
 演豐鎮	yǎn fēng zhèn	340
-煙峯鎮	yān fēng zhèn	10
+煙峰鎮	yān fēng zhèn	10
 岩峰鎮	yán fēng zhèn	10
 延福寺	yán fú sì	405
 延岡市	yán gāng shì	459
@@ -25565,7 +25565,7 @@ sort: by_weight
 巖口鎮	yán kǒu zhèn	10
 沿口鎮	yán kǒu zhèn	10
 延曆寺	yán lì sì	3
-閻裏鄉	yán lǐ xiāng	10
+閻裡鄉	yán lǐ xiāng	10
 演禮鎮	yǎn lǐ zhèn	10
 閻良區	yán liáng qū	186
 炎陵縣	yán líng xiàn	234
@@ -25607,7 +25607,7 @@ sort: by_weight
 燕廈鄉	yàn shà xiāng	10
 嚴山村	yán shān cūn	10
 雁山區	yàn shān qū	286
-巖山寺	yán shān sì	436
+岩山寺	yán shān sì	436
 硯山縣	yàn shān xiàn	235
 鹽山縣	yán shān xiàn	232
 鉛山縣	yán shān xiàn	182
@@ -25763,11 +25763,11 @@ sort: by_weight
 楊墩村	yáng dūn cūn	52
 洋墩鄉	yáng dūn xiāng	10
 楊畈村	yáng fàn cūn	103
-羊範鎮	yáng fàn zhèn	10
+羊范鎮	yáng fàn zhèn	10
 楊坊村	yáng fāng cūn	103
 楊芳村	yáng fāng cūn	82
 陽坊鎮	yáng fāng zhèn	10
-陽峯鄉	yáng fēng xiāng	10
+陽峰鄉	yáng fēng xiāng	10
 陽豐鎮	yáng fēng zhèn	10
 楊柑鎮	yáng gān zhèn	120
 楊崗村	yáng gǎng cūn	204
@@ -25781,7 +25781,7 @@ sort: by_weight
 楊公橋	yáng gōng qiáo	75
 楊公鎮	yáng gōng zhèn	10
 楊溝村	yáng gōu cūn	206
-陽谷縣	yáng gǔ xiàn	192
+陽穀縣	yáng gǔ xiàn	192
 羊牯鄉	yáng gǔ xiāng	10
 陽堌鎮	yáng gù zhèn	10
 楊官村	yáng guān cūn	139
@@ -25875,7 +25875,7 @@ sort: by_weight
 羊口鎮	yáng kǒu zhèn	10
 羊拉鄉	yáng lā xiāng	10
 楊李村	yáng lǐ cūn	94
-洋裏鄉	yáng lǐ xiāng	10
+洋裡鄉	yáng lǐ xiāng	10
 楊林村	yáng lín cūn	217
 楊林鄉	yáng lín xiāng	251
 楊林鎮	yáng lín zhèn	269
@@ -26090,7 +26090,7 @@ sort: by_weight
 堯都區	yáo dū qū	186
 堯渡鎮	yáo dù zhèn	10
 姚渡鎮	yáo dù zhèn	10
-瑤峯鎮	yáo fēng zhèn	10
+瑤峰鎮	yáo fēng zhèn	10
 姚伏鎮	yáo fú zhèn	10
 姚公廟	yáo gōng miào	230
 窯溝鄉	yáo gōu xiāng	10
@@ -26122,7 +26122,7 @@ sort: by_weight
 姚江鎮	yáo jiāng zhèn	10
 窯口鎮	yáo kǒu zhèn	10
 姚李鎮	yáo lǐ zhèn	10
-瑤裏鎮	yáo lǐ zhèn	10
+瑤裡鎮	yáo lǐ zhèn	10
 瑤琳鎮	yáo lín zhèn	10
 耀靈鎮	yào líng zhèn	10
 腰潞鎮	yāo lù zhèn	10
@@ -26130,7 +26130,7 @@ sort: by_weight
 姚明站	yáo míng zhàn	243
 姚坪鄉	yáo píng xiāng	10
 腰鋪鎮	yāo pù zhèn	10
-幺鋪鎮	yāo pù zhèn	10
+么鋪鎮	yāo pù zhèn	10
 姚橋鎮	yáo qiáo zhèn	10
 瑤曲鎮	yáo qǔ zhèn	10
 藥泉寺	yào quán sì	243
@@ -26144,7 +26144,7 @@ sort: by_weight
 堯市鎮	yáo shì zhèn	10
 姚市鎮	yáo shì zhèn	10
 腰市鎮	yāo shì zhèn	10
-幺塘鄉	yāo táng xiāng	10
+么塘鄉	yāo táng xiāng	10
 瑤田鎮	yáo tián zhèn	10
 遙田鎮	yáo tián zhèn	10
 窯頭鄉	yáo tóu xiāng	10
@@ -26292,7 +26292,7 @@ sort: by_weight
 依蘭鎮	yī lán zhèn	10
 怡樂鎮	yí lè zhèn	10
 以勒鎮	yǐ lè zhèn	10
-宜裏鎮	yí lǐ zhèn	10
+宜裡鎮	yí lǐ zhèn	10
 一立鎮	yī lì zhèn	10
 宜良縣	yí liáng xiàn	244
 彝良縣	yí liáng xiàn	173
@@ -26788,7 +26788,7 @@ sort: by_weight
 油溪鄉	yóu xī xiāng	10
 尤溪鎮	yóu xī zhèn	10
 遊溪鎮	yóu xī zhèn	10
-酉溪鎮	yǒu xī zhèn	10
+酉谿鎮	yǒu xī zhèn	10
 油溪鎮	yóu xī zhèn	10
 遊仙區	yóu xiān qū	172
 遊仙寺	yóu xiān sì	200
@@ -26842,7 +26842,7 @@ sort: by_weight
 餘東鎮	yú dōng zhèn	10
 玉斗鎮	yù dǒu zhèn	10
 玉都鎮	yù dōu zhèn	10
-於都縣	yú dū xiàn	196
+于都縣	yú dū xiàn	196
 漁渡鎮	yú dù zhèn	10
 餘段鄉	yú duàn xiāng	10
 育塅鄉	yù duàn xiāng	10
@@ -26867,11 +26867,11 @@ sort: by_weight
 榆關鎮	yú guān zhèn	10
 餘關鎮	yú guān zhèn	10
 豫海鎮	yù hǎi zhèn	10
-余杭區	yú háng qū	252
-餘杭市	yú háng shì	25
-餘杭塘	yú háng táng	518
+餘杭區	yú háng qū	252
+余杭市	yú háng shì	25
+余杭塘	yú háng táng	518
 余杭縣	yú háng xiàn	162
-餘杭站	yú háng zhàn	292
+余杭站	yú háng zhàn	292
 玉河鎮	yù hé zhèn	10
 峪河鎮	yù hé zhèn	10
 雨河鎮	yǔ hé zhèn	10
@@ -26930,8 +26930,8 @@ sort: by_weight
 玉壘鄉	yù lěi xiāng	10
 尉犁縣	yù lí xiàn	184
 育黎鎮	yù lí zhèn	358
-於裏鎮	yú lǐ zhèn	328
-禹裏鎮	yǔ lǐ zhèn	298
+於裡鎮	yú lǐ zhèn	328
+禹裡鎮	yǔ lǐ zhèn	298
 尉犁鎮	yù lí zhèn	268
 玉里鎮	yù lǐ zhèn	238
 餘糧堡	yú liáng bǎo	202
@@ -27035,7 +27035,7 @@ sort: by_weight
 玉田村	yù tián cūn	52
 嶼田村	yǔ tián cūn	52
 玉田縣	yù tián xiàn	187
-於田縣	yú tián xiàn	163
+于田縣	yú tián xiàn	163
 玉田鎮	yù tián zhèn	10
 雩田鎮	yú tián zhèn	10
 玉亭鄉	yù tíng xiāng	10
@@ -27051,7 +27051,7 @@ sort: by_weight
 玉碗鎮	yù wǎn zhèn	10
 禹王鎮	yǔ wáng zhèn	10
 預旺鎮	yù wàng zhèn	10
-餘吾鎮	yú wú zhèn	10
+余吾鎮	yú wú zhèn	10
 玉溪市	yù xī shì	490
 玉溪縣	yù xī xiàn	75
 裕溪鄉	yù xī xiāng	344
@@ -27073,8 +27073,8 @@ sort: by_weight
 漁陽縣	yú yáng xiàn	14
 漁陽鎮	yú yáng zhèn	10
 漁洋鎮	yú yáng zhèn	10
-餘姚北	yú yáo běi	382
-餘姚江	yú yáo jiāng	284
+余姚北	yú yáo běi	382
+余姚江	yú yáo jiāng	284
 余姚市	yú yáo shì	808
 余姚縣	yú yáo xiàn	196
 余姚站	yú yáo zhàn	292
@@ -27283,7 +27283,7 @@ sort: by_weight
 悅來鎮	yuè lái zhèn	10
 悅崍鎮	yuè lái zhèn	10
 悅樂鎮	yuè lè zhèn	10
-月裏鎮	yuè lǐ zhèn	10
+月裡鎮	yuè lǐ zhèn	10
 月亮島	yuè liàng dǎo	117
 嶽龍鎮	yuè lóng zhèn	167
 嶽樓村	yuè lóu cūn	31
@@ -27336,7 +27336,7 @@ sort: by_weight
 雲澳鎮	yún ào zhèn	10
 雲表鎮	yún biǎo zhèn	10
 運漕鎮	yùn cáo zhèn	10
-雲城區	yún chéng qū	144
+云城區	yún chéng qū	144
 運城市	yùn chéng shì	60
 鄆城縣	yùn chéng xiàn	232
 運城縣	yùn chéng xiàn	88
@@ -27394,7 +27394,7 @@ sort: by_weight
 雲石寺	yún shí sì	270
 雲水鎮	yún shuǐ zhèn	10
 雲臺山	yún tái shān	346
-雲臺寺	yún tái sì	266
+雲台寺	yún tái sì	266
 雲台鎮	yún tái zhèn	10
 雲潭鎮	yún tán zhèn	10
 雲田鎮	yún tián zhèn	10
@@ -27408,8 +27408,8 @@ sort: by_weight
 雲霄縣	yún xiāo xiàn	178
 雲興鎮	yún xīng zhèn	10
 雲崖寺	yún yá sì	194
-雲岩區	yún yán qū	212
-雲巖寺	yún yán sì	19
+雲巖區	yún yán qū	212
+雲岩寺	yún yán sì	19
 雲岩鎮	yún yán zhèn	10
 鄖陽區	yún yáng qū	166
 雲陽縣	yún yáng xiàn	206
@@ -27452,7 +27452,7 @@ sort: by_weight
 璪都鎮	zǎo dōu zhèn	10
 皂河鎮	zào hé zhèn	10
 造甲鄉	zào jiǎ xiāng	10
-皁郊鎮	zào jiāo zhèn	10
+皂郊鎮	zào jiāo zhèn	10
 棗林鄉	zǎo lín xiāng	10
 棗林鎮	zǎo lín zhèn	10
 棗嶺鄉	zǎo lǐng xiāng	10
@@ -27460,9 +27460,9 @@ sort: by_weight
 棗強鎮	zǎo qiáng zhèn	10
 造橋鄉	zào qiáo xiāng	10
 早勝鎮	zǎo shèng zhèn	10
-皁市鎮	zào shì zhèn	10
+皂市鎮	zào shì zhèn	10
 棗市鎮	zǎo shì zhèn	10
-皁頭鎮	zào tóu zhèn	10
+皂頭鎮	zào tóu zhèn	10
 澡溪鄉	zǎo xī xiāng	10
 藻溪鎮	zǎo xī zhèn	10
 澡下鎮	zǎo xià zhèn	10
@@ -27804,7 +27804,7 @@ sort: by_weight
 張李村	zhāng lǐ cūn	82
 張里村	zhāng lǐ cūn	10
 張李鄉	zhāng lǐ xiāng	10
-張裏鄉	zhāng lǐ xiāng	10
+張裡鄉	zhāng lǐ xiāng	10
 張犁莊	zhāng lí zhuāng	337
 張良村	zhāng liáng cūn	208
 張良鎮	zhāng liáng zhèn	240
@@ -28181,7 +28181,7 @@ sort: by_weight
 者下鄉	zhě xià xiāng	10
 者相鎮	zhě xiāng zhèn	10
 蔗香鎮	zhè xiāng zhèn	10
-着曉鄉	zhe xiǎo xiāng	10
+著曉鄉	zhe xiǎo xiāng	10
 浙源鄉	zhè yuán xiāng	10
 哲莊鎮	zhé zhuāng zhèn	10
 振安區	zhèn ān qū	114
@@ -28413,8 +28413,8 @@ sort: by_weight
 之瀨站	zhī lài zhàn	284
 峙浪鄉	zhì làng xiāng	10
 只樂鎮	zhǐ lè zhèn	10
-只裏鄉	zhǐ lǐ xiāng	10
-織裏鎮	zhī lǐ zhèn	10
+只裡鄉	zhǐ lǐ xiāng	10
+織里鎮	zhī lǐ zhèn	10
 指林寺	zhǐ lín sì	189
 織篢鎮	zhī lǒng zhèn	10
 直羅鎮	zhí luó zhèn	10
@@ -28472,7 +28472,7 @@ sort: by_weight
 中北鎮	zhōng běi zhèn	100
 中本鎮	zhōng běn zhèn	10
 中埔鄉	zhōng bù xiāng	10
-衆埠鎮	zhòng bù zhèn	10
+眾埠鎮	zhòng bù zhèn	10
 中埠鎮	zhōng bù zhèn	10
 中倉鄉	zhōng cāng xiāng	10
 中冊鎮	zhōng cè zhèn	10
@@ -28558,7 +28558,7 @@ sort: by_weight
 中課鎮	zhōng kè zhèn	10
 中壢區	zhōng lì qū	51
 中壢市	zhōng lì shì	7
-中裏鄉	zhōng lǐ xiāng	10
+中裡鄉	zhōng lǐ xiāng	10
 中連鄉	zhōng lián xiāng	10
 忠良鄉	zhōng liáng xiāng	10
 中梁鄉	zhōng liáng xiāng	10
@@ -28608,10 +28608,10 @@ sort: by_weight
 中山村	zhōng shān cūn	100
 中山陵	zhōng shān líng	513
 中山區	zhōng shān qū	600
-鍾山區	zhōng shān qū	175
+鐘山區	zhōng shān qū	175
 中山市	zhōng shān shì	174
-鐘山臺	zhōng shān tái	328
-鍾山縣	zhōng shān xiàn	168
+鍾山臺	zhōng shān tái	328
+鐘山縣	zhōng shān xiàn	168
 中山縣	zhōng shān xiàn	69
 鍾山鄉	zhōng shān xiāng	10
 中山鄉	zhōng shān xiāng	10
@@ -28801,7 +28801,7 @@ sort: by_weight
 周橋村	zhōu qiáo cūn	10
 舟曲縣	zhōu qū xiàn	150
 洲泉鎮	zhōu quán zhèn	10
-舟羣鄉	zhōu qún xiāng	10
+舟群鄉	zhōu qún xiāng	10
 周壤鎮	zhōu rǎng zhèn	10
 洲瑞鎮	zhōu ruì zhèn	10
 周山村	zhōu shān cūn	210
@@ -29122,7 +29122,7 @@ sort: by_weight
 莊村北	zhuāng cūn běi	518
 莊村口	zhuāng cūn kǒu	328
 莊村西	zhuāng cūn xī	580
-莊兒裏	zhuāng ér lǐ	346
+莊兒裡	zhuāng ér lǐ	346
 莊府巷	zhuāng fǔ xiàng	315
 壯崗鎮	zhuàng gǎng zhèn	10
 莊河倉	zhuāng hé cāng	45
@@ -29132,8 +29132,8 @@ sort: by_weight
 莊窠鄉	zhuāng kē xiāng	10
 莊口鎮	zhuāng kǒu zhèn	10
 莊浪縣	zhuāng làng xiàn	162
-莊裏西	zhuāng lǐ xī	266
-莊裡鎮	zhuāng lǐ zhèn	10
+莊裡西	zhuāng lǐ xī	266
+莊里鎮	zhuāng lǐ zhèn	10
 莊門口	zhuāng mén kǒu	508
 莊磨鎮	zhuāng mó zhèn	10
 莊墓鎮	zhuāng mù zhèn	10
@@ -29339,7 +29339,7 @@ sort: by_weight
 佐久市	zuǒ jiǔ shì	468
 左口鄉	zuǒ kǒu xiāng	10
 左嵐鄉	zuǒ lán xiāng	10
-左裏鎮	zuǒ lǐ zhèn	10
+左里鎮	zuǒ lǐ zhèn	10
 佐龍鄉	zuǒ lóng xiāng	10
 佐龍鎮	zuǒ lóng zhèn	10
 左門鄉	zuǒ mén xiāng	10
@@ -29393,7 +29393,7 @@ sort: by_weight
 阿合雅鎮	ā hé yǎ zhèn	10
 阿乎恩堡	ā hū ēn bǎo	10
 阿兼城莊	ā jiān chéng zhuāng	10
-阿科裏鄉	ā kē lǐ xiāng	10
+阿科里鄉	ā kē lǐ xiāng	10
 阿克旗鄉	ā kè qí xiāng	10
 阿克齊鎮	ā kè qí zhèn	10
 阿克塞縣	ā kè sāi xiàn	10
@@ -29448,7 +29448,7 @@ sort: by_weight
 阿日扎鎮	ā rì zhā zhèn	10
 阿莎芬堡	ā shā fēn bǎo	10
 阿沙芬堡	ā shā fēn bǎo	10
-阿什裏鄉	ā shí lǐ xiāng	10
+阿什裡鄉	ā shí lǐ xiāng	10
 阿什努鄉	ā shí nǔ xiāng	10
 阿什奴鄉	ā shí nú xiāng	10
 阿署達村	ā shǔ dá cūn	10
@@ -29669,7 +29669,7 @@ sort: by_weight
 安樂營村	ān lè yíng cūn	10
 安樂寨村	ān lè zhài cūn	10
 安樂莊村	ān lè zhuāng cūn	10
-安裏閘村	ān lǐ zhá cūn	10
+安裡閘村	ān lǐ zhá cūn	10
 安林溝村	ān lín gōu cūn	10
 安臨站鎮	ān lín zhàn zhèn	10
 安劉堡村	ān liú bǎo cūn	10
@@ -29808,8 +29808,8 @@ sort: by_weight
 坳店子村	ào diàn zi cūn	10
 敖東鹿場	áo dōng lù chǎng	10
 奧爾登堡	ào ěr dēng bǎo	10
-鰲峯公園	áo fēng gōng yuán	4
-鰲峯街道	áo fēng jiē dào	10
+鰲峰公園	áo fēng gōng yuán	4
+鰲峰街道	áo fēng jiē dào	10
 奧戈龍村	ào gē lóng cūn	10
 奧格斯堡	ào gé sī bǎo	10
 奧圪塔村	ào gē tǎ cūn	10
@@ -29824,8 +29824,8 @@ sort: by_weight
 敖勒召其	áo lè zhào qí	266
 敖力布皋	áo lì bù gāo	84
 岙裡頭村	ào lǐ tou cūn	10
-岙裏王村	ào lǐ wáng cūn	10
-凹裏張村	āo lǐ zhāng cūn	10
+岙裡王村	ào lǐ wáng cūn	10
+凹裡張村	āo lǐ zhāng cūn	10
 奧林寺村	ào lín sì cūn	10
 奧龍戈村	ào lóng gē cūn	10
 奧洛納堡	ào luò nà bǎo	10
@@ -30335,7 +30335,7 @@ sort: by_weight
 白山街村	bái shān jiē cūn	10
 百善街道	bǎi shàn jiē dào	10
 白山靖宇	bái shān jìng yǔ	10
-白山里村	bái shān lǐ cūn	10
+白山裡村	bái shān lǐ cūn	10
 白山臨江	bái shān lín jiāng	10
 柏山寺村	bǎi shān sì cūn	10
 柏山寺鄉	bǎi shān sì xiāng	10
@@ -30405,7 +30405,7 @@ sort: by_weight
 白田崗村	bái tián gǎng cūn	10
 白鐵壩鄉	bái tiě bà xiāng	10
 柏亭街道	bǎi tíng jiē dào	10
-白頭裏鄉	bái tóu lǐ xiāng	10
+白頭裡鄉	bái tóu lǐ xiāng	10
 白土店鄉	bái tǔ diàn xiāng	10
 白土崗鄉	bái tǔ gǎng xiāng	10
 白土崗鎮	bái tǔ gǎng zhèn	10
@@ -30433,7 +30433,7 @@ sort: by_weight
 白岩坪村	bái yán píng cūn	10
 百眼泉村	bǎi yǎn quán cūn	10
 白岩山村	bái yán shān cūn	10
-白巖寺村	bái yán sì cūn	10
+白岩寺村	bái yán sì cūn	10
 白岩下村	bái yán xià cūn	10
 柏楊壩村	bǎi yáng bà cūn	10
 白羊壩村	bái yáng bà cūn	10
@@ -30512,7 +30512,7 @@ sort: by_weight
 百子橋村	bǎi zǐ qiáo cūn	10
 柏子山村	bǎi zǐ shān cūn	10
 百子灣站	bǎi zǐ wān zhàn	297
-板板房村	bǎn bǎn fáng cūn	10
+闆闆房村	bǎn bǎn fáng cūn	10
 板板橋村	bǎn bǎn qiáo cūn	10
 半壁店村	bàn bì diàn cūn	10
 半壁山鎮	bàn bì shān zhèn	10
@@ -30947,7 +30947,7 @@ sort: by_weight
 北城堡村	běi chéng bǎo cūn	10
 北城街道	běi chéng jiē dào	10
 北成口村	běi chéng kǒu cūn	10
-北城里村	běi chéng lǐ cūn	10
+北城裡村	běi chéng lǐ cūn	10
 北程林村	běi chéng lín cūn	10
 北城鋪鄉	běi chéng pù xiāng	10
 北城鋪鎮	běi chéng pù zhèn	10
@@ -31022,7 +31022,7 @@ sort: by_weight
 北垛莊村	běi duǒ zhuāng cūn	10
 貝爾蘇木	bèi ěr sū mù	10
 北法信村	běi fǎ xìn cūn	10
-北範家村	běi fàn jiā cūn	10
+北范家村	běi fàn jiā cūn	10
 北樊廟村	běi fán miào cūn	10
 北樊莊村	běi fán zhuāng cūn	10
 北防口村	běi fáng kǒu cūn	10
@@ -31185,8 +31185,8 @@ sort: by_weight
 北賈素村	běi jiǎ sù cūn	10
 北加油站	běi jiā yóu zhàn	338
 倍加造鎮	bèi jiā zào zhèn	10
-倍家皁鎮	bèi jiā zào zhèn	10
-倍加皁鎮	bèi jiā zào zhèn	10
+倍家皂鎮	bèi jiā zào zhèn	10
+倍加皂鎮	bèi jiā zào zhèn	10
 北賈莊村	běi jiǎ zhuāng cūn	10
 北家莊村	běi jiā zhuāng cūn	10
 北澗頭村	běi jiàn tóu cūn	10
@@ -31333,7 +31333,7 @@ sort: by_weight
 北羅營村	běi luó yíng cūn	10
 北呂莊村	běi lǚ zhuāng cūn	10
 北馬店村	běi mǎ diàn cūn	10
-北馬範村	běi mǎ fàn cūn	10
+北馬范村	běi mǎ fàn cūn	10
 北馬坊村	běi mǎ fāng cūn	10
 北馬房村	běi mǎ fáng cūn	10
 北馬家村	běi mǎ jiā cūn	10
@@ -31420,7 +31420,7 @@ sort: by_weight
 北渠西村	běi qú xī cūn	10
 北全福莊	běi quán fú zhuāng	10
 北泉溝村	běi quán gōu cūn	10
-北圈裏村	běi quān lǐ cūn	10
+北圈裡村	běi quān lǐ cūn	10
 北圈頭村	běi quān tóu cūn	10
 北榮華村	běi róng huá cūn	10
 北散湖村	běi sàn hú cūn	10
@@ -31594,7 +31594,7 @@ sort: by_weight
 北王家莊	běi wáng jiā zhuāng	10
 北王里村	běi wáng lǐ cūn	10
 北王力鄉	běi wáng lì xiāng	10
-北王裏鎮	běi wáng lǐ zhèn	10
+北王裡鎮	běi wáng lǐ zhèn	10
 北望樓村	běi wàng lóu cūn	10
 北王樓村	běi wáng lóu cūn	10
 北王路村	běi wáng lù cūn	10
@@ -31802,7 +31802,7 @@ sort: by_weight
 北雜木村	běi zá mù cūn	10
 北臧村鎮	běi zāng cūn zhèn	10
 北皂河村	běi zào hé cūn	10
-北皁前村	běi zào qián cūn	10
+北皂前村	běi zào qián cūn	10
 北早現村	běi zǎo xiàn cūn	10
 北早現鄉	běi zǎo xiàn xiāng	10
 北閘街道	běi zhá jiē dào	10
@@ -32078,7 +32078,7 @@ sort: by_weight
 兵營鋪村	bīng yíng pù cūn	10
 丙中洛鄉	bǐng zhōng luò xiāng	10
 丙中洛鎮	bǐng zhōng luò zhèn	10
-并州故鄉	bīng zhōu gù xiāng	10
+幷州故鄉	bīng zhōu gù xiāng	10
 兵州亥村	bīng zhōu hài cūn	10
 兵州亥鄉	bīng zhōu hài xiāng	10
 丙洲社區	bǐng zhōu shè qū	50
@@ -32091,14 +32091,14 @@ sort: by_weight
 博博塔鄉	bó bó tǎ xiāng	10
 伯察尼鄉	bó chá ní xiāng	10
 博昌街道	bó chāng jiē dào	10
-鉢池街道	bō chí jiē dào	10
+缽池街道	bō chí jiē dào	10
 博大公園	bó dà gōng yuán	117
 波代尼鄉	bō dài ní xiāng	10
 博蒂茲鄉	bó dì zī xiāng	10
 博爾利村	bó ěr lì cūn	10
 博爾什鄉	bó ěr shí xiāng	10
 博爾塔拉	bó ěr tǎ lā	10
-博峯街道	bó fēng jiē dào	10
+博峰街道	bó fēng jiē dào	10
 薄扶林村	bó fú lín cūn	10
 波戈溪鄉	bō gē xī xiāng	10
 鵓鴿崖村	bó gē yá cūn	10
@@ -32193,7 +32193,7 @@ sort: by_weight
 伯伊察鄉	bó yī chá xiāng	10
 博伊察鄉	bó yī chá xiāng	10
 卜魚溝村	bo yú gōu cūn	10
-鉢魚寨村	bō yú zhài cūn	10
+缽魚寨村	bō yú zhài cūn	10
 波扎店村	bō zhā diàn cūn	10
 波直汗村	bō zhí hàn cūn	10
 亳州渦陽	bó zhōu guō yáng	10
@@ -32447,7 +32447,7 @@ sort: by_weight
 倉吐爾村	cāng tǔ ěr cūn	10
 倉西溝村	cāng xī gōu cūn	10
 蒼霞街道	cāng xiá jiē dào	10
-蒼巖山鎮	cāng yán shān zhèn	10
+蒼岩山鎮	cāng yán shān zhèn	10
 倉窯溝村	cāng yáo gōu cūn	10
 滄州泊頭	cāng zhōu bó tóu	10
 滄州滄縣	cāng zhōu cāng xiàn	10
@@ -32486,7 +32486,7 @@ sort: by_weight
 曹杜河村	cáo dù hé cūn	10
 草垛塄村	cǎo duò léng cūn	10
 曹娥街道	cáo é jiē dào	10
-曹範街道	cáo fàn jiē dào	10
+曹范街道	cáo fàn jiē dào	10
 草房梁村	cǎo fáng liáng cūn	10
 曹妃甸區	cáo fēi diān qū	10
 草佛寺村	cǎo fó sì cūn	10
@@ -32574,7 +32574,7 @@ sort: by_weight
 草忍者村	cǎo rěn zhě cūn	10
 曹桑營村	cáo sāng yíng cūn	10
 曹山街道	cáo shān jiē dào	10
-草臺子村	cǎo tái zi cūn	10
+草檯子村	cǎo tái zi cūn	10
 草灘溝村	cǎo tān gōu cūn	10
 草灘街道	cǎo tān jiē dào	10
 草堂街道	cǎo táng jiē dào	10
@@ -32613,8 +32613,8 @@ sort: by_weight
 曹莊社區	cáo zhuāng shè qū	4
 曹莊子村	cáo zhuāng zi cūn	10
 草莊子村	cǎo zhuāng zǐ cūn	10
-曹子裏鄉	cáo zǐ lǐ xiāng	10
-曹子裏鎮	cáo zǐ lǐ zhèn	10
+曹子里鄉	cáo zǐ lǐ xiāng	10
+曹子里鎮	cáo zǐ lǐ zhèn	10
 策達雅鄉	cè dá yǎ xiāng	10
 策大雅鄉	cè dà yǎ xiāng	10
 策奈姆縣	cè nài mǔ xiàn	10
@@ -32683,7 +32683,7 @@ sort: by_weight
 茶客老站	chá kè lǎo zhàn	189
 岔口鋪村	chà kǒu pù cūn	10
 岔口驛村	chà kǒu yì cūn	10
-岔裏新莊	chà lǐ xīn zhuāng	10
+岔裡新莊	chà lǐ xīn zhuāng	10
 岔路河鎮	chà lù hé zhèn	10
 岔路口村	chà lù kǒu cūn	10
 岔路口鎮	chà lù kǒu zhèn	10
@@ -32712,7 +32712,7 @@ sort: by_weight
 嵖岈山鄉	chá yá shān xiāng	10
 查岈山鄉	chá yá shān xiāng	10
 查岈山鎮	chá yá shān zhèn	10
-插檐洞村	chā yán dòng cūn	10
+插簷洞村	chā yán dòng cūn	10
 查揚塔縣	chá yáng tǎ xiàn	10
 茶業口鎮	chá yè kǒu zhèn	10
 茶葉口鎮	chá yè kǒu zhèn	10
@@ -32870,7 +32870,7 @@ sort: by_weight
 長豐南莊	cháng fēng nán zhuāng	10
 長風四村	cháng fēng sì cūn	10
 長豐新村	cháng fēng xīn cūn	10
-長峯新村	cháng fēng xīn cūn	10
+長峰新村	cháng fēng xīn cūn	10
 長風新村	cháng fēng xīn cūn	10
 常福街道	cháng fú jiē dào	10
 長福路站	cháng fú lù zhàn	130
@@ -32951,16 +32951,16 @@ sort: by_weight
 長樂新村	cháng lè xīn cūn	10
 長樂一村	cháng lè yī cūn	10
 長堎街道	cháng lèng jiē dào	10
-昌裏屯村	chāng lǐ tún cūn	10
+昌裡屯村	chāng lǐ tún cūn	10
 長瀝尾村	cháng lì wěi cūn	10
-常裏營村	cháng lǐ yíng cūn	10
+常裡營村	cháng lǐ yíng cūn	10
 長利莊村	cháng lì zhuāng cūn	10
 長梁溝村	cháng liáng gōu cūn	10
 長梁溝鎮	cháng liáng gōu zhèn	10
 長梁子村	cháng liáng zi cūn	10
 長臨河鎮	cháng lín hé zhèn	10
 長林莊村	cháng lín zhuāng cūn	10
-長嶺峯村	cháng lǐng fēng cūn	10
+長嶺峰村	cháng lǐng fēng cūn	10
 長嶺崗鄉	cháng lǐng gǎng xiāng	10
 長嶺溝村	cháng lǐng gōu cūn	10
 長泠江村	cháng líng jiāng cūn	10
@@ -33372,7 +33372,7 @@ sort: by_weight
 陳家井村	chén jiā jǐng cūn	10
 陳家咀村	chén jiā jǔ cūn	10
 陳家口村	chén jiā kǒu cūn	10
-陳家里村	chén jiā lǐ cūn	10
+陳家裡村	chén jiā lǐ cūn	10
 陳家梁村	chén jiā liáng cūn	10
 諶家嶺村	chén jiā lǐng cūn	10
 陳家嶺村	chén jiā lǐng cūn	10
@@ -33642,7 +33642,7 @@ sort: by_weight
 呈坎古鎮	chéng kǎn gǔ zhèn	19
 城口子村	chéng kǒu zi cūn	10
 澄浪社區	chéng làng shè qū	99
-橙裏王村	chéng lǐ wáng cūn	10
+橙裡王村	chéng lǐ wáng cūn	10
 誠聯公園	chéng lián gōng yuán	50
 城連圩鄉	chéng lián wéi xiāng	10
 城連墟鄉	chéng lián xū xiāng	10
@@ -34290,7 +34290,7 @@ sort: by_weight
 村藍畑村	cūn lán tián cūn	10
 村理川鎮	cūn lǐ chuān zhèn	10
 村梨豐鄉	cūn lí fēng xiāng	10
-村裏集鎮	cūn lǐ jí zhèn	10
+村裡集鎮	cūn lǐ jí zhèn	10
 村聯升村	cūn lián shēng cūn	10
 村林略村	cūn lín lüè cūn	10
 村林灣村	cūn lín wān cūn	10
@@ -34420,7 +34420,7 @@ sort: by_weight
 村仲津村	cūn zhòng jīn cūn	10
 村忠仁鎮	cūn zhōng rén zhèn	10
 村祝會村	cūn zhù huì cūn	10
-村築陽村	cūn zhù yáng cūn	10
+村筑陽村	cūn zhù yáng cūn	10
 村竹峪鎮	cūn zhú yù zhèn	10
 存子溝村	cún zǐ gōu cūn	10
 村佐太村	cūn zuǒ tài cūn	10
@@ -34541,7 +34541,7 @@ sort: by_weight
 達達木圖	dá dá mù tú	144
 大岱林場	dà dài lín chǎng	10
 大單家村	dà dān jiā cūn	10
-大盪漾村	dà dàng yàng cūn	10
+大蕩漾村	dà dàng yàng cūn	10
 大道公園	dà dào gōng yuán	369
 大道河鎮	dà dào hé zhèn	10
 大道康莊	dà dào kāng zhuāng	10
@@ -34626,7 +34626,7 @@ sort: by_weight
 大格勒鄉	dà gé lè xiāng	10
 大葛莊村	dà gé zhuāng cūn	10
 大公山村	dà gōng shān cūn	10
-大溝裡村	dà gōu lǐ cūn	10
+大溝里村	dà gōu lǐ cūn	10
 大溝灣村	dà gōu wān cūn	10
 大固本鎮	dà gù běn zhèn	10
 大古城村	dà gǔ chéng cūn	10
@@ -34811,7 +34811,7 @@ sort: by_weight
 達朗坎鄉	dá lǎng kǎn xiāng	10
 達勒特鎮	dá lè tè zhèn	10
 達雷赫鄉	dá léi hè xiāng	10
-達裏巴鄉	dá lǐ bā xiāng	10
+達裡巴鄉	dá lǐ bā xiāng	10
 大理北站	dà lǐ běi zhàn	45
 大理賓川	dà lǐ bīn chuān	10
 大理大理	dà lǐ dà lǐ	10
@@ -34825,7 +34825,7 @@ sort: by_weight
 大李家鎮	dà lǐ jiā zhèn	10
 大李家莊	dà lǐ jiā zhuāng	10
 大理劍川	dà lǐ jiàn chuān	10
-大裏街道	dà lǐ jiē dào	10
+大里街道	dà lǐ jiē dào	10
 大曆林場	dà lì lín chǎng	10
 大理彌渡	dà lǐ mí dù	10
 大理南澗	dà lǐ nán jiàn	10
@@ -34932,7 +34932,7 @@ sort: by_weight
 大馬溝村	dà mǎ gōu cūn	10
 達瑪溝鄉	dá mǎ gōu xiāng	10
 大馬家莊	dà mǎ jiā zhuāng	10
-大麻裏鄉	dà má lǐ xiāng	10
+大麻里鄉	dà má lǐ xiāng	10
 大馬路村	dà mǎ lù cūn	10
 大麻森鄉	dà má sēn xiāng	10
 大馬石村	dà mǎ shí cūn	10
@@ -35286,8 +35286,8 @@ sort: by_weight
 大武口區	dà wǔ kǒu qū	10
 大巫嵐鄉	dà wū lán xiāng	10
 大巫嵐鎮	dà wū lán zhèn	10
-大五裏鄉	dà wǔ lǐ xiāng	10
-大五裏鎮	dà wǔ lǐ zhèn	10
+大五里鄉	dà wǔ lǐ xiāng	10
+大五里鎮	dà wǔ lǐ zhèn	10
 大五女鎮	dà wǔ nǚ zhèn	10
 大烏蘇鎮	dà wū sū zhèn	10
 大屋灣村	dà wū wān cūn	10
@@ -35322,7 +35322,7 @@ sort: by_weight
 大謝新村	dà xiè xīn cūn	10
 大新冊村	dà xīn cè cūn	10
 大辛店鎮	dà xīn diàn zhèn	10
-大辛峯村	dà xīn fēng cūn	10
+大辛峰村	dà xīn fēng cūn	10
 大信街道	dà xìn jiē dào	10
 大新街道	dà xīn jiē dào	10
 大新社區	dà xīn shè qū	270
@@ -35695,7 +35695,7 @@ sort: by_weight
 黨武街道	dǎng wǔ jiē dào	10
 黨校社區	dǎng xiào shè qū	50
 黨杖子村	dǎng zhàng zi cūn	10
-當週街道	dāng zhōu jiē dào	10
+當周街道	dāng zhōu jiē dào	10
 擋竹灣村	dǎng zhú wān cūn	10
 道壩子鄉	dào bà zi xiāng	10
 道北街道	dào běi jiē dào	10
@@ -36334,7 +36334,7 @@ sort: by_weight
 東北留村	dōng běi liú cūn	10
 東北門村	dōng běi mén cūn	10
 東北牛村	dōng běi niú cūn	10
-東北臺村	dōng běi tái cūn	10
+東北台村	dōng běi tái cūn	10
 東北灣村	dōng běi wān cūn	10
 東北旺村	dōng běi wàng cūn	10
 東北旺鄉	dōng běi wàng xiāng	10
@@ -36472,7 +36472,7 @@ sort: by_weight
 東洞頭村	dōng dòng tóu cūn	10
 東東陽村	dōng dōng yáng cūn	10
 東東丈村	dōng dōng zhàng cūn	10
-東鬥城村	dōng dòu chéng cūn	10
+東斗城村	dōng dòu chéng cūn	10
 東豆公村	dōng dòu gōng cūn	10
 東豆薑村	dōng dòu jiāng cūn	10
 東陡山村	dōng dǒu shān cūn	10
@@ -36491,7 +36491,7 @@ sort: by_weight
 東二旗村	dōng èr qí cūn	10
 東二營鄉	dōng èr yíng xiāng	10
 東二營鎮	dōng èr yíng zhèn	10
-東範家村	dōng fàn jiā cūn	10
+東范家村	dōng fàn jiā cūn	10
 東範街村	dōng fàn jiē cūn	10
 東範疃村	dōng fàn tuǎn cūn	10
 東范莊村	dōng fàn zhuāng cūn	10
@@ -36943,28 +36943,28 @@ sort: by_weight
 東澇臺村	dōng lào tái cūn	10
 東雷埠村	dōng léi bù cūn	10
 東冷水村	dōng lěng shuǐ cūn	10
-東裏池村	dōng lǐ chí cūn	10
-東裏島村	dōng lǐ dǎo cūn	10
-東裏東村	dōng lǐ dōng cūn	10
+東里池村	dōng lǐ chí cūn	10
+東里島村	dōng lǐ dǎo cūn	10
+東里東村	dōng lǐ dōng cūn	10
 東麗公園	dōng lì gōng yuán	153
 東梨河村	dōng lí hé cūn	10
 董里集村	dǒng lǐ jí cūn	10
 東李家村	dōng lǐ jiā cūn	10
 東李家莊	dōng lǐ jiā zhuāng	10
-東裏街道	dōng lǐ jiē dào	10
+東里街道	dōng lǐ jiē dào	10
 東利尻村	dōng lì kāo cūn	10
 東李樓村	dōng lǐ lóu cūn	10
-東裏滿鄉	dōng lǐ mǎn xiāng	10
-東裏滿鎮	dōng lǐ mǎn zhèn	10
+東里滿鄉	dōng lǐ mǎn xiāng	10
+東里滿鎮	dōng lǐ mǎn zhèn	10
 東李秋村	dōng lǐ qiū cūn	10
 東禮尚莊	dōng lǐ shàng zhuāng	10
 東里社區	dōng lǐ shè qū	418
-東裏雙村	dōng lǐ shuāng cūn	10
-東裏疃村	dōng lǐ tuǎn cūn	10
-東裏西村	dōng lǐ xī cūn	10
+東里雙村	dōng lǐ shuāng cūn	10
+東里疃村	dōng lǐ tuǎn cūn	10
+東里西村	dōng lǐ xī cūn	10
 東力新村	dōng lì xīn cūn	10
 東梨園村	dōng lí yuán cūn	10
-東裏元村	dōng lǐ yuán cūn	10
+東里元村	dōng lǐ yuán cūn	10
 東李寨村	dōng lǐ zhài cūn	10
 東里長村	dōng lǐ zhǎng cūn	10
 東李莊村	dōng lǐ zhuāng cūn	10
@@ -36973,23 +36973,23 @@ sort: by_weight
 東蓮花村	dōng lián huā cūn	10
 東廉良村	dōng lián liáng cūn	10
 東聯新村	dōng lián xīn cūn	10
-東樑堡村	dōng liáng bǎo cūn	10
+東梁堡村	dōng liáng bǎo cūn	10
 東良黨村	dōng liáng dǎng cūn	10
 東良澱村	dōng liáng diàn cūn	10
 東良店村	dōng liáng diàn cūn	10
-東樑格村	dōng liáng gé cūn	10
+東梁格村	dōng liáng gé cūn	10
 東涼閣村	dōng liáng gé cūn	10
 東良谷村	dōng liáng gǔ cūn	10
 東兩河村	dōng liǎng hé cūn	10
-東樑家村	dōng liáng jiā cūn	10
-東樑街道	dōng liáng jiē dào	10
+東梁家村	dōng liáng jiā cūn	10
+東梁街道	dōng liáng jiē dào	10
 東良馬村	dōng liáng mǎ cūn	10
 東良舍村	dōng liáng shě cūn	10
-東樑窪村	dōng liáng wā cūn	10
+東梁窪村	dōng liáng wā cūn	10
 東良廂村	dōng liáng xiāng cūn	10
-東樑寨村	dōng liáng zhài cūn	10
+東梁寨村	dōng liáng zhài cūn	10
 東良政村	dōng liáng zhèng cūn	10
-東樑莊村	dōng liáng zhuāng cūn	10
+東梁莊村	dōng liáng zhuāng cūn	10
 東良莊村	dōng liáng zhuāng cūn	10
 東寮社區	dōng liáo shè qū	50
 東林壩村	dōng lín bà cūn	10
@@ -37086,7 +37086,7 @@ sort: by_weight
 東馬坊村	dōng mǎ fāng cūn	10
 東馬房村	dōng mǎ fáng cūn	10
 東馬坊鄉	dōng mǎ fāng xiāng	10
-東馬幹村	dōng mǎ gàn cūn	10
+東馬乾村	dōng mǎ gàn cūn	10
 東馬格村	dōng mǎ gé cūn	10
 東馬各莊	dōng mǎ gè zhuāng	10
 東馬溝村	dōng mǎ gōu cūn	10
@@ -37115,8 +37115,8 @@ sort: by_weight
 東馬莊村	dōng mǎ zhuāng cūn	10
 董馬莊村	dǒng mǎ zhuāng cūn	10
 東買里村	dōng mǎi lǐ cūn	10
-東買裏鄉	dōng mǎi lǐ xiāng	10
-東買裏鎮	dōng mǎi lǐ zhèn	10
+東買裡鄉	dōng mǎi lǐ xiāng	10
+東買裡鎮	dōng mǎi lǐ zhèn	10
 動漫驛站	dòng màn yì zhàn	76
 東毛家莊	dōng máo jiā zhuāng	10
 東帽灣村	dōng mào wān cūn	10
@@ -37330,9 +37330,9 @@ sort: by_weight
 東升地區	dōng shēng dì qū	10
 東勝街道	dōng shèng jiē dào	10
 東盛街道	dōng shèng jiē dào	10
-東昇街道	dōng shēng jiē dào	10
+東升街道	dōng shēng jiē dào	10
 東盛山莊	dōng shèng shān zhuāng	10
-東昇社區	dōng shēng shè qū	207
+東升社區	dōng shēng shè qū	207
 東盛社區	dōng shèng shè qū	110
 東勝堂村	dōng shèng táng cūn	10
 東勝西站	dōng shèng xī zhàn	207
@@ -37502,7 +37502,7 @@ sort: by_weight
 東屯莊村	dōng tún zhuāng cūn	10
 東瓦店村	dōng wǎ diàn cūn	10
 東瓦房村	dōng wǎ fáng cūn	10
-東窪裏村	dōng wā lǐ cūn	10
+東窪里村	dōng wā lǐ cūn	10
 東瓦亭村	dōng wǎ tíng cūn	10
 東瓦窯村	dōng wǎ yáo cūn	10
 東瓦峪村	dōng wǎ yù cūn	10
@@ -37830,15 +37830,15 @@ sort: by_weight
 東嶽莊村	dōng yuè zhuāng cūn	10
 東悅莊村	dōng yuè zhuāng cūn	10
 東灶港鎮	dōng zào gǎng zhèn	10
-東皁戶村	dōng zào hù cūn	10
-東皁湖村	dōng zào hú cūn	10
+東皂戶村	dōng zào hù cūn	10
+東皂湖村	dōng zào hú cūn	10
 東棗林村	dōng zǎo lín cūn	10
 東藻琴村	dōng zǎo qín cūn	10
 東棗園村	dōng zǎo yuán cūn	10
 東棗園鄉	dōng zǎo yuán xiāng	10
 東柵街道	dōng zhà jiē dào	10
 東宅科村	dōng zhái kē cūn	10
-東寨裡村	dōng zhài lǐ cūn	10
+東寨里村	dōng zhài lǐ cūn	10
 東寨坡村	dōng zhài pō cūn	10
 東齋堂村	dōng zhāi táng cūn	10
 東寨子村	dōng zhài zi cūn	10
@@ -37909,7 +37909,7 @@ sort: by_weight
 東朱堡村	dōng zhū bǎo cūn	10
 東竹昌村	dōng zhú chāng cūn	10
 東朱東村	dōng zhū dōng cūn	10
-東朱範村	dōng zhū fàn cūn	10
+東朱范村	dōng zhū fàn cūn	10
 東朱封村	dōng zhū fēng cūn	10
 東朱谷村	dōng zhū gǔ cūn	10
 東朱家村	dōng zhū jiā cūn	10
@@ -37927,7 +37927,7 @@ sort: by_weight
 東莊店村	dōng zhuāng diàn cūn	10
 東莊禾村	dōng zhuāng hé cūn	10
 東莊戶村	dōng zhuāng hù cūn	10
-東莊里村	dōng zhuāng lǐ cūn	10
+東莊裡村	dōng zhuāng lǐ cūn	10
 洞莊坪村	dòng zhuāng píng cūn	10
 東莊社區	dōng zhuāng shè qū	50
 東莊頭村	dōng zhuāng tóu cūn	10
@@ -37963,7 +37963,7 @@ sort: by_weight
 豆各莊鄉	dòu gè zhuāng xiāng	10
 陡溝河村	dǒu gōu hé cūn	10
 陡溝街道	dǒu gōu jiē dào	10
-鬥溝子村	dòu gōu zi cūn	10
+斗溝子村	dòu gōu zi cūn	10
 豆官營村	dòu guān yíng cūn	10
 斗湖堤鎮	dòu hú dī zhèn	10
 鬥虎店村	dòu hǔ diàn cūn	10
@@ -38148,7 +38148,7 @@ sort: by_weight
 讀書臺村	dú shū tái cūn	10
 杜宋前村	dù sòng qián cūn	10
 渡頭董村	dù tóu dǒng cūn	10
-渡頭範村	dù tóu fàn cūn	10
+渡頭范村	dù tóu fàn cūn	10
 渡頭橋鎮	dù tóu qiáo zhèn	10
 渡頭塘鎮	dù tóu táng zhèn	10
 杜疃東村	dù tuǎn dōng cūn	10
@@ -38376,7 +38376,7 @@ sort: by_weight
 二府井村	èr fǔ jǐng cūn	10
 二府營村	èr fǔ yíng cūn	10
 二府莊村	èr fǔ zhuāng cūn	10
-二嘎裏鄉	èr gā lǐ xiāng	10
+二嘎裡鄉	èr gā lǐ xiāng	10
 二崗溝村	èr gǎng gōu cūn	10
 二崗坪莊	èr gǎng píng zhuāng	10
 二戈街道	èr gē jiē dào	10
@@ -38487,77 +38487,77 @@ sort: by_weight
 樊城橋頭	fán chéng qiáo tóu	76
 樊川公園	fán chuān gōng yuán	45
 樊村河鄉	fán cūn hé xiāng	10
-範村李村	fàn cūn lǐ cūn	10
+范村李村	fàn cūn lǐ cūn	10
 範高梁村	fàn gāo liáng cūn	10
 凡格爾堡	fán gé ěr bǎo	10
-範各莊村	fàn gè zhuāng cūn	10
-範各莊鄉	fàn gè zhuāng xiāng	10
-範各莊鎮	fàn gè zhuāng zhèn	10
+范各莊村	fàn gè zhuāng cūn	10
+范各莊鄉	fàn gè zhuāng xiāng	10
+范各莊鎮	fàn gè zhuāng zhèn	10
 範古墩村	fàn gǔ dūn cūn	10
 范光胡同	fàn guāng hú tòng	212
 樊河畔村	fán hé pàn cūn	10
 繁華街道	fán huá jiē dào	10
-範家壩村	fàn jiā bà cūn	10
-範家堡村	fàn jiā bǎo cūn	10
+范家壩村	fàn jiā bà cūn	10
+范家堡村	fàn jiā bǎo cūn	10
 樊家岔村	fán jiā chà cūn	10
 樊家川村	fán jiā chuān cūn	10
 樊家川鄉	fán jiā chuān xiāng	10
 樊家川鎮	fán jiā chuān zhèn	10
 樊家店村	fán jiā diàn cūn	10
 范家店村	fàn jiā diàn cūn	10
-範家房村	fàn jiā fáng cūn	10
-範家墳村	fàn jiā fén cūn	10
-範家崗村	fàn jiā gǎng cūn	10
-範家溝村	fàn jiā gōu cūn	10
+范家房村	fàn jiā fáng cūn	10
+范家墳村	fàn jiā fén cūn	10
+范家崗村	fàn jiā gǎng cūn	10
+范家溝村	fàn jiā gōu cūn	10
 樊家溝村	fán jiā gōu cūn	10
-範家官莊	fàn jiā guān zhuāng	10
-範家河村	fàn jiā hé cūn	10
+范家官莊	fàn jiā guān zhuāng	10
+范家河村	fàn jiā hé cūn	10
 樊家河村	fán jiā hé cūn	10
-範家林村	fàn jiā lín cūn	10
-範家嶺村	fàn jiā lǐng cūn	10
-範家樓村	fàn jiā lóu cūn	10
+范家林村	fàn jiā lín cūn	10
+范家嶺村	fàn jiā lǐng cūn	10
+范家樓村	fàn jiā lóu cūn	10
 樊家廟村	fán jiā miào cūn	10
 樊家廟鄉	fán jiā miào xiāng	10
 樊家畔村	fán jiā pàn cūn	10
-範家坪村	fàn jiā píng cūn	10
+范家坪村	fàn jiā píng cūn	10
 樊家坡村	fán jiā pō cūn	10
 樊家橋村	fán jiā qiáo cūn	10
 范家山村	fàn jiā shān cūn	10
 范家山鎮	fàn jiā shān zhèn	10
 樊家十字	fán jiā shí zì	45
 樊家塔村	fán jiā tǎ cūn	10
-範家臺村	fàn jiā tái cūn	10
-範家疃村	fàn jiā tuǎn cūn	10
+范家臺村	fàn jiā tái cūn	10
+范家疃村	fàn jiā tuǎn cūn	10
 范家屯村	fàn jiā tún cūn	10
 范家屯鎮	fàn jiā tún zhèn	10
-範家窪村	fàn jiā wā cūn	10
+范家窪村	fàn jiā wā cūn	10
 樊家窪村	fán jiā wā cūn	10
 范家灣村	fàn jiā wān cūn	10
-範家窩堡	fàn jiā wō bǎo	10
-範家新村	fàn jiā xīn cūn	10
-範家崖村	fàn jiā yá cūn	10
-範家窯村	fàn jiā yáo cūn	10
+范家窩堡	fàn jiā wō bǎo	10
+范家新村	fàn jiā xīn cūn	10
+范家崖村	fàn jiā yá cūn	10
+范家窯村	fàn jiā yáo cūn	10
 樊家窯鄉	fán jiā yáo xiāng	10
-範家營村	fàn jiā yíng cūn	10
-範家峪村	fàn jiā yù cūn	10
-範家塬村	fàn jiā yuán cūn	10
+范家營村	fàn jiā yíng cūn	10
+范家峪村	fàn jiā yù cūn	10
+范家塬村	fàn jiā yuán cūn	10
 樊家塬村	fán jiā yuán cūn	10
 范家園鎮	fàn jiā yuán zhèn	10
-範家寨村	fàn jiā zhài cūn	10
-範家寨鄉	fàn jiā zhài xiāng	10
-範家寨鎮	fàn jiā zhài zhèn	10
-範家莊村	fàn jiā zhuāng cūn	10
+范家寨村	fàn jiā zhài cūn	10
+范家寨鄉	fàn jiā zhài xiāng	10
+范家寨鎮	fàn jiā zhài zhèn	10
+范家莊村	fàn jiā zhuāng cūn	10
 樊家莊村	fán jiā zhuāng cūn	10
-範家莊鄉	fàn jiā zhuāng xiāng	10
-範家卓村	fàn jiā zhuó cūn	10
-範家佐村	fàn jiā zuǒ cūn	10
+范家莊鄉	fàn jiā zhuāng xiāng	10
+范家卓村	fàn jiā zhuó cūn	10
+范家佐村	fàn jiā zuǒ cūn	10
 樊口街道	fán kǒu jiē dào	10
 范蠡公園	fàn lǐ gōng yuán	189
-畈裏塘村	fàn lǐ táng cūn	10
+畈裡塘村	fàn lǐ táng cūn	10
 樊李楊村	fán lǐ yáng cūn	10
 範李莊村	fàn lǐ zhuāng cūn	10
 範馬莊村	fàn mǎ zhuāng cūn	10
-範圈樑村	fàn quān liáng cūn	10
+範圈梁村	fàn quān liáng cūn	10
 繁榮街道	fán róng jiē dào	10
 翻山堰村	fān shān yàn cūn	10
 翻身街村	fān shēn jiē cūn	10
@@ -38879,7 +38879,7 @@ sort: by_weight
 豐家莊村	fēng jiā zhuāng cūn	10
 風間浦村	fēng jiān pǔ cūn	10
 逢簡水鄉	féng jiǎn shuǐ xiāng	10
-峯江街道	fēng jiāng jiē dào	10
+峰江街道	fēng jiāng jiē dào	10
 鳳金山村	fèng jīn shān cūn	10
 楓津新村	fēng jīn xīn cūn	10
 楓涇古鎮	fēng jīng gǔ zhèn	10
@@ -38898,7 +38898,7 @@ sort: by_weight
 豐樂屯村	fēng lè tún cūn	10
 豐樂原村	fēng lè yuán cūn	10
 馮李河村	féng lǐ hé cūn	10
-鳳裏街道	fèng lǐ jiē dào	10
+鳳裡街道	fèng lǐ jiē dào	10
 豐李街道	fēng lǐ jiē dào	10
 楓林街道	fēng lín jiē dào	10
 鳳林街道	fèng lín jiē dào	10
@@ -38961,7 +38961,7 @@ sort: by_weight
 鳳山街道	fèng shān jiē dào	10
 豐山街道	fēng shān jiē dào	10
 豐山前村	fēng shān qián cūn	10
-峯山前村	fēng shān qián cūn	10
+峰山前村	fēng shān qián cūn	10
 鳳山社區	fèng shān shè qū	189
 峰山寺村	fēng shān sì cūn	10
 豐山頭村	fēng shān tóu cūn	10
@@ -39035,7 +39035,7 @@ sort: by_weight
 馮楊莊村	féng yáng zhuāng cūn	10
 豐衣坳村	fēng yī ào cūn	10
 鳳儀街道	fèng yí jiē dào	10
-豐儀爐村	fēng yí lú cūn	10
+丰儀爐村	fēng yí lú cūn	10
 鳳怡山莊	fèng yí shān zhuāng	10
 葑誼新村	fēng yì xīn cūn	10
 馮營街道	féng yíng jiē dào	10
@@ -39234,7 +39234,7 @@ sort: by_weight
 符離集鎮	fú lí jí zhèn	10
 富力街道	fù lì jiē dào	10
 富麗山莊	fù lì shān zhuāng	10
-富裏寺村	fù lǐ sì cūn	10
+富里寺村	fù lǐ sì cūn	10
 福利屯站	fú lì tún zhàn	162
 浮栗溪村	fú lì xī cūn	10
 福利院站	fú lì yuàn zhàn	212
@@ -39638,18 +39638,18 @@ sort: by_weight
 甘肅武威	gān sù wǔ wēi	10
 甘肅張掖	gān sù zhāng yè	10
 甘棠街道	gān táng jiē dào	10
-幹塘子村	gàn táng zi cūn	10
+乾塘子村	gàn táng zi cūn	10
 甘塘子村	gān táng zi cūn	10
 甘天地鄉	gān tiān dì xiāng	10
 甘田坪村	gān tián píng cūn	10
-幹田灣村	gàn tián wān cūn	10
+乾田灣村	gàn tián wān cūn	10
 甘田莊村	gān tián zhuāng cūn	10
 甘亭街道	gān tíng jiē dào	10
 幹灣溝村	gàn wān gōu cūn	10
 甘王新村	gān wáng xīn cūn	10
 甘溪溝村	gān xī gōu cūn	10
-幹溪溝村	gān xī gōu cūn	10
-幹溪橋村	gān xī qiáo cūn	10
+乾溪溝村	gān xī gōu cūn	10
+乾溪橋村	gān xī qiáo cūn	10
 甘西社區	gān xī shè qū	50
 甘溪灘鎮	gān xī tān zhèn	10
 幹休所站	gàn xiū suǒ zhàn	171
@@ -39786,7 +39786,7 @@ sort: by_weight
 高碑店站	gāo bēi diàn zhàn	306
 高北河村	gāo běi hé cūn	10
 高碑埡村	gāo bēi yā cūn	10
-高鼻樑村	gāo bí liáng cūn	10
+高鼻梁村	gāo bí liáng cūn	10
 高砭梁村	gāo biān liáng cūn	10
 高卜紙村	gāo bo zhǐ cūn	10
 皋埠街道	gāo bù jiē dào	10
@@ -39958,7 +39958,7 @@ sort: by_weight
 高家嘴村	gāo jiā zuǐ cūn	10
 高腳山村	gāo jiǎo shān cūn	10
 高杰村鎮	gāo jié cūn zhèn	10
-高界裡村	gāo jiè lǐ cūn	10
+高界里村	gāo jiè lǐ cūn	10
 高津瀨村	gāo jīn lài cūn	10
 高境二村	gāo jìng èr cūn	10
 高井胡同	gāo jǐng hú tòng	130
@@ -39979,15 +39979,15 @@ sort: by_weight
 高力房村	gāo lì fáng cūn	10
 高力坊村	gāo lì fāng cūn	10
 高力房鎮	gāo lì fáng zhèn	10
-高裏街道	gāo lǐ jiē dào	10
-高裏夼村	gāo lǐ kuǎng cūn	10
+高裡街道	gāo lǐ jiē dào	10
+高裡夼村	gāo lǐ kuǎng cūn	10
 高麗鋪村	gāo lí pù cūn	10
 高力渠村	gāo lì qú cūn	10
-高裏寺村	gāo lǐ sì cūn	10
+高裡寺村	gāo lǐ sì cūn	10
 高力屯村	gāo lì tún cūn	10
 高麗營鎮	gāo lí yíng zhèn	10
-高裏塬村	gāo lǐ yuán cūn	10
-高裏掌村	gāo lǐ zhǎng cūn	10
+高裡塬村	gāo lǐ yuán cūn	10
+高裡掌村	gāo lǐ zhǎng cūn	10
 高李張村	gāo lǐ zhāng cūn	10
 高立莊村	gāo lì zhuāng cūn	10
 高李莊村	gāo lǐ zhuāng cūn	10
@@ -40560,7 +40560,7 @@ sort: by_weight
 溝口頭村	gōu kǒu tóu cūn	10
 溝口子村	gōu kǒu zi cūn	10
 勾藍瑤村	gōu lán yáo cūn	10
-溝裏韓村	gōu lǐ hán cūn	10
+溝裡韓村	gōu lǐ hán cūn	10
 溝李家村	gōu lǐ jiā cūn	10
 溝門口村	gōu mén kǒu cūn	10
 溝門前村	gōu mén qián cūn	10
@@ -40625,7 +40625,7 @@ sort: by_weight
 古爾溝鎮	gǔ ěr gōu zhèn	10
 古爾圖鎮	gǔ ěr tú zhèn	10
 古墳梁村	gǔ fén liáng cūn	10
-古峯臺村	gǔ fēng tái cūn	10
+古峰臺村	gǔ fēng tái cūn	10
 古佛寺村	gǔ fó sì cūn	10
 古固寨鎮	gǔ gù zhài zhèn	10
 顧官屯村	gù guān tún cūn	10
@@ -40681,7 +40681,7 @@ sort: by_weight
 古勒巴格	gǔ lè bā gé	297
 古勒魯克	gǔ lè lǔ kè	180
 谷里街道	gǔ lǐ jiē dào	10
-古裏金村	gǔ lǐ jīn cūn	10
+古裡金村	gǔ lǐ jīn cūn	10
 古里農場	gǔ lǐ nóng chǎng	130
 谷里社區	gǔ lǐ shè qū	45
 古里巷村	gǔ lǐ xiàng cūn	10
@@ -40778,7 +40778,7 @@ sort: by_weight
 古堰畫鄉	gǔ yàn huà xiāng	10
 古雁街道	gǔ yàn jiē dào	10
 谷陽街道	gǔ yáng jiē dào	10
-谷陽新村	gǔ yáng xīn cūn	10
+穀陽新村	gǔ yáng xīn cūn	10
 古楊莊村	gǔ yáng zhuāng cūn	10
 古窯口村	gǔ yáo kǒu cūn	10
 古冶街道	gǔ yě jiē dào	10
@@ -40911,7 +40911,7 @@ sort: by_weight
 關口街道	guān kǒu jiē dào	10
 灌口街道	guàn kǒu jiē dào	10
 觀瀾街道	guān lán jiē dào	10
-觀裏西村	guān lǐ xī cūn	10
+觀裡西村	guān lǐ xī cūn	10
 官里莊村	guān lǐ zhuāng cūn	10
 官聯州縣	guān lián zhōu xiàn	10
 官糧窖村	guān liáng jiào cūn	10
@@ -41127,7 +41127,7 @@ sort: by_weight
 廣教禪寺	guǎng jiào chán sì	50
 廣巨屯村	guǎng jù tún cūn	10
 廣開街道	guǎng kāi jiē dào	10
-廣裏店村	guǎng lǐ diàn cūn	10
+廣裡店村	guǎng lǐ diàn cūn	10
 廣利街道	guǎng lì jiē dào	10
 廣陵街道	guǎng líng jiē dào	10
 廣靈新村	guǎng líng xīn cūn	10
@@ -41321,7 +41321,7 @@ sort: by_weight
 貴州清鎮	guì zhōu qīng zhèn	10
 貴州銅仁	guì zhōu tóng rén	10
 貴州遵義	guì zhōu zūn yì	10
-貴築街道	guì zhù jiē dào	10
+貴筑街道	guì zhù jiē dào	10
 桂竹帽鎮	guì zhú mào zhèn	10
 鬼子進村	guǐ zi jìn cūn	10
 貴子橋村	guì zǐ qiáo cūn	10
@@ -41463,7 +41463,7 @@ sort: by_weight
 郭老家村	guō lǎo jiā cūn	10
 郭老莊村	guō lǎo zhuāng cūn	10
 郭磊莊鎮	guō lěi zhuāng zhèn	10
-郭裏口村	guō lǐ kǒu cūn	10
+郭裡口村	guō lǐ kǒu cūn	10
 郭裡頭村	guō lǐ tou cūn	10
 郭亮村村	guō liàng cūn cūn	10
 郭柳溝村	guō liǔ gōu cūn	10
@@ -41838,7 +41838,7 @@ sort: by_weight
 韓董莊鎮	hán dǒng zhuāng zhèn	10
 漢兒莊鄉	hàn ér zhuāng xiāng	10
 漢兒莊鎮	hàn ér zhuāng zhèn	10
-寒峯溝村	hán fēng gōu cūn	10
+寒峰溝村	hán fēng gōu cūn	10
 漢豐街道	hàn fēng jiē dào	10
 漢風街道	hàn fēng jiē dào	10
 韓高樓村	hán gāo lóu cūn	10
@@ -42194,7 +42194,7 @@ sort: by_weight
 鶴壁淇濱	hè bì qí bīn	10
 鶴壁淇縣	hè bì qí xiàn	10
 鶴壁山城	hè bì shān chéng	10
-鶴壁浚縣	hè bì xùn xiàn	10
+鶴壁濬縣	hè bì xùn xiàn	10
 鶴邊員村	hè biān yuán cūn	10
 河濱公園	hé bīn gōng yuán	53
 河濱街道	hé bīn jiē dào	10
@@ -42236,7 +42236,7 @@ sort: by_weight
 河東街村	hé dōng jiē cūn	10
 河東街道	hé dōng jiē dào	10
 河東李村	hé dōng lǐ cūn	10
-河東臺村	hé dōng tái cūn	10
+河東台村	hé dōng tái cūn	10
 鶴洞新村	hè dòng xīn cūn	10
 鶴東新村	hè dōng xīn cūn	10
 河東新村	hé dōng xīn cūn	10
@@ -42441,7 +42441,7 @@ sort: by_weight
 河南信陽	hé nán xìn yáng	10
 河南辛莊	hé nán xīn zhuāng	10
 河南許昌	hé nán xǔ chāng	10
-河南浚縣	hé nán xùn xiàn	10
+河南濬縣	hé nán xùn xiàn	10
 河南葉縣	hé nán yè xiàn	10
 河南一村	hé nán yī cūn	10
 河南營村	hé nán yíng cūn	10
@@ -42825,9 +42825,9 @@ sort: by_weight
 橫涇新村	héng jīng xīn cūn	10
 橫坎頭村	héng kǎn tóu cūn	10
 橫嵐埠村	héng lán bù cūn	10
-橫裏埭村	héng lǐ dài cūn	10
+橫裡埭村	héng lǐ dài cūn	10
 橫里路村	héng lǐ lù cūn	10
-衡裏爐村	héng lǐ lú cūn	10
+衡裡爐村	héng lǐ lú cūn	10
 橫立山鄉	héng lì shān xiāng	10
 橫梁渡村	héng liáng dù cūn	10
 橫梁街道	héng liáng jiē dào	10
@@ -42943,7 +42943,7 @@ sort: by_weight
 紅崗子鄉	hóng gǎng zi xiāng	10
 洪溝頭村	hóng gōu tóu cūn	10
 洪溝崖村	hóng gōu yá cūn	10
-紅谷梁村	hóng gǔ liáng cūn	10
+紅穀梁村	hóng gǔ liáng cūn	10
 紅谷灘區	hóng gǔ tān qū	10
 洪官屯鄉	hóng guān tún xiāng	10
 洪官屯鎮	hóng guān tún zhèn	10
@@ -43055,7 +43055,7 @@ sort: by_weight
 紅門河村	hóng mén hé cūn	10
 紅門河鄉	hóng mén hé xiāng	10
 洪門街道	hóng mén jiē dào	10
-紅門里村	hóng mén lǐ cūn	10
+紅門裡村	hóng mén lǐ cūn	10
 紅門樓村	hóng mén lóu cūn	10
 紅門寺村	hóng mén sì cūn	10
 紅門寺鄉	hóng mén sì xiāng	10
@@ -43254,11 +43254,11 @@ sort: by_weight
 紅眼川鄉	hóng yǎn chuān xiāng	10
 鴻宴飯莊	hóng yàn fàn zhuāng	10
 紅岩溝村	hóng yán gōu cūn	10
-紅巖河村	hóng yán hé cūn	10
+紅岩河村	hóng yán hé cūn	10
 紅沿河鎮	hóng yán hé zhèn	10
 紅雁街道	hóng yàn jiē dào	10
 紅岩街道	hóng yán jiē dào	10
-紅巖坪村	hóng yán píng cūn	10
+紅岩坪村	hóng yán píng cūn	10
 洪堰橋村	hóng yàn qiáo cūn	10
 鴻雁山莊	hóng yàn shān zhuāng	10
 紅岩山莊	hóng yán shān zhuāng	10
@@ -43312,7 +43312,7 @@ sort: by_weight
 後坊子村	hòu fāng zǐ cūn	10
 後房子鄉	hòu fáng zi xiāng	10
 後馮山村	hòu féng shān cūn	10
-後峯西村	hòu fēng xī cūn	10
+後峰西村	hòu fēng xī cūn	10
 後杆柄村	hòu gān bǐng cūn	10
 後港街道	hòu gǎng jiē dào	10
 後高家村	hòu gāo jiā cūn	10
@@ -43453,7 +43453,7 @@ sort: by_weight
 侯香菜村	hóu xiāng cài cūn	10
 後巷子村	hòu xiàng zi cūn	10
 後新秋鎮	hòu xīn qiū zhèn	10
-後辛莊村	hòu xīn zhuāng cūn	10
+后辛莊村	hòu xīn zhuāng cūn	10
 後新莊村	hòu xīn zhuāng cūn	10
 侯咽集鎮	hóu yàn jí zhèn	10
 後堰上村	hòu yàn shàng cūn	10
@@ -43647,9 +43647,9 @@ sort: by_weight
 呼蘭街道	hū lán jiē dào	10
 呼蘭農墾	hū lán nóng kěn	10
 忽雷山村	hū léi shān cūn	10
-湖裏公園	hú lǐ gōng yuán	279
+湖裡公園	hú lǐ gōng yuán	279
 胡力海鎮	hú lì hǎi zhèn	10
-湖裏街道	hú lǐ jiē dào	10
+湖裡街道	hú lǐ jiē dào	10
 狐狸進村	hú li jìn cūn	10
 狐狸墓村	hú li mù cūn	10
 湖里社區	hú lǐ shè qū	194
@@ -43928,13 +43928,13 @@ sort: by_weight
 花拉公園	huā lā gōng yuán	315
 華樂街道	huá lè jiē dào	10
 花栗溝村	huā lì gōu cūn	10
-滑裏河村	huá lǐ hé cūn	10
+滑裡河村	huá lǐ hé cūn	10
 花梨坎村	huā lí kǎn cūn	10
 花栗山村	huā lì shān cūn	10
 華利山莊	huá lì shān zhuāng	10
 華麗山莊	huá lì shān zhuāng	10
 花栗樹村	huā lì shù cūn	10
-畫裏鄉村	huà lǐ xiāng cūn	10
+畫裡鄉村	huà lǐ xiāng cūn	10
 華聯社區	huá lián shè qū	234
 華聯新村	huá lián xīn cūn	10
 樺林公園	huà lín gōng yuán	153
@@ -44889,13 +44889,13 @@ sort: by_weight
 輝發城鎮	huī fā chéng zhèn	10
 惠發街道	huì fā jiē dào	10
 惠風川村	huì fēng chuān cūn	10
-回峯澗村	huí fēng jiàn cūn	10
+回峰澗村	huí fēng jiàn cūn	10
 匯豐街道	huì fēng jiē dào	10
 回風街道	huí fēng jiē dào	10
 惠豐前村	huì fēng qián cūn	10
 回鳳亭村	huí fèng tíng cūn	10
 惠豐西村	huì fēng xī cūn	10
-惠峯新村	huì fēng xīn cūn	10
+惠峰新村	huì fēng xīn cūn	10
 惠豐中村	huì fēng zhōng cūn	10
 回高老莊	huí gāo lǎo zhuāng	10
 回河街道	huí hé jiē dào	10
@@ -45032,7 +45032,7 @@ sort: by_weight
 霍爾巴鄉	huò ěr bā xiāng	10
 霍爾果斯	huò ěr guǒ sī	10
 霍爾奇鎮	huò ěr qí zhèn	10
-火峯埡村	huǒ fēng yā cūn	10
+火峰埡村	huǒ fēng yā cūn	10
 活福灘鄉	huó fú tān xiāng	10
 霍各莊村	huò gè zhuāng cūn	10
 霍各莊鎮	huò gè zhuāng zhèn	10
@@ -45054,7 +45054,7 @@ sort: by_weight
 火炬街道	huǒ jù jiē dào	10
 霍蘭茲堡	huò lán zī bǎo	10
 霍雷亞鄉	huò léi yà xiāng	10
-霍裏街道	huò lǐ jiē dào	10
+霍里街道	huò lǐ jiē dào	10
 火連坡鎮	huǒ lián pō zhèn	10
 火煉樹村	huǒ liàn shù cūn	10
 火連寨鎮	huǒ lián zhài zhèn	10
@@ -45264,7 +45264,7 @@ sort: by_weight
 基雷埃縣	jī léi āi xiàn	10
 吉利溝村	jí lì gōu cūn	10
 吉利街道	jí lì jiē dào	10
-集裏街道	jí lǐ jiē dào	10
+集裡街道	jí lǐ jiē dào	10
 吉利坪村	jí lì píng cūn	10
 基立新村	jī lì xīn cūn	10
 吉利峪村	jí lì yù cūn	10
@@ -45580,8 +45580,8 @@ sort: by_weight
 嘉樂農莊	jiā lè nóng zhuāng	10
 嘉樂泉鄉	jiā lè quán xiāng	10
 假雷音寺	jiǎ léi yīn sì	99
-浹裏陳村	jiā lǐ chén cūn	10
-賈裏店村	jiǎ lǐ diàn cūn	10
+浹裡陳村	jiā lǐ chén cūn	10
+賈裡店村	jiǎ lǐ diàn cūn	10
 賈李莊村	jiǎ lǐ zhuāng cūn	10
 嘉蓮街道	jiā lián jiē dào	10
 加列尼站	jiā liè ní zhàn	189
@@ -45715,7 +45715,7 @@ sort: by_weight
 監測總站	jiān cè zǒng zhàn	675
 煎茶街道	jiān chá jiē dào	10
 煎茶嶺村	jiān chá lǐng cūn	10
-煎茶鋪鎮	jiān chá pù zhèn	10
+煎茶舖鎮	jiān chá pù zhèn	10
 鹼場店村	jiǎn chǎng diàn cūn	10
 建昌溝村	jiàn chāng gōu cūn	10
 鹼廠溝村	jiǎn chǎng gōu cūn	10
@@ -46756,7 +46756,7 @@ sort: by_weight
 金鎖關鎮	jīn suǒ guān zhèn	10
 金所街道	jīn suǒ jiē dào	10
 金臺陳村	jīn tái chén cūn	10
-金臺路站	jīn tái lù zhàn	374
+金台路站	jīn tái lù zhàn	374
 金台山村	jīn tái shān cūn	10
 金台寺村	jīn tái sì cūn	10
 金堂橋村	jīn táng qiáo cūn	10
@@ -46985,7 +46985,7 @@ sort: by_weight
 景家崖村	jǐng jiā yá cūn	10
 景家塬村	jǐng jiā yuán cūn	10
 井家塬村	jǐng jiā yuán cūn	10
-荊家竈村	jīng jiā zào cūn	10
+荊家灶村	jīng jiā zào cūn	10
 景家寨村	jǐng jiā zhài cūn	10
 荊家寨村	jīng jiā zhài cūn	10
 景家莊村	jǐng jiā zhuāng cūn	10
@@ -47069,7 +47069,7 @@ sort: by_weight
 涇西新村	jīng xī xīn cūn	10
 京溪園鎮	jīng xī yuán zhèn	10
 景新社區	jǐng xīn shè qū	117
-井陘礦區	jǐng xíng kuàng qū	10
+井陉礦區	jǐng xíng kuàng qū	10
 競秀公園	jìng xiù gōng yuán	202
 景秀山莊	jǐng xiù shān zhuāng	10
 景秀社區	jǐng xiù shè qū	50
@@ -47628,7 +47628,7 @@ sort: by_weight
 客家莊村	kè jiā zhuāng cūn	10
 科教新城	kē jiào xīn chéng	10
 可克達拉	kě kè dá lā	10
-柯柯裏鄉	kē kē lǐ xiāng	10
+柯柯里鄉	kē kē lǐ xiāng	10
 科克蘇鎮	kē kè sū zhèn	10
 柯柯亞村	kē kē yà cūn	10
 柯克亞鄉	kē kè yà xiāng	10
@@ -47729,7 +47729,7 @@ sort: by_weight
 孔家窩堡	kǒng jiā wō bǎo	10
 孔家營村	kǒng jiā yíng cūn	10
 孔家塬村	kǒng jiā yuán cūn	10
-孔家竈村	kǒng jiā zào cūn	10
+孔家灶村	kǒng jiā zào cūn	10
 孔家寨村	kǒng jiā zhài cūn	10
 孔家莊村	kǒng jiā zhuāng cūn	10
 孔家莊站	kǒng jiā zhuāng zhàn	212
@@ -47778,7 +47778,7 @@ sort: by_weight
 口永興村	kǒu yǒng xīng cūn	10
 口鎮街道	kǒu zhèn jiē dào	10
 口之津村	kǒu zhī jīn cūn	10
-口子裡村	kǒu zi lǐ cūn	10
+口子里村	kǒu zi lǐ cūn	10
 口子上村	kǒu zi shàng cūn	10
 口子孫村	kǒu zi sūn cūn	10
 口佐津村	kǒu zuǒ jīn cūn	10
@@ -47834,7 +47834,7 @@ sort: by_weight
 匡家嶺村	kuāng jiā lǐng cūn	10
 鄺家莊村	kuàng jiā zhuāng cūn	10
 礦建街道	kuàng jiàn jiē dào	10
-礦裏街道	kuàng lǐ jiē dào	10
+礦裡街道	kuàng lǐ jiē dào	10
 礦區街道	kuàng qū jiē dào	10
 礦泉街道	kuàng quán jiē dào	10
 礦山公園	kuàng shān gōng yuán	580
@@ -48037,7 +48037,7 @@ sort: by_weight
 蘭江街道	lán jiāng jiē dào	10
 嵐角山鎮	lán jiǎo shān zhèn	10
 爛井壩村	làn jǐng bà cūn	10
-蘭棱街道	lán léng jiē dào	10
+蘭稜街道	lán léng jiē dào	10
 蘭陵街道	lán líng jiē dào	10
 蘭陵醉鄉	lán líng zuì xiāng	10
 攔隆口鄉	lán lóng kǒu xiāng	10
@@ -48449,14 +48449,14 @@ sort: by_weight
 李堡山村	lǐ bǎo shān cūn	10
 李寶塔村	lǐ bǎo tǎ cūn	10
 禮包務村	lǐ bāo wù cūn	10
-裏堡寨村	lǐ bǎo zhài cūn	10
+裡堡寨村	lǐ bǎo zhài cūn	10
 李北郭村	lǐ běi guō cūn	10
 黎貝嶺村	lí bèi lǐng cūn	10
 利貝泰堡	lì bèi tài bǎo	10
-裏北垟村	lǐ běi yáng cūn	10
+裡北垟村	lǐ běi yáng cūn	10
 李博士村	lǐ bó shì cūn	10
 李埠口鄉	lǐ bù kǒu xiāng	10
-裏埠頭村	lǐ bù tóu cūn	10
+裡埠頭村	lǐ bù tóu cūn	10
 李堡子村	lǐ bǔ zi cūn	10
 李蔡街村	lǐ cài jiē cūn	10
 李菜園村	lǐ cài yuán cūn	10
@@ -48464,9 +48464,9 @@ sort: by_weight
 黎剎公園	lí chà gōng yuán	324
 立禪庵村	lì chán ān cūn	10
 李長慶村	lǐ cháng qìng cūn	10
-裏車頭村	lǐ chē tóu cūn	10
-裏城道鄉	lǐ chéng dào xiāng	10
-裏城道鎮	lǐ chéng dào zhèn	10
+裡車頭村	lǐ chē tóu cūn	10
+裡城道鄉	lǐ chéng dào xiāng	10
+裡城道鎮	lǐ chéng dào zhèn	10
 李成功村	lǐ chéng gōng cūn	10
 溧城街道	lì chéng jiē dào	10
 黎城街道	lí chéng jiē dào	10
@@ -48479,7 +48479,7 @@ sort: by_weight
 李村街道	lǐ cūn jiē dào	10
 里村街道	lǐ cūn jiē dào	10
 李村社區	lǐ cūn shè qū	76
-裏達溝村	lǐ dá gōu cūn	10
+裡達溝村	lǐ dá gōu cūn	10
 李大人村	lǐ dà rén cūn	10
 李大人莊	lǐ dà rén zhuāng	10
 利達新村	lì dá xīn cūn	10
@@ -48494,8 +48494,8 @@ sort: by_weight
 李冬和村	lǐ dōng hé cūn	10
 漓東街道	lí dōng jiē dào	10
 李棟畔村	lǐ dòng pàn cūn	10
-裏洞橋村	lǐ dòng qiáo cūn	10
-裏東莊村	lǐ dōng zhuāng cūn	10
+裡洞橋村	lǐ dòng qiáo cūn	10
+裡東莊村	lǐ dōng zhuāng cūn	10
 麗都公園	lì dū gōng yuán	356
 李渡街道	lǐ dù jiē dào	10
 麗都山莊	lì dū shān zhuāng	10
@@ -48519,7 +48519,7 @@ sort: by_weight
 李各莊村	lǐ gè zhuāng cūn	10
 李戈莊村	lǐ gē zhuāng cūn	10
 李格莊村	lǐ gé zhuāng cūn	10
-裏各莊村	lǐ gè zhuāng cūn	10
+裡各莊村	lǐ gè zhuāng cūn	10
 禮格莊村	lǐ gé zhuāng cūn	10
 李哥莊鎮	lǐ gē zhuāng zhèn	10
 理公港鎮	lǐ gōng gǎng zhèn	10
@@ -48528,7 +48528,7 @@ sort: by_weight
 李溝頭村	lǐ gōu tóu cūn	10
 李古坳村	lǐ gǔ ào cūn	10
 李姑店村	lǐ gū diàn cūn	10
-裏谷社村	lǐ gǔ shè cūn	10
+裡谷社村	lǐ gǔ shè cūn	10
 李孤屋村	lǐ gū wū cūn	10
 李官橋村	lǐ guān qiáo cūn	10
 李官屯村	lǐ guān tún cūn	10
@@ -48536,7 +48536,7 @@ sort: by_weight
 李官寨村	lǐ guān zhài cūn	10
 李官莊村	lǐ guān zhuāng cūn	10
 李桂壩村	lǐ guì bà cūn	10
-裏貴子村	lǐ guì zǐ cūn	10
+裡貴子村	lǐ guì zǐ cūn	10
 利國街道	lì guó jiē dào	10
 李果園村	lǐ guǒ yuán cūn	10
 李果莊村	lǐ guǒ zhuāng cūn	10
@@ -48553,11 +48553,11 @@ sort: by_weight
 李河灘村	lǐ hé tān cūn	10
 理合務鄉	lǐ hé wù xiāng	10
 理合務鎮	lǐ hé wù zhèn	10
-裏河新村	lǐ hé xīn cūn	10
-裏合莊村	lǐ hé zhuāng cūn	10
+裡河新村	lǐ hé xīn cūn	10
+裡合莊村	lǐ hé zhuāng cūn	10
 李洪河村	lǐ hóng hé cūn	10
 李洪莊村	lǐ hóng zhuāng cūn	10
-裏後山村	lǐ hòu shān cūn	10
+裡後山村	lǐ hòu shān cūn	10
 荔湖城站	lì hú chéng zhàn	117
 蠡湖公園	lí hú gōng yuán	328
 荔湖街道	lì hú jiē dào	10
@@ -48715,7 +48715,7 @@ sort: by_weight
 李家灣鄉	lǐ jiā wān xiāng	10
 李家窩堡	lǐ jiā wō bǎo	10
 李家務村	lǐ jiā wù cūn	10
-裏家溪村	lǐ jiā xī cūn	10
+裡家溪村	lǐ jiā xī cūn	10
 李家下莊	lǐ jiā xià zhuāng	10
 李家巷村	lǐ jiā xiàng cūn	10
 李家巷鎮	lǐ jiā xiàng zhèn	10
@@ -48747,10 +48747,10 @@ sort: by_weight
 李家站鄉	lǐ jiā zhàn xiāng	10
 李家章村	lǐ jiā zhāng cūn	10
 李家鎮村	lǐ jiā zhèn cūn	10
-裏佳中村	lǐ jiā zhōng cūn	10
+裡佳中村	lǐ jiā zhōng cūn	10
 李家莊村	lǐ jiā zhuāng cūn	10
 栗家莊村	lì jiā zhuāng cūn	10
-裏家莊村	lǐ jiā zhuāng cūn	10
+裡家莊村	lǐ jiā zhuāng cūn	10
 李家莊鄉	lǐ jiā zhuāng xiāng	10
 栗家莊鄉	lì jiā zhuāng xiāng	10
 栗家莊鎮	lì jiā zhuāng zhèn	10
@@ -48761,7 +48761,7 @@ sort: by_weight
 麗江古城	lì jiāng gǔ chéng	10
 麗江華坪	lì jiāng huá píng	10
 澧江街道	lǐ jiāng jiē dào	10
-灕江路站	lí jiāng lù zhàn	4
+漓江路站	lí jiāng lù zhàn	4
 麗江寧蒗	lì jiāng níng làng	10
 麗江永勝	lì jiāng yǒng shèng	10
 麗江玉龍	lì jiāng yù lóng	10
@@ -48778,8 +48778,8 @@ sort: by_weight
 李靖莊村	lǐ jìng zhuāng cūn	10
 麗君街道	lì jūn jiē dào	10
 黎郡社區	lí jùn shè qū	207
-裏考坑村	lǐ kǎo kēng cūn	10
-裏瀾城鎮	lǐ lán chéng zhèn	10
+裡考坑村	lǐ kǎo kēng cūn	10
+裡瀾城鎮	lǐ lán chéng zhèn	10
 李老家鄉	lǐ lǎo jiā xiāng	10
 李老新村	lǐ lǎo xīn cūn	10
 李老莊鄉	lǐ lǎo zhuāng xiāng	10
@@ -48797,14 +48797,14 @@ sort: by_weight
 李林通村	lǐ lín tōng cūn	10
 梨林頭村	lí lín tóu cūn	10
 李林莊村	lǐ lín zhuāng cūn	10
-裏嶺腳村	lǐ lǐng jiǎo cūn	10
+裡嶺腳村	lǐ lǐng jiǎo cūn	10
 李柳河村	lǐ liǔ hé cūn	10
 李龍屯村	lǐ lóng tún cūn	10
-裏龍溪村	lǐ lóng xī cūn	10
-裏婁溝村	lǐ lóu gōu cūn	10
+裡龍溪村	lǐ lóng xī cūn	10
+裡婁溝村	lǐ lóu gōu cūn	10
 李樓街道	lǐ lóu jiē dào	10
 李馬昌村	lǐ mǎ chāng cūn	10
-裏麻車村	lǐ má chē cūn	10
+裡麻車村	lǐ má chē cūn	10
 李馬湖村	lǐ mǎ hú cūn	10
 李馬陵村	lǐ mǎ líng cūn	10
 李麻營村	lǐ má yíng cūn	10
@@ -48826,14 +48826,14 @@ sort: by_weight
 禮明莊村	lǐ míng zhuāng cūn	10
 禮明莊鄉	lǐ míng zhuāng xiāng	10
 禮明莊鎮	lǐ míng zhuāng zhèn	10
-裏磨疃村	lǐ mó tuǎn cūn	10
-裏木店鎮	lǐ mù diàn zhèn	10
+裡磨疃村	lǐ mó tuǎn cūn	10
+里木店鎮	lǐ mù diàn zhèn	10
 黎母山鎮	lí mǔ shān zhèn	10
-裏木柵村	lǐ mù zhà cūn	10
+裡木柵村	lǐ mù zhà cūn	10
 李木莊村	lǐ mù zhuāng cūn	10
 李南崗村	lǐ nán gǎng cūn	10
 李埝坨村	lǐ niàn tuó cūn	10
-裏牌嶺村	lǐ pái lǐng cūn	10
+裡牌嶺村	lǐ pái lǐng cūn	10
 李畔咀村	lǐ pàn jǔ cūn	10
 李皮匠村	lǐ pí jiàng cūn	10
 黎平侗鄉	lí píng dòng xiāng	10
@@ -48846,7 +48846,7 @@ sort: by_weight
 李旗莊鎮	lǐ qí zhuāng zhèn	10
 李千戶鄉	lǐ qiān hù xiāng	10
 李千戶鎮	lǐ qiān hù zhèn	10
-裏前塢村	lǐ qián wù cūn	10
+裡前塢村	lǐ qián wù cūn	10
 李橋東村	lǐ qiáo dōng cūn	10
 李橋西村	lǐ qiáo xī cūn	10
 李親顧鎮	lǐ qīn gù zhèn	10
@@ -48860,7 +48860,7 @@ sort: by_weight
 里仁小村	lǐ rén xiǎo cūn	10
 里仁莊村	lǐ rén zhuāng cūn	10
 李三莊村	lǐ sān zhuāng cūn	10
-裏沙塘村	lǐ shā táng cūn	10
+裡沙塘村	lǐ shā táng cūn	10
 栗山坳村	lì shān ào cūn	10
 栗山壩鎮	lì shān bà zhèn	10
 栗山河鄉	lì shān hé xiāng	10
@@ -48910,7 +48910,7 @@ sort: by_weight
 梨樹灣村	lí shù wān cūn	10
 梨樹灣站	lí shù wān zhàn	162
 梨樹園村	lí shù yuán cūn	10
-裏雙店村	lǐ shuāng diàn cūn	10
+裡雙店村	lǐ shuāng diàn cūn	10
 李雙樓村	lǐ shuāng lóu cūn	10
 瀝水溝村	lì shuǐ gōu cūn	10
 麗水街道	lí shuǐ jiē dào	10
@@ -48933,7 +48933,7 @@ sort: by_weight
 李臺街道	lǐ tái jiē dào	10
 李檯子村	lǐ tái zi cūn	10
 利坦拿村	lì tǎn ná cūn	10
-裏塘塢村	lǐ táng wù cūn	10
+裡塘塢村	lǐ táng wù cūn	10
 黎塘西站	lí táng xī zhàn	99
 李桃園村	lǐ táo yuán cūn	10
 李田樓鄉	lǐ tián lóu xiāng	10
@@ -48951,7 +48951,7 @@ sort: by_weight
 犁窪坪村	lí wā píng cūn	10
 李萬街道	lǐ wàn jiē dào	10
 李王化村	lǐ wáng huà cūn	10
-裏旺里村	lǐ wàng lǐ cūn	10
+裡旺里村	lǐ wàng lǐ cūn	10
 李王屯村	lǐ wáng tún cūn	10
 李旺寨村	lǐ wàng zhài cūn	10
 李王莊村	lǐ wáng zhuāng cūn	10
@@ -48966,7 +48966,7 @@ sort: by_weight
 梨溪口鄉	lí xī kǒu xiāng	10
 李熙橋鎮	lǐ xī qiáo zhèn	10
 李西邵村	lǐ xī shào cūn	10
-裏溪寨村	lǐ xī zhài cūn	10
+裡溪寨村	lǐ xī zhài cūn	10
 李下壕村	lǐ xià háo cūn	10
 李縣墳村	lǐ xiàn fén cūn	10
 禮賢岕村	lǐ xián jiè cūn	10
@@ -48980,14 +48980,14 @@ sort: by_weight
 栗鄉街道	lì xiāng jiē dào	10
 李相街道	lǐ xiāng jiē dào	10
 梨香街道	lí xiāng jiē dào	10
-裏廂屯村	lǐ xiāng tún cūn	10
+裡廂屯村	lǐ xiāng tún cūn	10
 李相武村	lǐ xiāng wǔ cūn	10
 李孝河村	lǐ xiào hé cūn	10
 李孝河鄉	lǐ xiào hé xiāng	10
 李謝硷村	lǐ xiè jiǎn cūn	10
 李辛店村	lǐ xīn diàn cūn	10
 李新店鎮	lǐ xīn diàn zhèn	10
-裏辛街道	lǐ xīn jiē dào	10
+裡辛街道	lǐ xīn jiē dào	10
 立新街道	lì xīn jiē dào	10
 李新樓村	lǐ xīn lóu cūn	10
 立新農場	lì xīn nóng chǎng	10
@@ -49003,7 +49003,7 @@ sort: by_weight
 李新莊鎮	lǐ xīn zhuāng zhèn	10
 李姓安莊	lǐ xìng ān zhuāng	10
 李興莊村	lǐ xīng zhuāng cūn	10
-裏雪山村	lǐ xuě shān cūn	10
+裡雪山村	lǐ xuě shān cūn	10
 李崖窯村	lǐ yá yáo cūn	10
 李沿子村	lǐ yán zǐ cūn	10
 李楊溝村	lǐ yáng gōu cūn	10
@@ -49019,7 +49019,7 @@ sort: by_weight
 禮儀街道	lǐ yí jiē dào	10
 李營街道	lǐ yíng jiē dào	10
 李郢孜鎮	lǐ yǐng zī zhèn	10
-黎湧上村	lí yǒng shàng cūn	10
+黎涌上村	lí yǒng shàng cūn	10
 李油坊村	lǐ yóu fáng cūn	10
 鯉魚江鎮	lǐ yú jiāng zhèn	10
 栗雨街道	lì yǔ jiē dào	10
@@ -49031,7 +49031,7 @@ sort: by_weight
 鯉魚塘村	lǐ yú táng cūn	10
 鯉魚塘鎮	lǐ yú táng zhèn	10
 鯉魚田村	lǐ yú tián cūn	10
-裏峪灣村	lǐ yù wān cūn	10
+裡峪灣村	lǐ yù wān cūn	10
 鯉魚灣站	lǐ yú wān zhàn	4
 李鬱莊鄉	lǐ yù zhuāng xiāng	10
 栗園廠村	lì yuán chǎng cūn	10
@@ -49072,14 +49072,14 @@ sort: by_weight
 李園子村	lǐ yuán zi cūn	10
 禮樂街道	lǐ yuè jiē dào	10
 李悅莊村	lǐ yuè zhuāng cūn	10
-李雲臺村	lǐ yún tái cūn	10
+李雲台村	lǐ yún tái cūn	10
 李棗林村	lǐ zǎo lín cūn	10
-裏則街道	lǐ zé jiē dào	10
-裏澤斯堡	lǐ zé sī bǎo	10
+裡則街道	lǐ zé jiē dào	10
+裡澤斯堡	lǐ zé sī bǎo	10
 栗扎坪村	lì zhā píng cūn	10
 李長官村	lǐ zhǎng guān cūn	10
 李杖子村	lǐ zhàng zi cūn	10
-裏兆渠村	lǐ zhào qú cūn	10
+裡兆渠村	lǐ zhào qú cūn	10
 李趙莊村	lǐ zhào zhuāng cūn	10
 李釗莊鎮	lǐ zhāo zhuāng zhèn	10
 李珍街道	lǐ zhēn jiē dào	10
@@ -49188,7 +49188,7 @@ sort: by_weight
 蓮花社區	lián huā shè qū	2
 蓮花寺村	lián huā sì cūn	10
 蓮花寺鎮	lián huā sì zhèn	10
-蓮花臺村	lián huā tái cūn	10
+蓮花台村	lián huā tái cūn	10
 蓮花灘村	lián huā tān cūn	10
 蓮花潭村	lián huā tán cūn	10
 蓮花灘鄉	lián huā tān xiāng	10
@@ -49381,8 +49381,8 @@ sort: by_weight
 兩路口村	liǎng lù kǒu cūn	10
 亮馬山村	liàng mǎ shān cūn	10
 亮馬台村	liàng mǎ tái cūn	10
-晾馬臺鄉	liàng mǎ tái xiāng	10
-晾馬臺鎮	liàng mǎ tái zhèn	10
+晾馬台鄉	liàng mǎ tái xiāng	10
+晾馬台鎮	liàng mǎ tái zhèn	10
 涼帽鋪村	liáng mào pù cūn	10
 兩面井鄉	liǎng miàn jǐng xiāng	10
 梁龐莊村	liáng páng zhuāng cūn	10
@@ -49598,7 +49598,7 @@ sort: by_weight
 臨河店鎮	lín hé diàn zhèn	10
 臨河街道	lín hé jiē dào	10
 林和街道	lín hé jiē dào	10
-臨河裏站	lín hé lǐ zhàn	279
+臨河裡站	lín hé lǐ zhàn	279
 林合山村	lín hé shān cūn	10
 林和西站	lín hé xī zhàn	346
 臨湖社區	lín hú shè qū	10
@@ -49718,7 +49718,7 @@ sort: by_weight
 臨之以莊	lín zhī yǐ zhuāng	10
 麟州街道	lín zhōu jiē dào	10
 藺莊河村	lìn zhuāng hé cūn	10
-林子裏村	lín zi lǐ cūn	10
+林子里村	lín zi lǐ cūn	10
 林字臺村	lín zì tái cūn	10
 林子頭村	lín zi tóu cūn	10
 凌安街道	líng ān jiē dào	10
@@ -50022,7 +50022,7 @@ sort: by_weight
 劉家口村	liú jiā kǒu cūn	10
 劉家夼村	liú jiā kuǎng cūn	10
 劉家夼鎮	liú jiā kuǎng zhèn	10
-劉家里村	liú jiā lǐ cūn	10
+劉家裡村	liú jiā lǐ cūn	10
 劉家梁村	liú jiā liáng cūn	10
 劉家爐村	liú jiā lú cūn	10
 劉家峁村	liú jiā mǎo cūn	10
@@ -50127,12 +50127,12 @@ sort: by_weight
 琉璃廠村	liú lí chǎng cūn	10
 琉璃城堡	liú lí chéng bǎo	10
 劉李店村	liú lǐ diàn cūn	10
-劉裏府村	liú lǐ fǔ cūn	10
+劉裡府村	liú lǐ fǔ cūn	10
 琉璃河村	liú lí hé cūn	10
 琉璃河站	liú lí hé zhàn	180
 琉璃河鎮	liú lí hé zhèn	10
 劉李居村	liú lǐ jū cūn	10
-劉裏馬村	liú lǐ mǎ cūn	10
+劉裡馬村	liú lǐ mǎ cūn	10
 琉璃廟村	liú lí miào cūn	10
 琉璃廟鎮	liú lí miào zhèn	10
 六里坪站	liù lǐ píng zhàn	212
@@ -50455,7 +50455,7 @@ sort: by_weight
 隆豐街道	lóng fēng jiē dào	10
 龍鳳埝村	lóng fèng niàn cūn	10
 龍鳳山鎮	lóng fèng shān zhèn	10
-龍鳳臺村	lóng fèng tái cūn	10
+龍鳳台村	lóng fèng tái cūn	10
 龍鳳溪村	lóng fèng xī cūn	10
 龍鳳巷村	lóng fèng xiàng cūn	10
 龍峰新村	lóng fēng xīn cūn	10
@@ -50708,14 +50708,14 @@ sort: by_weight
 龍岩長汀	lóng yán cháng tīng	10
 龍眼溝村	lóng yǎn gōu cūn	10
 龍眼井村	lóng yǎn jǐng cūn	10
-龍巖連城	lóng yán lián chéng	10
-龍巖上杭	lóng yán shàng háng	10
+龍岩連城	lóng yán lián chéng	10
+龍岩上杭	lóng yán shàng háng	10
 龍眼頭村	lóng yǎn tóu cūn	10
 龍岩武平	lóng yán wǔ píng	10
 龍岩新羅	lóng yán xīn luó	10
 龍岩永定	lóng yán yǒng dìng	10
 龍眼園村	lóng yǎn yuán cūn	10
-龍巖漳平	lóng yán zhāng píng	10
+龍岩漳平	lóng yán zhāng píng	10
 龍陽街道	lóng yáng jiē dào	10
 龍陽路站	lóng yáng lù zhàn	558
 龍羊峽鎮	lóng yáng xiá zhèn	10
@@ -50857,7 +50857,7 @@ sort: by_weight
 魯垛集鎮	lǔ duǒ jí zhèn	10
 鹿兒島縣	lù ér dǎo xiàn	10
 鹿児島縣	lù ér dǎo xiàn	10
-露峯街道	lù fēng jiē dào	10
+露峰街道	lù fēng jiē dào	10
 鹿峰街道	lù fēng jiē dào	10
 魯豐薩縣	lǔ fēng sà xiàn	10
 蘆鳳營村	lú fèng yíng cūn	10
@@ -50998,7 +50998,7 @@ sort: by_weight
 魯克沁鎮	lǔ kè qìn zhèn	10
 路孔古鎮	lù kǒng gǔ zhèn	10
 祿口街道	lù kǒu jiē dào	10
-甪裏岙村	lù lǐ ào cūn	10
+甪里岙村	lù lǐ ào cūn	10
 盧利克縣	lú lì kè xiàn	10
 蘆林湖村	lú lín hú cūn	10
 蘆林街道	lú lín jiē dào	10
@@ -51044,7 +51044,7 @@ sort: by_weight
 路司口村	lù sī kǒu cūn	10
 魯斯騰堡	lǔ sī téng bǎo	10
 蘆臺街道	lú tái jiē dào	10
-蘆臺農場	lú tái nóng chǎng	243
+蘆台農場	lú tái nóng chǎng	243
 路臺營村	lù tái yíng cūn	10
 蘆塘新村	lú táng xīn cūn	10
 路田順莊	lù tián shùn zhuāng	10
@@ -51156,7 +51156,7 @@ sort: by_weight
 蘿蔔溝村	luó bo gōu cūn	10
 羅卜坎村	luó bo kǎn cūn	10
 羅卜渠村	luó bo qú cūn	10
-羅鉢寺村	luó bō sì cūn	10
+羅缽寺村	luó bō sì cūn	10
 羅卜田鄉	luó bo tián xiāng	10
 蘿蔔田鄉	luó bo tián xiāng	10
 羅卜營村	luó bo yíng cūn	10
@@ -51350,7 +51350,7 @@ sort: by_weight
 洛王社區	luò wáng shè qū	194
 洛韋尼鄉	luò wéi ní xiāng	10
 羅文口村	luó wén kǒu cūn	10
-羅文皁鎮	luó wén zào zhèn	10
+羅文皂鎮	luó wén zào zhèn	10
 羅屋崗村	luó wū gǎng cūn	10
 洛烏溝鄉	luò wū gōu xiāng	10
 洛烏尼縣	luò wū ní xiàn	10
@@ -51428,7 +51428,7 @@ sort: by_weight
 呂公堡鎮	lǚ gōng bǎo zhèn	10
 呂公寨村	lǚ gōng zhài cūn	10
 呂溝咀村	lǚ gōu jǔ cūn	10
-呂溝裏村	lǚ gōu lǐ cūn	10
+呂溝里村	lǚ gōu lǐ cūn	10
 呂溝嘴村	lǚ gōu zuǐ cūn	10
 呂官屯村	lǚ guān tún cūn	10
 呂郭莊村	lǚ guō zhuāng cūn	10
@@ -51549,7 +51549,7 @@ sort: by_weight
 馬曹廟鎮	mǎ cáo miào zhèn	10
 馬草深村	mǎ cǎo shēn cūn	10
 麻岔溝村	má chà gōu cūn	10
-瑪查裏鎮	mǎ chá lǐ zhèn	10
+瑪查裡鎮	mǎ chá lǐ zhèn	10
 瑪查理鎮	mǎ chá lǐ zhèn	10
 麻柴溝村	má chái gōu cūn	10
 馬場壕鄉	mǎ chǎng háo xiāng	10
@@ -51738,7 +51738,7 @@ sort: by_weight
 馬家科村	mǎ jiā kē cūn	10
 馬家坑村	mǎ jiā kēng cūn	10
 馬家口村	mǎ jiā kǒu cūn	10
-馬家里村	mǎ jiā lǐ cūn	10
+馬家裡村	mǎ jiā lǐ cūn	10
 馬家梁村	mǎ jiā liáng cūn	10
 馬家林村	mǎ jiā lín cūn	10
 馬家嶺村	mǎ jiā lǐng cūn	10
@@ -51804,7 +51804,7 @@ sort: by_weight
 馬家園村	mǎ jiā yuán cūn	10
 馬家垸村	mǎ jiā yuàn cūn	10
 馬家院莊	mǎ jiā yuàn zhuāng	10
-馬家皁鄉	mǎ jiā zào xiāng	10
+馬家皂鄉	mǎ jiā zào xiāng	10
 馬家寨村	mǎ jiā zhài cūn	10
 馬家寨鄉	mǎ jiā zhài xiāng	10
 馬家寨鎮	mǎ jiā zhài zhèn	10
@@ -51947,7 +51947,7 @@ sort: by_weight
 馬腦頂村	mǎ nǎo dǐng cūn	10
 瑪尼罕村	mǎ ní hǎn cūn	10
 瑪尼罕鄉	mǎ ní hǎn xiāng	10
-麻念峯村	má niàn fēng cūn	10
+麻念峰村	má niàn fēng cūn	10
 馬跑泉村	mǎ pǎo quán cūn	10
 馬刨泉村	mǎ páo quán cūn	10
 馬跑泉鎮	mǎ pǎo quán zhèn	10
@@ -52088,7 +52088,7 @@ sort: by_weight
 麻興莊村	má xīng zhuāng cūn	10
 馬衙街道	mǎ yá jiē dào	10
 馬崖腰村	mǎ yá yāo cūn	10
-麻宴峯村	má yàn fēng cūn	10
+麻宴峰村	má yàn fēng cūn	10
 麻沿河鄉	má yán hé xiāng	10
 麻沿河鎮	má yán hé zhèn	10
 麻堰渠村	má yàn qú cūn	10
@@ -52327,7 +52327,7 @@ sort: by_weight
 毛家營村	máo jiā yíng cūn	10
 毛家峪村	máo jiā yù cūn	10
 毛家園村	máo jiā yuán cūn	10
-毛家皁鎮	máo jiā zào zhèn	10
+毛家皂鎮	máo jiā zào zhèn	10
 毛家寨村	máo jiā zhài cūn	10
 毛家圳村	máo jiā zhèn cūn	10
 毛家莊村	máo jiā zhuāng cūn	10
@@ -52336,8 +52336,8 @@ sort: by_weight
 茅荊壩鄉	máo jīng bà xiāng	10
 茅荊壩鎮	máo jīng bà zhèn	10
 毛蘭溝村	máo lán gōu cūn	10
-茅裏堡村	máo lǐ bǎo cūn	10
-毛裏崗鄉	máo lǐ gǎng xiāng	10
+茅裡堡村	máo lǐ bǎo cūn	10
+毛裡崗鄉	máo lǐ gǎng xiāng	10
 毛栗溝村	máo lì gōu cūn	10
 毛里湖鎮	máo lǐ hú zhèn	10
 毛栗山村	máo lì shān cūn	10
@@ -52352,7 +52352,7 @@ sort: by_weight
 茂名化州	mào míng huà zhōu	10
 茂名茂南	mào míng mào nán	10
 茂名信宜	mào míng xìn yí	10
-犛牛坪鄉	máo niú píng xiāng	10
+氂牛坪鄉	máo niú píng xiāng	10
 茅坪場鎮	máo píng chǎng zhèn	10
 茅坪溝村	máo píng gōu cūn	10
 茅坪里村	máo píng lǐ cūn	10
@@ -52457,7 +52457,7 @@ sort: by_weight
 美麗小鎮	měi lì xiǎo zhèn	10
 美麗驛站	měi lì yì zhàn	50
 沒梁殿村	méi liáng diàn cūn	10
-梅樑橋村	méi liáng qiáo cūn	10
+梅梁橋村	méi liáng qiáo cūn	10
 梅林公園	méi lín gōng yuán	351
 美林公園	měi lín gōng yuán	42
 梅林街道	méi lín jiē dào	10
@@ -52710,7 +52710,7 @@ sort: by_weight
 米德爾堡	mǐ dé ěr bǎo	10
 米杜士堡	mǐ dù shì bǎo	10
 覓兒寺鎮	mì ér sì zhèn	10
-米峯塌村	mǐ fēng tā cūn	10
+米峰塌村	mǐ fēng tā cūn	10
 蜜蜂峪村	mì fēng yù cūn	10
 蜜蜂張村	mì fēng zhāng cūn	10
 糜杆橋村	mí gān qiáo cūn	10
@@ -52849,7 +52849,7 @@ sort: by_weight
 廟山社區	miào shān shè qū	76
 廟山新村	miào shān xīn cūn	10
 妙勝寺村	miào shèng sì cūn	10
-廟臺子村	miào tái zi cūn	10
+廟台子村	miào tái zi cūn	10
 廟頭社區	miào tóu shè qū	180
 苗瓦迪縣	miáo wǎ dí xiàn	10
 妙瓦底縣	miào wǎ dǐ xiàn	10
@@ -53033,7 +53033,7 @@ sort: by_weight
 莫幹新村	mò gàn xīn cūn	10
 磨溝口村	mó gōu kǒu cūn	10
 磨溝口鄉	mó gōu kǒu xiāng	10
-磨溝裏村	mó gōu lǐ cūn	10
+磨溝里村	mó gōu lǐ cūn	10
 磨溝廟村	mó gōu miào cūn	10
 蘑菇溝村	mó gu gōu cūn	10
 磨菇氣鎮	mó gū qì zhèn	10
@@ -53196,7 +53196,7 @@ sort: by_weight
 穆庫尼村	mù kù ní cūn	10
 木奎拉鄉	mù kuí lā xiāng	10
 木老坪鄉	mù lǎo píng xiāng	10
-穆裏斯堡	mù lǐ sī bǎo	10
+穆里斯堡	mù lǐ sī bǎo	10
 木里圖站	mù lǐ tú zhàn	99
 木里圖鎮	mù lǐ tú zhèn	10
 木連城村	mù lián chéng cūn	10
@@ -53377,7 +53377,7 @@ sort: by_weight
 南倉峪村	nán cāng yù cūn	10
 南草場村	nán cǎo chǎng cūn	10
 南曹德村	nán cáo dé cūn	10
-南曹範村	nán cáo fàn cūn	10
+南曹范村	nán cáo fàn cūn	10
 南曹街道	nán cáo jiē dào	10
 南曹口村	nán cáo kǒu cūn	10
 南草灣村	nán cǎo wān cūn	10
@@ -53448,7 +53448,7 @@ sort: by_weight
 南大郭鎮	nán dà guō zhèn	10
 南大街村	nán dà jiē cūn	10
 南大康村	nán dà kāng cūn	10
-南大裏鄉	nán dà lǐ xiāng	10
+南大里鄉	nán dà lǐ xiāng	10
 南大牛村	nán dà niú cūn	10
 南大橋鄉	nán dà qiáo xiāng	10
 南大膳鎮	nán dà shàn zhèn	10
@@ -53493,8 +53493,8 @@ sort: by_weight
 南法信村	nán fǎ xìn cūn	10
 南法信站	nán fǎ xìn zhàn	180
 南法信鎮	nán fǎ xìn zhèn	10
-南範各莊	nán fàn gè zhuāng	10
-南範家村	nán fàn jiā cūn	10
+南范各莊	nán fàn gè zhuāng	10
+南范家村	nán fàn jiā cūn	10
 南范莊村	nán fàn zhuāng cūn	10
 南方公園	nán fāng gōng yuán	846
 南房家村	nán fáng jiā cūn	10
@@ -53785,11 +53785,11 @@ sort: by_weight
 南黎街道	nán lí jiē dào	10
 南李渠村	nán lǐ qú cūn	10
 南里社區	nán lǐ shè qū	432
-南裏王村	nán lǐ wáng cūn	10
-南裏旺村	nán lǐ wàng cūn	10
+南里王村	nán lǐ wáng cūn	10
+南里旺村	nán lǐ wàng cūn	10
 南梨園村	nán lí yuán cūn	10
-南裏嶽鄉	nán lǐ yuè xiāng	10
-南裏嶽鎮	nán lǐ yuè zhèn	10
+南里嶽鄉	nán lǐ yuè xiāng	10
+南里嶽鎮	nán lǐ yuè zhèn	10
 南李莊村	nán lǐ zhuāng cūn	10
 南里莊村	nán lǐ zhuāng cūn	10
 南栗莊村	nán lì zhuāng cūn	10
@@ -53853,7 +53853,7 @@ sort: by_weight
 南馬廠鄉	nán mǎ chǎng xiāng	10
 南麻疸村	nán má dǎn cūn	10
 南馬店村	nán mǎ diàn cūn	10
-南馬範村	nán mǎ fàn cūn	10
+南馬范村	nán mǎ fàn cūn	10
 南馬坊村	nán mǎ fāng cūn	10
 南馬家村	nán mǎ jiā cūn	10
 南馬角村	nán mǎ jiǎo cūn	10
@@ -53988,7 +53988,7 @@ sort: by_weight
 南渠西村	nán qú xī cūn	10
 南全福莊	nán quán fú zhuāng	10
 南泉街道	nán quán jiē dào	10
-南圈裏村	nán quān lǐ cūn	10
+南圈裡村	nán quān lǐ cūn	10
 南泉社區	nán quán shè qū	171
 南圈頭村	nán quān tóu cūn	10
 南泉新村	nán quán xīn cūn	10
@@ -54020,7 +54020,7 @@ sort: by_weight
 南山街道	nán shān jiē dào	10
 南山口站	nán shān kǒu zhàn	76
 南山礦區	nán shān kuàng qū	10
-南山裏村	nán shān lǐ cūn	10
+南山裡村	nán shān lǐ cūn	10
 南山坪鄉	nán shān píng xiāng	10
 南山坡村	nán shān pō cūn	10
 南山頭村	nán shān tóu cūn	10
@@ -54042,7 +54042,7 @@ sort: by_weight
 南神崗村	nán shén gǎng cūn	10
 南申格村	nán shēn gé cūn	10
 南神頭村	nán shén tóu cūn	10
-南沈竈鎮	nán shěn zào zhèn	10
+南沈灶鎮	nán shěn zào zhèn	10
 南盛街道	nán shèng jiē dào	10
 南石碑村	nán shí bēi cūn	10
 南石槽村	nán shí cáo cūn	10
@@ -54162,7 +54162,7 @@ sort: by_weight
 南屯子村	nán tún zǐ cūn	10
 南托街道	nán tuō jiē dào	10
 南砣漁村	nán tuó yú cūn	10
-南窪裏村	nán wā lǐ cūn	10
+南窪里村	nán wā lǐ cūn	10
 南瓦窯村	nán wǎ yáo cūn	10
 南窪子村	nán wā zi cūn	10
 南外街道	nán wài jiē dào	10
@@ -54647,9 +54647,9 @@ sort: by_weight
 年析津縣	nián xī jīn xiàn	10
 埝義溝村	niàn yì gōu cūn	10
 年永保縣	nián yǒng bǎo xiàn	10
-鮎魚山鄉	nián yú shān xiāng	10
-鮎魚山鎮	nián yú shān zhèn	10
-鮎魚須鎮	nián yú xū zhèn	10
+鯰魚山鄉	nián yú shān xiāng	10
+鯰魚山鎮	nián yú shān zhèn	10
+鯰魚須鎮	nián yú xū zhèn	10
 碾子壩村	niǎn zi bà cūn	10
 碾子溝村	niǎn zi gōu cūn	10
 念子溝村	niàn zǐ gōu cūn	10
@@ -54664,13 +54664,13 @@ sort: by_weight
 碾子峪鎮	niǎn zi yù zhèn	10
 碾子塬村	niǎn zi yuán cūn	10
 年宗城縣	nián zōng chéng xiàn	10
-孃孃壩鎮	niáng niáng bà zhèn	10
-孃孃墳村	niáng niáng fén cūn	10
+娘娘壩鎮	niáng niáng bà zhèn	10
+娘娘墳村	niáng niáng fén cūn	10
 娘娘宮村	niáng niáng gōng cūn	10
 娘娘宮鎮	niáng niáng gōng zhèn	10
 娘娘廟鄉	niáng niáng miào xiāng	10
-孃孃莊鄉	niáng niáng zhuāng xiāng	10
-孃孃莊鎮	niáng niáng zhuāng zhèn	10
+娘娘莊鄉	niáng niáng zhuāng xiāng	10
+娘娘莊鎮	niáng niáng zhuāng zhèn	10
 娘熱街道	niáng rè jiē dào	10
 娘子關鎮	niáng zǐ guān zhèn	10
 娘子神鄉	niáng zǐ shén xiāng	10
@@ -54699,7 +54699,7 @@ sort: by_weight
 寧安街道	níng ān jiē dào	10
 寧安農場	níng ān nóng chǎng	10
 寧北街道	níng běi jiē dào	10
-寧波北侖	níng bō běi lún	10
+寧波北崙	níng bō běi lún	10
 寧波北站	níng bō běi zhàn	333
 寧波慈溪	níng bō cí xī	10
 寧波奉化	níng bō fèng huà	10
@@ -54755,7 +54755,7 @@ sort: by_weight
 牛背山鎮	niú bèi shān zhèn	10
 牛鼻洞村	niú bí dòng cūn	10
 牛鼻灘鎮	niú bí tān zhèn	10
-牛鉢峪村	niú bō yù cūn	10
+牛缽峪村	niú bō yù cūn	10
 牛步河村	niú bù hé cūn	10
 牛埠頭村	niú bù tóu cūn	10
 牛岔灣村	niú chà wān cūn	10
@@ -54818,7 +54818,7 @@ sort: by_weight
 牛角店鎮	niú jiǎo diàn zhèn	10
 牛角溝村	niú jiǎo gōu cūn	10
 牛角尖村	niú jiǎo jiān cūn	10
-牛角裏村	niú jiǎo lǐ cūn	10
+牛角裡村	niú jiǎo lǐ cūn	10
 牛角龍村	niú jiǎo lóng cūn	10
 牛角沱站	niú jiǎo tuó zhàn	274
 牛角灣村	niú jiǎo wān cūn	10
@@ -55189,7 +55189,7 @@ sort: by_weight
 炮車街道	pào chē jiē dào	10
 拋瀆崗村	pāo dú gǎng cūn	10
 炮房溝村	pào fáng gōu cūn	10
-砲裏街道	pào lǐ jiē dào	10
+砲裡街道	pào lǐ jiē dào	10
 跑馬埂村	pǎo mǎ gěng cūn	10
 跑馬坪鄉	pǎo mǎ píng xiāng	10
 泡石澱鄉	pào shí diàn xiāng	10
@@ -55565,7 +55565,7 @@ sort: by_weight
 普洱思茅	pǔ ěr sī máo	10
 普洱西盟	pǔ ěr xī méng	10
 普洱鎮沅	pǔ ěr zhèn yuán	10
-葡峯山莊	pú fēng shān zhuāng	10
+葡峰山莊	pú fēng shān zhuāng	10
 普各洛村	pǔ gè luò cūn	10
 普光寺村	pǔ guāng sì cūn	10
 鋪合岔村	pù hé chà cūn	10
@@ -55653,7 +55653,7 @@ sort: by_weight
 浦鐵一村	pǔ tiě yī cūn	10
 普通店村	pǔ tōng diàn cūn	10
 普通社區	pǔ tōng shè qū	364
-樸屯街道	pǔ tún jiē dào	10
+朴屯街道	pǔ tún jiē dào	10
 普陀山鎮	pǔ tuó shān zhèn	10
 普陀寺村	pǔ tuó sì cūn	10
 蒲灣泊村	pú wān bó cūn	10
@@ -55667,7 +55667,7 @@ sort: by_weight
 普興街道	pǔ xīng jiē dào	10
 鋪埡廟村	pù yā miào cūn	10
 浦沿街道	pǔ yán jiē dào	10
-濮陽範縣	pú yáng fàn xiàn	10
+濮陽范縣	pú yáng fàn xiàn	10
 普陽溝村	pǔ yáng gōu cūn	10
 蒲秧溝村	pú yāng gōu cūn	10
 濮陽華龍	pú yáng huá lóng	10
@@ -55678,7 +55678,7 @@ sort: by_weight
 普陽農場	pǔ yáng nóng chǎng	10
 濮陽濮陽	pú yáng pú yáng	10
 濮陽清豐	pú yáng qīng fēng	10
-濮陽台前	pú yáng tái qián	10
+濮陽臺前	pú yáng tái qián	10
 浦陽新村	pǔ yáng xīn cūn	10
 蒲野部村	pú yě bù cūn	10
 菩依樂村	pú yī lè cūn	10
@@ -55729,7 +55729,7 @@ sort: by_weight
 汽發社區	qì fā shè qū	130
 七坊街道	qī fāng jiē dào	10
 七紡街道	qī fǎng jiē dào	10
-崎峯茶村	qí fēng chá cūn	10
+崎峰茶村	qí fēng chá cūn	10
 棲鳳渡鎮	qī fèng dù zhèn	10
 旗峰公園	qí fēng gōng yuán	320
 棲鳳街道	qī fèng jiē dào	10
@@ -55898,7 +55898,7 @@ sort: by_weight
 七塔禪寺	qī tǎ chán sì	225
 其塔木鎮	qí tǎ mù zhèn	10
 其他區縣	qí tā qū xiàn	10
-七台河市	qī tái hé shì	10
+七臺河市	qī tái hé shì	10
 七台河站	qī tái hé zhàn	238
 奇滕登縣	qí téng dēng xiàn	10
 砌田社區	qì tián shè qū	99
@@ -55994,7 +55994,7 @@ sort: by_weight
 前不巴村	qián bù bā cūn	10
 前埠前村	qián bù qián cūn	10
 前埠頭村	qián bù tóu cūn	10
-前不着村	qián bù zháo cūn	10
+前不著村	qián bù zháo cūn	10
 前堡子村	qián bǔ zi cūn	10
 前菜園村	qián cài yuán cūn	10
 前倉溝村	qián cāng gōu cūn	10
@@ -56185,7 +56185,7 @@ sort: by_weight
 前李甲村	qián lǐ jiǎ cūn	10
 前李家莊	qián lǐ jiā zhuāng	10
 前李樓村	qián lǐ lóu cūn	10
-前裏馬村	qián lǐ mǎ cūn	10
+前裡馬村	qián lǐ mǎ cūn	10
 前李坪村	qián lǐ píng cūn	10
 千里山鎮	qiān lǐ shān zhèn	10
 前禮務村	qián lǐ wù cūn	10
@@ -56194,7 +56194,7 @@ sort: by_weight
 前李莊村	qián lǐ zhuāng cūn	10
 前蓮花村	qián lián huā cūn	10
 錢糧湖鎮	qián liáng hú zhèn	10
-前涼臺村	qián liáng tái cūn	10
+前涼台村	qián liáng tái cūn	10
 黔林公園	qián lín gōng yuán	50
 前藺溝村	qián lìn gōu cūn	10
 前林子村	qián lín zi cūn	10
@@ -56524,7 +56524,7 @@ sort: by_weight
 強家灣村	qiáng jiā wān cūn	10
 強家塬村	qiáng jiā yuán cūn	10
 強家莊村	qiáng jiā zhuāng cūn	10
-強裏川村	qiáng lǐ chuān cūn	10
+強裡川村	qiáng lǐ chuān cūn	10
 牆裡賀村	qiáng lǐ hè cūn	10
 強南坎村	qiáng nán kǎn cūn	10
 羌塘街道	qiāng táng jiē dào	10
@@ -56595,7 +56595,7 @@ sort: by_weight
 橋南頭村	qiáo nán tóu cūn	10
 橋埔當村	qiáo pǔ dāng cūn	10
 磽磧藏族	qiāo qì zàng zú	10
-喬圈樑村	qiáo quān liáng cūn	10
+喬圈梁村	qiáo quān liáng cūn	10
 僑潤街道	qiáo rùn jiē dào	10
 橋山街道	qiáo shān jiē dào	10
 橋石頭村	qiáo shí tou cūn	10
@@ -56728,7 +56728,7 @@ sort: by_weight
 琴源山莊	qín yuán shān zhuāng	10
 沁園社區	qìn yuán shè qū	117
 沁園新村	qìn yuán xīn cūn	10
-秦竈街道	qín zào jiē dào	10
+秦灶街道	qín zào jiē dào	10
 沁州黃鎮	qìn zhōu huáng zhèn	10
 欽州靈山	qīn zhōu líng shān	10
 欽州浦北	qīn zhōu pǔ běi	10
@@ -56781,8 +56781,8 @@ sort: by_weight
 青島平度	qīng dǎo píng dù	10
 青島市北	qīng dǎo shì běi	10
 青島市南	qīng dǎo shì nán	10
-青得裏鄉	qīng dé lǐ xiāng	10
-青得裏鎮	qīng dé lǐ zhèn	10
+青得裡鄉	qīng dé lǐ xiāng	10
+青得裡鎮	qīng dé lǐ zhèn	10
 清德鋪村	qīng dé pù cūn	10
 青甸湖村	qīng diān hú cūn	10
 青東農場	qīng dōng nóng chǎng	153
@@ -57395,7 +57395,7 @@ sort: by_weight
 泉城公園	quán chéng gōng yuán	472
 泉東街道	quán dōng jiē dào	10
 泉都街道	quán dōu jiē dào	10
-泉峯街道	quán fēng jiē dào	10
+泉峰街道	quán fēng jiē dào	10
 全福街道	quán fú jiē dào	10
 泉河街道	quán hé jiē dào	10
 泉河鋪鄉	quán hé pù xiāng	10
@@ -57422,7 +57422,7 @@ sort: by_weight
 泉巨永村	quán jù yǒng cūn	10
 泉巨永鄉	quán jù yǒng xiāng	10
 泉口街道	quán kǒu jiē dào	10
-泉裏小鎮	quán lǐ xiǎo zhèn	10
+泉裡小鎮	quán lǐ xiǎo zhèn	10
 全嶺口村	quán lǐng kǒu cūn	10
 泉龍社區	quán lóng shè qū	4
 泉腦子村	quán nǎo zi cūn	10
@@ -57493,9 +57493,9 @@ sort: by_weight
 礐石街道	què shí jiē dào	10
 礐石街道	què shí jiē dào	10
 雀噪荒村	què zào huāng cūn	10
-羣巴克鎮	qún bā kè zhèn	10
+群巴克鎮	qún bā kè zhèn	10
 群力街道	qún lì jiē dào	10
-羣誼新村	qún yì xīn cūn	10
+群誼新村	qún yì xīn cūn	10
 群英街道	qún yīng jiē dào	10
 蚺城街道	rán chéng jiē dào	10
 燃燈寺村	rán dēng sì cūn	10
@@ -57578,7 +57578,7 @@ sort: by_weight
 人民公園	rén mín gōng yuán	418
 人民街道	rén mín jiē dào	10
 仁欽則鄉	rén qīn zé xiāng	10
-仁讓裏鄉	rén ràng lǐ xiāng	10
+仁讓裡鄉	rén ràng lǐ xiāng	10
 仁山街道	rén shān jiē dào	10
 仁壽山莊	rén shòu shān zhuāng	10
 仁壽社區	rén shòu shè qū	220
@@ -57725,7 +57725,7 @@ sort: by_weight
 撒拉溪鎮	sā lā xī zhèn	10
 薩萊托鎮	sà lái tuō zhèn	10
 薩力巴鄉	sà lì bā xiāng	10
-卅裏鋪鄉	sà lǐ pù xiāng	10
+卅里鋪鄉	sà lǐ pù xiāng	10
 卅嶺農場	sà lǐng nóng chǎng	10
 薩魯馬縣	sà lǔ mǎ xiàn	10
 薩瑪達鄉	sà mǎ dá xiāng	10
@@ -57947,7 +57947,7 @@ sort: by_weight
 三里莊村	sān lǐ zhuāng cūn	10
 三良坂村	sān liáng bǎn cūn	10
 三龍莊村	sān lóng zhuāng cūn	10
-三路裏鎮	sān lù lǐ zhèn	10
+三路里鎮	sān lù lǐ zhèn	10
 三馬坊鄉	sān mǎ fāng xiāng	10
 三馬架村	sān mǎ jià cūn	10
 三茅街道	sān máo jiē dào	10
@@ -58007,8 +58007,8 @@ sort: by_weight
 散思臺村	sàn sī tái cūn	10
 三蘇木鄉	sān sū mù xiāng	10
 三塔集鎮	sān tǎ jí zhèn	10
-三臺子村	sān tái zi cūn	10
-三臺子鎮	sān tái zi zhèn	10
+三台子村	sān tái zi cūn	10
+三台子鎮	sān tái zi zhèn	10
 三塘湖鄉	sān táng hú xiāng	10
 三塘湖鎮	sān táng hú zhèn	10
 三堂街鎮	sān táng jiē zhèn	10
@@ -58268,12 +58268,12 @@ sort: by_weight
 砂拉卓縣	shā lā zhuó xiàn	10
 沙塄河鄉	shā léng hé xiāng	10
 沙澧公園	shā lǐ gōng yuán	4
-沙裏溝村	shā lǐ gōu cūn	10
+沙裡溝村	shā lǐ gōu cūn	10
 沙力土村	shā lì tǔ cūn	10
-沙裏王村	shā lǐ wáng cūn	10
+沙裡王村	shā lǐ wáng cūn	10
 沙利文縣	shā lì wén xiàn	10
 沙梨園村	shā lí yuán cūn	10
-沙裏寨鎮	shā lǐ zhài zhèn	10
+沙裡寨鎮	shā lǐ zhài zhèn	10
 沙連堡鄉	shā lián bǎo xiāng	10
 沙梁灣村	shā liáng wān cūn	10
 沙梁子村	shā liáng zi cūn	10
@@ -58293,7 +58293,7 @@ sort: by_weight
 沙峁頭村	shā mǎo tóu cūn	10
 沙帽頭村	shā mào tóu cūn	10
 沙門子村	shā mén zǐ cūn	10
-沙面街道	shā miàn jiē dào	10
+沙麵街道	shā miàn jiē dào	10
 沙漠城鎮	shā mò chéng zhèn	10
 杉木廠村	shā mù chǎng cūn	10
 沙母河村	shā mǔ hé cūn	10
@@ -58499,7 +58499,7 @@ sort: by_weight
 山口鋪村	shān kǒu pù cūn	10
 山口莊村	shān kǒu zhuāng cūn	10
 山狼岔村	shān láng chà cūn	10
-山棱崗鄉	shān léng gǎng xiāng	10
+山稜崗鄉	shān léng gǎng xiāng	10
 山裡皇村	shān lǐ huáng cūn	10
 山李家莊	shān lǐ jiā zhuāng	10
 山裡辛莊	shān lǐ xīn zhuāng	10
@@ -58577,7 +58577,7 @@ sort: by_weight
 汕頭街道	shàn tóu jiē dào	10
 山頭街道	shān tóu jiē dào	10
 汕頭金平	shàn tóu jīn píng	10
-山頭里村	shān tóu lǐ cūn	10
+山頭裡村	shān tóu lǐ cūn	10
 山頭嶺村	shān tóu lǐng cūn	10
 汕頭龍湖	shàn tóu lóng hú	10
 汕頭南澳	shàn tóu nán ào	10
@@ -58814,10 +58814,10 @@ sort: by_weight
 上郎德村	shàng láng dé cūn	10
 商老莊鄉	shāng lǎo zhuāng xiāng	10
 上樂村鎮	shàng lè cūn zhèn	10
-上裏古鎮	shàng lǐ gǔ zhèn	10
+上裡古鎮	shàng lǐ gǔ zhèn	10
 上李家村	shàng lǐ jiā cūn	10
-上裏坑村	shàng lǐ kēng cūn	10
-上裏塬鄉	shàng lǐ yuán xiāng	10
+上裡坑村	shàng lǐ kēng cūn	10
+上裡塬鄉	shàng lǐ yuán xiāng	10
 上煉一村	shàng liàn yī cūn	10
 上林街道	shàng lín jiē dào	10
 上嶺橋鎮	shàng lǐng qiáo zhèn	10
@@ -58842,7 +58842,7 @@ sort: by_weight
 上馬廠鎮	shàng mǎ chǎng zhèn	10
 上馬家村	shàng mǎ jiā cūn	10
 上馬街道	shàng mǎ jiē dào	10
-上馬臺鎮	shàng mǎ tái zhèn	10
+上馬台鎮	shàng mǎ tái zhèn	10
 上梅街道	shàng méi jiē dào	10
 上梅洲村	shàng méi zhōu cūn	10
 上米岙村	shàng mǐ ào cūn	10
@@ -59276,7 +59276,7 @@ sort: by_weight
 深水埗區	shēn shuǐ bù qū	4
 深水埗站	shēn shuǐ bù zhàn	378
 深水港鄉	shēn shuǐ gǎng xiāng	10
-沈水街道	shěn shuǐ jiē dào	10
+瀋水街道	shěn shuǐ jiē dào	10
 深水井村	shēn shuǐ jǐng cūn	10
 莘松三村	shēn sōng sān cūn	10
 莘松五村	shēn sōng wǔ cūn	10
@@ -59499,7 +59499,7 @@ sort: by_weight
 石白頭鄉	shí bái tóu xiāng	10
 石板坳村	shí bǎn ào cūn	10
 石板衝鄉	shí bǎn chōng xiāng	10
-石板牀村	shí bǎn chuáng cūn	10
+石板床村	shí bǎn chuáng cūn	10
 石板凳鎮	shí bǎn dèng zhèn	10
 石板店村	shí bǎn diàn cūn	10
 石板殿村	shí bǎn diàn cūn	10
@@ -59935,7 +59935,7 @@ sort: by_weight
 石臼山村	shí jiù shān cūn	10
 石臼窩鎮	shí jiù wō zhèn	10
 市救助站	shì jiù zhù zhàn	603
-石咀峯村	shí jǔ fēng cūn	10
+石咀峰村	shí jǔ fēng cūn	10
 石咀驛村	shí jǔ yì cūn	10
 石咀驛鎮	shí jǔ yì zhèn	10
 世巨永村	shì jù yǒng cūn	10
@@ -59967,7 +59967,7 @@ sort: by_weight
 十里八鄉	shí lǐ bā xiāng	2
 十里村鄉	shí lǐ cūn xiāng	10
 十里店村	shí lǐ diàn cūn	10
-什裏店村	shí lǐ diàn cūn	10
+什里店村	shí lǐ diàn cūn	10
 十里店鄉	shí lǐ diàn xiāng	10
 十里墩村	shí lǐ dūn cūn	10
 十里墩鄉	shí lǐ dūn xiāng	10
@@ -60200,7 +60200,7 @@ sort: by_weight
 市區北站	shì qū běi zhàn	99
 市區公園	shì qū gōng yuán	441
 市區街道	shì qū jiē dào	10
-石拳峯村	shí quán fēng cūn	10
+石拳峰村	shí quán fēng cūn	10
 石泉河村	shí quán hé cūn	10
 獅泉河鎮	shī quán hé zhèn	10
 石泉街道	shí quán jiē dào	10
@@ -60380,7 +60380,7 @@ sort: by_weight
 十堰竹山	shí yàn zhú shān	10
 十堰竹溪	shí yàn zhú xī	10
 石岩莊村	shí yán zhuāng cūn	10
-石巖總站	shí yán zǒng zhàn	45
+石岩總站	shí yán zǒng zhàn	45
 石羊坂村	shí yáng bǎn cūn	10
 石羊關村	shí yáng guān cūn	10
 石羊河村	shí yáng hé cūn	10
@@ -61253,12 +61253,12 @@ sort: by_weight
 四棵樹鎮	sì kē shù zhèn	10
 斯克耶村	sī kè yé cūn	10
 四口圳村	sì kǒu zhèn cūn	10
-四裏八鄉	sì lǐ bā xiāng	10
-寺裏碑村	sì lǐ bēi cūn	10
-四裏店鄉	sì lǐ diàn xiāng	10
-四裏店鎮	sì lǐ diàn zhèn	10
-寺裏田村	sì lǐ tián cūn	10
-四裏營村	sì lǐ yíng cūn	10
+四里八鄉	sì lǐ bā xiāng	10
+寺裡碑村	sì lǐ bēi cūn	10
+四里店鄉	sì lǐ diàn xiāng	10
+四里店鎮	sì lǐ diàn zhèn	10
+寺裡田村	sì lǐ tián cūn	10
+四里營村	sì lǐ yíng cūn	10
 四鄰八村	sì lín bā cūn	10
 寺留營村	sì liú yíng cūn	10
 斯魯森站	sī lǔ sēn zhàn	212
@@ -61273,8 +61273,8 @@ sort: by_weight
 四馬架鎮	sì mǎ jià zhèn	10
 司馬浦鎮	sī mǎ pǔ zhèn	10
 四馬橋鎮	sì mǎ qiáo zhèn	10
-司馬臺村	sī mǎ tái cūn	10
-四馬臺村	sì mǎ tái cūn	10
+司馬台村	sī mǎ tái cūn	10
+四馬台村	sì mǎ tái cūn	10
 司馬莊村	sī mǎ zhuāng cūn	10
 寺馬莊村	sì mǎ zhuāng cūn	10
 思茅港鎮	sī máo gǎng zhèn	10
@@ -61607,7 +61607,7 @@ sort: by_weight
 松茲街道	sōng zī jiē dào	10
 松子園村	sōng zǐ yuán cūn	10
 搜登站鎮	sōu dēng zhàn zhèn	10
-叟裏元村	sǒu lǐ yuán cūn	10
+叟裡元村	sǒu lǐ yuán cūn	10
 蘇巴什村	sū bā shí cūn	10
 蘇班棗村	sū bān zǎo cūn	10
 蘇包爾縣	sū bāo ěr xiàn	10
@@ -61772,7 +61772,7 @@ sort: by_weight
 綏化明水	suí huà míng shuǐ	10
 綏化慶安	suí huà qìng ān	10
 綏化青岡	suí huà qīng gāng	10
-綏化綏棱	suí huà suí líng	10
+綏化綏稜	suí huà suí líng	10
 綏化望奎	suí huà wàng kuí	10
 穗花新村	suì huā xīn cūn	10
 綏化肇東	suí huà zhào dōng	10
@@ -62087,7 +62087,7 @@ sort: by_weight
 太福莊村	tài fú zhuāng cūn	10
 台港新村	tái gǎng xīn cūn	10
 台閣牧站	tái gé mù zhàn	180
-臺閣牧鎮	tái gé mù zhèn	10
+台閣牧鎮	tái gé mù zhèn	10
 臺拱街道	tái gǒng jiē dào	10
 太公泉鎮	tài gōng quán zhèn	10
 太公堂村	tài gōng táng cūn	10
@@ -62126,7 +62126,7 @@ sort: by_weight
 臺家莊村	tái jiā zhuāng cūn	10
 泰陵園村	tài líng yuán cūn	10
 臺路溝鄉	tái lù gōu xiāng	10
-太麻裏鄉	tài má lǐ xiāng	10
+太麻里鄉	tài má lǐ xiāng	10
 臺貿十村	tái mào shí cūn	10
 太姥山鎮	tài mǔ shān zhèn	10
 臺南安定	tái nán ān dìng	10
@@ -62141,7 +62141,7 @@ sort: by_weight
 臺南官田	tái nán guān tián	10
 臺南歸仁	tái nán guī rén	10
 臺南後壁	tái nán hòu bì	10
-臺南佳裏	tái nán jiā lǐ	10
+臺南佳里	tái nán jiā lǐ	10
 臺南將軍	tái nán jiāng jūn	10
 臺南六甲	tái nán liù jiǎ	10
 臺南柳營	tái nán liǔ yíng	10
@@ -62166,7 +62166,7 @@ sort: by_weight
 臺南玉井	tái nán yù jǐng	10
 臺南中西	tái nán zhōng xī	10
 臺南左鎮	tái nán zuǒ zhèn	10
-臺盤寺村	tái pán sì cūn	10
+檯盤寺村	tái pán sì cūn	10
 太平壩鄉	tài píng bà xiāng	10
 太平堡村	tài píng bǎo cūn	10
 太平場鎮	tài píng chǎng zhèn	10
@@ -62319,13 +62319,13 @@ sort: by_weight
 台中大安	tái zhōng dà ān	10
 台中大肚	tái zhōng dà dù	10
 台中大甲	tái zhōng dà jiǎ	10
-台中大裏	tái zhōng dà lǐ	10
+台中大里	tái zhōng dà lǐ	10
 台中大雅	tái zhōng dà yǎ	10
 台中東區	tái zhōng dōng qū	10
 台中東勢	tái zhōng dōng shì	10
 台中豐原	tái zhōng fēng yuán	10
 台中和平	tái zhōng hé píng	10
-台中後裏	tái zhōng hòu lǐ	10
+台中后里	tái zhōng hòu lǐ	10
 台中龍井	tái zhōng lóng jǐng	10
 台中南區	tái zhōng nán qū	10
 台中南屯	tái zhōng nán tún	10
@@ -62365,7 +62365,7 @@ sort: by_weight
 太子府村	tài zǐ fǔ cūn	10
 檯子崗村	tái zi gǎng cūn	10
 太子溝村	tài zǐ gōu cūn	10
-臺子溝村	tái zi gōu cūn	10
+檯子溝村	tái zi gōu cūn	10
 太子河區	tài zǐ hé qū	10
 太子井村	tài zǐ jǐng cūn	10
 太子井鄉	tài zǐ jǐng xiāng	10
@@ -62821,7 +62821,7 @@ sort: by_weight
 陶朱街道	táo zhū jiē dào	10
 桃莊河村	táo zhuāng hé cūn	10
 桃莊灣村	táo zhuāng wān cūn	10
-套子裡村	tào zi lǐ cūn	10
+套子里村	tào zi lǐ cūn	10
 特布洛鄉	tè bù luò xiāng	10
 特爾果鄉	tè ěr guǒ xiāng	10
 特合土鄉	tè hé tǔ xiāng	10
@@ -63236,7 +63236,7 @@ sort: by_weight
 鐵克其鄉	tiě kè qí xiāng	10
 鐵礦村鄉	tiě kuàng cūn xiāng	10
 鐵礦峪村	tiě kuàng yù cūn	10
-鐵裏溝村	tiě lǐ gōu cūn	10
+鐵裡溝村	tiě lǐ gōu cūn	10
 鐵列克鄉	tiě liè kè xiāng	10
 鐵嶺昌圖	tiě lǐng chāng tú	10
 鐵嶺開原	tiě lǐng kāi yuán	10
@@ -63728,8 +63728,8 @@ sort: by_weight
 團結農場	tuán jié nóng chǎng	10
 團結社區	tuán jié shè qū	338
 團聚莊村	tuán jù zhuāng cūn	10
-疃裏新村	tuǎn lǐ xīn cūn	10
-團裡莊村	tuán lǐ zhuāng cūn	10
+疃裡新村	tuǎn lǐ xīn cūn	10
+團里莊村	tuán lǐ zhuāng cūn	10
 團林東村	tuán lín dōng cūn	10
 團林鋪鎮	tuán lín pù zhèn	10
 團林西村	tuán lín xī cūn	10
@@ -63854,14 +63854,14 @@ sort: by_weight
 瓦赫森堡	wǎ hè sēn bǎo	10
 瓦衚衕村	wǎ hú tòng cūn	10
 瓦匠溝村	wǎ jiàng gōu cūn	10
-瓦拉幹鎮	wǎ lā gàn zhèn	10
+瓦拉干鎮	wǎ lā gàn zhèn	10
 瓦雷萊鄉	wǎ léi lái xiāng	10
-窪裏高村	wā lǐ gāo cūn	10
-瓦裏覺鄉	wǎ lǐ jué xiāng	10
+窪裡高村	wā lǐ gāo cūn	10
+瓦里覺鄉	wǎ lǐ jué xiāng	10
 窪里社區	wā lǐ shè qū	50
-窪裏孫村	wā lǐ sūn cūn	10
-窪裏王村	wā lǐ wáng cūn	10
-窪裏王鎮	wā lǐ wáng zhèn	10
+窪裡孫村	wā lǐ sūn cūn	10
+窪裡王村	wā lǐ wáng cūn	10
+窪裡王鎮	wā lǐ wáng zhèn	10
 窪路溝村	wā lù gōu cūn	10
 窪呂家村	wā lǚ jiā cūn	10
 瓦廟子村	wǎ miào zi cūn	10
@@ -64213,7 +64213,7 @@ sort: by_weight
 王都莊村	wáng dū zhuāng cūn	10
 王范莊村	wáng fàn zhuāng cūn	10
 王坊前村	wáng fāng qián cūn	10
-望峯崗鎮	wàng fēng gǎng zhèn	10
+望峰崗鎮	wàng fēng gǎng zhèn	10
 王封街道	wáng fēng jiē dào	10
 望峰林場	wàng fēng lín chǎng	10
 王鳳樓鎮	wáng fèng lóu zhèn	10
@@ -64252,7 +64252,7 @@ sort: by_weight
 王溝門村	wáng gōu mén cūn	10
 王溝灣村	wáng gōu wān cūn	10
 王古城村	wáng gǔ chéng cūn	10
-王谷梁村	wáng gǔ liáng cūn	10
+王穀梁村	wáng gǔ liáng cūn	10
 王姑娘莊	wáng gū niang zhuāng	10
 王瓜店鎮	wáng guā diàn zhèn	10
 王瓜營村	wáng guā yíng cūn	10
@@ -64344,7 +64344,7 @@ sort: by_weight
 王家畈鄉	wáng jiā fàn xiāng	10
 王家畈鎮	wáng jiā fàn zhèn	10
 王家房村	wáng jiā fáng cūn	10
-王家峯村	wáng jiā fēng cūn	10
+王家峰村	wáng jiā fēng cūn	10
 王家葑村	wáng jiā fēng cūn	10
 王家港村	wáng jiā gǎng cūn	10
 王家崗村	wáng jiā gǎng cūn	10
@@ -64377,7 +64377,7 @@ sort: by_weight
 王家欖村	wáng jiā lǎn cūn	10
 王家塄鄉	wáng jiā léng xiāng	10
 王家堎鎮	wáng jiā lèng zhèn	10
-王家里村	wáng jiā lǐ cūn	10
+王家裡村	wáng jiā lǐ cūn	10
 王家梁村	wáng jiā liáng cūn	10
 王家樓鄉	wáng jiā lóu xiāng	10
 王家爐村	wáng jiā lú cūn	10
@@ -64450,7 +64450,7 @@ sort: by_weight
 王家塬村	wáng jiā yuán cūn	10
 王家源村	wáng jiā yuán cūn	10
 汪家塬村	wāng jiā yuán cūn	10
-王家竈村	wáng jiā zào cūn	10
+王家灶村	wáng jiā zào cūn	10
 王家閘村	wáng jiā zhá cūn	10
 王家寨村	wáng jiā zhài cūn	10
 汪家寨村	wāng jiā zhài cūn	10
@@ -64488,10 +64488,10 @@ sort: by_weight
 王樂井村	wáng lè jǐng cūn	10
 王樂井鄉	wáng lè jǐng xiāng	10
 王雷樓村	wáng léi lóu cūn	10
-王裏堡村	wáng lǐ bǎo cūn	10
-王裏店村	wáng lǐ diàn cūn	10
-王裏渡村	wáng lǐ dù cūn	10
-王裏河村	wáng lǐ hé cūn	10
+王裡堡村	wáng lǐ bǎo cūn	10
+王裡店村	wáng lǐ diàn cūn	10
+王裡渡村	wáng lǐ dù cūn	10
+王裡河村	wáng lǐ hé cūn	10
 王立莊村	wáng lì zhuāng cūn	10
 王李莊村	wáng lǐ zhuāng cūn	10
 王聯丹莊	wáng lián dān zhuāng	10
@@ -64640,9 +64640,9 @@ sort: by_weight
 王臺街道	wáng tái jiē dào	10
 王太平村	wáng tài píng cūn	10
 王臺鋪村	wáng tái pù cūn	10
-王台前村	wáng tái qián cūn	10
+王臺前村	wáng tái qián cūn	10
 王臺西村	wáng tái xī cūn	10
-王台中村	wáng tái zhōng cūn	10
+王臺中村	wáng tái zhōng cūn	10
 王灘子村	wáng tān zi cūn	10
 王唐莊村	wáng táng zhuāng cūn	10
 王桃寨村	wáng táo zhài cūn	10
@@ -64775,12 +64775,12 @@ sort: by_weight
 渭濱公園	wèi bīn gōng yuán	144
 渭濱街道	wèi bīn jiē dào	10
 維博爾村	wéi bó ěr cūn	10
-爲伯太村	wéi bó tài cūn	10
+為伯太村	wéi bó tài cūn	10
 韋採爾鄉	wéi cǎi ěr xiāng	10
 渭城街道	wèi chéng jiē dào	10
 渭城灣村	wèi chéng wān cūn	10
-爲川津村	wéi chuān jīn cūn	10
-爲椿木鎮	wéi chūn mù zhèn	10
+為川津村	wéi chuān jīn cūn	10
+為椿木鎮	wéi chūn mù zhèn	10
 魏村街道	wèi cūn jiē dào	10
 韋代亞鄉	wéi dài yà xiāng	10
 魏堤口村	wèi dī kǒu cūn	10
@@ -64789,10 +64789,10 @@ sort: by_weight
 衛都街道	wèi dōu jiē dào	10
 威頓村莊	wēi dùn cūn zhuāng	10
 圩墩公園	wéi dūn gōng yuán	207
-爲恩納村	wéi ēn nà cūn	10
+為恩納村	wéi ēn nà cūn	10
 維爾茨堡	wéi ěr cí bǎo	10
-爲二浦村	wéi èr pǔ cūn	10
-爲二鎮莊	wéi èr zhèn zhuāng	10
+為二浦村	wéi èr pǔ cūn	10
+為二鎮莊	wéi èr zhèn zhuāng	10
 濰坊安丘	wéi fāng ān qiū	10
 濰坊八村	wéi fāng bā cūn	10
 濰坊北站	wéi fāng běi zhàn	310
@@ -64802,7 +64802,7 @@ sort: by_weight
 濰坊高密	wéi fāng gāo mì	10
 濰坊寒亭	wéi fāng hán tíng	10
 濰坊街道	wéi fāng jiē dào	10
-爲芳井村	wéi fāng jǐng cūn	10
+為芳井村	wéi fāng jǐng cūn	10
 濰坊九村	wéi fāng jiǔ cūn	10
 濰坊奎文	wéi fāng kuí wén	10
 濰坊臨朐	wéi fāng lín qú	10
@@ -64815,7 +64815,7 @@ sort: by_weight
 濰坊濰城	wéi fāng wéi chéng	10
 濰坊一村	wéi fāng yī cūn	10
 濰坊諸城	wéi fāng zhū chéng	10
-潙豐壩村	wéi fēng bà cūn	10
+溈豐壩村	wéi fēng bà cūn	10
 渭豐街道	wèi fēng jiē dào	10
 維夫朗堡	wéi fū lǎng bǎo	10
 桅桿坳村	wéi gān ào cūn	10
@@ -64834,13 +64834,13 @@ sort: by_weight
 威海乳山	wēi hǎi rǔ shān	10
 威海社區	wēi hǎi shè qū	50
 威海文登	wēi hǎi wén dēng	10
-爲漢津縣	wéi hàn jīn xiàn	10
+為漢津縣	wéi hàn jīn xiàn	10
 威豪酒莊	wēi háo jiǔ zhuāng	10
 渭河公園	wèi hé gōng yuán	238
 威河西村	wēi hé xī cūn	10
 維胡拉鄉	wéi hú lā xiāng	10
 威虎嶺村	wēi hǔ lǐng cūn	10
-爲化樂村	wéi huà lè cūn	10
+為化樂村	wéi huà lè cūn	10
 維濟魯鄉	wéi jì lǔ xiāng	10
 衛技新村	wèi jì xīn cūn	10
 魏家壩村	wèi jiā bà cūn	10
@@ -64861,7 +64861,7 @@ sort: by_weight
 渭家河村	wèi jiā hé cūn	10
 魏家井村	wèi jiā jǐng cūn	10
 魏家口村	wèi jiā kǒu cūn	10
-爲嘉犁莊	wéi jiā lí zhuāng	10
+為嘉犁莊	wéi jiā lí zhuāng	10
 魏家嶺村	wèi jiā lǐng cūn	10
 魏家嶺鄉	wèi jiā lǐng xiāng	10
 韋家樓村	wéi jiā lóu cūn	10
@@ -64909,13 +64909,13 @@ sort: by_weight
 韋家莊村	wéi jiā zhuāng cūn	10
 魏家莊鎮	wèi jiā zhuāng zhèn	10
 魏家佐村	wèi jiā zuǒ cūn	10
-爲菁埔莊	wéi jīng pǔ zhuāng	10
+為菁埔莊	wéi jīng pǔ zhuāng	10
 葦咀子村	wěi jǔ zǐ cūn	10
 維拉小鎮	wéi lā xiǎo zhèn	10
 未來橙堡	wèi lái chéng bǎo	10
-爲琅岐鎮	wéi láng qí zhèn	10
+為琅岐鎮	wéi láng qí zhèn	10
 韋勒瑟鎮	wéi lè sè zhèn	10
-魏裏灣村	wèi lǐ wān cūn	10
+魏裡灣村	wèi lǐ wān cūn	10
 衛李莊村	wèi lǐ zhuāng cūn	10
 威廉士堡	wēi lián shì bǎo	10
 威廉斯堡	wēi lián sī bǎo	10
@@ -64924,15 +64924,15 @@ sort: by_weight
 威靈寺村	wēi líng sì cūn	10
 魏留舍村	wèi liú shě cūn	10
 衛樓新村	wèi lóu xīn cūn	10
-爲侖尾莊	wéi lún wěi zhuāng	10
-爲侖雅莊	wéi lún yǎ zhuāng	10
-爲羅厝莊	wéi luó cuò zhuāng	10
+為侖尾莊	wéi lún wěi zhuāng	10
+為侖雅莊	wéi lún yǎ zhuāng	10
+為羅厝莊	wéi luó cuò zhuāng	10
 魏羅灣村	wèi luó wān cūn	10
-爲彌濃莊	wéi mí nóng zhuāng	10
-爲彌榮村	wéi mí róng cūn	10
+為彌濃莊	wéi mí nóng zhuāng	10
+為彌榮村	wéi mí róng cūn	10
 維民坊村	wéi mín fāng cūn	10
 衛民社區	wèi mín shè qū	50
-爲敏政縣	wéi mǐn zhèng xiàn	10
+為敏政縣	wéi mǐn zhèng xiàn	10
 維明街道	wéi míng jiē dào	10
 韋姆丁鎮	wéi mǔ dīng zhèn	10
 渭南白水	wèi nán bái shuǐ	10
@@ -64951,8 +64951,8 @@ sort: by_weight
 維諾亞村	wéi nuò yà cūn	10
 維諾亞鎮	wéi nuò yà zhèn	10
 衛坪街道	wèi píng jiē dào	10
-爲七城村	wéi qī chéng cūn	10
-爲七甲莊	wéi qī jiǎ zhuāng	10
+為七城村	wéi qī chéng cūn	10
+為七甲莊	wéi qī jiǎ zhuāng	10
 圍棋寨村	wéi qí zhài cūn	10
 維前王村	wéi qián wáng cūn	10
 韋曲北站	wéi qǔ běi zhàn	99
@@ -64982,13 +64982,13 @@ sort: by_weight
 魏太務村	wèi tài wù cūn	10
 葦塘溝村	wěi táng gōu cūn	10
 魏塘街道	wèi táng jiē dào	10
-爲藤坪莊	wéi téng píng zhuāng	10
+為藤坪莊	wéi téng píng zhuāng	10
 唯亭公園	wéi tíng gōng yuán	99
 唯亭街道	wéi tíng jiē dào	10
 維廷斯堡	wéi tíng sī bǎo	10
 圍頭新村	wéi tóu xīn cūn	10
 葦灣社區	wěi wān shè qū	202
-爲灣雅村	wéi wān yǎ cūn	10
+為灣雅村	wéi wān yǎ cūn	10
 魏王莊村	wèi wáng zhuāng cūn	10
 衛溪街道	wèi xī jiē dào	10
 魏西張村	wèi xī zhāng cūn	10
@@ -64996,28 +64996,28 @@ sort: by_weight
 魏辛莊村	wèi xīn zhuāng cūn	10
 位辛莊村	wèi xīn zhuāng cūn	10
 衛星隊村	wèi xīng duì cūn	10
-爲旭志村	wéi xù zhì cūn	10
+為旭志村	wéi xù zhì cūn	10
 維亞納堡	wéi yà nà bǎo	10
 未央宮鄉	wèi yāng gōng xiāng	10
 渭陽街道	wèi yáng jiē dào	10
-爲溢樂縣	wéi yì lè xiàn	10
+為溢樂縣	wéi yì lè xiàn	10
 未英胡同	wèi yīng hú tòng	189
 魏營子村	wèi yíng zi cūn	10
-爲玉科鎮	wéi yù kē zhèn	10
+為玉科鎮	wéi yù kē zhèn	10
 威遠堡鎮	wēi yuǎn bǎo zhèn	10
 韋源口鎮	wéi yuán kǒu zhèn	10
 尾札部村	wěi zhá bù cūn	10
 魏寨街道	wèi zhài jiē dào	10
 尾寨門村	wěi zhài mén cūn	10
-爲漳和莊	wéi zhāng hé zhuāng	10
+為漳和莊	wéi zhāng hé zhuāng	10
 魏杖子站	wèi zhàng zi zhàn	76
 衛真街道	wèi zhēn jiē dào	10
-爲圳頭莊	wéi zhèn tóu zhuāng	10
+為圳頭莊	wéi zhèn tóu zhuāng	10
 魏徵公園	wèi zhēng gōng yuán	99
 委只洛鄉	wěi zhǐ luò xiāng	10
 蔚竹口鄉	wèi zhú kǒu xiāng	10
 未竹口鄉	wèi zhú kǒu xiāng	10
-爲築陽村	wéi zhù yáng cūn	10
+為筑陽村	wéi zhù yáng cūn	10
 魏莊街道	wèi zhuāng jiē dào	10
 魏莊社區	wèi zhuāng shè qū	45
 魏莊子村	wèi zhuāng zǐ cūn	10
@@ -65036,7 +65036,7 @@ sort: by_weight
 葦子峪村	wěi zi yù cūn	10
 葦子峪鎮	wěi zi yù zhèn	10
 葦子園村	wěi zi yuán cūn	10
-爲宗城縣	wéi zōng chéng xiàn	10
+為宗城縣	wéi zōng chéng xiàn	10
 文安新鎮	wén ān xīn zhèn	10
 文安驛鎮	wén ān yì zhèn	10
 溫巴什鄉	wēn bā shí xiāng	10
@@ -65130,7 +65130,7 @@ sort: by_weight
 文蘭街道	wén lán jiē dào	10
 文瀾街道	wén lán jiē dào	10
 文蘭市莊	wén lán shì zhuāng	10
-溫裏河村	wēn lǐ hé cūn	10
+溫裡河村	wēn lǐ hé cūn	10
 問禮街道	wèn lǐ jiē dào	10
 文林街道	wén lín jiē dào	10
 文劉坡村	wén liú pō cūn	10
@@ -65386,7 +65386,7 @@ sort: by_weight
 五鳳街道	wǔ fèng jiē dào	10
 舞鳳街道	wǔ fèng jiē dào	10
 五峰街道	wǔ fēng jiē dào	10
-烏峯街道	wū fēng jiē dào	10
+烏峰街道	wū fēng jiē dào	10
 五鳳樓村	wǔ fèng lóu cūn	10
 五峰農場	wǔ fēng nóng chǎng	4
 五峰鋪鎮	wǔ fēng pù zhèn	10
@@ -65631,7 +65631,7 @@ sort: by_weight
 烏蘭花鎮	wū lán huā zhèn	10
 烏蘭街道	wū lán jiē dào	10
 烏蘭牧場	wū lán mù chǎng	10
-烏狼峯村	wū láng fēng cūn	10
+烏狼峰村	wū láng fēng cūn	10
 五郎溝村	wǔ láng gōu cūn	10
 五郎廟鄉	wǔ láng miào xiāng	10
 五郎溪鄉	wǔ láng xī xiāng	10
@@ -66091,7 +66091,7 @@ sort: by_weight
 西北馬村	xī běi mǎ cūn	10
 西北門村	xī běi mén cūn	10
 西北坡村	xī běi pō cūn	10
-西北臺村	xī běi tái cūn	10
+西北台村	xī běi tái cūn	10
 西北天村	xī běi tiān cūn	10
 西北灣鄉	xī běi wān xiāng	10
 西北灣鎮	xī běi wān zhèn	10
@@ -66153,7 +66153,7 @@ sort: by_weight
 西禪房村	xī chán fáng cūn	10
 西禪寺村	xī chán sì cūn	10
 西長吊村	xī cháng diào cūn	10
-西長髮鎮	xī cháng fà zhèn	10
+西長發鎮	xī cháng fà zhèn	10
 西長溝村	xī cháng gōu cūn	10
 西長壽村	xī cháng shòu cūn	10
 西長屯村	xī cháng tún cūn	10
@@ -66278,7 +66278,7 @@ sort: by_weight
 西二旗站	xī èr qí zhàn	580
 西耳子村	xī ěr zi cūn	10
 西樊各莊	xī fán gè zhuāng	10
-西範家村	xī fàn jiā cūn	10
+西范家村	xī fàn jiā cūn	10
 西礬硫村	xī fán liú cūn	10
 西范莊村	xī fàn zhuāng cūn	10
 西防備村	xī fáng bèi cūn	10
@@ -66389,7 +66389,7 @@ sort: by_weight
 西古城村	xī gǔ chéng cūn	10
 西固城鄉	xī gù chéng xiāng	10
 西固城鎮	xī gù chéng zhèn	10
-西谷堆村	xī gǔ duī cūn	10
+西穀堆村	xī gǔ duī cūn	10
 西沽公園	xī gū gōng yuán	410
 西固公園	xī gù gōng yuán	232
 西古家村	xī gǔ jiā cūn	10
@@ -66699,7 +66699,7 @@ sort: by_weight
 西來橋鎮	xī lái qiáo zhèn	10
 西蘭旗村	xī lán qí cūn	10
 西蘭坨村	xī lán tuó cūn	10
-系纜漁村	xì lǎn yú cūn	10
+繫纜漁村	xì lǎn yú cūn	10
 西琅溝村	xī láng gōu cūn	10
 西朗麥村	xī lǎng mài cūn	10
 西浪暖村	xī làng nuǎn cūn	10
@@ -66712,9 +66712,9 @@ sort: by_weight
 西雷埠村	xī léi bù cūn	10
 西雷陽村	xī léi yáng cūn	10
 西壘子村	xī lěi zǐ cūn	10
-西裏池村	xī lǐ chí cūn	10
+西里池村	xī lǐ chí cūn	10
 西李村鄉	xī lǐ cūn xiāng	10
-西裏島村	xī lǐ dǎo cūn	10
+西里島村	xī lǐ dǎo cūn	10
 溪裡方村	xī lǐ fāng cūn	10
 溪裡鳳村	xī lǐ fèng cūn	10
 西李高村	xī lǐ gāo cūn	10
@@ -66733,15 +66733,15 @@ sort: by_weight
 西里山村	xī lǐ shān cūn	10
 西禮尚莊	xī lǐ shàng zhuāng	10
 西里社區	xī lǐ shè qū	459
-西裏雙村	xī lǐ shuāng cūn	10
-西裏疃村	xī lǐ tuǎn cūn	10
-西裏屯村	xī lǐ tún cūn	10
+西里雙村	xī lǐ shuāng cūn	10
+西里疃村	xī lǐ tuǎn cūn	10
+西里屯村	xī lǐ tún cūn	10
 西李屯村	xī lǐ tún cūn	10
 西利漁村	xī lì yú cūn	10
 西梨園村	xī lí yuán cūn	10
-西裏元村	xī lǐ yuán cūn	10
+西里元村	xī lǐ yuán cūn	10
 西李寨村	xī lǐ zhài cūn	10
-西裏寨村	xī lǐ zhài cūn	10
+西里寨村	xī lǐ zhài cūn	10
 西李莊村	xī lǐ zhuāng cūn	10
 西里莊村	xī lǐ zhuāng cūn	10
 西梨莊村	xī lí zhuāng cūn	10
@@ -66874,8 +66874,8 @@ sort: by_weight
 西馬坊村	xī mǎ fāng cūn	10
 西馬房村	xī mǎ fáng cūn	10
 西馬坊鄉	xī mǎ fāng xiāng	10
-西馬峯鎮	xī mǎ fēng zhèn	10
-西馬幹村	xī mǎ gàn cūn	10
+西馬峰鎮	xī mǎ fēng zhèn	10
+西馬乾村	xī mǎ gàn cūn	10
 西麻各莊	xī má gè zhuāng	10
 西馬溝村	xī mǎ gōu cūn	10
 西馬合村	xī mǎ hé cūn	10
@@ -67113,7 +67113,7 @@ sort: by_weight
 西山金村	xī shān jīn cūn	10
 西山咀鎮	xī shān jǔ zhèn	10
 西山口村	xī shān kǒu cūn	10
-西山里村	xī shān lǐ cūn	10
+西山裡村	xī shān lǐ cūn	10
 西山坡村	xī shān pō cūn	10
 西善橋鎮	xī shàn qiáo zhèn	10
 西山頭村	xī shān tóu cūn	10
@@ -67419,7 +67419,7 @@ sort: by_weight
 西夏墅鎮	xī xià shù zhèn	10
 西夏亭鎮	xī xià tíng zhèn	10
 西下營村	xī xià yíng cūn	10
-西下遊村	xī xià yóu cūn	10
+西下游村	xī xià yóu cūn	10
 西下莊村	xī xià zhuāng cūn	10
 西夏莊村	xī xià zhuāng cūn	10
 西仙姑村	xī xiān gū cūn	10
@@ -67452,7 +67452,7 @@ sort: by_weight
 西新店村	xī xīn diàn cūn	10
 西辛店鄉	xī xīn diàn xiāng	10
 西辛房村	xī xīn fáng cūn	10
-西辛峯村	xī xīn fēng cūn	10
+西辛峰村	xī xīn fēng cūn	10
 西辛封村	xī xīn fēng cūn	10
 西辛告村	xī xīn gào cūn	10
 惜薪胡同	xī xīn hú tòng	180
@@ -67698,7 +67698,7 @@ sort: by_weight
 西竹昌村	xī zhú chāng cūn	10
 西朱崔村	xī zhū cuī cūn	10
 西朱東村	xī zhū dōng cūn	10
-西朱範村	xī zhū fàn cūn	10
+西朱范村	xī zhū fàn cūn	10
 西朱封村	xī zhū fēng cūn	10
 西朱家村	xī zhū jiā cūn	10
 西朱家莊	xī zhū jiā zhuāng	10
@@ -67719,7 +67719,7 @@ sort: by_weight
 西莊東村	xī zhuāng dōng cūn	10
 西莊戶村	xī zhuāng hù cūn	10
 西莊科村	xī zhuāng kē cūn	10
-西莊里村	xī zhuāng lǐ cūn	10
+西莊裡村	xī zhuāng lǐ cūn	10
 西莊頭村	xī zhuāng tóu cūn	10
 西莊寨村	xī zhuāng zhài cūn	10
 西莊子村	xī zhuāng zǐ cūn	10
@@ -67857,7 +67857,7 @@ sort: by_weight
 下郎德村	xià láng dé cūn	10
 霞朗橋村	xiá lǎng qiáo cūn	10
 下澇壩鄉	xià lào bà xiāng	10
-下裏溪村	xià lǐ xī cūn	10
+下里溪村	xià lǐ xī cūn	10
 下亮子鄉	xià liàng zi xiāng	10
 霞林街道	xiá lín jiē dào	10
 下林卡鄉	xià lín kǎ xiāng	10
@@ -68046,13 +68046,13 @@ sort: by_weight
 仙洞山莊	xiān dòng shān zhuāng	10
 咸東社區	xián dōng shè qū	99
 仙都街道	xiān dū jiē dào	10
-現範橋村	xiàn fàn qiáo cūn	10
+現范橋村	xiàn fàn qiáo cūn	10
 縣防疫站	xiàn fáng yì zhàn	328
-縣峯岡縣	xiàn fēng gāng xiàn	10
+縣峰岡縣	xiàn fēng gāng xiàn	10
 先鋒觀村	xiān fēng guān cūn	10
 先鋒街村	xiān fēng jiē cūn	10
 先鋒街道	xiān fēng jiē dào	10
-先峯街道	xiān fēng jiē dào	10
+先峰街道	xiān fēng jiē dào	10
 縣戈瓦縣	xiàn gē wǎ xiàn	10
 仙格莊村	xiān gé zhuāng cūn	10
 縣公路站	xiàn gōng lù zhàn	500
@@ -68371,10 +68371,10 @@ sort: by_weight
 香蘭監獄	xiāng lán jiān yù	10
 廂蘭旗村	xiāng lán qí cūn	10
 鄉勒康村	xiāng lè kāng cūn	10
-相裏堡村	xiàng lǐ bǎo cūn	10
+相里堡村	xiàng lǐ bǎo cūn	10
 鄉里祠村	xiāng lǐ cí cūn	10
 鄉利嘉村	xiāng lì jiā cūn	10
-項裏街道	xiàng lǐ jiē dào	10
+項裡街道	xiàng lǐ jiē dào	10
 鄉李上村	xiāng lǐ shàng cūn	10
 鄉李下村	xiāng lǐ xià cūn	10
 鄉利澤村	xiāng lì zé cūn	10
@@ -68577,7 +68577,7 @@ sort: by_weight
 相野谷村	xiāng yě gǔ cūn	10
 鄉易灣村	xiāng yì wān cūn	10
 湘陰渡鎮	xiāng yīn dù zhèn	10
-向應街道	xiàng yīng jiē dào	10
+嚮應街道	xiàng yīng jiē dào	10
 鄉永秀鄉	xiāng yǒng xiù xiāng	10
 鄉漁福村	xiāng yú fú cūn	10
 翔宇公園	xiáng yǔ gōng yuán	99
@@ -68742,7 +68742,7 @@ sort: by_weight
 小河街道	xiǎo hé jiē dào	10
 小河口村	xiǎo hé kǒu cūn	10
 小河口鎮	xiǎo hé kǒu zhèn	10
-小河裏村	xiǎo hé lǐ cūn	10
+小河裡村	xiǎo hé lǐ cūn	10
 小河劉村	xiǎo hé liú cūn	10
 小合隆站	xiǎo hé lóng zhàn	99
 小河廟鄉	xiǎo hé miào xiāng	10
@@ -68827,9 +68827,9 @@ sort: by_weight
 小崑山鎮	xiǎo kūn shān zhèn	10
 肖蘭坨村	xiāo lán tuó cūn	10
 小浪底鎮	xiǎo làng dǐ zhèn	10
-小裏溝村	xiǎo lǐ gōu cūn	10
-肖裏溝村	xiāo lǐ gōu cūn	10
-孝裏街道	xiào lǐ jiē dào	10
+小裡溝村	xiǎo lǐ gōu cūn	10
+肖裡溝村	xiāo lǐ gōu cūn	10
+孝裡街道	xiào lǐ jiē dào	10
 校栗埔莊	xiào lì pǔ zhuāng	10
 曉麗橋村	xiǎo lì qiáo cūn	10
 小李寨村	xiǎo lǐ zhài cūn	10
@@ -68888,8 +68888,8 @@ sort: by_weight
 小南辛堡	xiǎo nán xīn bǎo	10
 小泥河村	xiǎo ní hé cūn	10
 小牛坊村	xiǎo niú fāng cūn	10
-小牛羣鄉	xiǎo niú qún xiāng	10
-小牛羣鎮	xiǎo niú qún zhèn	10
+小牛群鄉	xiǎo niú qún xiāng	10
+小牛群鎮	xiǎo niú qún zhèn	10
 小潘家村	xiǎo pān jiā cūn	10
 小泡子村	xiǎo pāo zi cūn	10
 小坪村村	xiǎo píng cūn cūn	10
@@ -68899,7 +68899,7 @@ sort: by_weight
 小平易鄉	xiǎo píng yì xiāng	10
 小蒲河村	xiǎo pú hé cūn	10
 小埔社莊	xiǎo pǔ shè zhuāng	10
-小鋪頭村	xiǎo pù tóu cūn	10
+小舖頭村	xiǎo pù tóu cūn	10
 小普竹村	xiǎo pǔ zhú cūn	10
 小鋪子村	xiǎo pù zi cūn	10
 小七孔鎮	xiǎo qī kǒng zhèn	10
@@ -68997,7 +68997,7 @@ sort: by_weight
 小溪河鎮	xiǎo xī hé zhèn	10
 筱溪街道	xiǎo xī jiē dào	10
 小溪口村	xiǎo xī kǒu cūn	10
-小溪裏村	xiǎo xī lǐ cūn	10
+小溪里村	xiǎo xī lǐ cūn	10
 小溪市鄉	xiǎo xī shì xiāng	10
 小溪塔鎮	xiǎo xī tǎ zhèn	10
 小西灣村	xiǎo xī wān cūn	412
@@ -69129,7 +69129,7 @@ sort: by_weight
 謝家營村	xiè jiā yíng cūn	10
 卸甲營村	xiè jiǎ yíng cūn	10
 謝家院村	xiè jiā yuàn cūn	10
-謝家竈村	xiè jiā zào cūn	10
+謝家灶村	xiè jiā zào cūn	10
 謝家寨村	xiè jiā zhài cūn	10
 歇甲莊村	xiē jiǎ zhuāng cūn	10
 謝家莊村	xiè jiā zhuāng cūn	10
@@ -69484,7 +69484,7 @@ sort: by_weight
 新壘頭鎮	xīn lěi tóu zhèn	10
 新立城村	xīn lì chéng cūn	10
 新立城鎮	xīn lì chéng zhèn	10
-新裏店村	xīn lǐ diàn cūn	10
+新裡店村	xīn lǐ diàn cūn	10
 新李家村	xīn lǐ jiā cūn	10
 新利街道	xīn lì jiē dào	10
 新立街道	xīn lì jiē dào	10
@@ -69497,7 +69497,7 @@ sort: by_weight
 新李莊村	xīn lǐ zhuāng cūn	10
 辛力莊村	xīn lì zhuāng cūn	10
 辛立莊鎮	xīn lì zhuāng zhèn	10
-新裏族莊	xīn lǐ zú zhuāng	10
+新裡族莊	xīn lǐ zú zhuāng	10
 新聯合村	xīn lián hé cūn	10
 新蓮浦站	xīn lián pǔ zhàn	162
 新林皋村	xīn lín gāo cūn	10
@@ -69530,7 +69530,7 @@ sort: by_weight
 新門樓村	xīn mén lóu cūn	10
 新門社區	xīn mén shè qū	225
 新棉街道	xīn mián jiē dào	10
-新廟里村	xīn miào lǐ cūn	10
+新廟裡村	xīn miào lǐ cūn	10
 新廟灘村	xīn miào tān cūn	10
 新廟子村	xīn miào zi cūn	10
 新民堡鄉	xīn mín bǎo xiāng	10
@@ -69729,7 +69729,7 @@ sort: by_weight
 新興屯村	xīn xīng tún cūn	10
 新興垸村	xīn xīng yuàn cūn	10
 新興莊村	xīn xīng zhuāng cūn	10
-新須毛村	xīn xū máo cūn	10
+新鬚毛村	xīn xū máo cūn	10
 新學堂村	xīn xué táng cūn	10
 新雅街道	xīn yǎ jiē dào	10
 新亞書院	xīn yà shū yuàn	680
@@ -69885,7 +69885,7 @@ sort: by_weight
 星島湖鎮	xīng dǎo hú zhèn	10
 星甸街道	xīng diān jiē dào	10
 興東街道	xīng dōng jiē dào	10
-邢東裏堡	xíng dōng lǐ bǎo	10
+邢東里堡	xíng dōng lǐ bǎo	10
 興東社區	xīng dōng shè qū	180
 行二由縣	xíng èr yóu xiàn	10
 興豐街道	xīng fēng jiē dào	10
@@ -70011,7 +70011,7 @@ sort: by_weight
 興隆窯村	xīng lóng yáo cūn	10
 興隆一村	xīng lóng yī cūn	10
 興隆峪村	xīng lóng yù cūn	10
-興隆竈村	xīng lóng zào cūn	10
+興隆灶村	xīng lóng zào cūn	10
 興隆寨村	xīng lóng zhài cūn	10
 興隆鎮站	xīng lóng zhèn zhàn	50
 興隆莊村	xīng lóng zhuāng cūn	10
@@ -70640,7 +70640,7 @@ sort: by_weight
 牙克石站	yá kè shí zhàn	194
 埡口街道	yā kǒu jiē dào	10
 牙利吉鄉	yá lì jí xiāng	10
-崖裏坪村	yá lǐ píng cūn	10
+崖裡坪村	yá lǐ píng cūn	10
 雅林溪村	yǎ lín xī cūn	10
 亞留特村	yà liú tè cūn	10
 雅礱江鎮	yǎ lóng jiāng zhèn	10
@@ -71033,8 +71033,8 @@ sort: by_weight
 岩頭里村	yán tóu lǐ cūn	10
 岩頭羅村	yán tóu luó cūn	10
 岩頭山村	yán tóu shān cūn	10
-巖頭寨鄉	yán tóu zhài xiāng	10
-巖頭寨鎮	yán tóu zhài zhèn	10
+岩頭寨鄉	yán tóu zhài xiāng	10
+岩頭寨鎮	yán tóu zhài zhèn	10
 鹽土莊村	yán tǔ zhuāng cūn	10
 硯瓦池村	yàn wǎ chí cūn	10
 硯瓦山村	yàn wǎ shān cūn	10
@@ -71149,7 +71149,7 @@ sort: by_weight
 羊房子村	yáng fáng zi cūn	10
 楊芬港鎮	yáng fēn gǎng zhèn	10
 洋汾林村	yáng fén lín cūn	10
-洋峯街道	yáng fēng jiē dào	10
+洋峰街道	yáng fēng jiē dào	10
 楊富店村	yáng fù diàn cūn	10
 楊伏井村	yáng fú jǐng cūn	10
 陽府興村	yáng fǔ xīng cūn	10
@@ -71221,7 +71221,7 @@ sort: by_weight
 楊戶寨村	yáng hù zhài cūn	10
 楊戶莊村	yáng hù zhuāng cūn	10
 楊華江村	yáng huá jiāng cūn	10
-楊花臺村	yáng huā tái cūn	10
+楊花台村	yáng huā tái cūn	10
 楊黃城村	yáng huáng chéng cūn	10
 楊黃嶺村	yáng huáng lǐng cūn	10
 楊黃窪村	yáng huáng wā cūn	10
@@ -71344,7 +71344,7 @@ sort: by_weight
 楊家園村	yáng jiā yuán cūn	10
 楊家院村	yáng jiā yuàn cūn	10
 楊家塬村	yáng jiā yuán cūn	10
-楊家竈村	yáng jiā zào cūn	10
+楊家灶村	yáng jiā zào cūn	10
 楊家寨村	yáng jiā zhài cūn	10
 楊家宅村	yáng jiā zhái cūn	10
 楊家杖子	yáng jiā zhàng zi	264
@@ -71384,7 +71384,7 @@ sort: by_weight
 楊孔寺村	yáng kǒng sì cūn	10
 楊寬莊村	yáng kuān zhuāng cūn	10
 楊李溝村	yáng lǐ gōu cūn	10
-羊裏街道	yáng lǐ jiē dào	10
+羊裡街道	yáng lǐ jiē dào	10
 楊李橋村	yáng lǐ qiáo cūn	10
 楊李青村	yáng lǐ qīng cūn	10
 楊李莊村	yáng lǐ zhuāng cūn	10
@@ -71791,9 +71791,9 @@ sort: by_weight
 腰井子村	yāo jǐng zǐ cūn	10
 姚舉溝村	yáo jǔ gōu cūn	10
 窯窠峁村	yáo kē mǎo cūn	10
-瑤裏古鎮	yáo lǐ gǔ zhèn	10
-腰裏王村	yāo lǐ wáng cūn	10
-腰裏徐村	yāo lǐ xú cūn	10
+瑤裡古鎮	yáo lǐ gǔ zhèn	10
+腰裡王村	yāo lǐ wáng cūn	10
+腰裡徐村	yāo lǐ xú cūn	10
 腰嶺溝村	yāo lǐng gōu cūn	10
 耀嶺河村	yào lǐng hé cūn	10
 姚嶺山村	yáo lǐng shān cūn	10
@@ -72154,9 +72154,9 @@ sort: by_weight
 伊犁霍城	yī lí huò chéng	10
 以禮街道	yǐ lǐ jiē dào	10
 伊犁奎屯	yī lí kuí tún	10
-伊裏其鄉	yī lǐ qí xiāng	10
+伊里其鄉	yī lǐ qí xiāng	10
 一里社區	yì lǐ shè qū	207
-伊裏斯鎮	yī lǐ sī zhèn	10
+伊里斯鎮	yī lǐ sī zhèn	10
 伊犁新源	yī lí xīn yuán	10
 迤邐煙村	yǐ lǐ yān cūn	10
 伊犁伊寧	yī lí yī níng	10
@@ -72567,9 +72567,9 @@ sort: by_weight
 英倫華莊	yīng lún huá zhuāng	10
 英倫歐堡	yīng lún ōu bǎo	10
 英買里村	yīng mǎi lǐ cūn	10
-英買裏鄉	yīng mǎi lǐ xiāng	10
+英買裡鄉	yīng mǎi lǐ xiāng	10
 英買力鎮	yīng mǎi lì zhèn	10
-英買裏鎮	yīng mǎi lǐ zhèn	10
+英買裡鎮	yīng mǎi lǐ zhèn	10
 櫻彌守村	yīng mí shǒu cūn	10
 潁南街道	yǐng nán jiē dào	10
 營南社區	yíng nán shè qū	45
@@ -73009,7 +73009,7 @@ sort: by_weight
 玉華山莊	yù huá shān zhuāng	10
 育華社區	yù huá shè qū	45
 雨花石村	yǔ huā shí cūn	10
-雨花台區	yǔ huā tái qū	10
+雨花臺區	yǔ huā tái qū	10
 雨花新村	yǔ huā xīn cūn	10
 裕華新村	yù huá xīn cūn	10
 魚化寨村	yú huà zhài cūn	10
@@ -73084,7 +73084,7 @@ sort: by_weight
 魚家灣村	yú jiā wān cūn	10
 喻家灣村	yù jiā wān cūn	10
 玉家灣鎮	yù jiā wān zhèn	10
-於家務村	yú jiā wù cūn	10
+于家務村	yú jiā wù cūn	10
 余家溪村	yú jiā xī cūn	10
 玉家崖村	yù jiā yá cūn	10
 余家營村	yú jiā yíng cūn	10
@@ -73354,7 +73354,7 @@ sort: by_weight
 玉陽街道	yù yáng jiē dào	10
 漁洋溪村	yú yáng xī cūn	10
 榆陽西村	yú yáng xī cūn	10
-餘姚北站	yú yáo běi zhàn	320
+余姚北站	yú yáo běi zhàn	320
 御窯社區	yù yáo shè qū	50
 御夷二鎮	yù yí èr zhèn	10
 於義興縣	yú yì xīng xiàn	10
@@ -73469,7 +73469,7 @@ sort: by_weight
 苑家辛莊	yuàn jiā xīn zhuāng	10
 袁家營村	yuán jiā yíng cūn	10
 員家塬村	yuán jiā yuán cūn	10
-袁家竈村	yuán jiā zào cūn	10
+袁家灶村	yuán jiā zào cūn	10
 袁家莊村	yuán jiā zhuāng cūn	10
 苑家莊村	yuàn jiā zhuāng cūn	10
 元家莊村	yuán jiā zhuāng cūn	10
@@ -73778,7 +73778,7 @@ sort: by_weight
 雲家灣村	yún jiā wān cūn	10
 雲開街道	yún kāi jiē dào	10
 雲來斯堡	yún lái sī bǎo	10
-雲裏坊村	yún lǐ fāng cūn	10
+雲裡坊村	yún lǐ fāng cūn	10
 雲林街道	yún lín jiē dào	10
 雲嶺街道	yún lǐng jiē dào	10
 雲嶺林場	yún lǐng lín chǎng	10
@@ -73852,7 +73852,7 @@ sort: by_weight
 臧家莊鎮	zāng jiā zhuāng zhèn	10
 早安林莊	zǎo ān lín zhuāng	10
 早安烏鎮	zǎo ān wū zhèn	10
-皁壩頭村	zào bà tóu cūn	10
+皂壩頭村	zào bà tóu cūn	10
 鑿齒北村	záo chǐ běi cūn	10
 鑿齒東村	záo chǐ dōng cūn	10
 鑿齒南村	záo chǐ nán cūn	10
@@ -73863,16 +73863,16 @@ sort: by_weight
 棗崗子村	zǎo gǎng zi cūn	10
 棗圪臺村	zǎo gē tái cūn	10
 棗溝頭鎮	zǎo gōu tóu zhèn	10
-皁戶李村	zào hù lǐ cūn	10
-皁戶李鄉	zào hù lǐ xiāng	10
-皁戶李鎮	zào hù lǐ zhèn	10
-皁戶王村	zào hù wáng cūn	10
-竈戶王村	zào hù wáng cūn	10
-皁戶楊村	zào hù yáng cūn	10
+皂戶李村	zào hù lǐ cūn	10
+皂戶李鄉	zào hù lǐ xiāng	10
+皂戶李鎮	zào hù lǐ zhèn	10
+皂戶王村	zào hù wáng cūn	10
+灶戶王村	zào hù wáng cūn	10
+皂戶楊村	zào hù yáng cūn	10
 造化街道	zào huà jiē dào	10
 造甲城鎮	zào jiǎ chéng zhèn	10
 造甲溝村	zào jiǎ gōu cūn	10
-皁甲屯村	zào jiǎ tún cūn	10
+皂甲屯村	zào jiǎ tún cūn	10
 皂角嶺村	zào jiǎo lǐng cūn	10
 皂角坪村	zào jiǎo píng cūn	10
 皂角鋪村	zào jiǎo pù cūn	10
@@ -74142,7 +74142,7 @@ sort: by_weight
 張二莊鎮	zhāng èr zhuāng zhèn	10
 張法臺村	zhāng fǎ tái cūn	10
 張範東村	zhāng fàn dōng cūn	10
-張範街道	zhāng fàn jiē dào	10
+張范街道	zhāng fàn jiē dào	10
 張飯棚村	zhāng fàn péng cūn	10
 張範西村	zhāng fàn xī cūn	10
 長房梁村	zhǎng fáng liáng cūn	10
@@ -74214,7 +74214,7 @@ sort: by_weight
 張漢吳村	zhāng hàn wú cūn	10
 漳河店鎮	zhāng hé diàn zhèn	10
 章禾洞村	zhāng hé dòng cūn	10
-張河幹村	zhāng hé gān cūn	10
+張河干村	zhāng hé gān cūn	10
 張河口村	zhāng hé kǒu cūn	10
 張河灣村	zhāng hé wān cūn	10
 張河西村	zhāng hé xī cūn	10
@@ -74286,7 +74286,7 @@ sort: by_weight
 張佳坊鄉	zhāng jiā fāng xiāng	10
 張家墳村	zhāng jiā fén cūn	10
 張家葑村	zhāng jiā fēng cūn	10
-張家峯村	zhāng jiā fēng cūn	10
+張家峰村	zhāng jiā fēng cūn	10
 張家崗村	zhāng jiā gǎng cūn	10
 張家港村	zhāng jiā gǎng cūn	10
 張家港市	zhāng jiā gǎng shì	10
@@ -74418,11 +74418,11 @@ sort: by_weight
 張老營村	zhāng lǎo yíng cūn	10
 張老莊村	zhāng lǎo zhuāng cūn	10
 張雷溝村	zhāng léi gōu cūn	10
-張裏店村	zhāng lǐ diàn cūn	10
+張裡店村	zhāng lǐ diàn cūn	10
 張李垌村	zhāng lǐ dòng cūn	10
-章裏集鄉	zhāng lǐ jí xiāng	10
-章裏集鎮	zhāng lǐ jí zhèn	10
-張裏馬村	zhāng lǐ mǎ cūn	10
+章裡集鄉	zhāng lǐ jí xiāng	10
+章裡集鎮	zhāng lǐ jí zhèn	10
+張裡馬村	zhāng lǐ mǎ cūn	10
 張梨園村	zhāng lí yuán cūn	10
 張李莊村	zhāng lǐ zhuāng cūn	10
 張良溝村	zhāng liáng gōu cūn	10
@@ -74801,7 +74801,7 @@ sort: by_weight
 肇慶四會	zhào qìng sì huì	10
 趙圈河鄉	zhào quān hé xiāng	10
 趙圈河鎮	zhào quān hé zhèn	10
-趙圈樑村	zhào quān liáng cūn	10
+趙圈梁村	zhào quān liáng cūn	10
 趙全營村	zhào quán yíng cūn	10
 趙全營鎮	zhào quán yíng zhèn	10
 招仁溝村	zhāo rén gōu cūn	10
@@ -74822,7 +74822,7 @@ sort: by_weight
 趙水溝村	zhào shuǐ gōu cūn	10
 沼潭街道	zhǎo tán jiē dào	10
 昭潭街道	zhāo tán jiē dào	10
-爪田谷村	zhǎo tián gǔ cūn	10
+爪田穀村	zhǎo tián gǔ cūn	10
 昭通大關	zhāo tōng dà guān	10
 昭通魯甸	zhāo tōng lǔ diān	10
 昭通巧家	zhāo tōng qiǎo jiā	10
@@ -74905,8 +74905,8 @@ sort: by_weight
 浙江烏鎮	zhè jiāng wū zhèn	10
 浙江蕭山	zhè jiāng xiāo shān	603
 浙江新昌	zhè jiāng xīn chāng	500
-浙江餘杭	zhè jiāng yú háng	477
-浙江餘姚	zhè jiāng yú yáo	706
+浙江余杭	zhè jiāng yú háng	477
+浙江余姚	zhè jiāng yú yáo	706
 浙江樂清	zhè jiāng yuè qīng	13
 浙江舟山	zhè jiāng zhōu shān	10
 柘坑戴村	zhè kēng dài cūn	10
@@ -75022,8 +75022,8 @@ sort: by_weight
 鎮雷牙鎮	zhèn léi yá zhèn	10
 真雷音寺	zhēn léi yīn sì	45
 鎮立爾村	zhèn lì ěr cūn	10
-鎮裏堌鄉	zhèn lǐ gù xiāng	10
-鎮裏固鄉	zhèn lǐ gù xiāng	10
+鎮裡堌鄉	zhèn lǐ gù xiāng	10
+鎮裡固鄉	zhèn lǐ gù xiāng	10
 鎮林昌村	zhèn lín chāng cūn	10
 振林街道	zhèn lín jiē dào	10
 鎮林浦村	zhèn lín pǔ cūn	10
@@ -75234,7 +75234,7 @@ sort: by_weight
 鄭炯明莊	zhèng jiǒng míng zhuāng	10
 鄭孔務村	zhèng kǒng wù cūn	10
 正藍旗站	zhèng lán qí zhàn	76
-鄭裏馬村	zhèng lǐ mǎ cūn	10
+鄭裡馬村	zhèng lǐ mǎ cūn	10
 正良街道	zhèng liáng jiē dào	10
 鄭留營村	zhèng liú yíng cūn	10
 正明山村	zhèng míng shān cūn	10
@@ -75286,7 +75286,7 @@ sort: by_weight
 置安戎縣	zhì ān róng xiàn	10
 志比谷村	zhì bǐ gǔ cūn	10
 至伯延鎮	zhì bó yán zhèn	10
-制材三村	zhì cái sān cūn	10
+製材三村	zhì cái sān cūn	10
 芝草塢村	zhī cǎo wù cūn	10
 紙廠河村	zhǐ chǎng hé cūn	10
 紙廠河鎮	zhǐ chǎng hé zhèn	10
@@ -75539,7 +75539,7 @@ sort: by_weight
 中臘江村	zhōng là jiāng cūn	10
 中瀨古站	zhōng lài gǔ zhàn	153
 中李家村	zhōng lǐ jiā cūn	10
-中裏廂鄉	zhōng lǐ xiāng xiāng	10
+中裡廂鄉	zhōng lǐ xiāng xiāng	10
 中連川鄉	zhōng lián chuān xiāng	10
 中良溝村	zhōng liáng gōu cūn	10
 中涼新村	zhōng liáng xīn cūn	10
@@ -75598,7 +75598,7 @@ sort: by_weight
 中山北站	zhōng shān běi zhàn	315
 中山公園	zhōng shān gōng yuán	418
 忠山公園	zhōng shān gōng yuán	194
-鐘山公園	zhōng shān gōng yuán	4
+鍾山公園	zhōng shān gōng yuán	4
 中山澗村	zhōng shān jiàn cūn	10
 中山澗鄉	zhōng shān jiàn xiāng	10
 中山澗鎮	zhōng shān jiàn zhèn	10
@@ -75678,7 +75678,7 @@ sort: by_weight
 中興街道	zhōng xīng jiē dào	10
 中星街道	zhōng xīng jiē dào	10
 眾興街道	zhòng xīng jiē dào	10
-衆姓橋村	zhòng xìng qiáo cūn	10
+眾姓橋村	zhòng xìng qiáo cūn	10
 中興社區	zhōng xīng shè qū	315
 重興寺村	zhòng xīng sì cūn	10
 中興新村	zhōng xīng xīn cūn	10
@@ -75900,7 +75900,7 @@ sort: by_weight
 朱道口村	zhū dào kǒu cūn	10
 祝店子村	zhù diàn zi cūn	10
 朱厄爾縣	zhū è ěr xiàn	10
-竹峯街道	zhú fēng jiē dào	10
+竹峰街道	zhú fēng jiē dào	10
 諸佛庵鎮	zhū fó ān zhèn	10
 諸福屯鎮	zhū fú tún zhèn	10
 駐嘎托鎮	zhù gā tuō zhèn	10
@@ -75967,7 +75967,7 @@ sort: by_weight
 朱家坊村	zhū jiā fāng cūn	10
 朱家房鎮	zhū jiā fáng zhèn	10
 朱家墳村	zhū jiā fén cūn	10
-朱家峯村	zhū jiā fēng cūn	10
+朱家峰村	zhū jiā fēng cūn	10
 朱家崗村	zhū jiā gǎng cūn	10
 朱家溝村	zhū jiā gōu cūn	10
 朱家坬鎮	zhū jiā guà zhèn	10
@@ -76228,7 +76228,7 @@ sort: by_weight
 莊高美莊	zhuāng gāo měi zhuāng	10
 莊禾集村	zhuāng hé jí cūn	10
 莊禾集鎮	zhuāng hé jí zhèn	10
-莊河里村	zhuāng hé lǐ cūn	10
+莊河裡村	zhuāng hé lǐ cūn	10
 莊禾屯村	zhuāng hé tún cūn	10
 莊戶臺村	zhuāng hù tái cūn	10
 莊戶峪村	zhuāng hù yù cūn	10
@@ -76269,7 +76269,7 @@ sort: by_weight
 莊喬賢鎮	zhuāng qiáo xián zhèn	10
 莊任社區	zhuāng rèn shè qū	99
 莊沙轆莊	zhuāng shā lù zhuāng	10
-莊沙侖莊	zhuāng shā lún zhuāng	10
+莊沙崙莊	zhuāng shā lún zhuāng	10
 莊市街道	zhuāng shì jiē dào	10
 莊十興莊	zhuāng shí xīng zhuāng	10
 莊頭營村	zhuāng tóu yíng cūn	10
@@ -76457,12 +76457,12 @@ sort: by_weight
 走馬城村	zǒu mǎ chéng cūn	10
 走馬崗村	zǒu mǎ gǎng cūn	10
 走馬街鎮	zǒu mǎ jiē zhèn	10
-走馬棱村	zǒu mǎ léng cūn	10
+走馬稜村	zǒu mǎ léng cūn	10
 走馬梁村	zǒu mǎ liáng cūn	10
 走馬嶺村	zǒu mǎ lǐng cūn	10
 走馬坪村	zǒu mǎ píng cūn	10
 走馬埔村	zǒu mǎ pǔ cūn	10
-走馬臺村	zǒu mǎ tái cūn	10
+走馬台村	zǒu mǎ tái cūn	10
 走馬塘村	zǒu mǎ táng cūn	10
 走馬驛鎮	zǒu mǎ yì zhèn	10
 走馬莊村	zǒu mǎ zhuāng cūn	10
@@ -76595,8 +76595,8 @@ sort: by_weight
 阿子營街道	ā zǐ yíng jiē dào	10
 艾爾木東鄉	ài ěr mù dōng xiāng	10
 艾力西湖鎮	ài lì xī hú zhèn	10
-愛新色裏鎮	ài xīn sè lǐ zhèn	10
-愛新舍裏鎮	ài xīn shě lǐ zhèn	10
+愛新色裡鎮	ài xīn sè lǐ zhèn	10
+愛新舍裡鎮	ài xīn shě lǐ zhèn	10
 艾莊回族鄉	ài zhuāng huí zú xiāng	10
 安純溝門鎮	ān chún gōu mén zhèn	10
 安達畜牧場	ān dá xù mù chǎng	10
@@ -76739,7 +76739,7 @@ sort: by_weight
 巴音陶亥鎮	bā yīn táo hài zhèn	10
 巴音錫勒鎮	bā yīn xī lè zhèn	10
 八月湖街道	bā yuè hú jiē dào	10
-巴扎結米鎮	bā zhā jié mǐ zhèn	10
+巴紮結米鎮	bā zhā jié mǐ zhèn	10
 巴扎藏族鄉	bā zhā zàng zú xiāng	10
 巴中南江縣	bā zhōng nán jiāng xiàn	10
 巴中平昌縣	bā zhōng píng chāng xiàn	10
@@ -76831,7 +76831,7 @@ sort: by_weight
 白雲路街道	bái yún lù jiē dào	10
 白雲山林場	bái yún shān lín chǎng	10
 白紙坊街道	bái zhǐ fāng jiē dào	10
-百子裏公園	bǎi zǐ lǐ gōng yuán	10
+百子裡公園	bǎi zǐ lǐ gōng yuán	10
 半壁山農場	bàn bì shān nóng chǎng	10
 半截店牧場	bàn jié diàn mù chǎng	10
 半截河街道	bàn jié hé jiē dào	10
@@ -76984,7 +76984,7 @@ sort: by_weight
 博濟橋街道	bó jì qiáo jiē dào	10
 玻璃城子鎮	bō li chéng zǐ zhèn	10
 玻璃忽鏡鄉	bō li hū jìng xiāng	10
-卜裏坪街道	bo lǐ píng jiē dào	10
+卜裡坪街道	bo lǐ píng jiē dào	10
 柏林莊街道	bó lín zhuāng jiē dào	10
 波泥河街道	bō ní hé jiē dào	10
 博樹回族鄉	bó shù huí zú xiāng	10
@@ -77138,7 +77138,7 @@ sort: by_weight
 常州市街道	cháng zhōu shì jiē dào	10
 潮安鳳凰鎮	cháo ān fèng huáng zhèn	10
 朝護孫子寺	cháo hù sūn zi sì	10
-朝裏瑤族鄉	cháo lǐ yáo zú xiāng	10
+朝裡瑤族鄉	cháo lǐ yáo zú xiāng	10
 朝魯吐林場	cháo lǔ tǔ lín chǎng	10
 超山風景區	chāo shān fēng jǐng qū	10
 朝天宮街道	cháo tiān gōng jiē dào	10
@@ -77631,7 +77631,7 @@ sort: by_weight
 敦化坊街道	dūn huà fāng jiē dào	10
 敦化路街道	dūn huà lù jiē dào	10
 敦煌路街道	dūn huáng lù jiē dào	10
-墩買裏街道	dūn mǎi lǐ jiē dào	10
+墩買裡街道	dūn mǎi lǐ jiē dào	10
 墩子塘街道	dūn zi táng jiē dào	10
 多寶山銅礦	duō bǎo shān tóng kuàng	10
 掇刀石街道	duō dāo shí jiē dào	10
@@ -77681,10 +77681,10 @@ sort: by_weight
 法拉桑群島	fǎ lā sāng qún dǎo	10
 法相巖街道	fǎ xiàng yán jiē dào	10
 繁城回族鎮	fán chéng huí zú zhèn	10
-範村圓智寺	fàn cūn yuán zhì sì	10
+范村圓智寺	fàn cūn yuán zhì sì	10
 繁華的街道	fán huá de jiē dào	10
-範家滿族鄉	fàn jiā mǎn zú xiāng	10
-範羅山街道	fàn luó shān jiē dào	10
+范家滿族鄉	fàn jiā mǎn zú xiāng	10
+范羅山街道	fàn luó shān jiē dào	10
 繁忙的街道	fán máng de jiē dào	10
 芳草街街道	fāng cǎo jiē jiē dào	10
 防城港東興	fáng chéng gǎng dōng xīng	10
@@ -77722,7 +77722,7 @@ sort: by_weight
 豐慶路街道	fēng qìng lù jiē dào	10
 楓樹山總場	fēng shù shān zǒng chǎng	10
 風水山牧場	fēng shuǐ shān mù chǎng	10
-豐台區公園	fēng tái qū gōng yuán	10
+豐臺區公園	fēng tái qū gōng yuán	10
 蜂須賀至鎮	fēng xū hè zhì zhèn	10
 風穴路街道	fēng xué lù jiē dào	10
 鳳陽畲族鄉	fèng yáng shē zú xiāng	10
@@ -77831,7 +77831,7 @@ sort: by_weight
 甘肅張掖市	gān sù zhāng yè shì	10
 贛州安遠縣	gàn zhōu ān yuǎn xiàn	10
 贛州崇義縣	gàn zhōu chóng yì xiàn	10
-贛州大餘縣	gàn zhōu dà yú xiàn	10
+贛州大余縣	gàn zhōu dà yú xiàn	10
 贛州定南縣	gàn zhōu dìng nán xiàn	10
 贛州贛縣區	gàn zhōu gàn xiàn qū	10
 贛州會昌縣	gàn zhōu huì chāng xiàn	10
@@ -77843,7 +77843,7 @@ sort: by_weight
 贛州信豐縣	gàn zhōu xìn fēng xiàn	10
 贛州興國縣	gàn zhōu xīng guó xiàn	10
 贛州尋烏縣	gàn zhōu xún wū xiàn	10
-贛州於都縣	gàn zhōu yú dū xiàn	10
+贛州于都縣	gàn zhōu yú dū xiàn	10
 甘珠爾蘇木	gān zhū ěr sū mù	10
 甘孜州鄉鎮	gān zī zhōu xiāng zhèn	10
 剛邊壯族鄉	gāng biān zhuàng zú xiāng	10
@@ -78082,7 +78082,7 @@ sort: by_weight
 哈爾濱阿城	hā ěr bīn ā chéng	10
 哈爾濱巴彥	hā ěr bīn bā yàn	10
 哈爾濱賓縣	hā ěr bīn bīn xiàn	10
-哈爾濱道裏	hā ěr bīn dào lǐ	10
+哈爾濱道里	hā ěr bīn dào lǐ	10
 哈爾濱道外	hā ěr bīn dào wài	10
 哈爾濱方正	hā ěr bīn fāng zhèng	10
 哈爾濱呼蘭	hā ěr bīn hū lán	10
@@ -78183,7 +78183,7 @@ sort: by_weight
 杭州桐廬縣	háng zhōu tóng lú xiàn	10
 濠河風景區	háo hé fēng jǐng qū	10
 浩口原種場	hào kǒu yuán zhǒng chǎng	10
-好裏堡街道	hǎo lǐ bǎo jiē dào	10
+好裡堡街道	hǎo lǐ bǎo jiē dào	10
 浩特芒哈鄉	hào tè máng hā xiāng	10
 蒿溪回族鄉	hāo xī huí zú xiāng	10
 好腰蘇木鎮	hǎo yāo sū mù zhèn	10
@@ -78204,7 +78204,7 @@ sort: by_weight
 河北邢台市	hé běi xíng tái shì	10
 河北張家口	hé běi zhāng jiā kǒu	10
 鶴壁市淇縣	hè bì shì qí xiàn	10
-鶴壁市浚縣	hè bì shì xùn xiàn	10
+鶴壁市濬縣	hè bì shì xùn xiàn	10
 河濱街街道	hé bīn jiē jiē dào	10
 河濱路街道	hé bīn lù jiē dào	10
 和布克賽爾	hé bù kè sài ěr	10
@@ -78298,7 +78298,7 @@ sort: by_weight
 菏澤市單縣	hé zé shì shàn xiàn	10
 菏澤鄆城縣	hé zé yùn chéng xiàn	10
 賀州昭平縣	hè zhōu zhāo píng xiàn	10
-賀州鍾山縣	hè zhōu zhōng shān xiàn	10
+賀州鐘山縣	hè zhōu zhōng shān xiàn	10
 合作路街道	hé zuò lù jiē dào	10
 黑河孫吳縣	hēi hé sūn wú xiàn	10
 黑河遜克縣	hēi hé xùn kè xiàn	10
@@ -78427,7 +78427,7 @@ sort: by_weight
 呼家樓街道	hū jiā lóu jiē dào	10
 胡家廟街道	hú jiā miào jiē dào	10
 胡家園街道	hú jiā yuán jiē dào	10
-湖裏區街道	hú lǐ qū jiē dào	10
+湖裡區街道	hú lǐ qū jiē dào	10
 互聯網小鎮	hù lián wǎng xiǎo zhèn	10
 葫蘆島建昌	hú lu dǎo jiàn chāng	10
 葫蘆島街道	hú lu dǎo jiē dào	10
@@ -78519,7 +78519,7 @@ sort: by_weight
 懷化沅陵縣	huái huà yuán líng xiàn	10
 懷化中方縣	huái huà zhōng fāng xiàn	10
 淮南八公山	huái nán bā gōng shān	10
-淮南鳳台縣	huái nán fèng tái xiàn	10
+淮南鳳臺縣	huái nán fèng tái xiàn	10
 淮南市壽縣	huái nán shì shòu xiàn	10
 淮南田家庵	huái nán tián jiā ān	10
 淮南謝家集	huái nán xiè jiā jí	10
@@ -78635,7 +78635,7 @@ sort: by_weight
 吉格斯太鎮	jí gé sī tài zhèn	10
 棘洪灘街道	jí hóng tān jiē dào	10
 寂靜的街道	jì jìng de jiē dào	10
-吉裏於孜鎮	jí lǐ yú zī zhèn	10
+吉里於孜鎮	jí lǐ yú zī zhèn	10
 基林巴群島	jī lín bā qún dǎo	10
 吉林白城市	jí lín bái chéng shì	10
 吉林白山市	jí lín bái shān shì	10
@@ -78698,7 +78698,7 @@ sort: by_weight
 佳木斯向陽	jiā mù sī xiàng yáng	10
 加那利群島	jiā nà lì qún dǎo	10
 甲南玉聖寺	jiǎ nán yù shèng sì	10
-甲帕裏公園	jiǎ pà lǐ gōng yuán	10
+甲帕裡公園	jiǎ pà lǐ gōng yuán	10
 佳榮裡街道	jiā róng lǐ jiē dào	10
 夾山管理處	jiā shān guǎn lǐ chù	10
 嘉山路街道	jiā shān lù jiē dào	10
@@ -78792,7 +78792,7 @@ sort: by_weight
 江西宜春市	jiāng xī yí chūn shì	10
 江西鷹潭市	jiāng xī yīng tán shì	10
 江心洲街道	jiāng xīn zhōu jiē dào	10
-江油雲巖寺	jiāng yóu yún yán sì	10
+江油雲岩寺	jiāng yóu yún yán sì	10
 江洲瑤族鄉	jiāng zhōu yáo zú xiāng	10
 交城玄中寺	jiāo chéng xuán zhōng sì	10
 交道口街道	jiāo dào kǒu jiē dào	10
@@ -79005,7 +79005,7 @@ sort: by_weight
 喀什岳普湖	kā shí yuè pǔ hú	10
 卡瓦白慶鄉	kǎ wǎ bái qìng xiāng	10
 喀夏加爾鎮	kā xià jiā ěr zhèn	10
-喀贊其街道	kā zàn qí jiē dào	10
+喀讚其街道	kā zàn qí jiē dào	10
 開發區街道	kāi fā qū jiē dào	10
 開封蘭考縣	kāi fēng lán kǎo xiàn	10
 開封市杞縣	kāi fēng shì qǐ xiàn	10
@@ -79020,7 +79020,7 @@ sort: by_weight
 開元街街道	kāi yuán jiē jiē dào	10
 開元路街道	kāi yuán lù jiē dào	10
 開州區街道	kāi zhōu qū jiē dào	10
-坎布里奇鎮	kǎn bù lǐ qí zhèn	10
+坎布裡奇鎮	kǎn bù lǐ qí zhèn	10
 康厝畲族鄉	kāng cuò shē zú xiāng	10
 康橋湖農場	kāng qiáo hú nóng chǎng	10
 康山墾總場	kāng shān kěn zǒng chǎng	10
@@ -79153,9 +79153,9 @@ sort: by_weight
 鯉城區街道	lǐ chéng qū jiē dào	10
 荔城區鄉鎮	lì chéng qū xiāng zhèn	10
 李沖回族鄉	lǐ chōng huí zú xiāng	10
-裏當瑤族鄉	lǐ dāng yáo zú xiāng	10
+裡當瑤族鄉	lǐ dāng yáo zú xiāng	10
 李海務街道	lǐ hǎi wù jiē dào	10
-裏湖瑤族鄉	lǐ hú yáo zú xiāng	10
+裡湖瑤族鄉	lǐ hú yáo zú xiāng	10
 李家集街道	lǐ jiā jí jiē dào	10
 李家沱街道	lǐ jiā tuó jiē dào	10
 麗江華坪縣	lì jiāng huá píng xiàn	10
@@ -79246,7 +79246,7 @@ sort: by_weight
 遼源東豐縣	liáo yuán dōng fēng xiàn	10
 遼源東遼縣	liáo yuán dōng liáo xiàn	10
 遼源路街道	liáo yuán lù jiē dào	10
-臨北回族鄉	lín běi huí zú xiāng	10
+臨北迴族鄉	lín běi huí zú xiāng	10
 臨滄鳳慶縣	lín cāng fèng qìng xiàn	10
 臨滄市雲縣	lín cāng shì yún xiàn	10
 臨滄永德縣	lín cāng yǒng dé xiàn	10
@@ -79324,7 +79324,7 @@ sort: by_weight
 六角亭街道	liù jiǎo tíng jiē dào	10
 柳井彝族鄉	liǔ jǐng yí zú xiāng	10
 琉璃河地區	liú lí hé dì qū	10
-柳裏基群島	liǔ lǐ jī qún dǎo	10
+柳裡基群島	liǔ lǐ jī qún dǎo	10
 六里橋街道	liù lǐ qiáo jiē dào	10
 六里山街道	liù lǐ shān jiē dào	10
 六里屯街道	liù lǐ tún jiē dào	10
@@ -79335,7 +79335,7 @@ sort: by_weight
 六盤水六枝	liù pán shuǐ liù zhī	10
 六盤水盤州	liù pán shuǐ pán zhōu	10
 六盤水水城	liù pán shuǐ shuǐ chéng	10
-六盤水鍾山	liù pán shuǐ zhōng shān	10
+六盤水鐘山	liù pán shuǐ zhōng shān	10
 流沙北街道	liú shā běi jiē dào	10
 流沙東街道	liú shā dōng jiē dào	10
 流沙南街道	liú shā nán jiē dào	10
@@ -79388,8 +79388,8 @@ sort: by_weight
 龍翔集慶寺	lóng xiáng jí qìng sì	10
 龍鬚塘街道	lóng xū táng jiē dào	10
 龍岩長汀縣	lóng yán cháng tīng xiàn	10
-龍巖連城縣	lóng yán lián chéng xiàn	10
-龍巖上杭縣	lóng yán shàng háng xiàn	10
+龍岩連城縣	lóng yán lián chéng xiàn	10
+龍岩上杭縣	lóng yán shàng háng xiàn	10
 龍岩市街道	lóng yán shì jiē dào	10
 龍岩市鄉鎮	lóng yán shì xiāng zhèn	10
 龍岩武平縣	lóng yán wǔ píng xiàn	10
@@ -79569,7 +79569,7 @@ sort: by_weight
 棉紡路街道	mián fǎng lù jiē dào	10
 棉花原種場	mián huā yuán zhǒng chǎng	10
 綿陽平武縣	mián yáng píng wǔ xiàn	10
-綿陽三台縣	mián yáng sān tái xiàn	10
+綿陽三臺縣	mián yáng sān tái xiàn	10
 綿陽鹽亭縣	mián yáng yán tíng xiàn	10
 綿陽梓潼縣	mián yáng zǐ tóng xiàn	10
 閔行開發區	mǐn háng kāi fā qū	10
@@ -79684,7 +79684,7 @@ sort: by_weight
 南津街街道	nán jīn jiē jiē dào	10
 南津路街道	nán jīn lù jiē dào	10
 南京路街道	nán jīng lù jiē dào	10
-南京雨花臺	nán jīng yǔ huā tái	10
+南京雨花台	nán jīng yǔ huā tái	10
 南馬廠街道	nán mǎ chǎng jiē dào	10
 南馬路街道	nán mǎ lù jiē dào	10
 南門外街道	nán mén wài jiē dào	10
@@ -79731,7 +79731,7 @@ sort: by_weight
 南營門街道	nán yíng mén jiē dào	10
 南垸良種場	nán yuàn liáng zhǒng chǎng	10
 南院門街道	nán yuàn mén jiē dào	10
-南雲臺林場	nán yún tái lín chǎng	10
+南雲台林場	nán yún tái lín chǎng	10
 南直路街道	nán zhí lù jiē dào	10
 南莊坪街道	nán zhuāng píng jiē dào	10
 腦木更蘇木	nǎo mù gèng sū mù	10
@@ -79754,7 +79754,7 @@ sort: by_weight
 廿里舖街道	niàn lǐ pù jiē dào	10
 年羅門群島	nián luó mén qún dǎo	10
 廿三里街道	niàn sān lǐ jiē dào	10
-鮎魚山街道	nián yú shān jiē dào	10
+鯰魚山街道	nián yú shān jiē dào	10
 娘娘宮街道	niáng niáng gōng jiē dào	10
 聶家滿族鄉	niè jiā mǎn zú xiāng	10
 寧邊路街道	níng biān lù jiē dào	10
@@ -79880,8 +79880,8 @@ sort: by_weight
 濮陽南樂縣	pú yáng nán lè xiàn	10
 濮陽濮陽縣	pú yáng pú yáng xiàn	10
 濮陽清豐縣	pú yáng qīng fēng xiàn	10
-濮陽市範縣	pú yáng shì fàn xiàn	10
-濮陽台前縣	pú yáng tái qián xiàn	10
+濮陽市范縣	pú yáng shì fàn xiàn	10
+濮陽臺前縣	pú yáng tái qián xiàn	10
 七百間街道	qī bǎi jiān jiē dào	10
 汽車工業園	qì chē gōng yè yuán	10
 汽車路街道	qì chē lù jiē dào	10
@@ -79949,7 +79949,7 @@ sort: by_weight
 黔東南榕江	qián dōng nán róng jiāng	10
 黔東南三穗	qián dōng nán sān suì	10
 黔東南施秉	qián dōng nán shī bǐng	10
-黔東南臺江	qián dōng nán tái jiāng	10
+黔東南台江	qián dōng nán tái jiāng	10
 黔東南天柱	qián dōng nán tiān zhù	10
 黔東南鎮遠	qián dōng nán zhèn yuǎn	10
 千佛閣街道	qiān fó gé jiē dào	10
@@ -80002,7 +80002,7 @@ sort: by_weight
 青島市街道	qīng dǎo shì jiē dào	10
 青島市鄉鎮	qīng dǎo shì xiāng zhèn	10
 青島湛山寺	qīng dǎo zhàn shān sì	10
-青得裏街道	qīng dé lǐ jiē dào	10
+青得裡街道	qīng dé lǐ jiē dào	10
 清風街街道	qīng fēng jiē jiē dào	10
 青岡縣林場	qīng gāng xiàn lín chǎng	10
 青格達湖鄉	qīng gé dá hú xiāng	10
@@ -80062,7 +80062,7 @@ sort: by_weight
 青竹湖街道	qīng zhú hú jiē dào	10
 邱皮溝街道	qiū pí gōu jiē dào	10
 秋天的街道	qiū tiān de jiē dào	10
-趣伏裏公園	qù fú lǐ gōng yuán	10
+趣伏裡公園	qù fú lǐ gōng yuán	10
 曲靖富源縣	qū jìng fù yuán xiàn	10
 曲靖會澤縣	qū jìng huì zé xiàn	10
 曲靖陸良縣	qū jìng lù liáng xiàn	10
@@ -80073,7 +80073,7 @@ sort: by_weight
 曲陽路街道	qū yáng lù jiē dào	10
 衢州常山縣	qú zhōu cháng shān xiàn	10
 衢州開化縣	qú zhōu kāi huà xiàn	10
-衢州龍遊縣	qú zhōu lóng yóu xiàn	10
+衢州龍游縣	qú zhōu lóng yóu xiàn	10
 泉城路街道	quán chéng lù jiē dào	10
 全區各街道	quán qū gè jiē dào	10
 勸業場街道	quàn yè chǎng jiē dào	10
@@ -80084,7 +80084,7 @@ sort: by_weight
 泉州開發區	quán zhōu kāi fā qū	10
 泉州永春縣	quán zhōu yǒng chūn xiàn	10
 雀兒山街道	què er shān jiē dào	10
-羣加藏族鄉	qún jiā zàng zú xiāng	10
+群加藏族鄉	qún jiā zàng zú xiāng	10
 群眾路街道	qún zhòng lù jiē dào	10
 染紅的街道	rǎn hóng de jiē dào	10
 熱瑪崗街道	rè mǎ gǎng jiē dào	10
@@ -80213,7 +80213,7 @@ sort: by_weight
 三十頭街道	sān shí tóu jiē dào	10
 三水瑤族鄉	sān shuǐ yáo zú xiāng	10
 三台滿族鄉	sān tái mǎn zú xiāng	10
-三臺子街道	sān tái zi jiē dào	10
+三台子街道	sān tái zi jiē dào	10
 三潭風景區	sān tán fēng jǐng qū	10
 三條石街道	sān tiáo shí jiē dào	10
 三溪口街道	sān xī kǒu jiē dào	10
@@ -80243,7 +80243,7 @@ sort: by_weight
 沙湖辦事處	shā hú bàn shì chù	10
 沙湖原種場	shā hú yuán zhǒng chǎng	10
 沙井驛街道	shā jǐng yì jiē dào	10
-沙裏瑤族鄉	shā lǐ yáo zú xiāng	10
+沙裡瑤族鄉	shā lǐ yáo zú xiāng	10
 沙馬拉達鄉	shā mǎ lā dá xiāng	10
 沙坪壩街道	shā píng bà jiē dào	10
 沙日浩來鎮	shā rì hào lái zhèn	10
@@ -80399,8 +80399,8 @@ sort: by_weight
 神農架林區	shén nóng jià lín qū	10
 深入各鄉鎮	shēn rù gè xiāng zhèn	10
 深山藏古寺	shēn shān cáng gǔ sì	10
-沈水灣公園	shěn shuǐ wān gōng yuán	10
-沈水灣街道	shěn shuǐ wān jiē dào	10
+瀋水灣公園	shěn shuǐ wān gōng yuán	10
+瀋水灣街道	shěn shuǐ wān jiē dào	10
 神堂溝街道	shén táng gōu jiē dào	10
 瀋陽法庫縣	shěn yáng fǎ kù xiàn	10
 瀋陽開發區	shěn yáng kāi fā qū	10
@@ -80581,7 +80581,7 @@ sort: by_weight
 水尾水族鄉	shuǐ wěi shuǐ zú xiāng	10
 稅務莊街道	shuì wù zhuāng jiē dào	10
 水西門街道	shuǐ xī mén jiē dào	10
-水泄彝族鄉	shuǐ xiè yí zú xiāng	10
+水洩彝族鄉	shuǐ xiè yí zú xiāng	10
 水月寺街道	shuǐ yuè sì jiē dào	10
 順河回族區	shùn hé huí zú qū	10
 順河街街道	shùn hé jiē jiē dào	10
@@ -80706,9 +80706,9 @@ sort: by_weight
 綏化明水縣	suí huà míng shuǐ xiàn	10
 綏化慶安縣	suí huà qìng ān xiàn	10
 綏化青岡縣	suí huà qīng gāng xiàn	10
-綏化綏棱縣	suí huà suí líng xiàn	10
+綏化綏稜縣	suí huà suí líng xiàn	10
 綏化望奎縣	suí huà wàng kuí xiàn	10
-綏棱縣豬場	suí líng xiàn zhū chǎng	10
+綏稜縣豬場	suí líng xiàn zhū chǎng	10
 遂寧大英縣	suì níng dà yīng xiàn	10
 遂寧蓬溪縣	suì níng péng xī xiàn	10
 綏勝滿族鎮	suí shèng mǎn zú zhèn	10
@@ -80969,7 +80969,7 @@ sort: by_weight
 托吉安群島	tuō jí ān qún dǎo	10
 托克扎克鎮	tuō kè zhā kè zhèn	10
 托普魯克鄉	tuō pǔ lǔ kè xiāng	10
-瓦鉢梁子鄉	wǎ bō liáng zi xiāng	10
+瓦缽梁子鄉	wǎ bō liáng zi xiāng	10
 瓦瓦烏群島	wǎ wǎ wū qún dǎo	10
 瓦屋侗族鄉	wǎ wū dòng zú xiāng	10
 瓦窯堡街道	wǎ yáo bǔ jiē dào	10
@@ -81004,7 +81004,7 @@ sort: by_weight
 望春門街道	wàng chūn mén jiē dào	10
 汪甸瑤族鄉	wāng diān yáo zú xiāng	10
 王頂堤街道	wáng dǐng dī jiē dào	10
-王範回族鎮	wáng fàn huí zú zhèn	10
+王范回族鎮	wáng fàn huí zú zhèn	10
 王府倉衚衕	wáng fǔ cāng hú tòng	10
 王格爾塘鎮	wáng gé ěr táng zhèn	10
 王哥莊街道	wáng gē zhuāng jiē dào	10
@@ -81164,7 +81164,7 @@ sort: by_weight
 烏蘭圖克鎮	wū lán tú kè zhèn	10
 烏蘭烏蘇鎮	wū lán wū sū zhèn	10
 五老村街道	wǔ lǎo cūn jiē dào	10
-五棱郭公園	wǔ léng guō gōng yuán	10
+五稜郭公園	wǔ léng guō gōng yuán	10
 五里堡街道	wǔ lǐ bǎo jiē dào	10
 五里沖街道	wǔ lǐ chōng jiē dào	10
 五里店街道	wǔ lǐ diàn jiē dào	10
@@ -81402,7 +81402,7 @@ sort: by_weight
 襄陽谷城縣	xiāng yáng gǔ chéng xiàn	10
 襄陽街街道	xiāng yáng jiē jiē dào	10
 襄陽老河口	xiāng yáng lǎo hé kǒu	10
-向陽裏街道	xiàng yáng lǐ jiē dào	10
+向陽裡街道	xiàng yáng lǐ jiē dào	10
 向陽樓街道	xiàng yáng lóu jiē dào	10
 向陽路街道	xiàng yáng lù jiē dào	10
 襄陽南漳縣	xiāng yáng nán zhāng xiàn	10
@@ -81449,7 +81449,7 @@ sort: by_weight
 小沙果衚衕	xiǎo shā guǒ hú tòng	10
 蕭山商業城	xiāo shān shāng yè chéng	10
 消失的街道	xiāo shī de jiē dào	10
-小石虎衚衕	xiǎo shí hǔ hú tòng	10
+小石虎胡同	xiǎo shí hǔ hú tòng	10
 孝肅路街道	xiào sù lù jiē dào	10
 小王果莊鎮	xiǎo wáng guǒ zhuāng zhèn	10
 蕭王廟街道	xiāo wáng miào jiē dào	10
@@ -81577,7 +81577,7 @@ sort: by_weight
 忻州神池縣	xīn zhōu shén chí xiàn	10
 忻州市代縣	xīn zhōu shì dài xiàn	10
 忻州市鄉鎮	xīn zhōu shì xiāng zhèn	10
-忻州五台縣	xīn zhōu wǔ tái xiàn	10
+忻州五臺縣	xīn zhōu wǔ tái xiàn	10
 忻州五寨縣	xīn zhōu wǔ zhài xiàn	10
 新洲原種場	xīn zhōu yuán zhǒng chǎng	10
 新竹市北區	xīn zhú shì běi qū	10
@@ -81624,7 +81624,7 @@ sort: by_weight
 邢臺清河縣	xíng tái qīng hé xiàn	10
 邢台市威縣	xíng tái shì wēi xiàn	10
 邢臺新河縣	xíng tái xīn hé xiàn	10
-興賢裏街道	xīng xián lǐ jiē dào	10
+興賢裡街道	xīng xián lǐ jiē dào	10
 行政建制鎮	xíng zhèng jiàn zhì zhèn	10
 熊口管理區	xióng kǒu guǎn lǐ qū	10
 雄先藏族鄉	xióng xiān zàng zú xiāng	10
@@ -82038,7 +82038,7 @@ sort: by_weight
 雲仙彝族鄉	yún xiān yí zú xiāng	10
 雲中路街道	yún zhōng lù jiē dào	10
 皂角坪街道	zào jiǎo píng jiē dào	10
-竈市街街道	zào shì jiē jiē dào	10
+灶市街街道	zào shì jiē jiē dào	10
 棗莊市鄉鎮	zǎo zhuāng shì xiāng zhèn	10
 棗莊臺兒莊	zǎo zhuāng tái ér zhuāng	10
 澤庫澤庫縣	zé kù zé kù xiàn	10
@@ -82331,7 +82331,7 @@ sort: by_weight
 阿尕什敖包鄉	ā gǎ shí áo bāo xiāng	10
 阿洪魯庫木鄉	ā hóng lǔ kù mù xiāng	10
 阿加萊加群島	ā jiā lái jiā qún dǎo	10
-阿克別裏鬥鄉	ā kè bié lǐ dòu xiāng	10
+阿克別裡鬥鄉	ā kè bié lǐ dòu xiāng	10
 阿克達拉牧場	ā kè dá lā mù chǎng	10
 阿克薩拉依鄉	ā kè sà lā yī xiāng	10
 阿克蘇阿克蘇	ā kè sū ā kè sū	10
@@ -82614,7 +82614,7 @@ sort: by_weight
 北京市琺琅廠	běi jīng shì fà láng chǎng	22
 北京市房山區	běi jīng shì fáng shān qū	10
 北京市分公司	běi jīng shì fēn gōng sī	72
-北京市豐台區	běi jīng shì fēng tái qū	10
+北京市豐臺區	běi jīng shì fēng tái qū	10
 北京市海淀區	běi jīng shì hǎi diàn qū	10
 北京市懷柔區	běi jīng shì huái róu qū	10
 北京市密雲區	běi jīng shì mì yún qū	10
@@ -82996,7 +82996,7 @@ sort: by_weight
 大華行知公園	dà huá xíng zhī gōng yuán	10
 達庫尼亞群島	dá kù ní yà qún dǎo	10
 達來胡碩蘇木	dá lái hú shuò sū mù	10
-達裏雅布依鄉	dá lǐ yǎ bù yī xiāng	10
+達裡雅布依鄉	dá lǐ yǎ bù yī xiāng	10
 大連市長海縣	dà lián shì cháng hǎi xiàn	10
 大連市公安局	dà lián shì gōng ān jú	272
 大連市教育局	dà lián shì jiào yù jú	97
@@ -83169,7 +83169,7 @@ sort: by_weight
 鄂爾多斯蒙蘇	è ěr duō sī méng sū	10
 鄂爾多斯烏審	è ěr duō sī wū shěn	10
 額肯呼都格鎮	é kěn hū dōu gé zhèn	10
-額裏圖種畜場	é lǐ tú zhǒng chù chǎng	10
+額裡圖種畜場	é lǐ tú zhǒng chù chǎng	10
 鄂倫春民族鄉	è lún chūn mín zú xiāng	10
 鄂倫春自治旗	è lún chūn zì zhì qí	10
 峨嵋大街街道	é méi dà jiē jiē dào	10
@@ -83191,7 +83191,7 @@ sort: by_weight
 方莊體育公園	fāng zhuāng tǐ yù gōng yuán	10
 菲尼克斯群島	fēi ní kè sī qún dǎo	10
 芬迪國家公園	fēn dí guó jiā gōng yuán	10
-芬斯伯裏公園	fēn sī bó lǐ gōng yuán	10
+芬斯伯裡公園	fēn sī bó lǐ gōng yuán	10
 奉化市蓴湖鎮	fèng huà shì chún hú zhèn	15
 奉化市尚田鎮	fèng huà shì shàng tián zhèn	18
 鳳凰北街街道	fèng huáng běi jiē jiē dào	10
@@ -83200,7 +83200,7 @@ sort: by_weight
 豐樂雕塑公園	fēng lè diāo sù gōng yuán	10
 鳳嶺兒童公園	fèng lǐng ér tóng gōng yuán	10
 鳳鳴穀風景區	fèng míng gǔ fēng jǐng qū	10
-峯區國家公園	fēng qū guó jiā gōng yuán	10
+峰區國家公園	fēng qū guó jiā gōng yuán	10
 佛羅里達群島	fó luó lǐ dá qún dǎo	10
 佛山市禪城區	fó shān shì chán chéng qū	10
 佛山市高明區	fó shān shì gāo míng qū	10
@@ -83291,7 +83291,7 @@ sort: by_weight
 甘堰土家族鄉	gān yàn tǔ jiā zú xiāng	10
 贛州市安遠縣	gàn zhōu shì ān yuǎn xiàn	10
 贛州市崇義縣	gàn zhōu shì chóng yì xiàn	10
-贛州市大餘縣	gàn zhōu shì dà yú xiàn	10
+贛州市大余縣	gàn zhōu shì dà yú xiàn	10
 贛州市石城縣	gàn zhōu shì dàn chéng xiàn	10
 贛州市定南縣	gàn zhōu shì dìng nán xiàn	10
 贛州市贛縣區	gàn zhōu shì gàn xiàn qū	10
@@ -83305,7 +83305,7 @@ sort: by_weight
 贛州市信豐縣	gàn zhōu shì xìn fēng xiàn	10
 贛州市興國縣	gàn zhōu shì xīng guó xiàn	10
 贛州市尋烏縣	gàn zhōu shì xún wū xiàn	10
-贛州市於都縣	gàn zhōu shì yú dū xiàn	10
+贛州市于都縣	gàn zhōu shì yú dū xiàn	10
 贛州市章貢區	gàn zhōu shì zhāng gòng qū	10
 港城大街街道	gǎng chéng dà jiē jiē dào	10
 鋼城片區街道	gāng chéng piàn qū jiē dào	10
@@ -83474,7 +83474,7 @@ sort: by_weight
 貴陽市烏當區	guì yáng shì wū dāng qū	10
 貴陽市息烽縣	guì yáng shì xī fēng xiàn	10
 貴陽市修文縣	guì yáng shì xiū wén xiàn	10
-貴陽市雲岩區	guì yáng shì yún yán qū	10
+貴陽市雲巖區	guì yáng shì yún yán qū	10
 桂雲花滿族鄉	guì yún huā mǎn zú xiāng	10
 貴州六盤水市	guì zhōu liù pán shuǐ shì	10
 貴州省安順市	guì zhōu shěng ān shùn shì	10
@@ -83555,7 +83555,7 @@ sort: by_weight
 漢中市城固縣	hàn zhōng shì chéng gù xiàn	10
 漢中市佛坪縣	hàn zhōng shì fó píng xiàn	10
 漢中市公安局	hàn zhōng shì gōng ān jú	63
-漢中市漢台區	hàn zhōng shì hàn tái qū	10
+漢中市漢臺區	hàn zhōng shì hàn tái qū	10
 漢中市留壩縣	hàn zhōng shì liú bà xiàn	10
 漢中市略陽縣	hàn zhōng shì lüè yáng xiàn	10
 漢中市南鄭區	hàn zhōng shì nán zhèng qū	10
@@ -83581,7 +83581,7 @@ sort: by_weight
 杭州市西湖區	háng zhōu shì xī hú qū	10
 杭州市蕭山區	háng zhōu shì xiāo shān qū	10
 杭州市郵政局	háng zhōu shì yóu zhèng jú	12
-杭州市余杭區	háng zhōu shì yú háng qū	10
+杭州市餘杭區	háng zhōu shì yú háng qū	10
 蒿吉坪瑤族鄉	hāo jí píng yáo zú xiāng	10
 浩來呼熱蘇木	hào lái hū rè sū mù	10
 浩勒圖高勒鎮	hào lè tú gāo lè zhèn	10
@@ -83607,7 +83607,7 @@ sort: by_weight
 鶴壁市淇濱區	hè bì shì qí bīn qū	10
 鶴壁市山城區	hè bì shì shān chéng qū	10
 和布克賽爾鎮	hé bù kè sài ěr zhèn	10
-赫布里底群島	hè bù lǐ dǐ qún dǎo	10
+赫布裡底群島	hè bù lǐ dǐ qún dǎo	10
 河池市東蘭縣	hé chí shì dōng lán xiàn	10
 河池市鳳山縣	hé chí shì fèng shān xiàn	10
 河池市南丹縣	hé chí shì nán dān xiàn	10
@@ -83681,7 +83681,7 @@ sort: by_weight
 賀州市八步區	hè zhōu shì bā bù qū	10
 賀州市平桂區	hè zhōu shì píng guì qū	10
 賀州市昭平縣	hè zhōu shì zhāo píng xiàn	10
-賀州市鍾山縣	hè zhōu shì zhōng shān xiàn	10
+賀州市鐘山縣	hè zhōu shì zhōng shān xiàn	10
 合作市公安局	hé zuò shì gōng ān jú	20
 黑城子示範區	hēi chéng zǐ shì fàn qū	10
 黑河市愛輝區	hēi hé shì ài huī qū	10
@@ -83815,7 +83815,7 @@ sort: by_weight
 懷化市沅陵縣	huái huà shì yuán líng xiàn	10
 懷化市中方縣	huái huà shì zhōng fāng xiàn	10
 淮南市大通區	huái nán shì dà tōng qū	10
-淮南市鳳台縣	huái nán shì fèng tái xiàn	10
+淮南市鳳臺縣	huái nán shì fèng tái xiàn	10
 淮南市潘集區	huái nán shì pān jí qū	10
 環城北路街道	huán chéng běi lù jiē dào	10
 環城西路街道	huán chéng xī lù jiē dào	10
@@ -84334,7 +84334,7 @@ sort: by_weight
 聊城市檢察院	liáo chéng shì jiǎn chá yuàn	16
 聊城市教育局	liáo chéng shì jiào yù jú	23
 聊城市臨清市	liáo chéng shì lín qīng shì	10
-聊城市陽谷縣	liáo chéng shì yáng gǔ xiàn	10
+聊城市陽穀縣	liáo chéng shì yáng gǔ xiàn	10
 遼寧葫蘆島市	liáo níng hú lu dǎo shì	10
 遼寧省鞍山市	liáo níng shěng ān shān shì	10
 遼寧省本溪市	liáo níng shěng běn xī shì	10
@@ -84559,7 +84559,7 @@ sort: by_weight
 綿陽市涪城區	mián yáng shì fú chéng qū	10
 綿陽市江油市	mián yáng shì jiāng yóu shì	10
 綿陽市平武縣	mián yáng shì píng wǔ xiàn	10
-綿陽市三台縣	mián yáng shì sān tái xiàn	10
+綿陽市三臺縣	mián yáng shì sān tái xiàn	10
 綿陽市鹽亭縣	mián yáng shì yán tíng xiàn	10
 綿陽市遊仙區	mián yáng shì yóu xiān qū	10
 綿陽市梓潼縣	mián yáng shì zǐ tóng xiàn	10
@@ -84728,7 +84728,7 @@ sort: by_weight
 鳥洞國家公園	niǎo dòng guó jiā gōng yuán	10
 鳥海國定公園	niǎo hǎi guó dìng gōng yuán	10
 鳥松濕地公園	niǎo sōng shī dì gōng yuán	10
-寧波市北崙區	níng bō shì běi lún qū	10
+寧波市北侖區	níng bō shì běi lún qū	10
 寧波市慈溪市	níng bō shì cí xī shì	10
 寧波市奉化區	níng bō shì fèng huà qū	10
 寧波市海曙區	níng bō shì hǎi shǔ qū	10
@@ -84816,7 +84816,7 @@ sort: by_weight
 濮陽市南樂縣	pú yáng shì nán lè xiàn	10
 濮陽市濮陽縣	pú yáng shì pú yáng xiàn	10
 濮陽市清豐縣	pú yáng shì qīng fēng xiàn	10
-濮陽市台前縣	pú yáng shì tái qián xiàn	10
+濮陽市臺前縣	pú yáng shì tái qián xiàn	10
 濮陽縣白堽鄉	pú yáng xiàn bái gāng xiāng	10
 濮陽縣海通鄉	pú yáng xiàn hǎi tōng xiāng	10
 濮陽縣胡狀鎮	pú yáng xiàn hú zhuàng zhèn	10
@@ -84954,7 +84954,7 @@ sort: by_weight
 衢州市江山市	qú zhōu shì jiāng shān shì	10
 衢州市開化縣	qú zhōu shì kāi huà xiàn	10
 衢州市柯城區	qú zhōu shì kē chéng qū	10
-衢州市龍遊縣	qú zhōu shì lóng yóu xiàn	10
+衢州市龍游縣	qú zhōu shì lóng yóu xiàn	10
 衢州市衢江區	qú zhōu shì qú jiāng qū	10
 全南縣工業園	quán nán xiàn gōng yè yuán	10
 全球市值第一	quán qiú shì zhí dì yī	58
@@ -85235,7 +85235,7 @@ sort: by_weight
 瀋陽市教育局	shěn yáng shì jiào yù jú	221
 瀋陽市康平縣	shěn yáng shì kāng píng xiàn	10
 瀋陽市遼中區	shěn yáng shì liáo zhōng qū	10
-瀋陽市沈河區	shěn yáng shì shěn hé qū	10
+瀋陽市瀋河區	shěn yáng shì shěn hé qū	10
 瀋陽市鐵西區	shěn yáng shì tiě xī qū	10
 瀋陽市圖書館	shěn yáng shì tú shū guǎn	95
 瀋陽市新民市	shěn yáng shì xīn mín shì	10
@@ -85284,7 +85284,7 @@ sort: by_weight
 石花尖墾殖場	shí huā jiān kěn zhí chǎng	10
 世紀森林公園	shì jì sēn lín gōng yuán	10
 石家莊高邑縣	shí jiā zhuāng gāo yì xiàn	10
-石家莊井陘礦	shí jiā zhuāng jǐng xíng kuàng	10
+石家莊井陉礦	shí jiā zhuāng jǐng xíng kuàng	10
 石家莊井陉縣	shí jiā zhuāng jǐng xíng xiàn	10
 石家莊靈壽縣	shí jiā zhuāng líng shòu xiàn	10
 石家莊平山縣	shí jiā zhuāng píng shān xiàn	10
@@ -85333,7 +85333,7 @@ sort: by_weight
 石嘴山平羅縣	shí zuǐ shān píng luó xiàn	10
 首都機場街道	shǒu dū jī chǎng jiē dào	10
 收集市場信息	shōu jí shì chǎng xìn xī	37
-雙城市蘭棱鎮	shuāng chéng shì lán léng zhèn	12
+雙城市蘭稜鎮	shuāng chéng shì lán léng zhèn	12
 雙第華僑農場	shuāng dì huá qiáo nóng chǎng	10
 雙鴨山寶清縣	shuāng yā shān bǎo qīng xiàn	10
 雙鴨山集賢縣	shuāng yā shān jí xián xiàn	10
@@ -85420,7 +85420,7 @@ sort: by_weight
 綏化市明水縣	suí huà shì míng shuǐ xiàn	10
 綏化市慶安縣	suí huà shì qìng ān xiàn	10
 綏化市青岡縣	suí huà shì qīng gāng xiàn	10
-綏化市綏棱縣	suí huà shì suí líng xiàn	10
+綏化市綏稜縣	suí huà shì suí líng xiàn	10
 綏化市望奎縣	suí huà shì wàng kuí xiàn	10
 綏化市肇東市	suí huà shì zhào dōng shì	10
 遂寧市安居區	suì níng shì ān jū qū	10
@@ -85437,7 +85437,7 @@ sort: by_weight
 孫扎齊牛錄鎮	sūn zhā qí niú lù zhèn	10
 塔什艾日克鎮	tǎ shí ài rì kè zhèn	10
 塔什科瑞克鄉	tǎ shí kē ruì kè xiāng	10
-塔什庫爾幹鄉	tǎ shí kù ěr gàn xiāng	10
+塔什庫爾干鄉	tǎ shí kù ěr gàn xiāng	10
 塔什庫爾幹鎮	tǎ shí kù ěr gàn zhèn	10
 塔什米里克鄉	tǎ shí mǐ lǐ kè xiāng	10
 塔伊國家公園	tǎ yī guó jiā gōng yuán	10
@@ -85556,7 +85556,7 @@ sort: by_weight
 泰州市公安局	tài zhōu shì gōng ān jú	35
 泰州市海陵區	tài zhōu shì hǎi líng qū	10
 泰州市環保局	tài zhōu shì huán bǎo jú	12
-台州市黃岩區	tāi zhōu shì huáng yán qū	10
+台州市黃巖區	tāi zhōu shì huáng yán qū	10
 泰州市檢察院	tài zhōu shì jiǎn chá yuàn	64
 泰州市姜堰區	tài zhōu shì jiāng yàn qū	10
 台州市椒江區	tāi zhōu shì jiāo jiāng qū	10
@@ -85798,7 +85798,7 @@ sort: by_weight
 烏旦塔拉林場	wū dàn tǎ lā lín chǎng	10
 烏額格其牧場	wū é gé qí mù chǎng	10
 烏額格其蘇木	wū é gé qí sū mù	10
-悟峯山度假區	wù fēng shān dù jià qū	10
+悟峰山度假區	wù fēng shān dù jià qū	10
 烏海市海南區	wū hǎi shì hǎi nán qū	10
 烏海市烏達區	wū hǎi shì wū dá qū	10
 武漢市博物館	wǔ hàn shì bó wù guǎn	59
@@ -85847,7 +85847,7 @@ sort: by_weight
 烏蘭陶勒蓋鎮	wū lán táo lè gài zhèn	10
 烏蘭再格森鄉	wū lán zài gé sēn xiāng	10
 武荖坑風景區	wǔ lǎo kēng fēng jǐng qū	10
-烏裏雅斯太鎮	wū lǐ yǎ sī tài zhèn	10
+烏里雅斯太鎮	wū lǐ yǎ sī tài zhèn	10
 烏林朝鮮族鄉	wū lín cháo xiǎn zú xiāng	10
 五龍山瑤族鄉	wǔ lóng shān yáo zú xiāng	10
 烏魯克恰提鄉	wū lǔ kè qià tí xiāng	10
@@ -85961,7 +85961,7 @@ sort: by_weight
 廈門市博物館	xià mén shì bó wù guǎn	38
 廈門市公安局	xià mén shì gōng ān jú	458
 廈門市海滄區	xià mén shì hǎi cāng qū	10
-廈門市湖裏區	xià mén shì hú lǐ qū	10
+廈門市湖裡區	xià mén shì hú lǐ qū	10
 廈門市集美區	xià mén shì jí měi qū	10
 廈門市教育局	xià mén shì jiào yù jú	182
 廈門市思明區	xià mén shì sī míng qū	10
@@ -85973,7 +85973,7 @@ sort: by_weight
 峽灣國家公園	xiá wān guó jiā gōng yuán	10
 下游市場需求	xià yóu shì chǎng xū qiú	82
 縣城市管理局	xiàn chéng shì guǎn lǐ jú	51
-仙洞溝碧巖寺	xiān dòng gōu bì yán sì	10
+仙洞溝碧岩寺	xiān dòng gōu bì yán sì	10
 縣經濟開發區	xiàn jīng jì kāi fā qū	10
 咸寧市赤壁市	xián níng shì chì bì shì	10
 咸寧市崇陽縣	xián níng shì chóng yáng xiàn	10
@@ -86013,7 +86013,7 @@ sort: by_weight
 湘潭市嶽塘區	xiāng tán shì yuè táng qū	10
 襄陽市保康縣	xiāng yáng shì bǎo kāng xiàn	10
 襄陽市樊城區	xiāng yáng shì fán chéng qū	10
-襄陽市谷城縣	xiāng yáng shì gǔ chéng xiàn	10
+襄陽市穀城縣	xiāng yáng shì gǔ chéng xiàn	10
 襄陽市南漳縣	xiāng yáng shì nán zhāng xiàn	10
 襄陽市襄城區	xiāng yáng shì xiāng chéng qū	10
 襄陽市襄州區	xiāng yáng shì xiāng zhōu qū	10
@@ -86136,7 +86136,7 @@ sort: by_weight
 忻州市寧武縣	xīn zhōu shì níng wǔ xiàn	10
 忻州市偏關縣	xīn zhōu shì piān guān xiàn	10
 忻州市神池縣	xīn zhōu shì shén chí xiàn	10
-忻州市五台縣	xīn zhōu shì wǔ tái xiàn	10
+忻州市五臺縣	xīn zhōu shì wǔ tái xiàn	10
 忻州市五寨縣	xīn zhōu shì wǔ zhài xiàn	10
 忻州市忻府區	xīn zhōu shì xīn fǔ qū	10
 忻州市原平市	xīn zhōu shì yuán píng shì	10
@@ -86431,7 +86431,7 @@ sort: by_weight
 玉代克力克鄉	yù dài kè lì kè xiāng	10
 玉佛山風景區	yù fó shān fēng jǐng qū	10
 玉河遺址公園	yù hé yí zhǐ gōng yuán	10
-於家務回族鄉	yú jiā wù huí zú xiāng	10
+于家務回族鄉	yú jiā wù huí zú xiāng	10
 寓京師千佛寺	yù jīng shī qiān fó sì	10
 裕廊飛禽公園	yù láng fēi qín gōng yuán	10
 魚梁洲開發區	yú liáng zhōu kāi fā qū	10
@@ -86457,7 +86457,7 @@ sort: by_weight
 榆林市子洲縣	yú lín shì zǐ zhōu xiàn	10
 玉門市公安局	yù mén shì gōng ān jú	11
 玉奇吾斯塘鄉	yù qí wú sī táng xiāng	10
-愉羣翁回族鄉	yú qún wēng huí zú xiāng	10
+愉群翁回族鄉	yú qún wēng huí zú xiāng	10
 玉舍森林公園	yù shě sēn lín gōng yuán	10
 玉什喀拉蘇鎮	yù shí kā lā sū zhèn	10
 榆樹溝管理處	yú shù gōu guǎn lǐ chù	10
@@ -86506,7 +86506,7 @@ sort: by_weight
 雲浮市新興縣	yún fú shì xīn xīng xiàn	10
 雲浮市鬱南縣	yún fú shì yù nán xiàn	10
 雲浮市雲安區	yún fú shì yún ān qū	10
-雲浮市雲城區	yún fú shì yún chéng qū	10
+雲浮市云城區	yún fú shì yún chéng qū	10
 運糧湖管理區	yùn liáng hú guǎn lǐ qū	10
 雲門大覺禪寺	yún mén dà jué chán sì	10
 雲南省保山市	yún nán shěng bǎo shān shì	10
@@ -86715,7 +86715,7 @@ sort: by_weight
 資本市場制度	zī běn shì chǎng zhì dù	131
 淄博市博山區	zī bó shì bó shān qū	10
 淄博市高青縣	zī bó shì gāo qīng xiàn	10
-淄博市桓台縣	zī bó shì huán tái xiàn	10
+淄博市桓臺縣	zī bó shì huán tái xiàn	10
 淄博市臨淄區	zī bó shì lín zī qū	10
 淄博市沂源縣	zī bó shì yí yuán xiàn	10
 淄博市張店區	zī bó shì zhāng diàn qū	10
@@ -86829,7 +86829,7 @@ sort: by_weight
 北京市雙河農場	běi jīng shì shuāng hé nóng chǎng	10
 北京玉淵潭公園	běi jīng yù yuān tán gōng yuán	10
 貝林哈日莫墩鄉	bèi lín hā rì mò dūn xiāng	10
-北馬裏亞納群島	běi mǎ lǐ yà nà qún dǎo	10
+北馬里亞納群島	běi mǎ lǐ yà nà qún dǎo	10
 本溪滿族自治縣	běn xī mǎn zú zì zhì xiàn	10
 蚌埠市龍子湖區	bèng bù shì lóng zǐ hú qū	10
 畢節市七星關區	bì jié shì qī xīng guān qū	10
@@ -86899,7 +86899,7 @@ sort: by_weight
 楚雄彝族自治州	chǔ xióng yí zú zì zhì zhōu	10
 船橋安徒生公園	chuán qiáo ān tú shēng gōng yuán	10
 從化經濟開發區	cóng huà jīng jì kāi fā qū	10
-翠裏瑤族壯族鄉	cuì lǐ yáo zú zhuàng zú xiāng	10
+翠裡瑤族壯族鄉	cuì lǐ yáo zú zhuàng zú xiāng	10
 大安的列斯群島	dà ān de liè sī qún dǎo	10
 大安經濟開發區	dà ān jīng jì kāi fā qū	10
 大廠回族自治縣	dà chǎng huí zú zì zhì xiàn	10
@@ -87064,7 +87064,7 @@ sort: by_weight
 國有林管理中心	guó yǒu lín guǎn lǐ zhōng xīn	10
 哈爾濱市阿城區	hā ěr bīn shì ā chéng qū	10
 哈爾濱市巴彥縣	hā ěr bīn shì bā yàn xiàn	10
-哈爾濱市道裏區	hā ěr bīn shì dào lǐ qū	10
+哈爾濱市道里區	hā ěr bīn shì dào lǐ qū	10
 哈爾濱市道外區	hā ěr bīn shì dào wài qū	10
 哈爾濱市方正縣	hā ěr bīn shì fāng zhèng xiàn	10
 哈爾濱市呼蘭區	hā ěr bīn shì hū lán qū	10
@@ -87117,14 +87117,14 @@ sort: by_weight
 和田地區民豐縣	hé tián dì qū mín fēng xiàn	10
 和田地區墨玉縣	hé tián dì qū mò yù xiàn	10
 和田地區皮山縣	hé tián dì qū pí shān xiàn	10
-和田地區於田縣	hé tián dì qū yú tián xiàn	10
+和田地區于田縣	hé tián dì qū yú tián xiàn	10
 和田縣經濟新區	hé tián xiàn jīng jì xīn qū	10
 河鎮彝族苗族鄉	hé zhèn yí zú miáo zú xiāng	10
 黑龍江哈爾濱市	hēi lóng jiāng hā ěr bīn shì	10
 黑龍江佳木斯市	hēi lóng jiāng jiā mù sī shì	10
 黑龍江牡丹江市	hēi lóng jiāng mǔ dān jiāng shì	10
 黑龍江齊齊哈爾	hēi lóng jiāng qí qí hā ěr	10
-黑龍江七台河市	hēi lóng jiāng qī tái hé shì	10
+黑龍江七臺河市	hēi lóng jiāng qī tái hé shì	10
 黑龍江省大慶市	hēi lóng jiāng shěng dà qìng shì	10
 黑龍江省鶴崗市	hēi lóng jiāng shěng hè gǎng shì	10
 黑龍江省黑河市	hēi lóng jiāng shěng hēi hé shì	10
@@ -87317,7 +87317,7 @@ sort: by_weight
 六盤水市盤州市	liù pán shuǐ shì pán zhōu shì	10
 六盤水市水城區	liù pán shuǐ shì shuǐ chéng qū	10
 六盤水市水城縣	liù pán shuǐ shì shuǐ chéng xiàn	10
-六盤水市鍾山區	liù pán shuǐ shì zhōng shān qū	10
+六盤水市鐘山區	liù pán shuǐ shì zhōng shān qū	10
 隆安華僑管理區	lóng ān huá qiáo guǎn lǐ qū	10
 龍港飛地經濟區	lóng gǎng fēi dì jīng jì qū	10
 龍河鎮保安林場	lóng hé zhèn bǎo ān lín chǎng	10
@@ -87385,7 +87385,7 @@ sort: by_weight
 南澗彝族自治縣	nán jiàn yí zú zì zhì xiàn	10
 南街辦事處街道	nán jiē bàn shì chù jiē dào	10
 南京龍潭物流園	nán jīng lóng tán wù liú yuán	10
-南京市雨花台區	nán jīng shì yǔ huā tái qū	10
+南京市雨花臺區	nán jīng shì yǔ huā tái qū	10
 南京仙林大學城	nán jīng xiān lín dà xué chéng	10
 南開苗族彝族鄉	nán kāi miáo zú yí zú xiāng	10
 南寧華僑投資區	nán níng huá qiáo tóu zī qū	10
@@ -87453,9 +87453,9 @@ sort: by_weight
 齊齊哈爾泰來縣	qí qí hā ěr tài lái xiàn	10
 齊齊哈爾依安縣	qí qí hā ěr yī ān xiàn	10
 七十團中心團場	qī shí tuán zhōng xīn tuán chǎng	10
-七台河市勃利縣	qī tái hé shì bó lì xiàn	10
-七台河市桃山區	qī tái hé shì táo shān qū	10
-七台河市新興區	qī tái hé shì xīn xīng qū	10
+七臺河市勃利縣	qī tái hé shì bó lì xiàn	10
+七臺河市桃山區	qī tái hé shì táo shān qū	10
+七臺河市新興區	qī tái hé shì xīn xīng qū	10
 棲霞經濟開發區	qī xiá jīng jì kāi fā qū	10
 祁縣經濟開發區	qí xiàn jīng jì kāi fā qū	10
 錢家營礦區街道	qián jiā yíng kuàng qū jiē dào	10
@@ -87514,7 +87514,7 @@ sort: by_weight
 三門峽市澠池縣	sān mén xiá shì miǎn chí xiàn	10
 三門峽市陝州區	sān mén xiá shì shǎn zhōu qū	10
 三門峽市義馬市	sān mén xiá shì yì mǎ shì	10
-三臺山德昂族鄉	sān tái shān dé áng zú xiāng	10
+三台山德昂族鄉	sān tái shān dé áng zú xiāng	10
 三源浦朝鮮族鎮	sān yuán pǔ cháo xiǎn zú zhèn	10
 莎車縣第一林場	shā chē xiàn dì yī lín chǎng	10
 沙雅縣哈德墩鎮	shā yǎ xiàn hā dé dūn zhèn	10
@@ -87544,7 +87544,7 @@ sort: by_weight
 石家莊市高新區	shí jiā zhuāng shì gāo xīn qū	10
 石家莊市高邑縣	shí jiā zhuāng shì gāo yì xiàn	10
 石家莊市晉州市	shí jiā zhuāng shì jìn zhōu shì	10
-石家莊市井陘縣	shí jiā zhuāng shì jǐng xíng xiàn	10
+石家莊市井陉縣	shí jiā zhuāng shì jǐng xíng xiàn	10
 石家莊市靈壽縣	shí jiā zhuāng shì líng shòu xiàn	10
 石家莊市鹿泉區	shí jiā zhuāng shì lù quán qū	10
 石家莊市欒城區	shí jiā zhuāng shì luán chéng qū	10
@@ -87616,7 +87616,7 @@ sort: by_weight
 唐山國際旅遊島	táng shān guó jì lǚ yóu dǎo	10
 唐山市曹妃甸區	táng shān shì cáo fēi diān qū	10
 特克斯科斯群島	tè kè sī kē sī qún dǎo	10
-騰格里額裏斯鎮	téng gé lǐ é lǐ sī zhèn	10
+騰格里額里斯鎮	téng gé lǐ é lǐ sī zhèn	10
 天津風電產業園	tiān jīn fēng diàn chǎn yè yuán	10
 天津航空物流區	tiān jīn háng kōng wù liú qū	10
 天津京濱工業園	tiān jīn jīng bīn gōng yè yuán	10
@@ -87653,7 +87653,7 @@ sort: by_weight
 維吾爾玉其溫鎮	wéi wú ěr yù qí wēn zhèn	10
 維揚經濟開發區	wéi yáng jīng jì kāi fā qū	10
 文化北後街街道	wén huà běi hòu jiē jiē dào	10
-臥裏托格拉克鎮	wò lǐ tuō gé lā kè zhèn	10
+臥裡托格拉克鎮	wò lǐ tuō gé lā kè zhèn	10
 烏昌路片區街道	wū chāng lù piàn qū jiē dào	10
 烏達經濟開發區	wū dá jīng jì kāi fā qū	10
 五道營子滿族鄉	wǔ dào yíng zi mǎn zú xiāng	10
@@ -87710,7 +87710,7 @@ sort: by_weight
 蕭縣經濟開發區	xiāo xiàn jīng jì kāi fā qū	10
 協比乃爾布呼鎮	xié bǐ nǎi ěr bù hū zhèn	10
 卸甲坪土家族鄉	xiè jiǎ píng tǔ jiā zú xiāng	10
-新艾裏蒙古族鄉	xīn ài lǐ měng gǔ zú xiāng	10
+新艾裡蒙古族鄉	xīn ài lǐ měng gǔ zú xiāng	10
 新賓滿族自治縣	xīn bīn mǎn zú zì zhì xiàn	10
 新城辦事處街道	xīn chéng bàn shì chù jiē dào	10
 新發朝鮮民族鄉	xīn fā cháo xiǎn mín zú xiāng	10
@@ -87978,7 +87978,7 @@ sort: by_weight
 黑龍江省佳木斯市	hēi lóng jiāng shěng jiā mù sī shì	10
 黑龍江省老萊農場	hēi lóng jiāng shěng lǎo lái nóng chǎng	10
 黑龍江省牡丹江市	hēi lóng jiāng shěng mǔ dān jiāng shì	10
-黑龍江省七台河市	hēi lóng jiāng shěng qī tái hé shì	10
+黑龍江省七臺河市	hēi lóng jiāng shěng qī tái hé shì	10
 黑龍江省雙鴨山市	hēi lóng jiāng shěng shuāng yā shān shì	10
 紅光類似鄉級單位	hóng guāng lèi sì xiāng jí dān wèi	10
 洪灣商貿物流中心	hóng wān shāng mào wù liú zhōng xīn	10
@@ -88100,7 +88100,7 @@ sort: by_weight
 怒江傈僳族自治州	nù jiāng lì sù zú zì zhì zhōu	10
 平涼崆峒山大景區	píng liáng kōng tóng shān dà jǐng qū	10
 坪山仡佬族侗族鄉	píng shān gē lǎo zú dòng zú xiāng	10
-蘄春縣仙人臺茶廠	qí chūn xiàn xiān rén tái chá chǎng	10
+蘄春縣仙人台茶廠	qí chūn xiàn xiān rén tái chá chǎng	10
 七墩回族東鄉族鄉	qī dūn huí zú dōng xiāng zú xiāng	10
 齊齊哈爾富拉爾基	qí qí hā ěr fù lā ěr jī	10
 齊齊哈爾市拜泉縣	qí qí hā ěr shì bài quán xiàn	10
@@ -88116,7 +88116,7 @@ sort: by_weight
 齊齊哈爾市鐵鋒區	qí qí hā ěr shì tiě fēng qū	10
 齊齊哈爾市依安縣	qí qí hā ěr shì yī ān xiàn	10
 棋山國家森林公園	qí shān guó jiā sēn lín gōng yuán	10
-七台河市茄子河區	qī tái hé shì qié zi hé qū	10
+七臺河市茄子河區	qī tái hé shì qié zi hé qū	10
 前山哈薩克民族鄉	qián shān hā sà kè mín zú xiāng	10
 黔陶布依族苗族鄉	qián táo bù yī zú miáo zú xiāng	10
 秦皇島市北戴河區	qín huáng dǎo shì běi dài hé qū	10
@@ -88150,7 +88150,7 @@ sort: by_weight
 省嶺腳熱帶作物場	shěng lǐng jiǎo rè dài zuò wù chǎng	10
 十八站鄂倫春族鄉	shí bā zhàn è lún chūn zú xiāng	10
 石固仡佬族侗族鄉	shí gù gē lǎo zú dòng zú xiāng	10
-石家莊市井陘礦區	shí jiā zhuāng shì jǐng xíng kuàng qū	10
+石家莊市井陉礦區	shí jiā zhuāng shì jǐng xíng kuàng qū	10
 市經濟技術開發區	shì jīng jì jì shù kāi fā qū	10
 市坪苗族仡佬族鄉	shì píng miáo zú gē lǎo zú xiāng	10
 石橋苗族土家族鄉	shí qiáo miáo zú tǔ jiā zú xiāng	10
@@ -88292,7 +88292,7 @@ sort: by_weight
 阿勒泰地區鐵門關市	ā lè tài dì qū tiě mén guān shì	10
 阿勒泰地區五家渠市	ā lè tài dì qū wǔ jiā qú shì	10
 阿榮旗林業和草原局	ā róng qí lín yè hé cǎo yuán jú	10
-阿什裏哈薩克民族鄉	ā shí lǐ hā sà kè mín zú xiāng	10
+阿什裡哈薩克民族鄉	ā shí lǐ hā sà kè mín zú xiāng	10
 阿西爾達斡爾民族鄉	ā xī ěr dá wò ěr mín zú xiāng	10
 安洛苗族彝族滿族鄉	ān luò miáo zú yí zú mǎn zú xiāng	10
 巴嘎烏圖布拉格牧場	bā gā wū tú bù lā gé mù chǎng	10
@@ -88463,7 +88463,7 @@ sort: by_weight
 啟東海工船舶工業園	qǐ dōng hǎi gōng chuán bó gōng yè yuán	10
 啟東生命健康產業園	qǐ dōng shēng mìng jiàn kāng chǎn yè yuán	10
 啟東生命健康科技園	qǐ dōng shēng mìng jiàn kāng kē jì yuán	10
-啓隆生態科技產業園	qǐ lóng shēng tài kē jì chǎn yè yuán	10
+啟隆生態科技產業園	qǐ lóng shēng tài kē jì chǎn yè yuán	10
 齊齊哈爾市昂昂溪區	qí qí hā ěr shì áng áng xī qū	10
 齊齊哈爾市碾子山區	qí qí hā ěr shì niǎn zǐ shān qū	10
 千溪彝族苗族白族鄉	qiān xī yí zú miáo zú bái zú xiāng	10
@@ -88629,7 +88629,7 @@ sort: by_weight
 柴河林機廠街道辦事處	chái hé lín jī chǎng jiē dào bàn shì chù	10
 昌吉回族自治州昌吉市	chāng jí huí zú zì zhì zhōu chāng jí shì	10
 昌吉回族自治州阜康市	chāng jí huí zú zì zhì zhōu fù kāng shì	10
-昌吉回族自治州奇台縣	chāng jí huí zú zì zhì zhōu qí tái xiàn	10
+昌吉回族自治州奇臺縣	chāng jí huí zú zì zhì zhōu qí tái xiàn	10
 承德市豐寧滿族自治縣	chéng dé shì fēng níng mǎn zú zì zhì xiàn	10
 承德市寬城滿族自治縣	chéng dé shì kuān chéng mǎn zú zì zhì xiàn	10
 楚雄彝族自治州楚雄市	chǔ xióng yí zú zì zhì zhōu chǔ xióng shì	10
@@ -88665,7 +88665,7 @@ sort: by_weight
 道真仡佬族苗族自治縣	dào zhēn gē lǎo zú miáo zú zì zhì xiàn	10
 德宏傣族景頗族自治州	dé hóng dǎi zú jǐng pō zú zì zhì zhōu	10
 得力其爾鄂溫克民族鄉	dé lì qí ěr è wēn kè mín zú xiāng	10
-德外裏都如克哈薩克鄉	dé wài lǐ dōu rú kè hā sà kè xiāng	10
+德外裡都如克哈薩克鄉	dé wài lǐ dōu rú kè hā sà kè xiāng	10
 迪慶藏族自治州德欽縣	dí qìng zàng zú zì zhì zhōu dé qīn xiàn	10
 東麗區經濟技術開發區	dōng lì qū jīng jì jì shù kāi fā qū	10
 東太湖生態旅遊度假區	dōng tài hú shēng tài lǚ yóu dù jià qū	10
@@ -89104,9 +89104,9 @@ sort: by_weight
 宿遷生態化工科技產業園	sù qiān shēng tài huà gōng kē jì chǎn yè yuán	10
 宿州東部新城行政管理區	sù zhōu dōng bù xīn chéng xíng zhèng guǎn lǐ qū	10
 宿州高新技術產業開發區	sù zhōu gāo xīn jì shù chǎn yè kāi fā qū	10
-綏棱縣國有林場閣山林場	suí líng xiàn guó yǒu lín chǎng gé shān lín chǎng	10
+綏稜縣國有林場閣山林場	suí líng xiàn guó yǒu lín chǎng gé shān lín chǎng	10
 綏中高新技術產業開發區	suí zhōng gāo xīn jì shù chǎn yè kāi fā qū	10
-塔什庫爾幹塔吉克自治縣	tǎ shí kù ěr gàn tǎ jí kè zì zhì xiàn	10
+塔什庫爾干塔吉克自治縣	tǎ shí kù ěr gàn tǎ jí kè zì zhì xiàn	10
 太原武宿綜合保稅區街道	tài yuán wǔ sù zōng hé bǎo shuì qū jiē dào	10
 唐家河國家級自然保護區	táng jiā hé guó jiā jí zì rán bǎo hù qū	10
 唐山高新技術產業開發區	táng shān gāo xīn jì shù chǎn yè kāi fā qū	10
@@ -89188,7 +89188,7 @@ sort: by_weight
 巴音郭楞蒙古自治州博湖縣	bā yīn guō léng měng gǔ zì zhì zhōu bó hú xiàn	10
 巴音郭楞蒙古自治州和靜縣	bā yīn guō léng měng gǔ zì zhì zhōu hé jìng xiàn	10
 巴音郭楞蒙古自治州和碩縣	bā yīn guō léng měng gǔ zì zhì zhōu hé shuò xiàn	10
-巴音郭楞蒙古自治州輪台縣	bā yīn guō léng měng gǔ zì zhì zhōu lún tái xiàn	10
+巴音郭楞蒙古自治州輪臺縣	bā yīn guō léng měng gǔ zì zhì zhōu lún tái xiàn	10
 巴音郭楞蒙古自治州且末縣	bā yīn guō léng měng gǔ zì zhì zhōu qiě mò xiàn	10
 巴音郭楞蒙古自治州若羌縣	bā yīn guō léng měng gǔ zì zhì zhōu ruò qiāng xiàn	10
 巴音郭楞蒙古自治州尉犁縣	bā yīn guō léng měng gǔ zì zhì zhōu yù lí xiàn	10
@@ -89241,9 +89241,9 @@ sort: by_weight
 四川省阿壩藏族羌族自治州	sì chuān shěng ā bà zàng zú qiāng zú zì zhì zhōu	10
 松原市善友國有林保護中心	sōng yuán shì shàn yǒu guó yǒu lín bǎo hù zhōng xīn	10
 蘇州高新技術創業服務中心	sū zhōu gāo xīn jì shù chuàng yè fú wù zhōng xīn	10
-綏棱縣國有林場半截河林場	suí líng xiàn guó yǒu lín chǎng bàn jié hé lín chǎng	10
-綏棱縣國有林場三吉臺林場	suí líng xiàn guó yǒu lín chǎng sān jí tái lín chǎng	10
-綏棱縣國有林場四海店林場	suí líng xiàn guó yǒu lín chǎng sì hǎi diàn lín chǎng	10
+綏稜縣國有林場半截河林場	suí líng xiàn guó yǒu lín chǎng bàn jié hé lín chǎng	10
+綏稜縣國有林場三吉臺林場	suí líng xiàn guó yǒu lín chǎng sān jí tái lín chǎng	10
+綏稜縣國有林場四海店林場	suí líng xiàn guó yǒu lín chǎng sì hǎi diàn lín chǎng	10
 天津陸路港物流裝備產業園	tiān jīn lù lù gǎng wù liú zhuāng bèi chǎn yè yuán	10
 天水市農業高新技術示範區	tiān shuǐ shì nóng yè gāo xīn jì shù shì fàn qū	10
 通遼市嘎達蘇種畜繁育中心	tōng liáo shì gā dá sū zhǒng chù fán yù zhōng xīn	10
@@ -89455,7 +89455,7 @@ sort: by_weight
 迪慶藏族自治州維西傈僳族自治縣	dí qìng zàng zú zì zhì zhōu wéi xī lì sù zú zì zhì xiàn	10
 恩施土家族苗族自治州神農架林區	ēn shī tǔ jiā zú miáo zú zì zhì zhōu shén nóng jià lín qū	10
 黃南藏族自治州河南蒙古族自治縣	huáng nán zàng zú zì zhì zhōu hé nán měng gǔ zú zì zhì xiàn	10
-喀什地區塔什庫爾幹塔吉克自治縣	kā shí dì qū tǎ shí kù ěr gàn tǎ jí kè zì zhì xiàn	10
+喀什地區塔什庫爾干塔吉克自治縣	kā shí dì qū tǎ shí kù ěr gàn tǎ jí kè zì zhì xiàn	10
 克孜勒蘇柯爾克孜自治州阿合奇縣	kè zī lè sū kē ěr kè zī zì zhì zhōu ā hé qí xiàn	10
 克孜勒蘇柯爾克孜自治州阿克陶縣	kè zī lè sū kē ěr kè zī zì zhì zhōu ā kè táo xiàn	10
 克孜勒蘇柯爾克孜自治州阿圖什市	kè zī lè sū kē ěr kè zī zì zhì zhōu ā tú shí shì	10

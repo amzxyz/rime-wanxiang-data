@@ -1,7 +1,7 @@
 # rime dictionary
 # encoding: utf-8
 # https://github.com/amzxyz/rime-wanxiang-data
-#(歷史人物、學者、作家、政治家、企業家、公眾人物等)
+#(历史人物、学者、作家、政治家、企业家、公众人物等)
 ---
 name: mingren
 version: "LTS"
@@ -638,7 +638,7 @@ sort: by_weight
 胡波	hú bō	729
 胡曾	hú céng	496
 胡朝	hú cháo	702
-虎癡	hǔ chī	38
+虎痴	hǔ chī	38
 胡傳	hú chuán	116
 胡德	hú dé	706
 胡迪	hú dí	89
@@ -1665,7 +1665,7 @@ sort: by_weight
 孫策	sūn cè	3423
 孫恩	sūn ēn	107
 孫魴	sūn fáng	153
-孫峯	sūn fēng	174
+孫峰	sūn fēng	174
 孫皓	sūn hào	345
 孫堅	sūn jiān	147
 孫娟	sūn juān	153
@@ -4200,7 +4200,7 @@ sort: by_weight
 杜牧詩	dù mù shī	378
 杜普雷	dù pǔ léi	418
 杜普蕾	dù pǔ lěi	350
-杜琪峯	dù qí fēng	989
+杜琪峰	dù qí fēng	989
 杜青林	dù qīng lín	3
 杜秋娘	dù qiū niáng	28
 杜如晦	dù rú huì	107
@@ -5590,7 +5590,7 @@ sort: by_weight
 賀雙卿	hè shuāng qīng	16
 赫斯特	hè sī tè	261
 赫蘇斯	hè sū sī	35
-何太沖	hé tài chòng	188
+何太衝	hé tài chòng	188
 何太后	hé tài hòu	163
 何騰蛟	hé téng jiāo	13
 賀天健	hè tiān jiàn	16
@@ -5993,7 +5993,7 @@ sort: by_weight
 胡星剛	hú xīng gāng	189
 胡星海	hú xīng hǎi	4
 胡修道	hú xiū dào	31
-胡秀巖	hú xiù yán	45
+胡秀岩	hú xiù yán	45
 胡秀英	hú xiù yīng	486
 胡旭晟	hú xù chéng	207
 胡旭東	hú xù dōng	243
@@ -6439,7 +6439,7 @@ sort: by_weight
 黃玉斌	huáng yù bīn	6
 黃虞稷	huáng yú jì	342
 黃玉階	huáng yù jiē	152
-黃玉昆	huáng yù kūn	292
+黃玉崑	huáng yù kūn	292
 黃昱寧	huáng yù níng	225
 黃玉山	huáng yù shān	356
 黃雨石	huáng yǔ shí	148
@@ -6599,7 +6599,7 @@ sort: by_weight
 賈比爾	jiǎ bǐ ěr	9
 賈炳達	jiǎ bǐng dá	382
 賈伯斯	jiǎ bó sī	16
-賈布里	jiǎ bù lǐ	17
+賈布裡	jiǎ bù lǐ	17
 賈布斯	jiǎ bù sī	400
 賈曹傑	jiǎ cáo jié	288
 賈昌朝	jiǎ chāng cháo	328
@@ -6764,7 +6764,7 @@ sort: by_weight
 賈作光	jiǎ zuò guāng	189
 翦伯贊	jiǎn bó zàn	192
 簡大獅	jiǎn dà shī	6
-劍鬥羅	jiàn dòu luó	99
+劍斗羅	jiàn dòu luó	99
 見崎鳴	jiàn qí míng	252
 諫山創	jiàn shān chuàng	798
 間桐櫻	jiān tóng yīng	576
@@ -7554,8 +7554,8 @@ sort: by_weight
 李保國	lǐ bǎo guó	357
 黎北海	lí běi hǎi	270
 黎貝卡	lí bèi kǎ	264
-裏貝里	lǐ bèi lǐ	1171
-裏貝利	lǐ bèi lì	356
+裡貝里	lǐ bèi lǐ	1171
+裡貝利	lǐ bèi lì	356
 利比希	lì bǐ xī	52
 厲檳源	lì bīn yuán	190
 利伯曼	lì bó màn	50
@@ -7805,7 +7805,7 @@ sort: by_weight
 梁任公	liáng rèn gōng	35
 梁山伯	liáng shān bó	94
 梁勝傑	liáng shèng jié	356
-梁升卿	liáng shēng qīng	130
+梁昇卿	liáng shēng qīng	130
 梁勝權	liáng shèng quán	423
 梁師成	liáng shī chéng	41
 梁時民	liáng shí mín	180
@@ -8078,7 +8078,7 @@ sort: by_weight
 劉德華	liú dé huá	4126
 劉弗陵	liú fú líng	581
 劉畊宏	liú gēng hóng	774
-劉國樑	liú guó liáng	10
+劉國梁	liú guó liáng	10
 劉黑闥	liú hēi tà	223
 劉胡蘭	liú hú lán	82
 劉華清	liú huá qīng	597
@@ -9093,8 +9093,8 @@ sort: by_weight
 莫納漢	mò nà hàn	28
 莫乃光	mò nǎi guāng	436
 默尼耶	mò ní yé	9
-万俟卨	mò qí xiè	450
-万俟詠	mò qí yǒng	6
+萬俟卨	mò qí xiè	450
+萬俟詠	mò qí yǒng	6
 墨清弦	mò qīng xián	6
 墨丘利	mò qiū lì	110
 摩薩台	mó sà tái	598
@@ -9322,7 +9322,7 @@ sort: by_weight
 倪志福	ní zhì fú	391
 倪志欽	ní zhì qīn	243
 倪仲賢	ní zhòng xián	38
-鮎川圓	nián chuān yuán	428
+鯰川圓	nián chuān yuán	428
 年羹堯	nián gēng yáo	782
 年廣久	nián guǎng jiǔ	400
 年貴妃	nián guì fēi	374
@@ -9365,7 +9365,7 @@ sort: by_weight
 聶永真	niè yǒng zhēn	482
 聶宇晟	niè yǔ chéng	234
 聶元梓	niè yuán zǐ	247
-聶雲臺	niè yún tái	369
+聶雲台	niè yún tái	369
 聶震寧	niè zhèn níng	25
 寧采臣	níng cǎi chén	223
 寧財神	níng cái shén	779
@@ -9482,7 +9482,7 @@ sort: by_weight
 潘漢年	pān hàn nián	44
 潘翰聲	pān hàn shēng	387
 盤和林	pán hé lín	9
-潘恒生	pān héng shēng	292
+潘恆生	pān héng shēng	292
 潘恒章	pān héng zhāng	284
 潘宏彬	pān hóng bīn	315
 潘鴻海	pān hóng hǎi	279
@@ -9980,7 +9980,7 @@ sort: by_weight
 錢愈庵	qián yù ān	45
 錢原濬	qián yuán jùn	45
 錢運錄	qián yùn lù	369
-錢雲巖	qián yún yán	45
+錢雲岩	qián yún yán	45
 錢正英	qián zhèng yīng	3
 錢仲聯	qián zhòng lián	396
 錢鍾書	qián zhōng shū	182
@@ -11322,7 +11322,7 @@ sort: by_weight
 譚偉洋	tán wěi yáng	212
 譚文瑞	tán wén ruì	194
 曇無讖	tán wú chèn	423
-談無慾	tán wú yù	3
+談無欲	tán wú yù	3
 譚希林	tán xī lín	356
 談錫永	tán xī yǒng	252
 談羲仲	tán xī zhòng	45
@@ -12473,7 +12473,7 @@ sort: by_weight
 伍爾芙	wǔ ěr fú	364
 烏爾曼	wū ěr màn	38
 吳法憲	wú fǎ xiàn	532
-烏骨裏	wū gǔ lǐ	88
+烏骨裡	wū gǔ lǐ	88
 吳冠中	wú guàn zhōng	422
 鄔光亞	wū guāng yà	369
 吳國平	wú guó píng	670
@@ -12929,7 +12929,7 @@ sort: by_weight
 肖國棟	xiāo guó dòng	407
 蕭國基	xiāo guó jī	171
 蕭國健	xiāo guó jiàn	346
-蕭國樑	xiāo guó liáng	189
+蕭國梁	xiāo guó liáng	189
 肖海亮	xiāo hǎi liàng	346
 蕭賀碩	xiāo hè shuò	6
 蕭何也	xiāo hé yě	285
@@ -13069,7 +13069,7 @@ sort: by_weight
 蕭仲昺	xiāo zhòng bǐng	45
 蕭仲恭	xiāo zhòng gōng	306
 小仲馬	xiǎo zhòng mǎ	371
-小周後	xiǎo zhōu hòu	132
+小周后	xiǎo zhōu hòu	132
 蕭竹盈	xiāo zhú yíng	279
 孝莊帝	xiào zhuāng dì	63
 蕭灼基	xiāo zhuó jī	310
@@ -13125,7 +13125,7 @@ sort: by_weight
 謝廣坤	xiè guǎng kūn	75
 謝貴妃	xiè guì fēi	423
 謝國城	xiè guó chéng	333
-謝國樑	xiè guó liáng	536
+謝國梁	xiè guó liáng	536
 謝國民	xiè guó mín	464
 謝國明	xiè guó míng	256
 謝國強	xiè guó qiáng	225
@@ -13442,7 +13442,7 @@ sort: by_weight
 徐雲麗	xú yún lì	10
 徐雲龍	xú yún lóng	22
 徐之才	xú zhī cái	297
-許智峯	xǔ zhì fēng	608
+許智峰	xǔ zhì fēng	608
 徐知誥	xú zhī gào	630
 徐直軍	xú zhí jūn	249
 徐志摩	xú zhì mó	4632
@@ -13783,7 +13783,7 @@ sort: by_weight
 楊太真	yáng tài zhēn	392
 楊天石	yáng tiān shí	47
 煬天子	yáng tiān zǐ	4
-楊鐵樑	yáng tiě liáng	459
+楊鐵梁	yáng tiě liáng	459
 楊鐵心	yáng tiě xīn	100
 楊廷寶	yáng tíng bǎo	110
 楊廷和	yáng tíng hé	248
@@ -14220,7 +14220,7 @@ sort: by_weight
 尹笑言	yǐn xiào yán	144
 殷孝祖	yīn xiào zǔ	333
 陰行先	yīn xíng xiān	76
-尹衍樑	yǐn yǎn liáng	459
+尹衍梁	yǐn yǎn liáng	459
 殷堯藩	yīn yáo fān	256
 殷一璀	yīn yī cuǐ	428
 尹玉姬	yǐn yù jī	256
@@ -14412,7 +14412,7 @@ sort: by_weight
 於建嶸	yú jiàn róng	572
 庾肩吾	yǔ jiān wú	346
 鬱建興	yù jiàn xīng	214
-於江寧	yú jiāng níng	598
+于江寧	yú jiāng níng	598
 玉嬌龍	yù jiāo lóng	471
 庾敬休	yǔ jìng xiū	202
 魚俱羅	yú jù luó	16
@@ -14532,7 +14532,7 @@ sort: by_weight
 宇喜多	yǔ xǐ duō	670
 於西蔓	yú xī màn	207
 於希寧	yú xī níng	266
-玉溪生	yù xī shēng	315
+玉谿生	yù xī shēng	315
 鬱賢皓	yù xián hào	297
 余象鬥	yú xiàng dòu	382
 於曉丹	yú xiǎo dān	129
@@ -15330,7 +15330,7 @@ sort: by_weight
 鍾世傑	zhōng shì jié	144
 鍾世銘	zhōng shì míng	207
 鍾士元	zhōng shì yuán	482
-鍾叔河	zhōng shū hé	297
+鐘叔河	zhōng shū hé	297
 鍾澍佳	zhōng shù jiā	392
 鍾嗣成	zhōng sì chéng	288
 重松清	zhòng sōng qīng	324
@@ -15868,9 +15868,9 @@ sort: by_weight
 愛克哈特	ài kè hā tè	144
 愛克山泰	ài kè shān tài	3
 愛克斯達	ài kè sī dá	4
-埃裡克森	āi lǐ kè sēn	1134
-埃裡克斯	āi lǐ kè sī	562
-埃裡克松	āi lǐ kè sōng	598
+埃里克森	āi lǐ kè sēn	1134
+埃里克斯	āi lǐ kè sī	562
+埃里克松	āi lǐ kè sōng	598
 愛莉希雅	ài lì xī yǎ	116
 埃利亞松	āi lì yà sōng	410
 愛留根納	ài liú gēn nà	3
@@ -16160,7 +16160,7 @@ sort: by_weight
 白星公主	bái xīng gōng zhǔ	310
 白雪夏夜	bái xuě xià yè	117
 百眼魔君	bǎi yǎn mó jūn	328
-白巖山人	bái yán shān rén	76
+白岩山人	bái yán shān rén	76
 拜耶林克	bài yé lín kè	270
 白夜執事	bái yè zhí shì	45
 白衣劍少	bái yī jiàn shǎo	162
@@ -16179,7 +16179,7 @@ sort: by_weight
 坂本浩一	bǎn běn hào yī	8
 坂本雄二	bǎn běn xióng èr	202
 班布爾善	bān bù ěr shàn	549
-班布里奇	bān bù lǐ qí	572
+班布裡奇	bān bù lǐ qí	572
 板倉勝重	bǎn cāng shèng zhòng	279
 板倉重昌	bǎn cāng zhòng chāng	238
 板倉重宗	bǎn cāng zhòng zōng	180
@@ -16702,10 +16702,10 @@ sort: by_weight
 布雷斯南	bù léi sī nán	117
 布雷希特	bù léi xī tè	6
 布雷亞爾	bù léi yà ěr	212
-布里安德	bù lǐ ān dé	130
-布里根姆	bù lǐ gēn mǔ	50
-布里吉特	bù lǐ jí tè	376
-布里奇曼	bù lǐ qí màn	13
+布裡安德	bù lǐ ān dé	130
+布裡根姆	bù lǐ gēn mǔ	50
+布裡吉特	bù lǐ jí tè	376
+布裡奇曼	bù lǐ qí màn	13
 不里牙惕	bù lǐ yá tì	207
 布林伯格	bù lín bó gé	99
 布林克爾	bù lín kè ěr	225
@@ -16871,7 +16871,7 @@ sort: by_weight
 赤練仙子	chì liàn xiān zǐ	472
 叱列伏龜	chì liè fú guī	212
 叱列延慶	chì liè yán qìng	194
-癡夢仙姑	chī mèng xiān gū	50
+痴夢仙姑	chī mèng xiān gū	50
 赤木律子	chì mù lǜ zǐ	418
 赤木直子	chì mù zhí zǐ	320
 赤染衛門	chì rǎn wèi mén	243
@@ -16945,7 +16945,7 @@ sort: by_weight
 大安法師	dà ān fǎ shī	315
 大阪直美	dà bǎn zhí měi	204
 大寶法王	dà bǎo fǎ wáng	585
-大癡道人	dà chī dào rén	153
+大痴道人	dà chī dào rén	153
 大川隆法	dà chuān lóng fǎ	360
 大慈法王	dà cí fǎ wáng	400
 大村純忠	dà cūn chún zhōng	342
@@ -17041,7 +17041,7 @@ sort: by_weight
 島津貞久	dǎo jīn zhēn jiǔ	130
 島津忠恆	dǎo jīn zhōng héng	360
 島津忠良	dǎo jīn zhōng liáng	288
-刀狂劍癡	dāo kuáng jiàn chī	202
+刀狂劍痴	dāo kuáng jiàn chī	202
 道明寺司	dào míng sì sī	320
 道潛禪師	dào qián chán shī	76
 稻盛和夫	dào shèng hé fū	364
@@ -17245,7 +17245,7 @@ sort: by_weight
 范巴斯滕	fàn bā sī téng	598
 范博梅爾	fàn bó méi ěr	464
 范第姆特	fàn dì mǔ tè	180
-范弗裏特	fàn fú lǐ tè	540
+范弗裡特	fàn fú lǐ tè	540
 凡人素素	fán rén sù sù	180
 範特霍夫	fàn tè huò fū	52
 反町康治	fǎn tǐng kāng zhì	171
@@ -17386,7 +17386,7 @@ sort: by_weight
 岡崎武士	gāng qí wǔ shì	162
 岡薩雷斯	gāng sà léi sī	355
 岡瑟四世	gāng sè sì shì	45
-岡田啓介	gāng tián qǐ jiè	14
+岡田啟介	gāng tián qǐ jiè	14
 高坂昌信	gāo bǎn chāng xìn	346
 高阪昌信	gāo bǎn chāng xìn	110
 高島政伸	gāo dǎo zhèng shēn	180
@@ -17475,7 +17475,7 @@ sort: by_weight
 格羅斯曼	gé luó sī màn	242
 格羅斯讓	gé luó sī ràng	72
 格邁納爾	gé mài nà ěr	171
-格納布里	gé nà bù lǐ	513
+格納布裡	gé nà bù lǐ	513
 格奈森瑙	gé nài sēn nǎo	684
 格奈澤瑙	gé nài zé nǎo	153
 戈普尼克	gē pǔ ní kè	356
@@ -17496,7 +17496,7 @@ sort: by_weight
 宮本武藏	gōng běn wǔ zàng	1162
 宮本由美	gōng běn yóu měi	284
 宮部繼潤	gōng bù jì rùn	297
-貢布里希	gòng bù lǐ xī	301
+貢布裡希	gòng bù lǐ xī	301
 宮城道雄	gōng chéng dào xióng	189
 宮城良田	gōng chéng liáng tián	576
 公乘陽慶	gōng chéng yáng qìng	171
@@ -19328,8 +19328,8 @@ sort: by_weight
 莫諾馬赫	mò nuò mǎ hè	450
 摩諾馬赫	mó nuò mǎ hè	42
 魔女嘉莉	mó nǚ jiā lì	423
-万俟醜奴	mò qí chǒu nú	428
-万俟道洛	mò qí dào luò	225
+萬俟醜奴	mò qí chǒu nú	428
+萬俟道洛	mò qí dào luò	225
 莫斯奇諾	mò sī qí nuò	333
 摩索拉斯	mó suǒ lā sī	69
 墨索里尼	mò suǒ lǐ ní	860
@@ -19376,7 +19376,7 @@ sort: by_weight
 木津千里	mù jīn qiān lǐ	252
 姆拉迪奇	mǔ lā dí qí	38
 穆拉托里	mù lā tuō lǐ	243
-穆里尼奧	mù lǐ ní ào	12007
+穆裡尼奧	mù lǐ ní ào	12007
 木鹿大王	mù lù dà wáng	16
 幕末大名	mù mò dà míng	130
 木暮公延	mù mù gōng yán	400
@@ -19500,7 +19500,7 @@ sort: by_weight
 尼科諾夫	ní kē nuò fū	284
 尼奎斯特	ní kuí sī tè	220
 尼祿大帝	ní lù dà dì	50
-鮎川義介	nián chuān yì jiè	320
+鯰川義介	nián chuān yì jiè	320
 鳥海永行	niǎo hǎi yǒng xíng	279
 鳥居元忠	niǎo jū yuán zhōng	378
 鳥居昭美	niǎo jū zhāo měi	261
@@ -20621,7 +20621,7 @@ sort: by_weight
 唐安公主	táng ān gōng zhǔ	207
 唐白居易	táng bái jū yì	612
 湯本求真	tāng běn qiú zhēn	284
-湯布里奇	tāng bù lǐ qí	369
+湯布裡奇	tāng bù lǐ qí	369
 唐昌公主	táng chāng gōng zhǔ	202
 湯川潮音	tāng chuān cháo yīn	171
 湯川秀樹	tāng chuān xiù shù	47
@@ -20796,7 +20796,7 @@ sort: by_weight
 拓跋猗迤	tuò bá yī yí	50
 拓跋玉兒	tuò bá yù ér	3
 拓跋子推	tuò bá zǐ tuī	310
-托拜厄斯	tuō bài è sī	468
+託拜厄斯	tuō bài è sī	468
 佗缽可汗	tuó bō kè hán	328
 托爾斯泰	tuō ěr sī tài	2700
 托爾斯滕	tuō ěr sī téng	432
@@ -21411,7 +21411,7 @@ sort: by_weight
 新方世玉	xīn fāng shì yù	230
 新房昭之	xīn fáng zhāo zhī	565
 新豐公主	xīn fēng gōng zhǔ	274
-新谷弘實	xīn gǔ hóng shí	144
+新穀弘實	xīn gǔ hóng shí	144
 心廣法師	xīn guǎng fǎ shī	4
 新井白石	xīn jǐng bái shí	459
 新久千映	xīn jiǔ qiān yìng	238
@@ -22231,7 +22231,7 @@ sort: by_weight
 轉寢小春	zhuǎn qǐn xiǎo chūn	22
 椎名高志	zhuī míng gāo zhì	1
 椎名輕穗	zhuī míng qīng suì	3
-準提道人	zhǔn tí dào rén	477
+准提道人	zhǔn tí dào rén	477
 紫柏大師	zǐ bǎi dà shī	130
 滋賀秀三	zī hè xiù sān	194
 紫靈仙子	zǐ líng xiān zǐ	52

@@ -1,7 +1,7 @@
 # rime dictionary
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
-# ------- 化學-------
+# ------- 化学-------
 ---
 name: huaxue
 version: "LTS"
@@ -355,7 +355,7 @@ sort: by_weight
 扁桃酸	biǎn táo suān	328
 苄氧基	biàn yǎng jī	279
 苄乙醚	biàn yǐ mí	45
-表睾酮	biǎo gāo tóng	194
+表睪酮	biǎo gāo tóng	194
 表氯醇	biǎo lǜ chún	99
 表雄酮	biǎo xióng tóng	500
 表甾醇	biǎo zāi chún	230
@@ -1130,7 +1130,7 @@ sort: by_weight
 莪術烯	é zhú xī	153
 噁唑啉	è zuò lín	364
 噁唑啉	ě zuò lín	38
-惡唑烷	è zuò wán	418
+噁唑烷	è zuò wán	418
 𫫇唑烷	ě zuò wán	38
 蒽並蒽	ēn bìng ēn	45
 蒽二腈	ēn èr jīng	45
@@ -1176,7 +1176,7 @@ sort: by_weight
 二丁胺	èr dīng àn	171
 二丁醚	èr dīng mí	194
 二噁烷	èr è wán	500
-二惡英	èr è yīng	670
+二噁英	èr è yīng	670
 二氟胺	èr fú àn	153
 二氟苯	èr fú běn	284
 二甘醇	èr gān chún	28
@@ -1210,7 +1210,7 @@ sort: by_weight
 二硫醚	èr liú mí	288
 二硫酮	èr liú tóng	76
 二硫腙	èr liú zōng	50
-二滷苯	èr lǔ běn	42
+二鹵苯	èr lǔ běn	42
 二氯胺	èr lǜ àn	194
 二氯苯	èr lǜ běn	585
 二氯酚	èr lǜ fēn	189
@@ -1600,7 +1600,7 @@ sort: by_weight
 高純氧	gāo chún yǎng	274
 高碘酸	gāo diǎn suān	518
 高釩酰	gāo fán xiān	76
-睾固酮	gāo gù tóng	360
+睪固酮	gāo gù tóng	360
 高級醇	gāo jí chún	369
 高錸酸	gāo lái suān	490
 高嶺土	gāo lǐng tǔ	204
@@ -1612,8 +1612,8 @@ sort: by_weight
 鋯酸鹽	gào suān yán	117
 鋯鉭礦	gào tǎn kuàng	90
 高鐵酸	gāo tiě suān	400
-睾酮素	gāo tóng sù	468
-睾丸素	gāo wán sù	38
+睪酮素	gāo tóng sù	468
+睪丸素	gāo wán sù	38
 高錫酸	gāo xī suān	45
 高氙酸	gāo xiān suān	382
 高溴酸	gāo xiù suān	328
@@ -1621,7 +1621,7 @@ sort: by_weight
 鋯英砂	gào yīng shā	234
 鋯元素	gào yuán sù	153
 鋯原子	gào yuán zǐ	130
-睾甾酮	gāo zāi tóng	99
+睪甾酮	gāo zāi tóng	99
 鉻變素	gè biàn sù	45
 鉻變酸	gè biàn suān	50
 鉻單質	gè dān zhì	4
@@ -2139,7 +2139,7 @@ sort: by_weight
 甲酚鹽	jiǎ fēn yán	45
 甲酚紫	jiǎ fēn zǐ	274
 甲氟喹	jiǎ fú kuí	3
-甲睾酮	jiǎ gāo tóng	6
+甲睪酮	jiǎ gāo tóng	6
 甲硅烷	jiǎ guī wán	432
 甲磺隆	jiǎ huáng lóng	99
 甲磺酸	jiǎ huáng suān	16
@@ -2556,7 +2556,7 @@ sort: by_weight
 鐳元素	léi yuán sù	468
 鐳原子	léi yuán zǐ	153
 類甾醇	lèi zāi chún	194
-棱晶烷	léng jīng wán	212
+稜晶烷	léng jīng wán	212
 冷杉醇	lěng shān chún	76
 稜柱烷	léng zhù wán	117
 鋰丙醛	lǐ bǐng quán	45
@@ -3087,7 +3087,7 @@ sort: by_weight
 氯化鉺	lǜ huà ěr	189
 氯化法	lǜ huà fǎ	428
 氯化釩	lǜ huà fán	76
-氯化鍅	lǜ huà fāng	50
+氯化鈁	lǜ huà fāng	50
 氯化釓	lǜ huà gá	207
 氯化鈣	lǜ huà gài	702
 氯化鋯	lǜ huà gào	346
@@ -3429,7 +3429,7 @@ sort: by_weight
 木糖醇	mù táng chún	631
 鉬銅礦	mù tóng kuàng	42
 木酮糖	mù tóng táng	252
-鉬污染	mù wū rǎn	76
+鉬汙染	mù wū rǎn	76
 鉬元素	mù yuán sù	146
 鉬原子	mù yuán zǐ	252
 木質素	mù zhì sù	339
@@ -3636,7 +3636,7 @@ sort: by_weight
 鈹榴石	pī liú shí	4
 鈹青銅	pī qīng tóng	238
 鈹酸鹽	pī suān yán	130
-鈹污染	pī wū rǎn	45
+鈹汙染	pī wū rǎn	45
 鈹元素	pī yuán sù	207
 鈹原子	pī yuán zǐ	292
 皮質酮	pí zhì tóng	387
@@ -4906,7 +4906,7 @@ sort: by_weight
 硒銅礦	xī tóng kuàng	99
 矽烷烴	xī wán tīng	4
 西維因	xī wéi yīn	180
-硒污染	xī wū rǎn	38
+硒汙染	xī wū rǎn	38
 矽鎢酸	xī wū suān	202
 硒醯氟	xī xī fú	38
 硒酰胺	xī xiān àn	99
@@ -5912,7 +5912,7 @@ sort: by_weight
 油酸酯	yóu suān zhǐ	342
 油桐素	yóu tóng sù	76
 鈾釷礦	yóu tǔ kuàng	144
-鈾系法	yóu xì fǎ	220
+鈾繫法	yóu xì fǎ	220
 油酰氯	yóu xiān lǜ	38
 鈾酰鹽	yóu xiān yán	50
 有效氯	yǒu xiào lǜ	231
@@ -5962,7 +5962,7 @@ sort: by_weight
 隕硫鐵	yǔn liú tiě	414
 隕氯鐵	yǔn lǜ tiě	4
 雲杉苷	yún shān gān	45
-芸薹素	yún tái sù	302
+蕓薹素	yún tái sù	302
 芸香甙	yún xiāng dài	284
 芸香苷	yún xiāng gān	38
 芸香鹼	yún xiāng jiǎn	364
@@ -6959,7 +6959,7 @@ sort: by_weight
 地喹氯銨	dì kuí lǜ ǎn	38
 低氯化物	dī lǜ huà wù	84
 低氯性鹼	dī lǜ xìng jiǎn	10
-低氯血症	dī lǜ xuè zhèng	162
+低氯血癥	dī lǜ xuè zhèng	162
 低濃縮鈾	dī nóng suō yóu	320
 第三丁醇	dì sān dīng chún	50
 敵鼠鈉鹽	dí shǔ nà yán	270
@@ -7159,7 +7159,7 @@ sort: by_weight
 鋨銥合金	é yī hé jīn	76
 堊狀鐵礬	è zhuàng tiě fán	45
 惡唑啉酮	è zuò lín tóng	162
-惡唑烷酮	è zuò wán tóng	3
+噁唑烷酮	è zuò wán tóng	3
 恩氯米芬	ēn lǜ mǐ fēn	117
 二氨菲啶	èr ān fēi dìng	50
 二氨合鉑	èr ān hé bó	153
@@ -7173,8 +7173,8 @@ sort: by_weight
 二苯胺藍	èr běn àn lán	45
 二苯胺類	èr běn àn lèi	4
 二苯氨脲	èr běn ān niào	45
-二苯並菲	èr běn bìng fēi	4
-二苯並芘	èr běn bìng pí	153
+二苯并菲	èr běn bìng fēi	4
+二苯并芘	èr běn bìng pí	153
 二苯丙烷	èr běn bǐng wán	45
 二苯稠萘	èr běn chóu nài	45
 二苯噁唑	èr běn è zuò	45
@@ -7274,7 +7274,7 @@ sort: by_weight
 二甲二硫	èr jiǎ èr liú	99
 二甲酚橙	èr jiǎ fēn chéng	202
 二甲酚藍	èr jiǎ fēn lán	45
-二甲睾酮	èr jiǎ gāo tóng	45
+二甲睪酮	èr jiǎ gāo tóng	45
 二甲基胺	èr jiǎ jī àn	171
 二甲基蒽	èr jiǎ jī ēn	99
 二甲基酚	èr jiǎ jī fēn	4
@@ -7410,7 +7410,7 @@ sort: by_weight
 二氰蒽醌	èr qíng ēn kūn	4
 二氫蒽酮	èr qīng ēn tóng	45
 二氰二胺	èr qíng èr àn	76
-二氫睾酮	èr qīng gāo tóng	60
+二氫睪酮	èr qīng gāo tóng	60
 二氰化銨	èr qíng huà ǎn	45
 二氫化菲	èr qīng huà fēi	45
 二氫黃酮	èr qīng huáng tóng	202
@@ -7721,7 +7721,7 @@ sort: by_weight
 氟磺酸溴	fú huáng suān xiù	194
 氟磺酸鹽	fú huáng suān yán	220
 氟磺酰基	fú huáng xiān jī	45
-氟甲睾酮	fú jiǎ gāo tóng	117
+氟甲睪酮	fú jiǎ gāo tóng	117
 氟鎵酸銨	fú jiā suān ǎn	45
 氟利昂管	fú lì áng guǎn	99
 氟利昂類	fú lì áng lèi	50
@@ -7949,7 +7949,7 @@ sort: by_weight
 高氯酸銀	gāo lǜ suān yín	252
 高氯酰氟	gāo lǜ xiān fú	171
 高氯性酸	gāo lǜ xìng suān	10
-高氯血症	gāo lǜ xuè zhèng	144
+高氯血癥	gāo lǜ xuè zhèng	144
 高錳酸銨	gāo měng suān ǎn	180
 高錳酸鋇	gāo měng suān bèi	130
 高錳酸鈣	gāo měng suān gài	76
@@ -7964,7 +7964,7 @@ sort: by_weight
 高硼酸鈉	gāo péng suān nà	45
 高石蒜鹼	gāo shí suàn jiǎn	4
 高絲氨酸	gāo sī ān suān	9
-睾丸甾酮	gāo wán zāi tóng	4
+睪丸甾酮	gāo wán zāi tóng	4
 高溫氯化	gāo wēn lǜ huà	45
 高烯丙醇	gāo xī bǐng chún	117
 高錫青銅	gāo xī qīng tóng	180
@@ -8010,12 +8010,12 @@ sort: by_weight
 鉤吻鹼甲	gōu wěn jiǎn jiǎ	99
 鉤吻素子	gōu wěn sù zǐ	76
 鈷胺輔酶	gǔ àn fǔ méi	4
-穀氨酸鈣	gǔ ān suān gài	4
-穀氨酸鉀	gǔ ān suān jiǎ	207
-穀氨酸鋁	gǔ ān suān lǚ	45
-穀氨酸鈉	gǔ ān suān nà	559
-穀氨酸片	gǔ ān suān piàn	45
-穀氨酸鹽	gǔ ān suān yán	423
+谷氨酸鈣	gǔ ān suān gài	4
+谷氨酸鉀	gǔ ān suān jiǎ	207
+谷氨酸鋁	gǔ ān suān lǚ	45
+谷氨酸鈉	gǔ ān suān nà	559
+谷氨酸片	gǔ ān suān piàn	45
+谷氨酸鹽	gǔ ān suān yán	423
 穀氨酰胺	gǔ ān xiān àn	283
 穀氨酰基	gǔ ān xiān jī	256
 穀氨酰肽	gǔ ān xiān tài	45
@@ -8475,7 +8475,7 @@ sort: by_weight
 己內酰胺	jǐ nèi xiān àn	160
 即三氮唑	jí sān dàn zuò	130
 己酸丁酯	jǐ suān dīng zhǐ	45
-己酸睾酮	jǐ suān gāo tóng	180
+己酸睪酮	jǐ suān gāo tóng	180
 己酸甲酯	jǐ suān jiǎ zhǐ	202
 肌酸甲酯	jī suān jiǎ zhǐ	84
 己酸戊酯	jǐ suān wù zhǐ	50
@@ -8554,7 +8554,7 @@ sort: by_weight
 甲基呋喃	jiǎ jī fū nán	310
 甲基桿菌	jiǎ jī gǎn jūn	279
 甲基甘油	jiǎ jī gān yóu	4
-甲基睾酮	jiǎ jī gāo tóng	324
+甲基睪酮	jiǎ jī gāo tóng	324
 甲基庚胺	jiǎ jī gēng àn	4
 甲基庚醇	jiǎ jī gēng chún	45
 甲基庚酮	jiǎ jī gēng tóng	45
@@ -8710,7 +8710,7 @@ sort: by_weight
 甲異丙菲	jiǎ yì bǐng fēi	45
 甲異靛片	jiǎ yì diàn piàn	45
 甲乙二人	jiǎ yǐ èr rén	500
-甲異睾酮	jiǎ yì gāo tóng	45
+甲異睪酮	jiǎ yì gāo tóng	45
 甲乙兩個	jiǎ yǐ liǎng gè	426
 甲乙哌酮	jiǎ yǐ pài tóng	76
 甲乙雙方	jiǎ yǐ shuāng fāng	462
@@ -8751,7 +8751,7 @@ sort: by_weight
 角蛋白絲	jiǎo dàn bái sī	238
 焦兒茶酚	jiāo ér chá fēn	117
 焦釩酸鈉	jiāo fán suān nà	45
-焦穀氨酸	jiāo gǔ ān suān	459
+焦谷氨酸	jiāo gǔ ān suān	459
 焦硅酸鹽	jiāo guī suān yán	45
 膠輝銻礦	jiāo huī tī kuàng	45
 焦酒石酸	jiāo jiǔ shí suān	45
@@ -8835,7 +8835,7 @@ sort: by_weight
 精氨酰基	jīng ān xiān jī	45
 肼苯噠嗪	jǐng běn dā qín	302
 京東鉬媒	jīng dōng mù méi	117
-精穀氨酸	jīng gǔ ān suān	279
+精谷氨酸	jīng gǔ ān suān	279
 精環氯素	jīng huán lǜ sù	50
 肼基吡啶	jǐng jī bǐ dìng	117
 肼基乙醇	jǐng jī yǐ chún	45
@@ -8887,7 +8887,7 @@ sort: by_weight
 聚氟乙烯	jù fú yǐ xī	220
 聚甘氨酸	jù gān ān suān	4
 聚甘露糖	jù gān lù táng	4
-聚穀氨酸	jù gǔ ān suān	248
+聚谷氨酸	jù gǔ ān suān	248
 聚硅酸鹽	jù guī suān yán	4
 聚硅氧烷	jù guī yǎng wán	22
 聚合樹脂	jù hé shù zhī	207
@@ -9651,8 +9651,8 @@ sort: by_weight
 氯氟舒松	lǜ fú shū sōng	225
 氯氟碳族	lǜ fú tàn zú	50
 氯鋯酸鹽	lǜ gào suān yán	4
-氯睾丸素	lǜ gāo wán sù	45
-氯睾丸酮	lǜ gāo wán tóng	45
+氯睪丸素	lǜ gāo wán sù	45
+氯睪丸酮	lǜ gāo wán tóng	45
 氯鉻酸鉀	lǜ gè suān jiǎ	130
 氯鉻酸鹽	lǜ gè suān yán	207
 氯汞苯酸	lǜ gǒng běn suān	45
@@ -10270,7 +10270,7 @@ sort: by_weight
 羥丁酸鹽	qiǎng dīng suān yán	4
 羥毒芹鹼	qiǎng dú qín jiǎn	45
 羥多巴胺	qiǎng duō bā àn	76
-羥睾甾酮	qiǎng gāo zāi tóng	45
+羥睪甾酮	qiǎng gāo zāi tóng	45
 羥硅鈹石	qiǎng guī pī shí	45
 羥基苯胺	qiǎng jī běn àn	99
 羥基苯並	qiǎng jī běn bìng	248
@@ -10292,7 +10292,7 @@ sort: by_weight
 羥基丁酸	qiǎng jī dīng suān	69
 羥基丁酮	qiǎng jī dīng tóng	207
 羥基泛酸	qiǎng jī fàn suān	45
-羥基睾酮	qiǎng jī gāo tóng	144
+羥基睪酮	qiǎng jī gāo tóng	144
 羥基癸酸	qiǎng jī guǐ suān	230
 羥基己酸	qiǎng jī jǐ suān	171
 羥基甲基	qiǎng jī jiǎ jī	459
@@ -10392,7 +10392,7 @@ sort: by_weight
 氫硫化物	qīng liú huà wù	230
 氫氯金酸	qīng lǜ jīn suān	45
 氫氯噻嗪	qīng lǜ sāi qín	675
-青黴烷碸	qīng méi wán fēng	76
+青霉烷碸	qīng méi wán fēng	76
 氰尿酰胺	qíng niào xiān àn	50
 氰尿酰氯	qíng niào xiān lǜ	99
 氰酸鹽類	qíng suān yán lèi	50
@@ -10972,7 +10972,7 @@ sort: by_weight
 雙氯滅痛	shuāng lǜ miè tòng	248
 雙氯西林	shuāng lǜ xī lín	261
 雙嗎啉胺	shuāng ma lín àn	45
-雙氫睾酮	shuāng qīng gāo tóng	544
+雙氫睪酮	shuāng qīng gāo tóng	544
 雙水楊酯	shuāng shuǐ yáng zhǐ	117
 雙縮脲法	shuāng suō niào fǎ	4
 雙形蕈酸	shuāng xíng xùn suān	45
@@ -11779,7 +11779,7 @@ sort: by_weight
 血鐵黃素	xuè tiě huáng sù	99
 血銅蛋白	xuè tóng dàn bái	45
 血影蛋白	xuè yǐng dàn bái	3
-燻衣草醇	xūn yī cǎo chún	117
+薰衣草醇	xūn yī cǎo chún	117
 薰衣草醇	xūn yī cǎo chún	38
 薰衣草油	xūn yī cǎo yóu	446
 亞氨基酸	yà ān jī suān	153
@@ -11961,7 +11961,7 @@ sort: by_weight
 氧氮化磷	yǎng dàn huà lín	99
 氧二丙腈	yǎng èr bǐng jīng	4
 氧氟化硼	yǎng fú huà péng	45
-氧睾甾酮	yǎng gāo zāi tóng	90
+氧睪甾酮	yǎng gāo zāi tóng	90
 氧化吡啶	yǎng huà bǐ dìng	202
 氧化丙烯	yǎng huà bǐng xī	144
 氧化氮芥	yǎng huà dàn jiè	45
@@ -12563,7 +12563,7 @@ sort: by_weight
 雲母鈾礦	yún mǔ yóu kuàng	45
 雲南鍺業	yún nán zhě yè	3
 雲實鞣酸	yún shí róu suān	45
-芸薹甾醇	yún tái zāi chún	4
+蕓薹甾醇	yún tái zāi chún	4
 孕烷二醇	yùn wán èr chún	194
 孕烷三醇	yùn wán sān chún	50
 孕烯醇酮	yùn xī chún tóng	342
@@ -13022,7 +13022,7 @@ sort: by_weight
 苯并噻唑酮	běn bìng sāi zuò tóng	10
 苯並三氮唑	běn bìng sān dàn zuò	10
 苯丙素類苷	běn bǐng sù lèi gān	10
-苯丙酸睾酮	běn bǐng suān gāo tóng	10
+苯丙酸睪酮	běn bǐng suān gāo tóng	10
 苯丙酸甲酯	běn bǐng suān jiǎ zhǐ	10
 苯丙酸乙酯	běn bǐng suān yǐ zhǐ	10
 苯並天青精	běn bìng tiān qīng jīng	10
@@ -13073,7 +13073,7 @@ sort: by_weight
 苯基丁酸酐	běn jī dīng suān gān	10
 苯基丁酰胺	běn jī dīng xiān àn	10
 苯基丁酰氯	běn jī dīng xiān lǜ	10
-苯基惡唑烷	běn jī è zuò wán	10
+苯基噁唑烷	běn jī è zuò wán	10
 苯基二苯胺	běn jī èr běn àn	10
 苯基二氯膦	běn jī èr lǜ lìn	10
 苯基甘氨酸	běn jī gān ān suān	10
@@ -13184,7 +13184,7 @@ sort: by_weight
 苯乙基哌啶	běn yǐ jī pài dìng	10
 苯乙基硼酸	běn yǐ jī péng suān	10
 苯乙炔亞銅	běn yǐ quē yà tóng	10
-苯乙酸睾酮	běn yǐ suān gāo tóng	10
+苯乙酸睪酮	běn yǐ suān gāo tóng	10
 苯乙酸甲酯	běn yǐ suān jiǎ zhǐ	10
 苯乙酸乙酯	běn yǐ suān yǐ zhǐ	10
 苯乙烯吡啶	běn yǐ xī bǐ dìng	10
@@ -13223,7 +13223,7 @@ sort: by_weight
 吡咯賴氨酸	bǐ gē lài ān suān	10
 吡咯賴胺酸	bǐ gē lài àn suān	10
 吡咯離胺酸	bǐ gē lí àn suān	10
-吡咯裏西啶	bǐ gē lǐ xī dìng	10
+吡咯裡西啶	bǐ gē lǐ xī dìng	10
 吡咯烷吡啶	bǐ gē wán bǐ dìng	10
 吡咯烷丁胺	bǐ gē wán dīng àn	10
 吡咯烷二酮	bǐ gē wán èr tóng	10
@@ -13274,7 +13274,7 @@ sort: by_weight
 苄乙撐二胺	biàn yǐ chēng èr àn	10
 扁枝衣二酸	biǎn zhī yī èr suān	10
 表布斯苷元	biǎo bù sī gān yuán	10
-表馬斯裏酸	biǎo mǎ sī lǐ suān	10
+表馬斯里酸	biǎo mǎ sī lǐ suān	10
 表面處理劑	biǎo miàn chǔ lǐ jì	10
 表面活化劑	biǎo miàn huó huà jì	10
 表面類脂質	biǎo miàn lèi zhī zhì	10
@@ -13310,7 +13310,7 @@ sort: by_weight
 丙基苯甲醚	bǐng jī běn jiǎ mí	10
 丙基苯乙腈	bǐng jī běn yǐ jīng	10
 丙基二丁胺	bǐng jī èr dīng àn	10
-丙基睾丸酮	bǐng jī gāo wán tóng	10
+丙基睪丸酮	bǐng jī gāo wán tóng	10
 丙基環戊烷	bǐng jī huán wù wán	10
 丙基黃嘌呤	bǐng jī huáng piào lìng	10
 丙基磺酰氯	bǐng jī huáng xiān lǜ	10
@@ -13440,7 +13440,7 @@ sort: by_weight
 超氧根離子	chāo yǎng gēn lí zǐ	10
 超氧陰離子	chāo yǎng yīn lí zǐ	10
 成鍵電子對	chéng jiàn diàn zǐ duì	10
-喫鹼性食物	chī jiǎn xìng shí wù	10
+吃鹼性食物	chī jiǎn xìng shí wù	10
 赤芍川赤芍	chì sháo chuān chì sháo	10
 吃酸橙的人	chī suān chéng de rén	10
 赤糖酸內酯	chì táng suān nèi zhǐ	10
@@ -13496,7 +13496,7 @@ sort: by_weight
 粗苯中間槽	cū běn zhōng jiān cáo	10
 醋碘苯酸鈉	cù diǎn běn suān nà	10
 醋磺內酯鉀	cù huáng nèi zhǐ jiǎ	10
-粗硫酸鹽皁	cū liú suān yán zào	10
+粗硫酸鹽皂	cū liú suān yán zào	10
 醋羥脯氨酸	cù qiǎng pú ān suān	10
 醋氫可待因	cù qīng kě dài yīn	10
 醋酸白試驗	cù suān bái shì yàn	10
@@ -13511,7 +13511,7 @@ sort: by_weight
 醋酸茴香酯	cù suān huí xiāng zhǐ	10
 醋酸甲諾酮	cù suān jiǎ nuò tóng	10
 醋酸奎孕醇	cù suān kuí yùn chún	10
-醋酸裏哪酯	cù suān lǐ nǎ zhǐ	10
+醋酸裡哪酯	cù suān lǐ nǎ zhǐ	10
 醋酸氯已定	cù suān lǜ yǐ dìng	10
 醋酸鉛試紙	cù suān qiān shì zhǐ	10
 醋酸沙拉新	cù suān shā lā xīn	10
@@ -13650,7 +13650,7 @@ sort: by_weight
 低亞硫酸鈉	dī yà liú suān nà	10
 低錏硫酸鈉	dī yā liú suān nà	10
 第一顆氫彈	dì yī kē qīng dàn	10
-第一游離能	dì yī yóu lí néng	10
+第一遊離能	dì yī yóu lí néng	10
 碘氨基戊酸	diǎn ān jī wù suān	10
 碘苯磺酰氯	diǎn běn huáng xiān lǜ	10
 碘苯甲基胍	diǎn běn jiǎ jī guā	10
@@ -13912,9 +13912,9 @@ sort: by_weight
 鵝去氧膽酸	é qù yǎng dǎn suān	10
 鵝脫氧膽酸	é tuō yǎng dǎn suān	10
 莪術溫鬱金	é zhú wēn yù jīn	10
-惡唑烷二酮	è zuò wán èr tóng	10
+噁唑烷二酮	è zuò wán èr tóng	10
 𫫇唑烷二酮	ě zuò wán èr tóng	10
-惡唑烷酮類	è zuò wán tóng lèi	10
+噁唑烷酮類	è zuò wán tóng lèi	10
 恩地氯氨碘	ēn dì lǜ ān diǎn	10
 二氨二苯碸	èr ān èr běn fēng	10
 二氨基苯酚	èr ān jī běn fēn	10
@@ -13995,7 +13995,7 @@ sort: by_weight
 二丙基庚烷	èr bǐng jī gēng wán	10
 二丙基甲酮	èr bǐng jī jiǎ tóng	10
 二丙基色胺	èr bǐng jī sè àn	10
-二丙酸睾酮	èr bǐng suān gāo tóng	10
+二丙酸睪酮	èr bǐng suān gāo tóng	10
 兒茶酚胺類	ér chá fēn àn lèi	10
 二氮膽固醇	èr dàn dǎn gù chún	10
 二氮化二硫	èr dàn huà èr liú	10
@@ -14091,7 +14091,7 @@ sort: by_weight
 二甲基丁烷	èr jiǎ jī dīng wán	10
 二甲基丁烯	èr jiǎ jī dīng xī	10
 二甲基二硫	èr jiǎ jī èr liú	10
-二甲基睾酮	èr jiǎ jī gāo tóng	10
+二甲基睪酮	èr jiǎ jī gāo tóng	10
 二甲基庚醇	èr jiǎ jī gēng chún	10
 二甲基庚基	èr jiǎ jī gēng jī	10
 二甲基庚酮	èr jiǎ jī gēng tóng	10
@@ -14267,7 +14267,7 @@ sort: by_weight
 二氫膽甾醇	èr qīng dǎn zāi chún	10
 二氫豆甾醇	èr qīng dòu zāi chún	10
 二氰對苯醌	èr qíng duì běn kūn	10
-二氫睾丸酮	èr qīng gāo wán tóng	10
+二氫睪丸酮	èr qīng gāo wán tóng	10
 二氫穀甾醇	èr qīng gǔ zāi chún	10
 二氫樺木酸	èr qīng huà mù suān	10
 二氫黃酮醇	èr qīng huáng tóng chún	10
@@ -14428,7 +14428,7 @@ sort: by_weight
 二異氰酸鹽	èr yì qíng suān yán	10
 二異氰酸酯	èr yì qíng suān zhǐ	10
 二乙炔基苯	èr yǐ quē jī běn	10
-二乙酸睾酮	èr yǐ suān gāo tóng	10
+二乙酸睪酮	èr yǐ suān gāo tóng	10
 二乙烯基苯	èr yǐ xī jī běn	10
 二乙烯基碸	èr yǐ xī jī fēng	10
 二乙烯三胺	èr yǐ xī sān àn	10
@@ -14488,7 +14488,7 @@ sort: by_weight
 反油酸轉位	fǎn yóu suān zhuàn wèi	10
 釩與硫酸銅	fán yǔ liú suān tóng	10
 反質子原子	fǎn zhì zǐ yuán zǐ	10
-鍅的同位素	fāng de tóng wèi sù	10
+鈁的同位素	fāng de tóng wèi sù	10
 芳構化反應	fāng gòu huà fǎn yìng	10
 芳基化合物	fāng jī huà hé wù	10
 芳基環己胺	fāng jī huán jǐ àn	10
@@ -14612,7 +14612,7 @@ sort: by_weight
 複合氨基酸	fù hé ān jī suān	10
 複合催乾劑	fù hé cuī gān jì	10
 複合蛋白質	fù hé dàn bái zhì	10
-複合睾酮酯	fù hé gāo tóng zhǐ	10
+複合睪酮酯	fù hé gāo tóng zhǐ	10
 複合抗氧劑	fù hé kàng yǎng jì	10
 複合磷酸鹽	fù hé lín suān yán	12
 複合乳酸菌	fù hé rǔ suān jūn	10
@@ -14627,7 +14627,7 @@ sort: by_weight
 氟甲基多巴	fú jiǎ jī duō bā	10
 氟甲基甲醚	fú jiǎ jī jiǎ mí	10
 氟喹諾酮類	fú kuí nuò tóng lèi	10
-弗裏斯反應	fú lǐ sī fǎn yìng	10
+弗里斯反應	fú lǐ sī fǎn yìng	10
 氟鄰苯二酚	fú lín běn èr fēn	10
 副硫銻鈷礦	fù liú tī gǔ kuàng	10
 富硫銀鐵礦	fù liú yín tiě kuàng	10
@@ -14697,7 +14697,7 @@ sort: by_weight
 鈣的氧化物	gài de yǎng huà wù	12
 鈣調磷酸酶	gài diào lín suān méi	10
 蓋爾貝反應	gài ěr bèi fǎn yìng	10
-鈣硅酸鹽巖	gài guī suān yán yán	10
+鈣硅酸鹽岩	gài guī suān yán yán	10
 鈣紅指示劑	gài hóng zhǐ shì jì	10
 鈣黃綠素藍	gài huáng lǜ sù lán	10
 鈣基潤滑脂	gài jī rùn huá zhī	10
@@ -14790,19 +14790,19 @@ sort: by_weight
 高滲葡萄糖	gāo shèn pú tao táng	10
 高滲鹽溶液	gāo shèn yán róng yè	10
 高碳富勒烯	gāo tàn fù lè xī	10
-高碳酸血症	gāo tàn suān xuè zhèng	10
+高碳酸血癥	gāo tàn suān xuè zhèng	10
 高碳脂肪胺	gāo tàn zhī fáng àn	10
 高碳脂肪醇	gāo tàn zhī fáng chún	10
 高銅汞合金	gāo tóng gǒng hé jīn	10
-睾酮還原酶	gāo tóng huán yuán méi	10
-睾酮脫氫酶	gāo tóng tuō qīng méi	10
-睾丸酮戰士	gāo wán tóng zhàn shì	10
+睪酮還原酶	gāo tóng huán yuán méi	10
+睪酮脫氫酶	gāo tóng tuō qīng méi	10
+睪丸酮戰士	gāo wán tóng zhàn shì	10
 高溫緩蝕劑	gāo wēn huǎn shí jì	10
 高氙酸高鎳	gāo xiān suān gāo niè	10
 高效碘溶液	gāo xiào diǎn róng yè	10
 高血氯性酸	gāo xuè lǜ xìng suān	10
 高異檸檬酸	gāo yì níng méng suān	10
-睾甾酮受體	gāo zāi tóng shòu tǐ	10
+睪甾酮受體	gāo zāi tóng shòu tǐ	10
 高張鹽溶液	gāo zhāng yán róng yè	10
 鉻標準溶液	gè biāo zhǔn róng yè	10
 鎶的同位素	gē de tóng wèi sù	10
@@ -14819,7 +14819,7 @@ sort: by_weight
 庚酸雌二醇	gēng suān cí èr chún	10
 庚酸奮乃靜	gēng suān fèn nǎi jìng	10
 庚酸炔諾酮	gēng suān quē nuò tóng	10
-庚酸羣勃龍	gēng suān qún bó lóng	10
+庚酸群勃龍	gēng suān qún bó lóng	10
 庚酸十八酯	gēng suān shí bā zhǐ	10
 庚酸烯丙酯	gēng suān xī bǐng zhǐ	10
 庚酸異丁酯	gēng suān yì dīng zhǐ	10
@@ -15254,12 +15254,12 @@ sort: by_weight
 甲對苯二胺	jiǎ duì běn èr àn	10
 甲二苯乙胺	jiǎ èr běn yǐ àn	10
 甲二羥戊酸	jiǎ èr qiǎng wù suān	10
-甲二氫睾酮	jiǎ èr qīng gāo tóng	10
+甲二氫睪酮	jiǎ èr qīng gāo tóng	10
 甲二氫嗎啡	jiǎ èr qīng mǎ fēi	10
 甲酚磺酸鈣	jiǎ fēn huáng suān gài	10
 甲酚磺酸鈉	jiǎ fēn huáng suān nà	10
 甲酚脫氫酶	jiǎ fēn tuō qīng méi	10
-甲酚皁溶液	jiǎ fēn zào róng yè	10
+甲酚皂溶液	jiǎ fēn zào róng yè	10
 甲碸氯黴素	jiǎ fēng lǜ méi sù	10
 鉀鈣鈉鎂鋁	jiǎ gài nà měi lǚ	10
 甲硅烷基膦	jiǎ guī wán jī lìn	10
@@ -15336,8 +15336,8 @@ sort: by_weight
 甲基富馬酸	jiǎ jī fù mǎ suān	10
 甲基鈣黃藍	jiǎ jī gài huáng lán	10
 甲基甘氨酸	jiǎ jī gān ān suān	10
-甲基睾丸素	jiǎ jī gāo wán sù	10
-甲基睾丸酮	jiǎ jī gāo wán tóng	10
+甲基睪丸素	jiǎ jī gāo wán sù	10
+甲基睪丸酮	jiǎ jī gāo wán tóng	10
 甲基庚烯酮	jiǎ jī gēng xī tóng	10
 甲基谷氨酸	jiǎ jī gǔ ān suān	10
 甲基胍帽頭	jiǎ jī guā mào tóu	10
@@ -15766,7 +15766,7 @@ sort: by_weight
 角菜酸酯栓	jiǎo cài suān zhǐ shuān	10
 角叉聚糖酶	jiǎo chā jù táng méi	10
 交叉式構象	jiāo chā shì gòu xiàng	10
-焦穀氨酸鈉	jiāo gǔ ān suān nà	10
+焦谷氨酸鈉	jiāo gǔ ān suān nà	10
 絞股藍總苷	jiǎo gǔ lán zǒng gān	10
 交聯聚合物	jiāo lián jù hé wù	10
 交聯聚維酮	jiāo lián jù wéi tóng	10
@@ -16588,8 +16588,8 @@ sort: by_weight
 氯苯丙氨酸	lǜ běn bǐng ān suān	10
 氯苯並噁唑	lǜ běn bìng è zuò	10
 氯苯丙氯酸	lǜ běn bǐng lǜ suān	10
-氯苯並咪唑	lǜ běn bìng mī zuò	10
-氯苯並噻唑	lǜ běn bìng sāi zuò	10
+氯苯并咪唑	lǜ běn bìng mī zuò	10
+氯苯并噻唑	lǜ běn bìng sāi zuò	10
 氯苯基苯酚	lǜ běn jī běn fēn	10
 氯苯甲酰胺	lǜ běn jiǎ xiān àn	10
 氯苯甲酰基	lǜ běn jiǎ xiān jī	10
@@ -16599,12 +16599,12 @@ sort: by_weight
 氯苯異丙胺	lǜ běn yì bǐng àn	10
 氯苄基吡啶	lǜ biàn jī bǐ dìng	10
 氯丙嘧啶酸	lǜ bǐng mì dìng suān	10
-氯丙酸睾酮	lǜ bǐng suān gāo tóng	10
+氯丙酸睪酮	lǜ bǐng suān gāo tóng	10
 氯丙酸甲酯	lǜ bǐng suān jiǎ zhǐ	10
 氯丙酸乙酯	lǜ bǐng suān yǐ zhǐ	10
 綠春酸腳桿	lǜ chūn suān jiǎo gǎn	10
 氯醋甲膽鹼	lǜ cù jiǎ dǎn jiǎn	10
-氯醋酸睾酮	lǜ cù suān gāo tóng	10
+氯醋酸睪酮	lǜ cù suān gāo tóng	10
 氯達香豆素	lǜ dá xiāng dòu sù	10
 氯代苯丙酮	lǜ dài běn bǐng tóng	10
 氯代苯乙酮	lǜ dài běn yǐ tóng	10
@@ -16693,7 +16693,7 @@ sort: by_weight
 氯茴香硫醚	lǜ huí xiāng liú mí	10
 氯己啶溶液	lǜ jǐ dìng róng yè	10
 氯己定溶液	lǜ jǐ dìng róng yè	10
-氯己酸睾酮	lǜ jǐ suān gāo tóng	10
+氯己酸睪酮	lǜ jǐ suān gāo tóng	10
 氯甲氮丙啶	lǜ jiǎ dàn bǐng dìng	10
 氯甲基苯胺	lǜ jiǎ jī běn àn	10
 氯甲基苯酚	lǜ jiǎ jī běn fēn	10
@@ -16916,7 +16916,7 @@ sort: by_weight
 鈮的同位素	ní de tóng wèi sù	10
 逆態脂肪酸	nì tài zhī fáng suān	10
 擬氧族元素	nǐ yǎng zú yuán sù	10
-粘着斑蛋白	nián zhuó bān dàn bái	10
+粘著斑蛋白	nián zhuó bān dàn bái	10
 尿草酸測定	niào cǎo suān cè dìng	10
 鳥苷單磷酸	niǎo gān dān lín suān	10
 尿苷單磷酸	niào gān dān lín suān	10
@@ -17026,7 +17026,7 @@ sort: by_weight
 鐠的同位素	pǔ de tóng wèi sù	10
 鏷的同位素	pú de tóng wèi sù	10
 葡甘露聚糖	pú gān lù jù táng	10
-普拉睾酮鈉	pǔ lā gāo tóng nà	10
+普拉睪酮鈉	pǔ lā gāo tóng nà	10
 撲姆酸羥嗪	pū mǔ suān qiǎng qín	10
 匍生溝酸漿	pú shēng gōu suān jiāng	10
 葡糖醛酸鈉	pú táng quán suān nà	10
@@ -17045,7 +17045,7 @@ sort: by_weight
 七甲基壬烷	qī jiǎ jī rén wán	10
 芪類化合物	qí lèi huà hé wù	10
 七硫化二錸	qī liú huà èr lái	10
-啓普發生器	qǐ pǔ fā shēng qì	10
+啟普發生器	qǐ pǔ fā shēng qì	10
 七羥基黃酮	qī qiǎng jī huáng tóng	10
 七羥基辛醛	qī qiǎng jī xīn quán	10
 七水硫酸鈷	qī shuǐ liú suān gǔ	12
@@ -17760,7 +17760,7 @@ sort: by_weight
 十溴二苯醚	shí xiù èr běn mí	10
 十溴聯苯醚	shí xiù lián běn mí	10
 十氧化四磷	shí yǎng huà sì lín	10
-十一酸睾酮	shí yī suān gāo tóng	10
+十一酸睪酮	shí yī suān gāo tóng	10
 十一酸甲酯	shí yī suān jiǎ zhǐ	10
 十一碳二烯	shí yī tàn èr xī	10
 十一碳烯醛	shí yī tàn xī quán	10
@@ -18289,7 +18289,7 @@ sort: by_weight
 土荊皮乙酸	tǔ jīng pí yǐ suān	10
 土木香內酯	tǔ mù xiāng nèi zhǐ	10
 推電子基團	tuī diàn zǐ jī tuán	10
-托拜厄斯酸	tuō bài è sī suān	10
+託拜厄斯酸	tuō bài è sī suān	10
 脫氮鳥嘌呤	tuō dàn niǎo piào lìng	10
 脫硫醇裝置	tuō liú chún zhuāng zhì	10
 脫硫桿菌目	tuō liú gǎn jūn mù	10
@@ -18376,7 +18376,7 @@ sort: by_weight
 無機礦物質	wú jī kuàng wù zhì	10
 戊基肉桂醛	wù jī ròu guì quán	10
 無機殺蟲劑	wú jī shā chóng jì	10
-無機污染物	wú jī wū rǎn wù	10
+無機汙染物	wú jī wū rǎn wù	10
 無機性粉塵	wú jī xìng fěn chén	10
 無機絮凝劑	wú jī xù níng jì	10
 鎢極氬弧焊	wū jí yà hú hàn	10
@@ -18413,7 +18413,7 @@ sort: by_weight
 無水丁酸鈉	wú shuǐ dīng suān nà	10
 無水鉻酸鈣	wú shuǐ gè suān gài	10
 無水鉻酸鈉	wú shuǐ gè suān nà	10
-無水谷氨酸	wú shuǐ gǔ ān suān	10
+無水穀氨酸	wú shuǐ gǔ ān suān	10
 無水磷酸鋰	wú shuǐ lín suān lǐ	10
 無水磷酸鎂	wú shuǐ lín suān měi	10
 無水磷酸鈉	wú shuǐ lín suān nà	10
@@ -18865,7 +18865,7 @@ sort: by_weight
 亞硫酸鈾酰	yà liú suān yóu xiān	10
 亞硫酰二氯	yà liú xiān èr lǜ	10
 亞麻酸甲酯	yà má suān jiǎ zhǐ	10
-壓敏粘着劑	yā mǐn nián zhuó jì	10
+壓敏粘著劑	yā mǐn nián zhuó jì	10
 亞砷酸氫銅	yà shēn suān qīng tóng	12
 牙酸蝕病案	yá suān shí bìng àn	10
 亞鐵氰化銨	yà tiě qíng huà ǎn	10
@@ -18940,7 +18940,7 @@ sort: by_weight
 鹽酸吡哆胺	yán suān bǐ duō àn	10
 鹽酸吡多胺	yán suān bǐ duō àn	10
 鹽酸吡哆辛	yán suān bǐ duō xīn	10
-鹽酸比生羣	yán suān bǐ shēng qún	10
+鹽酸比生群	yán suān bǐ shēng qún	10
 鹽酸苄達明	yán suān biàn dá míng	10
 鹽酸苄嗎啡	yán suān biàn mǎ fēi	10
 鹽酸苄絲肼	yán suān biàn sī jǐng	10
@@ -19210,7 +19210,7 @@ sort: by_weight
 乙基麥芽醇	yǐ jī mài yá chún	10
 乙基麥芽酚	yǐ jī mài yá fēn	10
 乙基叔丁苯	yǐ jī shū dīng běn	10
-異己酸睾酮	yì jǐ suān gāo tóng	10
+異己酸睪酮	yì jǐ suān gāo tóng	10
 乙基纖維素	yǐ jī xiān wéi sù	10
 乙基香蘭素	yǐ jī xiāng lán sù	10
 乙基硝基苯	yǐ jī xiāo jī běn	10
@@ -19356,7 +19356,7 @@ sort: by_weight
 異戊間二烯	yì wù jiān èr xī	12
 異戊酸苄酯	yì wù suān biàn zhǐ	10
 異戊酸丁酯	yì wù suān dīng zhǐ	10
-異戊酸睾酮	yì wù suān gāo tóng	10
+異戊酸睪酮	yì wù suān gāo tóng	10
 異戊酸乙酯	yì wù suān yǐ zhǐ	10
 乙醯丙酮銅	yǐ xī bǐng tóng tóng	10
 乙醯達馬松	yǐ xī dá mǎ sōng	10
@@ -19626,7 +19626,7 @@ sort: by_weight
 月桂酸乙酯	yuè guì suān yǐ zhǐ	10
 雲南蘇木素	yún nán sū mù sù	10
 孕諾二烯醇	yùn nuò èr xī chún	10
-芸薹素內酯	yún tái sù nèi zhǐ	10
+蕓薹素內酯	yún tái sù nèi zhǐ	10
 孕酮陰道環	yùn tóng yīn dào huán	10
 雜硫銀鐵礦	zá liú yín tiě kuàng	10
 雜硫銀銅礦	zá liú yín tóng kuàng	10
@@ -19802,8 +19802,8 @@ sort: by_weight
 氨苯喋啶試驗	ān běn dié dìng shì yàn	10
 氨吡酮氨力農	ān bǐ tóng ān lì nóng	10
 氨酚咖黃烷胺	ān fēn kā huáng wán àn	10
-氨酚氯雷僞麻	ān fēn lǜ léi wěi má	10
-氨酚氯汀僞麻	ān fēn lǜ tīng wěi má	10
+氨酚氯雷偽麻	ān fēn lǜ léi wěi má	10
+氨酚氯汀偽麻	ān fēn lǜ tīng wěi má	10
 氨酚烷胺咖敏	ān fēn wán àn kā mǐn	10
 氨酚烷胺那敏	ān fēn wán àn nà mǐn	10
 氨酚偽麻氯汀	ān fēn wěi má lǜ tīng	10
@@ -19812,9 +19812,9 @@ sort: by_weight
 氨基安替比林	ān jī ān tì bǐ lín	10
 氨基巴比土酸	ān jī bā bǐ tǔ suān	10
 氨基巴比妥酸	ān jī bā bǐ tuǒ suān	10
-氨基苯並咪唑	ān jī běn bìng mī zuò	10
+氨基苯并咪唑	ān jī běn bìng mī zuò	10
 氨基苯丙噻唑	ān jī běn bǐng sāi zuò	10
-氨基苯並噻唑	ān jī běn bìng sāi zuò	10
+氨基苯并噻唑	ān jī běn bìng sāi zuò	10
 氨基苯二酰肼	ān jī běn èr xiān jǐng	10
 氨基苯基乙酸	ān jī běn jī yǐ suān	10
 氨基苯甲酸鉀	ān jī běn jiǎ suān jiǎ	10
@@ -20085,8 +20085,8 @@ sort: by_weight
 苯基氨基丁酸	běn jī ān jī dīng suān	10
 苯基氨基四唑	běn jī ān jī sì zuò	10
 苯基巴比妥酸	běn jī bā bǐ tuǒ suān	10
-苯基苯並咪唑	běn jī běn bìng mī zuò	10
-苯基苯並噻唑	běn jī běn bìng sāi zuò	10
+苯基苯并咪唑	běn jī běn bìng mī zuò	10
+苯基苯并噻唑	běn jī běn bìng sāi zuò	10
 苯基吡咯二酮	běn jī bǐ gē èr tóng	10
 苯基丙二酰胺	běn jī bǐng èr xiān àn	10
 苯基丙酸丙酯	běn jī bǐng suān bǐng zhǐ	10
@@ -20095,7 +20095,7 @@ sort: by_weight
 苯基丙酮鈉鹽	běn jī bǐng tóng nà yán	10
 苯基丙酮酸鈉	běn jī bǐng tóng suān nà	10
 苯基丙稀酸酯	běn jī bǐng xī suān zhǐ	10
-苯基惡唑烷酮	běn jī è zuò wán tóng	10
+苯基噁唑烷酮	běn jī è zuò wán tóng	10
 苯基二苯甲醇	běn jī èr běn jiǎ chún	10
 苯基二苯甲酮	běn jī èr běn jiǎ tóng	10
 苯基二氯化膦	běn jī èr lǜ huà lìn	10
@@ -20167,7 +20167,7 @@ sort: by_weight
 苯乙胺鹽酸鹽	běn yǐ àn yán suān yán	10
 苯乙基環己醇	běn yǐ jī huán jǐ chún	10
 苯異奎寧二酮	běn yì kuí níng èr tóng	10
-苯乙酸睾丸素	běn yǐ suān gāo wán sù	10
+苯乙酸睪丸素	běn yǐ suān gāo wán sù	10
 苯乙酸異丁酯	běn yǐ suān yì dīng zhǐ	10
 苯乙烯磺酸鈉	běn yǐ xī huáng suān nà	10
 苯扎氯銨溶液	běn zhā lǜ ǎn róng yè	10
@@ -20213,7 +20213,7 @@ sort: by_weight
 苄基苯并咪唑	biàn jī běn bìng mī zuò	10
 苄基丙烯酸酯	biàn jī bǐng xī suān zhǐ	10
 苄基疊氮化物	biàn jī dié dàn huà wù	10
-苄基惡唑烷酮	biàn jī è zuò wán tóng	10
+苄基噁唑烷酮	biàn jī è zuò wán tóng	10
 苄基二甲基胺	biàn jī èr jiǎ jī àn	10
 苄基甲基甲酮	biàn jī jiǎ jī jiǎ tóng	10
 苄基硫尿嘧啶	biàn jī liú niào mì dìng	10
@@ -20233,7 +20233,7 @@ sort: by_weight
 表山芝烯二醇	biǎo shān zhī xī èr chún	10
 表山芝烯三醇	biǎo shān zhī xī sān chún	10
 表檀香花萜烯	biǎo tán xiāng huā tiē xī	10
-表芸薹素內酯	biǎo yún tái sù nèi zhǐ	10
+表蕓薹素內酯	biǎo yún tái sù nèi zhǐ	10
 標準參考物質	biāo zhǔn cān kǎo wù zhì	10
 標準電極電勢	biāo zhǔn diàn jí diàn shì	10
 標準電極電位	biāo zhǔn diàn jí diàn wèi	10
@@ -20286,16 +20286,16 @@ sort: by_weight
 丙酸氟替卡松	bǐng suān fú tì kǎ sōng	10
 丙酸己烷雌酚	bǐng suān jǐ wán cí fēn	10
 丙酸己烯雌酚	bǐng suān jǐ xī cí fēn	10
-丙酸甲氫睾酮	bǐng suān jiǎ qīng gāo tóng	10
+丙酸甲氫睪酮	bǐng suān jiǎ qīng gāo tóng	10
 丙酸交沙黴素	bǐng suān jiāo shā méi sù	10
 丙酸滷倍他索	bǐng suān lǔ bèi tā suǒ	10
 丙酸羅沙米星	bǐng suān luó shā mǐ xīng	10
 丙酸氯倍他素	bǐng suān lǜ bèi tā sù	10
 丙酸氯倍他索	bǐng suān lǜ bèi tā suǒ	10
 丙酸氯氟美松	bǐng suān lǜ fú měi sōng	10
-丙酸氯睾丸素	bǐng suān lǜ gāo wán sù	10
+丙酸氯睪丸素	bǐng suān lǜ gāo wán sù	10
 丙酸曲他雄酮	bǐng suān qǔ tā xióng tóng	10
-丙酸雙氫睾酮	bǐng suān shuāng qīng gāo tóng	10
+丙酸雙氫睪酮	bǐng suān shuāng qīng gāo tóng	10
 丙酮標準溶液	bǐng tóng biāo zhǔn róng yè	10
 丙酮丁醇發酵	bǐng tóng dīng chún fā jiào	10
 丙酮丁醇梭菌	bǐng tóng dīng chún suō jūn	10
@@ -20350,7 +20350,7 @@ sort: by_weight
 布侖司維克藍	bù lún sī wéi kè lán	10
 布洛酸鹼理論	bù luò suān jiǎn lǐ lùn	10
 不耐熱糖蛋白	bú nài rè táng dàn bái	10
-不溶性多價皁	bù róng xìng duō jià zào	10
+不溶性多價皂	bù róng xìng duō jià zào	10
 不穩定化合物	bù wěn dìng huà hé wù	10
 不穩定氫化物	bù wěn dìng qīng huà wù	10
 不穩定性核素	bù wěn dìng xìng hé sù	10
@@ -20379,7 +20379,7 @@ sort: by_weight
 常壓重餾分油	cháng yā zhòng liú fèn yóu	12
 長枝黃花內酯	cháng zhī huáng huā nèi zhǐ	10
 超磁性氧化鐵	chāo cí xìng yǎng huà tiě	10
-沈澱二氧化硅	chén diàn èr yǎng huà guī	12
+沉澱二氧化硅	chén diàn èr yǎng huà guī	12
 成化二甲進士	chéng huà èr jiǎ jìn shì	10
 成膜型緩蝕劑	chéng mó xíng huǎn shí jì	12
 橙皮素葡萄糖	chéng pí sù pú tao táng	10
@@ -20449,7 +20449,7 @@ sort: by_weight
 醋酸甲萘氫醌	cù suān jiǎ nài qīng kūn	10
 醋酸甲潑尼龍	cù suān jiǎ pō ní lóng	10
 醋酸甲羥孕酮	cù suān jiǎ qiǎng yùn tóng	10
-醋酸甲氫睾酮	cù suān jiǎ qīng gāo tóng	10
+醋酸甲氫睪酮	cù suān jiǎ qīng gāo tóng	10
 醋酸卡泊芬淨	cù suān kǎ pō fēn jìng	10
 醋酸亮丙瑞林	cù suān liàng bǐng ruì lín	10
 醋酸鄰雌二醇	cù suān lín cí èr chún	10
@@ -20527,7 +20527,7 @@ sort: by_weight
 氮氫硼化合物	dàn qīng péng huà hé wù	10
 丹參多酚酸鹽	dān shēn duō fēn suān yán	10
 丹參酮磺酸鈉	dān shēn tóng huáng suān nà	10
-單水氫氧化裏	dān shuǐ qīng yǎng huà lǐ	10
+單水氫氧化裡	dān shuǐ qīng yǎng huà lǐ	10
 單水氫氧化鋰	dān shuǐ qīng yǎng huà lǐ	10
 膽酸鈉片糖衣	dǎn suān nà piàn táng yī	10
 單糖基環糊精	dān táng jī huán hú jīng	10
@@ -20540,7 +20540,7 @@ sort: by_weight
 氮異丙基苯胺	dàn yì bǐng jī běn àn	10
 氮乙酰賴氨酸	dàn yǐ xiān lài ān suān	10
 單引發終止劑	dān yǐn fā zhōng zhǐ jì	10
-氮雜苯並三唑	dàn zá běn bìng sān zuò	10
+氮雜苯并三唑	dàn zá běn bìng sān zuò	10
 氮雜環丁二烯	dàn zá huán dīng èr xī	10
 氮雜環庚三烯	dàn zá huán gēng sān xī	10
 氮雜環壬四烯	dàn zá huán rén sì xī	10
@@ -20584,7 +20584,7 @@ sort: by_weight
 低硫船燃市場	dī liú chuán rán shì chǎng	10
 滌綸聚酯纖維	dí lún jù zhǐ xiān wéi	10
 低密度聚乙烯	dī mì dù jù yǐ xī	12
-低鈉低氯血症	dī nà dī lǜ xuè zhèng	10
+低鈉低氯血癥	dī nà dī lǜ xuè zhèng	10
 低熔冰鹽合晶	dī róng bīng yán hé jīng	12
 低熔冰鹽結晶	dī róng bīng yán jié jīng	10
 地三鮮與酸奶	dì sān xiān yǔ suān nǎi	10
@@ -20670,7 +20670,7 @@ sort: by_weight
 丁溴東莨菪鹼	dīng xiù dōng làng dàng jiǎn	10
 動力精核糖苷	dòng lì jīng hé táng gān	10
 動脈血酮體比	dòng mài xuè tóng tǐ bǐ	10
-杜裏龍高硅鋼	dù lǐ lóng gāo guī gāng	10
+杜裡龍高硅鋼	dù lǐ lóng gāo guī gāng	10
 毒毛旋花子苷	dú máo xuán huā zi gān	10
 毒毛旋花子素	dú máo xuán huā zi sù	10
 毒傘肽類毒素	dú sǎn tài lèi dú sù	10
@@ -20833,7 +20833,7 @@ sort: by_weight
 多孔硅珠烷基	duō kǒng guī zhū wán jī	10
 多硫化銨溶液	duō liú huà ǎn róng yè	10
 多氯聯苯事件	duō lǜ lián běn shì jiàn	10
-多氯聯苯污染	duō lǜ lián běn wū rǎn	10
+多氯聯苯汙染	duō lǜ lián běn wū rǎn	10
 多皮孔酸藤子	duō pí kǒng suān téng zi	10
 多羥基丁酸鹽	duō qiǎng jī dīng suān yán	10
 多索茶鹼凍乾	duō suǒ chá jiǎn dòng gān	10
@@ -21497,7 +21497,7 @@ sort: by_weight
 反己烯醋酸鹽	fǎn jǐ xī cù suān yán	10
 泛解酰丙氨酸	fàn jiě xiān bǐng ān suān	10
 反頻哪酮重排	fǎn pín nǎ tóng chóng pái	10
-反平行摺疊鏈	fǎn píng xíng zhé dié liàn	10
+反平行折疊鏈	fǎn píng xíng zhé dié liàn	10
 反羥苯環己酸	fǎn qiǎng běn huán jǐ suān	10
 反氫的同位素	fǎn qīng de tóng wèi sù	10
 反十八碳烯酸	fǎn shí bā tàn xī suān	10
@@ -21756,13 +21756,13 @@ sort: by_weight
 高密度聚乙烯	gāo mì dù jù yǐ xī	10
 高鳥胺酸血癥	gāo niǎo àn suān xuè zhèng	10
 高檸檬酸合酶	gāo níng méng suān hé méi	10
-高哌啶酸血症	gāo pài dìng suān xuè zhèng	10
+高哌啶酸血癥	gāo pài dìng suān xuè zhèng	10
 高脯氨酸血癥	gāo pú ān suān xuè zhèng	10
 高醛固酮血癥	gāo quán gù tóng xuè zhèng	10
 高三尖杉酯鹼	gāo sān jiān shān zhǐ jiǎn	10
 高鐵肌紅蛋白	gāo tiě jī hóng dàn bái	10
-睾丸素脫氫酶	gāo wán sù tuō qīng méi	10
-睾丸酮脫氫酶	gāo wán tóng tuō qīng méi	10
+睪丸素脫氫酶	gāo wán sù tuō qīng méi	10
+睪丸酮脫氫酶	gāo wán tóng tuō qīng méi	10
 高溫膠剝離劑	gāo wēn jiāo bō lí jì	10
 高吸水性樹脂	gāo xī shuǐ xìng shù zhī	10
 高效氯氰菊酯	gāo xiào lǜ qíng jú zhǐ	10
@@ -21887,12 +21887,12 @@ sort: by_weight
 谷氨酸去氫酶	gǔ ān suān qù qīng méi	10
 谷氨酸脫氫酶	gǔ ān suān tuō qīng méi	10
 谷氨酸脫羧酶	gǔ ān suān tuō suō méi	10
-穀氨酸鹽酸鹽	gǔ ān suān yán suān yán	10
+谷氨酸鹽酸鹽	gǔ ān suān yán suān yán	10
 谷氨酸氧化酶	gǔ ān suān yǎng huà méi	10
 谷氨酸一鈉鹽	gǔ ān suān yī nà yán	10
 谷氨酸轉肽酶	gǔ ān suān zhuǎn tài méi	10
-谷氨醯水解酶	gǔ ān xī shuǐ jiě méi	10
-谷氨醯轉肽酶	gǔ ān xī zhuǎn tài méi	10
+穀氨醯水解酶	gǔ ān xī shuǐ jiě méi	10
+穀氨醯轉肽酶	gǔ ān xī zhuǎn tài méi	10
 穀氨酰氨基酸	gǔ ān xiān ān jī suān	10
 穀氨酰丙氨酸	gǔ ān xiān bǐng ān suān	10
 穀氨酰甘氨酸	gǔ ān xiān gān ān suān	10
@@ -22240,7 +22240,7 @@ sort: by_weight
 紅素氧還蛋白	hóng sù yǎng hái dàn bái	10
 紅細胞生成素	hóng xì bāo shēng chéng sù	10
 紅血球的大小	hóng xuè qiú de dà xiǎo	10
-後發性白內障	hòu fā xìng bái nèi zhàng	10
+後髮性白內障	hòu fā xìng bái nèi zhàng	10
 後房型軟晶體	hòu fáng xíng ruǎn jīng tǐ	10
 後房型硬晶體	hòu fáng xíng yìng jīng tǐ	10
 喉後天性缺失	hóu hòu tiān xìng quē shī	10
@@ -22361,7 +22361,7 @@ sort: by_weight
 環己基片吶酯	huán jǐ jī piàn nà zhǐ	10
 環己基溴甲烷	huán jǐ jī xiù jiǎ wán	12
 環己基異丁醇	huán jǐ jī yì dīng chún	10
-環己甲酸睾酮	huán jǐ jiǎ suān gāo tóng	10
+環己甲酸睪酮	huán jǐ jiǎ suān gāo tóng	10
 環己甲酸諾龍	huán jǐ jiǎ suān nuò lóng	10
 環己三酮三肟	huán jǐ sān tóng sān wò	10
 環己烷二甲醇	huán jǐ wán èr jiǎ chún	10
@@ -22383,7 +22383,7 @@ sort: by_weight
 環鳥苷酸腺苷	huán niǎo gān suān xiàn gān	10
 換氣功能障礙	huàn qì gōng néng zhàng ài	10
 換氣灌注比率	huàn qì guàn zhù bǐ lǜ	10
-患上老年癡呆	huàn shàng lǎo nián chī dāi	10
+患上老年痴呆	huàn shàng lǎo nián chī dāi	10
 環十八烷九烯	huán shí bā wán jiǔ xī	10
 環十二碳三烯	huán shí èr tàn sān xī	10
 環樞椎半脫位	huán shū chuí bàn tuō wèi	10
@@ -22391,7 +22391,7 @@ sort: by_weight
 寰樞外側關節	huán shū wài cè guān jié	10
 寰樞正中關節	huán shū zhèng zhōng guān jié	10
 環絲氨酸右旋	huán sī ān suān yòu xuán	10
-環戊丙酸睾酮	huán wù bǐng suān gāo tóng	10
+環戊丙酸睪酮	huán wù bǐng suān gāo tóng	10
 環戊丙酸諾龍	huán wù bǐng suān nuò lóng	10
 環戊二烯合鈉	huán wù èr xī hé nà	12
 環戊二烯化鈉	huán wù èr xī huà nà	10
@@ -22507,7 +22507,7 @@ sort: by_weight
 活性藥物組分	huó xìng yào wù zǔ fèn	10
 火焰原子吸收	huǒ yàn yuán zǐ xī shōu	10
 吉布斯自由能	jí bù sī zì yóu néng	12
-棘層鬆解細胞	jí céng sōng jiě xì bāo	10
+棘層松解細胞	jí céng sōng jiě xì bāo	10
 肌醇單磷酸酶	jī chún dān lín suān méi	10
 肌醇磷酸合酶	jī chún lín suān hé méi	10
 肌醇六磷酸酶	jī chún liù lín suān méi	10
@@ -22525,7 +22525,7 @@ sort: by_weight
 己二烯酞酸酯	jǐ èr xī tài suān zhǐ	10
 繼發細菌感染	jì fā xì jūn gǎn rǎn	10
 繼發性白內障	jì fā xìng bái nèi zhàng	10
-繼發型肺結核	jì fà xíng fèi jié hé	10
+繼髮型肺結核	jì fà xíng fèi jié hé	10
 繼發性高血壓	jì fā xìng gāo xuè yā	10
 繼發性巨結腸	jì fā xìng jù jié cháng	10
 繼發性腦積水	jì fā xìng nǎo jī shuǐ	10
@@ -22709,10 +22709,10 @@ sort: by_weight
 甲基苯巴比妥	jiǎ jī běn bā bǐ tuǒ	10
 甲基苯丙氨酸	jiǎ jī běn bǐng ān suān	10
 甲基苯並噁唑	jiǎ jī běn bìng è zuò	10
-甲基苯並呋喃	jiǎ jī běn bìng fū nán	10
-甲基苯並咪唑	jiǎ jī běn bìng mī zuò	10
-甲基苯並噻唑	jiǎ jī běn bìng sāi zuò	10
-甲基苯並三唑	jiǎ jī běn bìng sān zuò	10
+甲基苯并呋喃	jiǎ jī běn bìng fū nán	10
+甲基苯并咪唑	jiǎ jī běn bìng mī zuò	10
+甲基苯并噻唑	jiǎ jī běn bìng sāi zuò	10
+甲基苯并三唑	jiǎ jī běn bìng sān zuò	10
 甲基苯基吡啶	jiǎ jī běn jī bǐ dìng	10
 甲基苯基丙胺	jiǎ jī běn jī bǐng àn	10
 甲基苯基丙酸	jiǎ jī běn jī bǐng suān	10
@@ -22721,7 +22721,7 @@ sort: by_weight
 甲基苯乙妥因	jiǎ jī běn yǐ tuǒ yīn	10
 甲基苯乙妥英	jiǎ jī běn yǐ tuǒ yīng	10
 甲基吡啶烷酮	jiǎ jī bǐ dìng wán tóng	10
-甲基吡啶鎓鹽	jiǎ jī bǐ dìng wēng yán	10
+甲基吡啶𬭩鹽	jiǎ jī bǐ dìng wēng yán	10
 甲基吡咯烷酮	jiǎ jī bǐ gē wán tóng	10
 甲基吡咯乙腈	jiǎ jī bǐ gē yǐ jīng	10
 甲基吡喃葡糖	jiǎ jī bǐ nán pú táng	10
@@ -22810,12 +22810,12 @@ sort: by_weight
 甲基羥基丙腈	jiǎ jī qiǎng jī bǐng jīng	10
 甲基羥基丁酸	jiǎ jī qiǎng jī dīng suān	10
 甲基羥基萘醌	jiǎ jī qiǎng jī nài kūn	10
-甲基慶大黴素	jiǎ jī qìng dà méi sù	10
+甲基慶大霉素	jiǎ jī qìng dà méi sù	10
 甲基氰基吡咯	jiǎ jī qíng jī bǐ gē	10
 甲基氫氧化銨	jiǎ jī qīng yǎng huà ǎn	10
 甲基巰基咪唑	jiǎ jī qiú jī mī zuò	10
 甲基巰基嘌呤	jiǎ jī qiú jī piào lìng	10
-甲基去甲睾酮	jiǎ jī qù jiǎ gāo tóng	10
+甲基去甲睪酮	jiǎ jī qù jiǎ gāo tóng	10
 甲基噻唑羧酸	jiǎ jī sāi zuò suō suān	10
 甲基噻唑乙醇	jiǎ jī sāi zuò yǐ chún	10
 甲基噻唑乙酸	jiǎ jī sāi zuò yǐ suān	10
@@ -22883,7 +22883,7 @@ sort: by_weight
 甲基仲丁基醚	jiǎ jī zhòng dīng jī mí	10
 甲基豬毛菜酚	jiǎ jī zhū máo cài fēn	10
 甲基轉移酶類	jiǎ jī zhuǎn yí méi lèi	10
-甲基紫蘇黴素	jiǎ jī zǐ sū méi sù	10
+甲基紫蘇霉素	jiǎ jī zǐ sū méi sù	10
 佳靜安定中毒	jiā jìng ān dìng zhòng dú	10
 甲膦酸三乙酯	jiǎ lìn suān sān yǐ zhǐ	10
 甲硫氨基酸碸	jiǎ liú ān jī suān fēng	10
@@ -22910,7 +22910,7 @@ sort: by_weight
 甲哨唑氯乙定	jiǎ shào zuò lǜ yǐ dìng	10
 甲四氫罌粟鹼	jiǎ sì qīng yīng sù jiǎn	10
 甲酸里哪醇酯	jiǎ suān lǐ nǎ chún zhǐ	10
-甲酸雙氫睾酮	jiǎ suān shuāng qīng gāo tóng	10
+甲酸雙氫睪酮	jiǎ suān shuāng qīng gāo tóng	10
 甲酸硝基苯酯	jiǎ suān xiāo jī běn zhǐ	10
 甲胎蛋白測定	jiǎ tāi dàn bái cè dìng	10
 甲胎蛋白異常	jiǎ tāi dàn bái yì cháng	10
@@ -23102,7 +23102,7 @@ sort: by_weight
 降低總膽固醇	jiàng dī zǒng dǎn gù chún	10
 交叉配血試驗	jiāo chā pèi xuè shì yàn	10
 交叉偏側萎縮	jiāo chā piān cè wěi suō	10
-焦穀氨酸肽酶	jiāo gǔ ān suān tài méi	10
+焦谷氨酸肽酶	jiāo gǔ ān suān tài méi	10
 焦化汽油加氫	jiāo huà qì yóu jiā qīng	10
 交界性青光眼	jiāo jiè xìng qīng guāng yǎn	10
 焦磷酸硫胺素	jiāo lín suān liú àn sù	10
@@ -23278,7 +23278,7 @@ sort: by_weight
 精子冷凍技術	jīng zǐ lěng dòng jì shù	10
 精子質量下降	jīng zǐ zhì liàng xià jiàng	10
 九氟丁磺酸根	jiǔ fú dīng huáng suān gēn	10
-酒積五更泄瀉	jiǔ jī wǔ gēng xiè xiè	10
+酒積五更洩瀉	jiǔ jī wǔ gēng xiè xiè	10
 酒精含量測試	jiǔ jīng hán liàng cè shì	10
 酒精中毒昏迷	jiǔ jīng zhòng dú hūn mí	10
 九氫合錸酸鉀	jiǔ qīng hé lái suān jiǎ	10
@@ -23512,7 +23512,7 @@ sort: by_weight
 抗氧劑防老劑	kàng yǎng jì fáng lǎo jì	10
 抗原呈遞細胞	kàng yuán chéng dì xì bāo	10
 抗原提呈細胞	kàng yuán tí chéng xì bāo	10
-抗着絲點抗體	kàng zhe sī diǎn kàng tǐ	10
+抗著絲點抗體	kàng zhe sī diǎn kàng tǐ	10
 考達二氏指數	kǎo dá èr shì zhǐ shù	10
 考莫二氏分類	kǎo mò èr shì fēn lèi	10
 考斯二氏試驗	kǎo sī èr shì shì yàn	10
@@ -23527,7 +23527,7 @@ sort: by_weight
 克伯二氏頭燈	kè bó èr shì tóu dēng	10
 克痤隱酮凝膠	kè cuó yǐn tóng níng jiāo	10
 克痤隱酮乳膏	kè cuó yǐn tóng rǔ gāo	10
-克代二氏麻痹	kè dài èr shì má bì	10
+克代二氏麻痺	kè dài èr shì má bì	10
 克分子磁化率	kè fēn zǐ cí huà lǜ	10
 克分子電導率	kè fēn zǐ diàn dǎo lǜ	10
 克分子旋光度	kè fēn zǐ xuán guāng dù	10
@@ -23628,7 +23628,7 @@ sort: by_weight
 庫爾提斯反應	kù ěr tí sī fǎn yìng	10
 庫爾提斯換位	kù ěr tí sī huàn wèi	10
 庫金二氏呼吸	kù jīn èr shì hū xī	10
-庫蘭二氏麻痹	kù lán èr shì má bì	10
+庫蘭二氏麻痺	kù lán èr shì má bì	10
 庫羅二氏潰瘍	kù luó èr shì kuì yáng	10
 庫米二氏試驗	kù mǐ èr shì shì yàn	10
 苦醛腐蝕溶液	kǔ quán fǔ shí róng yè	10
@@ -23654,7 +23654,7 @@ sort: by_weight
 眶下間隙感染	kuàng xià jiàn xì gǎn rǎn	10
 礦巖氧化自燃	kuàng yán yǎng huà zì rán	10
 礦用聚乙烯管	kuàng yòng jù yǐ xī guǎn	10
-眶周色素沉着	kuàng zhōu sè sù chén zhuó	10
+眶周色素沉著	kuàng zhōu sè sù chén zhuó	10
 喹惡啉氧化物	kuí è lín yǎng huà wù	10
 喹啉甲酸乙酯	kuí lín jiǎ suān yǐ zhǐ	10
 潰瘍分枝桿菌	kuì yáng fēn zhī gǎn jūn	10
@@ -23711,7 +23711,7 @@ sort: by_weight
 酪氨酸血癥型	lào ān suān xuè zhèng xíng	10
 酪氨酰合成酶	lào ān xiān hé chéng méi	10
 勞格二氏三角	láo gé èr shì sān jiǎo	10
-勞裏二氏侏儒	láo lǐ èr shì zhū rú	10
+勞裡二氏侏儒	láo lǐ èr shì zhū rú	10
 勞里酸鹼理論	láo lǐ suān jiǎn lǐ lùn	10
 勞力型心絞痛	láo lì xíng xīn jiǎo tòng	10
 老年骨質疏鬆	lǎo nián gǔ zhì shū sōng	10
@@ -23761,7 +23761,7 @@ sort: by_weight
 累特二氏症狀	lèi tè èr shì zhèng zhuàng	10
 雷特氏症候群	léi tè shì zhèng hòu qún	10
 肋頭輻狀韌帶	lèi tóu fú zhuàng rèn dài	10
-淚腺排泄小管	lèi xiàn pái xiè xiǎo guǎn	10
+淚腺排洩小管	lèi xiàn pái xiè xiǎo guǎn	10
 類亞類錯牙合	lèi yà lèi cuò yá hé	10
 類陰離子試劑	lèi yīn lí zǐ shì jì	10
 類甾醇異構酶	lèi zāi chún yì gòu méi	10
@@ -23775,10 +23775,10 @@ sort: by_weight
 冷熱診劇烈痛	lěng rè zhěn jù liè tòng	10
 冷熱診無不適	lěng rè zhěn wú bú shì	10
 冷石灰蘇打法	lěng shí huī sū dǎ fǎ	10
-冷心髒麻痹法	lěng xīn zàng má bì fǎ	10
-裏埃二氏溶液	lǐ āi èr shì róng yè	10
+冷心臟麻痺法	lěng xīn zàng má bì fǎ	10
+裡埃二氏溶液	lǐ āi èr shì róng yè	10
 李奧二氏試驗	lǐ ào èr shì shì yàn	10
-裏巴二氏反射	lǐ bā èr shì fǎn shè	10
+裡巴二氏反射	lǐ bā èr shì fǎn shè	10
 李伯二氏反應	lǐ bó èr shì fǎn yìng	10
 李伯二氏試驗	lǐ bó èr shì shì yàn	10
 鋰電池電解液	lǐ diàn chí diàn jiě yè	10
@@ -23797,16 +23797,16 @@ sort: by_weight
 利科二氏骨剪	lì kē èr shì gǔ jiǎn	10
 李臘二氏試驗	lǐ là èr shì shì yàn	10
 鋰鑭鋯氧化物	lǐ lán gào yǎng huà wù	10
-裏利氧化反應	lǐ lì yǎng huà fǎn yìng	10
+裡利氧化反應	lǐ lì yǎng huà fǎn yìng	10
 里路二氏現象	lǐ lù èr shì xiàn xiàng	10
 藜蘆鹼硫酸鹽	lí lú jiǎn liú suān yán	10
 理論塔板高度	lǐ lùn tǎ bǎn gāo dù	12
-裏羅二氏現象	lǐ luó èr shì xiàn xiàng	10
-鋰鈉鉀銣銫鍅	lǐ nà jiǎ rú sè fāng	10
+裡羅二氏現象	lǐ luó èr shì xiàn xiàng	10
+鋰鈉鉀銣銫鈁	lǐ nà jiǎ rú sè fāng	10
 利尿劑脫水劑	lì niào jì tuō shuǐ jì	10
 利尿排鈉激素	lì niào pái nà jī sù	10
 李射二氏反射	lǐ shè èr shì fǎn shè	10
-裏施二氏細胞	lǐ shī èr shì xì bāo	10
+裡施二氏細胞	lǐ shī èr shì xì bāo	10
 麗絲胺玫瑰紅	lì sī àn méi guī hóng	10
 李斯二氏細胞	lǐ sī èr shì xì bāo	10
 李斯曼染色素	lǐ sī màn rǎn sè sù	10
@@ -23816,8 +23816,8 @@ sort: by_weight
 立體易變分子	lì tǐ yì biàn fēn zǐ	10
 立體異構現象	lì tǐ yì gòu xiàn xiàng	10
 裡瓦二氏定律	lǐ wǎ èr shì dìng lǜ	10
-裏沃二氏試驗	lǐ wò èr shì shì yàn	10
-裏沃二氏係數	lǐ wò èr shì xì shù	10
+裡沃二氏試驗	lǐ wò èr shì shì yàn	10
+裡沃二氏係數	lǐ wò èr shì xì shù	10
 礫屑碳酸鹽岩	lì xiè tàn suān yán yán	10
 梨形分餾燒瓶	lí xíng fēn liú shāo píng	12
 梨形分液漏斗	lí xíng fēn yè lòu dǒu	10
@@ -24173,7 +24173,7 @@ sort: by_weight
 硫酸阿波卡韋	liú suān ā bō kǎ wéi	10
 硫酸阿波黴素	liú suān ā bō méi sù	10
 硫酸阿米卡星	liú suān ā mǐ kǎ xīng	12
-硫酸阿奇黴素	liú suān ā qí méi sù	10
+硫酸阿奇霉素	liú suān ā qí méi sù	10
 硫酸阿司米星	liú suān ā sī mǐ xīng	10
 硫酸阿糖黴素	liú suān ā táng méi sù	10
 硫酸奧西那林	liú suān ào xī nà lín	10
@@ -24218,7 +24218,7 @@ sort: by_weight
 硫酸鎳性質表	liú suān niè xìng zhì biǎo	10
 硫酸哌嗪雌酮	liú suān pài qín cí tóng	10
 硫酸培洛黴素	liú suān péi luò méi sù	10
-硫酸慶大黴素	liú suān qìng dà méi sù	10
+硫酸慶大霉素	liú suān qìng dà méi sù	10
 硫酸氫根離子	liú suān qīng gēn lí zǐ	10
 硫酸氫全鈉銨	liú suān qīng quán nà ǎn	10
 硫酸氫小檗鹼	liú suān qīng xiǎo bò jiǎn	10
@@ -24341,7 +24341,7 @@ sort: by_weight
 氯丙酸甲乙酯	lǜ bǐng suān jiǎ yǐ zhǐ	10
 氯丙烯酸甲酯	lǜ bǐng xī suān jiǎ zhǐ	10
 氯測定試劑盒	lǜ cè dìng shì jì hé	10
-氯醋酸睾丸素	lǜ cù suān gāo wán sù	10
+氯醋酸睪丸素	lǜ cù suān gāo wán sù	10
 氯代醋酸丁酯	lǜ dài cù suān dīng zhǐ	10
 氯代癸基吡啶	lǜ dài guǐ jī bǐ dìng	10
 氯代硅烷吡啶	lǜ dài guī wán bǐ dìng	10
@@ -24477,9 +24477,9 @@ sort: by_weight
 氯乙烯性質表	lǜ yǐ xī xìng zhì biǎo	10
 氯正丁酸乙酯	lǜ zhèng dīng suān yǐ zhǐ	12
 呂茲二氏試驗	lǚ zī èr shì shì yàn	10
-麻痹性腸梗阻	má bì xìng cháng gěng zǔ	10
-麻痹性瞼外翻	má bì xìng jiǎn wài fān	10
-麻痹性外斜視	má bì xìng wài xié shì	10
+麻痺性腸梗阻	má bì xìng cháng gěng zǔ	10
+麻痺性瞼外翻	má bì xìng jiǎn wài fān	10
+麻痺性外斜視	má bì xìng wài xié shì	10
 馬達法辛烷值	mǎ dá fǎ xīn wán zhí	12
 馬兜鈴酸事件	mǎ dōu líng suān shì jiàn	10
 嗎啡甲溴化物	mǎ fēi jiǎ xiù huà wù	10
@@ -24597,7 +24597,7 @@ sort: by_weight
 免疫抑制療法	miǎn yì yì zhì liáo fǎ	10
 免疫抑制因子	miǎn yì yì zhì yīn zǐ	10
 免疫抑制治療	miǎn yì yì zhì zhì liáo	10
-免疫抑制作用	miǎn yì yì zhì zuò yòng	10
+免疫抑製作用	miǎn yì yì zhì zuò yòng	10
 免疫印跡分析	miǎn yì yìn jì fēn xī	10
 免疫熒光試驗	miǎn yì yíng guāng shì yàn	10
 免疫組化染色	miǎn yì zǔ huà rǎn sè	10
@@ -24624,7 +24624,7 @@ sort: by_weight
 目常應時而痛	mù cháng yìng shí ér tòng	10
 母兒血型不合	mǔ ér xuè xíng bù hé	10
 木防己苦毒素	mù fáng jǐ kǔ dú sù	10
-木防己裏定鹼	mù fáng jǐ lǐ dìng jiǎn	10
+木防己裡定鹼	mù fáng jǐ lǐ dìng jiǎn	10
 木瓜蛋白酶類	mù guā dàn bái méi lèi	10
 目見黑花飛蠅	mù jiàn hēi huā fēi yíng	10
 牡荊素牡荊苷	mǔ jīng sù mǔ jīng gān	10
@@ -24754,7 +24754,7 @@ sort: by_weight
 黏膜情況良好	nián mó qíng kuàng liáng hǎo	10
 黏膜上皮細胞	nián mó shàng pí xì bāo	10
 黏膜下種植體	nián mó xià zhǒng zhí tǐ	10
-黏液囊鈣沉着	nián yè náng gài chén zhuó	10
+黏液囊鈣沉著	nián yè náng gài chén zhuó	10
 念珠菌性擦爛	niàn zhū jūn xìng cā làn	10
 念珠狀紅苔蘚	niàn zhū zhuàng hóng tái xiǎn	10
 鳥氨酸醋酸鹽	niǎo ān suān cù suān yán	10
@@ -24811,7 +24811,7 @@ sort: by_weight
 檸檬酸三辛酯	níng méng suān sān xīn zhǐ	10
 檸檬酸三乙酯	níng méng suān sān yǐ zhǐ	10
 凝血功能試驗	níng xuè gōng néng shì yàn	10
-凝血級聯系統	níng xuè jí lián xì tǒng	10
+凝血級聯繫統	níng xuè jí lián xì tǒng	10
 凝血酶牛血漿	níng xuè méi niú xiě jiāng	10
 凝血酶抑制體	níng xuè méi yì zhì tǐ	10
 凝血酶原減少	níng xuè méi yuán jiǎn shǎo	10
@@ -24930,7 +24930,7 @@ sort: by_weight
 鈹及其化合物	pī jí qí huà hé wù	10
 霹靂蘿芙辛鹼	pī lì luó fú xīn jiǎn	10
 劈裂式肝移植	pī liè shì gān yí zhí	10
-皮內鈣質沉着	pí nèi gài zhì chén zhuó	10
+皮內鈣質沉著	pí nèi gài zhì chén zhuó	10
 脾外切核酸酶	pí wài qiē hé suān méi	10
 脾佔位性病變	pí zhàn wèi xìng bìng biàn	10
 皮質醇增多症	pí zhì chún zēng duō zhèng	10
@@ -24967,7 +24967,7 @@ sort: by_weight
 普列克斯玻璃	pǔ liè kè sī bō li	10
 普魯本辛中毒	pǔ lǔ běn xīn zhòng dú	10
 葡醛酸鈉凍乾	pú quán suān nà dòng gān	10
-葡糖苷酸睾酮	pú táng gān suān gāo tóng	10
+葡糖苷酸睪酮	pú táng gān suān gāo tóng	10
 葡糖磷酸鋇鹽	pú táng lín suān bèi yán	10
 葡糖麥芽糖酶	pú táng mài yá táng méi	10
 葡糖醛酸內酯	pú táng quán suān nèi zhǐ	10
@@ -25083,8 +25083,8 @@ sort: by_weight
 羥基安非他酮	qiǎng jī ān fēi tā tóng	10
 羥基氨基聯苯	qiǎng jī ān jī lián běn	10
 羥基斑蝥素鈉	qiǎng jī bān máo sù nà	10
-羥基苯並噻唑	qiǎng jī běn bìng sāi zuò	10
-羥基苯並三唑	qiǎng jī běn bìng sān zuò	10
+羥基苯并噻唑	qiǎng jī běn bìng sāi zuò	10
+羥基苯并三唑	qiǎng jī běn bìng sān zuò	10
 羥基苯丙酮酸	qiǎng jī běn bǐng tóng suān	10
 羥基苯基丙酮	qiǎng jī běn jī bǐng tóng	10
 羥基苯甲腈醚	qiǎng jī běn jiǎ jīng mí	10
@@ -25177,8 +25177,8 @@ sort: by_weight
 侵襲性葡萄胎	qīn xí xìng pú tao tāi	10
 親液性聚合體	qīn yè xìng jù hé tǐ	10
 氰苯基環己酮	qíng běn jī huán jǐ tóng	10
-慶大黴素瓊脂	qìng dà méi sù qióng zhī	10
-慶大黴素中毒	qìng dà méi sù zhòng dú	10
+慶大霉素瓊脂	qìng dà méi sù qióng zhī	10
+慶大霉素中毒	qìng dà méi sù zhòng dú	10
 氫碘酸結合水	qīng diǎn suān jié hé shuǐ	10
 輕度宮頸糜爛	qīng dù gōng jǐng mí làn	10
 輕度先兆子癇	qīng dù xiān zhào zǐ xián	10
@@ -25238,7 +25238,7 @@ sort: by_weight
 秋加葉夫反應	qiū jiā yè fū fǎn yìng	10
 球殼狀碳分子	qiú ké zhuàng tàn fēn zǐ	10
 球籠型機械瓣	qiú lóng xíng jī xiè bàn	10
-球麻痹進行性	qiú má bì jìn xíng xìng	10
+球麻痺進行性	qiú má bì jìn xíng xìng	10
 丘腦豆狀核部	qiū nǎo dòu zhuàng hé bù	10
 丘腦功能衰竭	qiū nǎo gōng néng shuāi jié	10
 丘腦下部出血	qiū nǎo xià bù chū xiě	10
@@ -25278,7 +25278,7 @@ sort: by_weight
 去甜酸甘草粉	qù tián suān gān cǎo fěn	10
 去烷基氟西泮	qù wán jī fú xī pàn	10
 去氧核糖核酸	qù yǎng hé táng hé suān	10
-去氧甲基睾酮	qù yǎng jiǎ jī gāo tóng	10
+去氧甲基睪酮	qù yǎng jiǎ jī gāo tóng	10
 去氧鳥糞酸鈉	qù yǎng niǎo fèn suān nà	10
 去氧皮質甾酮	qù yǎng pí zhì zāi tóng	10
 去氧羥四環素	qù yǎng qiǎng sì huán sù	10
@@ -25323,8 +25323,8 @@ sort: by_weight
 缺電子化合物	quē diàn zǐ huà hé wù	10
 炔烷基化合物	quē wán jī huà hé wù	10
 缺血性肌攣縮	quē xuè xìng jī luán suō	10
-羣鏈球菌感染	qún liàn qiú jūn gǎn rǎn	10
-羣特異性抗原	qún tè yì xìng kàng yuán	10
+群鏈球菌感染	qún liàn qiú jūn gǎn rǎn	10
+群特異性抗原	qún tè yì xìng kàng yuán	10
 燃料抗氧化劑	rán liào kàng yǎng huà jì	10
 染料排斥試驗	rǎn liào pái chì shì yàn	10
 染色單體畸變	rǎn sè dān tǐ jī biàn	10
@@ -25355,7 +25355,7 @@ sort: by_weight
 熱脫硫桿菌目	rè tuō liú gǎn jūn mù	10
 熱脫硫弧菌綱	rè tuō liú hú jūn gāng	10
 熱脫硫弧菌目	rè tuō liú hú jūn mù	10
-熱硬化膠着劑	rè yìng huà jiāo zhuó jì	10
+熱硬化膠著劑	rè yìng huà jiāo zhuó jì	10
 熱俞五十九穴	rè yú wǔ shí jiǔ xué	10
 人白細胞抗原	rén bái xì bāo kàng yuán	10
 壬苯醇醚膠凍	rén běn chún mí jiāo dòng	10
@@ -25735,7 +25735,7 @@ sort: by_weight
 珊瑚狀白內障	shān hú zhuàng bái nèi zhàng	10
 山柰酚山柰素	shān nài fēn shān nài sù	10
 膳食抗氧化劑	shàn shí kàng yǎng huà jì	10
-上齶炎性腫物	shàng è yán xìng zhǒng wù	10
+上顎炎性腫物	shàng è yán xìng zhǒng wù	10
 傷寒和副傷寒	shāng hán hé fù shāng hán	10
 傷寒沙門氏菌	shāng hán shā mén shì jūn	10
 傷寒性腸穿孔	shāng hán xìng cháng chuān kǒng	10
@@ -25749,7 +25749,7 @@ sort: by_weight
 上瞼下垂矯正	shàng jiǎn xià chuí jiǎo zhèng	10
 上皮生長因子	shàng pí shēng zhǎng yīn zǐ	10
 上皮樣細胞痣	shàng pí yàng xì bāo zhì	10
-上前牙脣溝區	shàng qián yá chún gōu qū	10
+上前牙唇溝區	shàng qián yá chún gōu qū	10
 上下前牙內傾	shàng xià qián yá nèi qīng	10
 上下前牙前突	shàng xià qián yá qián tū	10
 上下前牙太突	shàng xià qián yá tài tū	10
@@ -25976,12 +25976,12 @@ sort: by_weight
 十溴二苯乙烷	shí xiù èr běn yǐ wán	10
 嗜血桿菌感染	shì xuè gǎn jūn gǎn rǎn	10
 嗜血桿菌培養	shì xuè gǎn jūn péi yǎng	10
-十一酸睾丸素	shí yī suān gāo wán sù	10
+十一酸睪丸素	shí yī suān gāo wán sù	10
 十一碳烯酰氯	shí yī tàn xī xiān lǜ	10
 十一烷基喹啉	shí yī wán jī kuí lín	10
 十一烷基咪唑	shí yī wán jī mī zuò	10
 十一鎢釩磷酸	shí yī wū fán lín suān	10
-十一烯酸睾酮	shí yī xī suān gāo tóng	10
+十一烯酸睪酮	shí yī xī suān gāo tóng	10
 嗜異性粒細胞	shì yì xìng lì xì bāo	10
 十一氧化六鐠	shí yī yǎng huà liù pǔ	10
 使用含氟牙膏	shǐ yòng hán fú yá gāo	10
@@ -25997,7 +25997,7 @@ sort: by_weight
 施茲氏眼壓計	shī zī shì yǎn yā jì	10
 手和腕骨骨折	shǒu hé wàn gǔ gǔ zhé	10
 手後天性缺失	shǒu hòu tiān xìng quē shī	10
-手肌肉再附着	shǒu jī ròu zài fù zhuó	10
+手肌肉再附著	shǒu jī ròu zài fù zhuó	10
 手裂傷伴感染	shǒu liè shāng bàn gǎn rǎn	10
 手黏液囊抽吸	shǒu nián yè náng chōu xī	10
 手少陽三焦經	shǒu shǎo yáng sān jiāo jīng	10
@@ -26057,7 +26057,7 @@ sort: by_weight
 栓子性腦軟化	shuān zi xìng nǎo ruǎn huà	10
 雙氨基固藍鹽	shuāng ān jī gù lán yán	10
 雙側腹股溝疝	shuāng cè fù gǔ gōu shàn	10
-雙側睾丸未降	shuāng cè gāo wán wèi jiàng	10
+雙側睪丸未降	shuāng cè gāo wán wèi jiàng	10
 雙側下肢離斷	shuāng cè xià zhī lí duàn	10
 雙醋二氟拉松	shuāng cù èr fú lā sōng	10
 雙電流滴定法	shuāng diàn liú dī dìng fǎ	10
@@ -26465,7 +26465,7 @@ sort: by_weight
 體內新陳代謝	tǐ nèi xīn chén dài xiè	10
 體內有寄生蟲	tǐ nèi yǒu jì shēng chóng	10
 梯普爾潤濕劑	tī pǔ ěr rùn shī jì	10
-提上脣鼻翼肌	tí shàng chún bí yì jī	10
+提上唇鼻翼肌	tí shàng chún bí yì jī	10
 體外反搏治療	tǐ wài fǎn bó zhì liáo	10
 體外膜肺氧合	tǐ wài mó fèi yǎng hé	10
 體外膜式氧合	tǐ wài mó shì yǎng hé	10
@@ -26499,7 +26499,7 @@ sort: by_weight
 鐵等微量元素	tiě děng wēi liàng yuán sù	10
 鐵鈷鎳銅鋅鎵	tiě gǔ niè tóng xīn jiā	10
 鐵路車輛傷害	tiě lù chē liàng shāng hài	10
-鐵質沉着出血	tiě zhì chén zhuó chū xiě	10
+鐵質沉著出血	tiě zhì chén zhuó chū xiě	10
 停經期前症候	tíng jīng qī qián zhèng hòu	10
 聽力篩選試驗	tīng lì shāi xuǎn shì yàn	10
 聽性腦幹反應	tīng xìng nǎo gàn fǎn yìng	10
@@ -26528,7 +26528,7 @@ sort: by_weight
 銅芯聚氯乙烯	tóng xīn jù lǜ yǐ xī	10
 同心性毛癬菌	tóng xīn xìng máo xuǎn jūn	10
 同型半胱氨酸	tóng xíng bàn guāng ān suān	10
-痛性眼肌麻痹	tòng xìng yǎn jī má bì	10
+痛性眼肌麻痺	tòng xìng yǎn jī má bì	10
 通血毛細血管	tōng xuè máo xì xuè guǎn	10
 通用聚苯乙烯	tōng yòng jù běn yǐ xī	12
 通用聚氯乙烯	tōng yòng jù lǜ yǐ xī	12
@@ -26548,7 +26548,7 @@ sort: by_weight
 透納氏症候群	tòu nà shì zhèng hòu qún	10
 頭皮式留置針	tóu pí shì liú zhì zhēn	10
 透皮吸收理論	tòu pí xī shōu lǐ lùn	10
-頭爲諸陽之會	tóu wéi zhū yáng zhī huì	10
+頭為諸陽之會	tóu wéi zhū yáng zhī huì	10
 頭無汗者可治	tóu wú hàn zhě kě zhì	10
 透析器聚碸膜	tòu xī qì jù fēng mó	10
 透析器血路管	tòu xī qì xuè lù guǎn	10
@@ -26628,7 +26628,7 @@ sort: by_weight
 烷基硫醇溶液	wán jī liú chún róng yè	10
 完全強直收縮	wán quán qiáng zhí shōu suō	10
 腕橈側副韌帶	wàn ráo cè fù rèn dài	10
-腕隧道症候羣	wàn suì dào zhèng hòu qún	10
+腕隧道症候群	wàn suì dào zhèng hòu qún	10
 腕楔形骨骨折	wàn xiē xíng gǔ gǔ zhé	10
 晚孕人工流產	wǎn yùn rén gōng liú chǎn	10
 腕掌背側韌帶	wàn zhǎng bèi cè rèn dài	10
@@ -26664,7 +26664,7 @@ sort: by_weight
 微管組織中心	wēi guǎn zǔ zhī zhōng xīn	10
 胃和十二指腸	wèi hé shí èr zhǐ cháng	10
 衛緩則為中風	wèi huǎn zé wéi zhòng fēng	10
-僞記憶症候群	wěi jì yì zhèng hòu qún	10
+偽記憶症候群	wěi jì yì zhèng hòu qún	10
 危急重症患者	wēi jí zhòng zhèng huàn zhě	10
 偉晶岩型鈾礦	wěi jīng yán xíng yóu kuàng	10
 味覺絕對閾限	wèi jué jué duì yù xiàn	10
@@ -26695,7 +26695,7 @@ sort: by_weight
 萎縮性肌強直	wěi suō xìng jī qiáng zhí	10
 微碳酸鹽質層	wēi tàn suān yán zhì céng	10
 威悌重排反應	wēi tì chóng pái fǎn yìng	10
-僞同質異能性	wěi tóng zhì yì néng xìng	10
+偽同質異能性	wěi tóng zhì yì néng xìng	10
 未聞及濕羅音	wèi wén jí shī luó yīn	10
 微型核糖核酸	wēi xíng hé táng hé suān	10
 微型鈦接骨板	wēi xíng tài jiē gǔ bǎn	10
@@ -26788,7 +26788,7 @@ sort: by_weight
 無水亞硫酸鉀	wú shuǐ yà liú suān jiǎ	10
 無水亞硫酸鈉	wú shuǐ yà liú suān nà	10
 戊酸倍他米松	wù suān bèi tā mǐ sōng	10
-戊酸雙氫睾酮	wù suān shuāng qīng gāo tóng	10
+戊酸雙氫睪酮	wù suān shuāng qīng gāo tóng	10
 烏索脫氧膽酸	wū suǒ tuō yǎng dǎn suān	10
 五羰基氟化錸	wǔ tāng jī fú huà lái	10
 五羰基合錳酸	wǔ tāng jī hé měng suān	10
@@ -26904,14 +26904,14 @@ sort: by_weight
 下頜牙槽座點	xià hé yá cáo zuò diǎn	10
 下呼吸道感染	xià hū xī dào gǎn rǎn	10
 下瞼緣動脈弓	xià jiǎn yuán dòng mài gōng	10
-下前牙脣溝區	xià qián yá chún gōu qū	10
+下前牙唇溝區	xià qián yá chún gōu qū	10
 下丘腦垂體束	xià qiū nǎo chuí tǐ shù	10
 下丘腦分泌素	xià qiū nǎo fēn mì sù	10
 下丘腦調節肽	xià qiū nǎo tiáo jié tài	10
 下丘腦外側區	xià qiū nǎo wài cè qū	10
 下丘腦性閉經	xià qiū nǎo xìng bì jīng	10
 下丘腦性肥胖	xià qiū nǎo xìng féi pàng	10
-下斜面肌麻痹	xià xié miàn jī má bì	10
+下斜面肌麻痺	xià xié miàn jī má bì	10
 蝦夷扇貝毒素	xiā yí shàn bèi dú sù	10
 下肢動脈硬化	xià zhī dòng mài yìng huà	10
 下肢黑色素痣	xià zhī hēi sè sù zhì	10
@@ -26996,8 +26996,8 @@ sort: by_weight
 硝基安定中毒	xiāo jī ān dìng zhòng dú	10
 硝基巴比妥酸	xiāo jī bā bǐ tuǒ suān	10
 硝基苯胺磺酸	xiāo jī běn àn huáng suān	10
-硝基苯並咪唑	xiāo jī běn bìng mī zuò	10
-硝基苯並噻唑	xiāo jī běn bìng sāi zuò	10
+硝基苯并咪唑	xiāo jī běn bìng mī zuò	10
+硝基苯并噻唑	xiāo jī běn bìng sāi zuò	10
 硝基苯抽出物	xiāo jī běn chōu chū wù	10
 硝基苯磺酰氯	xiāo jī běn huáng xiān lǜ	10
 硝基苯基丙酸	xiāo jī běn jī bǐng suān	10
@@ -27419,7 +27419,7 @@ sort: by_weight
 亞硫酸鹽廢液	yà liú suān yán fèi yè	10
 亞硫酸鹽瓊脂	yà liú suān yán qióng zhī	10
 亞硫酸鹽紙槳	yà liú suān yán zhǐ jiǎng	10
-亞末端着絲點	yà mò duān zhe sī diǎn	10
+亞末端著絲點	yà mò duān zhe sī diǎn	10
 芽囊原蟲感染	yá náng yuán chóng gǎn rǎn	10
 壓配式球形臼	yā pèi shì qiú xíng jiù	10
 壓迫性肺不張	yā pò xìng fèi bù zhāng	10
@@ -27474,7 +27474,7 @@ sort: by_weight
 亞乙二氧基苯	yà yǐ èr yǎng jī běn	10
 牙齦仍有腫痛	yá yín réng yǒu zhǒng tòng	10
 亞油酸乙酯鈣	yà yóu suān yǐ zhǐ gài	10
-亞中部着絲粒	yà zhōng bù zhe sī lì	10
+亞中部著絲粒	yà zhōng bù zhe sī lì	10
 牙周袋標記鑷	yá zhōu dài biāo jì niè	10
 牙周基礎治療	yá zhōu jī chǔ zhì liáo	10
 牙周夾板固定	yá zhōu jiā bǎn gù dìng	10
@@ -27500,15 +27500,15 @@ sort: by_weight
 延胡索酸亞鐵	yán hú suǒ suān yà tiě	10
 咽化學性燒傷	yàn huà xué xìng shāo shāng	10
 鹽基交換容量	yán jī jiāo huàn róng liàng	10
-眼肌麻痹斜視	yǎn jī má bì xié shì	10
+眼肌麻痺斜視	yǎn jī má bì xié shì	10
 眼瞼閉合不全	yǎn jiǎn bì hé bù quán	10
 眼瞼睫毛脫落	yǎn jiǎn jié máo tuō luò	10
 眼瞼皮膚裂傷	yǎn jiǎn pí fū liè shāng	10
 菸鹼乙酰膽鹼	yān jiǎn yǐ xiān dǎn jiǎn	10
 眼角的魚尾紋	yǎn jiǎo de yú wěi wén	10
 眼眶外生骨疣	yǎn kuàng wài shēng gǔ yóu	10
-眼輪匝肌麻痹	yǎn lún zā jī má bì	10
-眼內直肌麻痹	yǎn nèi zhí jī má bì	10
+眼輪匝肌麻痺	yǎn lún zā jī má bì	10
+眼內直肌麻痺	yǎn nèi zhí jī má bì	10
 煙氣脫硫工程	yān qì tuō liú gōng chéng	10
 煙氣脫硫脫硝	yān qì tuō liú tuō xiāo	10
 煙氣脫硫裝置	yān qì tuō liú zhuāng zhì	10
@@ -27516,8 +27516,8 @@ sort: by_weight
 眼球鹼性燒傷	yǎn qiú jiǎn xìng shāo shāng	10
 眼球結膜移植	yǎn qiú jié mó yí zhí	10
 巖沙海葵毒素	yán shā hǎi kuí dú sù	10
-眼上斜肌麻痹	yǎn shàng xié jī má bì	10
-眼上直肌麻痹	yǎn shàng zhí jī má bì	10
+眼上斜肌麻痺	yǎn shàng xié jī má bì	10
+眼上直肌麻痺	yǎn shàng zhí jī má bì	10
 厭食食慾缺乏	yàn shí shí yù quē fá	10
 鹽酸阿比朵爾	yán suān ā bǐ duǒ ěr	10
 鹽酸阿地芬寧	yán suān ā dì fēn níng	10
@@ -27534,7 +27534,7 @@ sort: by_weight
 鹽酸阿普林定	yán suān ā pǔ lín dìng	10
 鹽酸阿撲嗎啡	yán suān ā pū mǎ fēi	10
 鹽酸阿樸嗎啉	yán suān ā pǔ ma lín	10
-鹽酸阿奇黴素	yán suān ā qí méi sù	10
+鹽酸阿奇霉素	yán suān ā qí méi sù	10
 鹽酸阿柔比星	yán suān ā róu bǐ xīng	10
 鹽酸阿糖孢苷	yán suān ā táng bāo gān	10
 鹽酸阿糖胞苷	yán suān ā táng bāo gān	10
@@ -27821,7 +27821,7 @@ sort: by_weight
 鹽酸托泊替康	yán suān tuō pō tì kāng	10
 鹽酸托普帕敏	yán suān tuō pǔ pà mǐn	10
 鹽酸拓撲替康	yán suān tuò pū tì kāng	10
-鹽酸托烷司瓊	yán suān tuō wán sī qióng	10
+鹽酸託烷司瓊	yán suān tuō wán sī qióng	10
 鹽酸脫氧胞苷	yán suān tuō yǎng bāo gān	10
 鹽酸萬古黴素	yán suān wàn gǔ méi sù	10
 鹽酸萬乃洛韋	yán suān wàn nǎi luò wéi	10
@@ -27863,11 +27863,11 @@ sort: by_weight
 鹽酸右丙氧芬	yán suān yòu bǐng yǎng fēn	10
 鹽酸右美沙芬	yán suān yòu měi shā fēn	10
 鹽酸正定酶素	yán suān zhèng dìng méi sù	10
-眼外直肌麻痹	yǎn wài zhí jī má bì	10
+眼外直肌麻痺	yǎn wài zhí jī má bì	10
 眼窩前額皮質	yǎn wō qián é pí zhì	10
 煙霧吸入損傷	yān wù xī rù sǔn shāng	10
-眼下斜肌麻痹	yǎn xià xié jī má bì	10
-眼下直肌麻痹	yǎn xià zhí jī má bì	10
+眼下斜肌麻痺	yǎn xià xié jī má bì	10
+眼下直肌麻痺	yǎn xià zhí jī má bì	10
 煙酰酪氨酰肼	yān xiān lào ān xiān jǐng	10
 炎性細胞因子	yán xìng xì bāo yīn zǐ	10
 厭氧氨氧化菌	yàn yǎng ān yǎng huà jūn	10
@@ -28008,7 +28008,7 @@ sort: by_weight
 異丙原磺酸鉀	yì bǐng yuán huáng suān jiǎ	10
 一步法促進劑	yí bù fǎ cù jìn jì	10
 一側前臂離斷	yí cè qián bì lí duàn	10
-異常色素沉着	yì cháng sè sù chén zhuó	10
+異常色素沉著	yì cháng sè sù chén zhuó	10
 異常體重增加	yì cháng tǐ zhòng zēng jiā	10
 異常血紅蛋白	yì cháng xuè hóng dàn bái	10
 乙撐二氧噻吩	yǐ chēng èr yǎng sāi fēn	10
@@ -28040,7 +28040,7 @@ sort: by_weight
 異丁酸正丁酯	yì dīng suān zhèng dīng zhǐ	12
 異丁烯酸甲酯	yì dīng xī suān jiǎ zhǐ	10
 移動抑制因子	yí dòng yì zhì yīn zǐ	10
-翼齶管注射法	yì è guǎn zhù shè fǎ	10
+翼顎管注射法	yì è guǎn zhù shè fǎ	10
 乙二胺硫酸鹽	yǐ èr àn liú suān yán	10
 乙二胺配合物	yǐ èr àn pèi hé wù	10
 乙二胺四丙酸	yǐ èr àn sì bǐng suān	10
@@ -28213,7 +28213,7 @@ sort: by_weight
 翼突腦膜動脈	yì tū nǎo mó dòng mài	10
 翼突內外側板	yì tū nèi wài cè bǎn	10
 易脫位髖關節	yì tuō wèi kuān guān jié	10
-意外粉粒沉着	yì wài fěn lì chén zhuó	10
+意外粉粒沉著	yì wài fěn lì chén zhuó	10
 意外性低體溫	yì wài xìng dī tǐ wēn	10
 乙烷回收項目	yǐ wán huí shōu xiàng mù	10
 異位激素分泌	yì wèi jī sù fēn mì	10
@@ -28655,7 +28655,7 @@ sort: by_weight
 枕顳內外側回	zhěn niè nèi wài cè huí	10
 真皮表皮萎縮	zhēn pí biǎo pí wěi suō	10
 真性眶距過寬	zhēn xìng kuàng jù guò kuān	10
-真性延髓麻痹	zhēn xìng yán suǐ má bì	10
+真性延髓麻痺	zhēn xìng yán suǐ má bì	10
 枕葉內側動脈	zhěn yè nèi cè dòng mài	10
 枕葉外側動脈	zhěn yè wài cè dòng mài	10
 真陰內損失血	zhēn yīn nèi sǔn shī xuè	10
@@ -28749,8 +28749,8 @@ sort: by_weight
 脂質代謝失調	zhī zhì dài xiè shī tiáo	10
 脂質代謝紊亂	zhī zhì dài xiè wěn luàn	10
 指趾關節結核	zhǐ zhǐ guān jié jié hé	10
-蹠趾關節結核	zhí zhǐ guān jié jié hé	10
-蹠趾關節脫位	zhí zhǐ guān jié tuō wèi	10
+跖趾關節結核	zhí zhǐ guān jié jié hé	10
+跖趾關節脫位	zhí zhǐ guān jié tuō wèi	10
 脂質過氧化物	zhī zhì guò yǎng huà wù	10
 指趾甲下出血	zhǐ zhǐ jiǎ xià chū xiě	10
 趾植皮後壞死	zhǐ zhí pí hòu huài sǐ	10
@@ -28916,7 +28916,7 @@ sort: by_weight
 自身免疫力低	zì shēn miǎn yì lì dī	10
 姿勢性低血壓	zī shì xìng dī xuè yā	10
 自體表皮移植	zì tǐ biǎo pí yí zhí	10
-自體睾丸移植	zì tǐ gāo wán yí zhí	10
+自體睪丸移植	zì tǐ gāo wán yí zhí	10
 自體骨髓移植	zì tǐ gǔ suǐ yí zhí	10
 自體抗體反應	zì tǐ kàng tǐ fǎn yìng	10
 自體毛髮移植	zì tǐ máo fà yí zhí	10
@@ -29022,7 +29022,7 @@ sort: by_weight
 阿米巴病攜帶者	ā mǐ bā bìng xié dài zhě	10
 阿尼齊科夫細胞	ā ní qí kē fū xì bāo	10
 阿樸胡蘿蔔素醛	ā pǔ hú luó bo sù quán	10
-阿奇黴素氯化鈉	ā qí méi sù lǜ huà nà	10
+阿奇霉素氯化鈉	ā qí méi sù lǜ huà nà	10
 阿瑟港血紅蛋白	ā sè gǎng xuè hóng dàn bái	10
 阿斯蒂二氏反應	ā sī dì èr shì fǎn yìng	10
 阿糖呋喃胞嘧啶	ā táng fū nán bāo mì dìng	10
@@ -29211,7 +29211,7 @@ sort: by_weight
 瘢痕組織填充法	bān hén zǔ zhī tián chōng fǎ	10
 半抗原抑制試驗	bàn kàng yuán yì zhì shì yàn	10
 半抗原載體現象	bàn kàng yuán zài tǐ xiàn xiàng	10
-斑馬狀色素沉着	bān mǎ zhuàng sè sù chén zhuó	10
+斑馬狀色素沉著	bān mǎ zhuàng sè sù chén zhuó	10
 斑蝥酸鈉維生素	bān máo suān nà wéi shēng sù	10
 半日花酚鹼甲醚	bàn rì huā fēn jiǎn jiǎ mí	10
 半乳糖表異構酶	bàn rǔ táng biǎo yì gòu méi	10
@@ -29280,7 +29280,7 @@ sort: by_weight
 苯磺酸左旋氨氯	běn huáng suān zuǒ xuán ān lǜ	10
 本霍柯三氏試劑	běn huò kē sān shì shì jì	10
 苯基苯並吡金羊	běn jī běn bìng bǐ jīn yáng	10
-苯基苯並吡喃酮	běn jī běn bìng bǐ nán tóng	10
+苯基苯并吡喃酮	běn jī běn bìng bǐ nán tóng	10
 苯基丙氨酸氮芥	běn jī bǐng ān suān dàn jiè	10
 苯基丙烯酸甲酯	běn jī bǐng xī suān jiǎ zhǐ	10
 苯基丙烯酸乙酯	běn jī bǐng xī suān yǐ zhǐ	10
@@ -29386,7 +29386,7 @@ sort: by_weight
 表皮下鈣化結節	biǎo pí xià gài huà jié jié	10
 表皮下基底膜帶	biǎo pí xià jī dǐ mó dài	10
 表皮真皮結合部	biǎo pí zhēn pí jié hé bù	10
-表西哈滅裏辛鹼	biǎo xī hā miè lǐ xīn jiǎn	10
+表西哈滅裡辛鹼	biǎo xī hā miè lǐ xīn jiǎn	10
 表現出來的症狀	biǎo xiàn chū lái de zhèng zhuàng	10
 表演型人格障礙	biǎo yǎn xíng rén gé zhàng ài	10
 表異瑟模環烯醇	biǎo yì sè mó huán xī chún	10
@@ -29498,9 +29498,9 @@ sort: by_weight
 布蘭丁努二氏腺	bù lán dīng nǔ èr shì xiàn	10
 布朗塞卡爾癲癇	bù lǎng sāi kǎ ěr diān xián	10
 布朗塞卡爾療法	bù lǎng sāi kǎ ěr liáo fǎ	10
-布朗塞卡爾麻痹	bù lǎng sāi kǎ ěr má bì	10
+布朗塞卡爾麻痺	bù lǎng sāi kǎ ěr má bì	10
 布朗塞卡爾注射	bù lǎng sāi kǎ ěr zhù shè	10
-布裏索氏幼稚型	bù lǐ suǒ shì yòu zhì xíng	10
+布裡索氏幼稚型	bù lǐ suǒ shì yòu zhì xíng	10
 不良修復體拆除	bù liáng xiū fù tǐ chāi chú	10
 不明原因的發熱	bù míng yuán yīn de fā rè	10
 不能集中注意力	bù néng jí zhōng zhù yì lì	10
@@ -29560,7 +29560,7 @@ sort: by_weight
 常規免疫接種率	cháng guī miǎn yì jiē zhòng lǜ	10
 長鏈烯酰水合酶	cháng liàn xī xiān shuǐ hé méi	10
 長鏈脂酰水解酶	cháng liàn zhī xiān shuǐ jiě méi	10
-腸鳴泄瀉腹又痛	cháng míng xiè xiè fù yòu tòng	10
+腸鳴洩瀉腹又痛	cháng míng xiè xiè fù yòu tòng	10
 長末端重複序列	cháng mò duān chóng fù xù liè	10
 長膜殼絛蟲感染	cháng mó ké tāo chóng gǎn rǎn	10
 腸破裂非創傷性	cháng pò liè fēi chuāng shāng xìng	10
@@ -29581,7 +29581,7 @@ sort: by_weight
 超廣譜內酰胺酶	chāo guǎng pǔ nèi xiān àn méi	10
 超滑短交換導絲	chāo huá duǎn jiāo huàn dǎo sī	10
 超急性排斥反應	chāo jí xìng pái chì fǎn yìng	10
-潮氣呼氣峯流量	cháo qì hū qì fēng liú liàng	10
+潮氣呼氣峰流量	cháo qì hū qì fēng liú liàng	10
 超聲心動圖異常	chāo shēng xīn dòng tú yì cháng	10
 超微結構病理學	chāo wēi jié gòu bìng lǐ xué	10
 超微量化學操作	chāo wēi liàng huà xué cāo zuò	10
@@ -29589,7 +29589,7 @@ sort: by_weight
 超氧化物岐化酶	chāo yǎng huà wù qí huà méi	10
 超氧化物歧化酶	chāo yǎng huà wù qí huà méi	10
 超異位妊娠介入	chāo yì wèi rèn shēn jiè rù	10
-超髒器功能評估	chāo zàng qì gōng néng píng gū	10
+超臟器功能評估	chāo zàng qì gōng néng píng gū	10
 徹底甲基化反應	chè dǐ jiǎ jī huà fǎn yìng	10
 橙皮素葡萄糖苷	chéng pí sù pú tao táng gān	10
 成人病態牙模型	chéng rén bìng tài yá mó xíng	10
@@ -29609,7 +29609,7 @@ sort: by_weight
 恥骨前列腺韌帶	chǐ gǔ qián liè xiàn rèn dài	10
 尺骨鷹嘴鉤型板	chǐ gǔ yīng zuǐ gōu xíng bǎn	10
 弛緩性四肢癱瘓	chí huǎn xìng sì zhī tān huàn	10
-馳緩性肢體麻痹	chí huǎn xìng zhī tǐ má bì	10
+馳緩性肢體麻痺	chí huǎn xìng zhī tǐ má bì	10
 持久隆起性紅斑	chí jiǔ lóng qǐ xìng hóng bān	10
 持久性回狀紅斑	chí jiǔ xìng huí zhuàng hóng bān	10
 持久性隆起紅斑	chí jiǔ xìng lóng qǐ hóng bān	10
@@ -29650,15 +29650,15 @@ sort: by_weight
 穿通性鞏膜軟化	chuān tōng xìng gǒng mó ruǎn huà	10
 傳統性牙齒磨損	chuán tǒng xìng yá chǐ mó sǔn	10
 氚胸腺嘧啶核苷	chuān xiōng xiàn mì dìng hé gān	10
-牀旁超聲心動圖	chuáng páng chāo shēng xīn dòng tú	10
+床旁超聲心動圖	chuáng páng chāo shēng xīn dòng tú	10
 創傷嚴重度評分	chuāng shāng yán zhòng dù píng fēn	10
 垂體曲細精管軸	chuí tǐ qǔ xì jīng guǎn zhóu	10
 垂體腎上腺系統	chuí tǐ shèn shàng xiàn xì tǒng	10
 垂體依賴性庫欣	chuí tǐ yī lài xìng kù xīn	10
-唇齶裂序列治療	chún è liè xù liè zhì liáo	10
+唇顎裂序列治療	chún è liè xù liè zhì liáo	10
 唇裂手術減張弓	chún liè shǒu shù jiǎn zhāng gōng	10
-脣鱗狀上皮增生	chún lín zhuàng shàng pí zēng shēng	10
-脣膿腫切開引流	chún nóng zhǒng qiē kāi yǐn liú	10
+唇鱗狀上皮增生	chún lín zhuàng shàng pí zēng shēng	10
+唇膿腫切開引流	chún nóng zhǒng qiē kāi yǐn liú	10
 純性腺發育不良	chún xìng xiàn fā yù bù liáng	10
 醇氧化還原酶類	chún yǎng huà huán yuán méi lèi	10
 雌二醇單加氧酶	cí èr chún dān jiā yǎng méi	10
@@ -29732,7 +29732,7 @@ sort: by_weight
 大腦中動脈出血	dà nǎo zhōng dòng mài chū xiě	10
 大皰性扁平苔蘚	dà pào xìng biǎn píng tái xiǎn	10
 大皰性扁平苔癬	dà pào xìng biǎn píng tái xuǎn	10
-大皰性表皮鬆解	dà pào xìng biǎo pí sōng jiě	10
+大皰性表皮松解	dà pào xìng biǎo pí sōng jiě	10
 大腿肉瘤股脂肪	dà tuǐ ròu liú gǔ zhī fáng	10
 大細胞癌小細胞	dà xì bāo ái xiǎo xì bāo	10
 大型血小板比率	dà xíng xuè xiǎo bǎn bǐ lǜ	10
@@ -29769,7 +29769,7 @@ sort: by_weight
 膽管結石伴梗阻	dǎn guǎn jié shí bàn gěng zǔ	10
 單核細胞粒細胞	dān hé xì bāo lì xì bāo	10
 膽紅素代謝紊亂	dǎn hóng sù dài xiè wěn luàn	10
-膽紅素血症加重	dǎn hóng sù xuè zhèng jiā zhòng	10
+膽紅素血癥加重	dǎn hóng sù xuè zhèng jiā zhòng	10
 單極心室細電極	dān jí xīn shì xì diàn jí	10
 膽鹼能型蕁麻疹	dǎn jiǎn néng xíng xún má zhěn	10
 膽鹼受體阻斷藥	dǎn jiǎn shòu tǐ zǔ duàn yào	10
@@ -29806,7 +29806,7 @@ sort: by_weight
 氮雜磷雜環丙烯	dàn zá lín zá huán bǐng xī	10
 氮雜雙烯狄爾斯	dàn zá shuāng xī dí ěr sī	10
 膽甾烯醇異構酶	dǎn zāi xī chún yì gòu méi	10
-單着絲粒染色體	dān zhe sī lì rǎn sè tǐ	10
+單著絲粒染色體	dān zhe sī lì rǎn sè tǐ	10
 膽汁鹽酸黃連素	dǎn zhī yán suān huáng lián sù	10
 膽汁鬱積性黃疸	dǎn zhī yù jī xìng huáng dǎn	10
 膽總管殘餘結石	dǎn zǒng guǎn cán yú jié shí	10
@@ -29840,14 +29840,14 @@ sort: by_weight
 骶骨鋼板不鏽鋼	dǐ gǔ gāng bǎn bú xiù gāng	10
 骶骨鋼板鈦合金	dǐ gǔ gāng bǎn tài hé jīn	10
 低換氣灌注比率	dī huàn qì guàn zhù bǐ lǜ	10
-低鉀週期性麻痹	dī jiǎ zhōu qī xìng má bì	10
+低鉀週期性麻痺	dī jiǎ zhōu qī xìng má bì	10
 低介電常數材料	dī jiè diàn cháng shù cái liào	10
 低介電常數物質	dī jiè diàn cháng shù wù zhì	10
 迪金森血紅蛋白	dí jīn sēn xuè hóng dàn bái	10
 低聚甲氧丙嗎啉	dī jù jiǎ yǎng bǐng ma lín	10
 低臨界壓青光眼	dī lín jiè yā qīng guāng yǎn	10
 低磷酸血癥骨病	dī lín suān xuè zhèng gǔ bìng	10
-低鎂血症高尿鈣	dī měi xuè zhèng gāo niào gài	10
+低鎂血癥高尿鈣	dī měi xuè zhèng gāo niào gài	10
 低密度的脂蛋白	dī mì dù de zhī dàn bái	10
 低頻脈衝電療法	dī pín mài chōng diàn liáo fǎ	10
 低頻脈衝電治療	dī pín mài chōng diàn zhì liáo	10
@@ -29875,7 +29875,7 @@ sort: by_weight
 碘吡啶酮乙酸鈉	diǎn bǐ dìng tóng yǐ suān nà	10
 碘代琥珀酰亞胺	diǎn dài hǔ pò xiān yà àn	10
 電動流產吸引器	diàn dòng liú chǎn xī yǐn qì	10
-電動起立牀訓練	diàn dòng qǐ lì chuáng xùn liàn	10
+電動起立床訓練	diàn dòng qǐ lì chuáng xùn liàn	10
 電動液壓手術台	diàn dòng yè yā shǒu shù tái	10
 碘惡性腫瘤治療	diǎn è xìng zhǒng liú zhì liáo	10
 澱粉碘化鉀試紙	diàn fěn diǎn huà jiǎ shì zhǐ	10
@@ -29975,9 +29975,9 @@ sort: by_weight
 短暫性大腦缺血	duǎn zàn xìng dà nǎo quē xuè	10
 短暫性全面遺忘	duǎn zàn xìng quán miàn yí wàng	10
 短暫性缺血性聾	duǎn zàn xìng quē xuè xìng lóng	10
-短暫性肢體麻痹	duǎn zàn xìng zhī tǐ má bì	10
+短暫性肢體麻痺	duǎn zàn xìng zhī tǐ má bì	10
 短暫性中暑疲勞	duǎn zàn xìng zhòng shǔ pí láo	10
-端着絲粒染色體	duān zhe sī lì rǎn sè tǐ	10
+端著絲粒染色體	duān zhe sī lì rǎn sè tǐ	10
 對氨磺酰苯甲酸	duì ān huáng xiān běn jiǎ suān	10
 對氨基苯磺酰胺	duì ān jī běn huáng xiān àn	10
 對氨基馬尿酸鈉	duì ān jī mǎ niào suān nà	10
@@ -30064,11 +30064,11 @@ sort: by_weight
 惰性電子對效應	duò xìng diàn zǐ duì xiào yìng	10
 惰性脫硫單胞菌	duò xìng tuō liú dān bāo jūn	10
 多型性中等細胞	duō xíng xìng zhōng děng xì bāo	10
-多竈性過早搏動	duō zào xìng guò zǎo bó dòng	10
-多着絲粒染色體	duō zhe sī lì rǎn sè tǐ	10
+多灶性過早搏動	duō zào xìng guò zǎo bó dòng	10
+多著絲粒染色體	duō zhe sī lì rǎn sè tǐ	10
 多指趾和並指趾	duō zhǐ zhǐ hé bìng zhǐ zhǐ	10
 厄貝沙坦氫氯噻	è bèi shā tǎn qīng lǜ sāi	10
-齶護板導板矯治	è hù bǎn dǎo bǎn jiǎo zhì	10
+顎護板導板矯治	è hù bǎn dǎo bǎn jiǎo zhì	10
 鄂木斯克出血熱	è mù sī kè chū xiě rè	10
 額外標記染色體	é wài biāo jì rǎn sè tǐ	10
 惡性厥冷型瘧疾	è xìng jué lěng xíng nüè jí	10
@@ -30090,7 +30090,7 @@ sort: by_weight
 二胺順丁烯二腈	èr àn shùn dīng xī èr jīng	10
 二苯氨基化合物	èr běn ān jī huà hé wù	10
 二苯并對戴奧辛	èr běn bìng duì dài ào xīn	10
-二苯并對二惡英	èr běn bìng duì èr è yīng	10
+二苯并對二噁英	èr běn bìng duì èr è yīng	10
 二苯基胂基乙烷	èr běn jī shèn jī yǐ wán	10
 二苯甲基吡咯烷	èr běn jiǎ jī bǐ gē wán	10
 二苯甲基化合物	èr běn jiǎ jī huà hé wù	10
@@ -30336,7 +30336,7 @@ sort: by_weight
 非對映體過剩率	fēi duì yìng tǐ guò shèng lǜ	10
 肺發育未成成熟	fèi fā yù wèi chéng chéng shú	10
 肺分支桿菌感染	fèi fēn zhī gǎn jūn gǎn rǎn	10
-費格二氏眼麻痹	fèi gé èr shì yǎn má bì	10
+費格二氏眼麻痺	fèi gé èr shì yǎn má bì	10
 非梗阻性青光眼	fēi gěng zǔ xìng qīng guāng yǎn	10
 菲貢二氏三角束	fēi gòng èr shì sān jiǎo shù	10
 非共價相互作用	fēi gòng jià xiāng hù zuò yòng	10
@@ -30474,7 +30474,7 @@ sort: by_weight
 複方己酸羥孕酮	fù fāng jǐ suān qiǎng yùn tóng	10
 複方甲苯咪唑丸	fù fāng jiǎ běn mī zuò wán	10
 複方甲酚磺酸鈣	fù fāng jiǎ fēn huáng suān gài	10
-複方甲睾酮乳膏	fù fāng jiǎ gāo tóng rǔ gāo	10
+複方甲睪酮乳膏	fù fāng jiǎ gāo tóng rǔ gāo	10
 複方甲基炔諾酮	fù fāng jiǎ jī quē nuò tóng	10
 複方鹼式碳酸鉍	fù fāng jiǎn shì tàn suān bì	10
 複方鹼式硝酸鉍	fù fāng jiǎn shì xiāo suān bì	10
@@ -30538,7 +30538,7 @@ sort: by_weight
 複方鹽酸嗎啉呱	fù fāng yán suān ma lín gū	10
 複方鹽酸嗎啉胍	fù fāng yán suān mǎ lín guā	10
 複方鹽酸哌唑嗪	fù fāng yán suān pài zuò qín	10
-複方鹽酸僞麻黃	fù fāng yán suān wěi má huáng	10
+複方鹽酸偽麻黃	fù fāng yán suān wěi má huáng	10
 複方葉綠酸銅鈉	fù fāng yè lǜ suān tóng nà	10
 複方已酸羥孕酮	fù fāng yǐ suān qiǎng yùn tóng	10
 複方乙酰水楊酸	fù fāng yǐ xiān shuǐ yáng suān	10
@@ -30549,7 +30549,7 @@ sort: by_weight
 富甘氨酸球蛋白	fù gān ān suān qiú dàn bái	10
 富甘氨酸糖蛋白	fù gān ān suān táng dàn bái	10
 富甘油酸糖蛋白	fù gān yóu suān táng dàn bái	10
-附睾結核性竇道	fù gāo jié hé xìng dòu dào	10
+附睪結核性竇道	fù gāo jié hé xìng dòu dào	10
 腹股溝管皮下環	fù gǔ gōu guǎn pí xià huán	10
 腹股溝韌面深面	fù gǔ gōu rèn miàn shēn miàn	10
 富含多種氨基酸	fù hán duō zhǒng ān jī suān	10
@@ -30575,7 +30575,7 @@ sort: by_weight
 氟羅沙星甘露醇	fú luó shā xīng gān lù chún	10
 氟羅沙星葡萄糖	fú luó shā xīng pú tao táng	10
 氟氯烷類化合物	fú lǜ wán lèi huà hé wù	10
-富馬酸阿奇黴素	fù mǎ suān ā qí méi sù	10
+富馬酸阿奇霉素	fù mǎ suān ā qí méi sù	10
 富馬酸比索洛爾	fù mǎ suān bǐ suǒ luò ěr	10
 富馬酸福莫特羅	fù mǎ suān fú mò tè luó	10
 富馬酸氯馬斯丁	fù mǎ suān lǜ mǎ sī dīng	10
@@ -30627,7 +30627,7 @@ sort: by_weight
 鈣二醇單加氧酶	gài èr chún dān jiā yǎng méi	10
 蓋格米勒二氏區	gài gé mǐ lè èr shì qū	10
 鈣磷脂結合蛋白	gài lín zhī jié hé dàn bái	10
-鈣粘着糖蛋白類	gài nián zhuó táng dàn bái lèi	10
+鈣粘著糖蛋白類	gài nián zhuó táng dàn bái lèi	10
 蓋森纖維蛋白原	gài sēn xiān wéi dàn bái yuán	10
 改善胰島素抵抗	gǎi shàn yí dǎo sù dǐ kàng	10
 蓋斯熱加和定律	gài sī rè jiā hé dìng lǜ	10
@@ -30638,7 +30638,7 @@ sort: by_weight
 肝癌切除個人史	gān ái qiē chú gè rén shǐ	10
 甘氨酸富糖蛋白	gān ān suān fù táng dàn bái	10
 甘草酸氯丙那林	gān cǎo suān lǜ bǐng nà lín	10
-肝睾酮環還原酶	gān gāo tóng huán huán yuán méi	10
+肝睪酮環還原酶	gān gāo tóng huán huán yuán méi	10
 感覺性語言中樞	gǎn jué xìng yǔ yán zhōng shū	10
 感覺異常性股痛	gǎn jué yì cháng xìng gǔ tòng	10
 甘露內甘露糖酶	gān lù nèi gān lù táng méi	10
@@ -30689,11 +30689,11 @@ sort: by_weight
 高錳酸四氨合銅	gāo měng suān sì ān hé tóng	10
 高錳酸鹽滴定法	gāo měng suān yán dī dìng fǎ	10
 高能磷酸化合物	gāo néng lín suān huà hé wù	10
-高尿酸血症患者	gāo niào suān xuè zhèng huàn zhě	10
-高尿酸血症腎病	gāo niào suān xuè zhèng shèn bìng	10
+高尿酸血癥患者	gāo niào suān xuè zhèng huàn zhě	10
+高尿酸血癥腎病	gāo niào suān xuè zhèng shèn bìng	10
 高羥氨基酸血癥	gāo qiǎng ān jī suān xuè zhèng	10
-睾酮脫氫酶缺乏	gāo tóng tuō qīng méi quē fá	10
-睾丸酮甾還原酶	gāo wán tóng zāi huán yuán méi	10
+睪酮脫氫酶缺乏	gāo tóng tuō qīng méi quē fá	10
+睪丸酮甾還原酶	gāo wán tóng zāi huán yuán méi	10
 高硒代牛磺膽酸	gāo xī dài niú huáng dǎn suān	10
 高效氯氟氰菊酯	gāo xiào lǜ fú qíng jú zhǐ	10
 高效液相色譜法	gāo xiào yè xiàng sè pǔ fǎ	10
@@ -30761,7 +30761,7 @@ sort: by_weight
 骨衍生生長因子	gǔ yǎn shēng shēng zhǎng yīn zǐ	10
 骨折遲延性癒合	gǔ zhé chí yán xìng yù hé	10
 骨折癒合刺激素	gǔ zhé yù hé cì jī sù	10
-瓜爾涅裏包涵體	guā ěr niè lǐ bāo hán tǐ	10
+瓜爾涅裡包涵體	guā ěr niè lǐ bāo hán tǐ	10
 寡聚葡萄糖苷酶	guǎ jù pú tao táng gān méi	10
 寡腺苷酸合成酶	guǎ xiàn gān suān hé chéng méi	10
 寡腺苷酸聚合酶	guǎ xiàn gān suān jù hé méi	10
@@ -30891,7 +30891,7 @@ sort: by_weight
 甲苯咪唑懸浮液	jiǎ běn mī zuò xuán fú yè	10
 甲酚甲基羥化酶	jiǎ fēn jiǎ jī qiǎng huà méi	10
 甲氟膦酸特己酯	jiǎ fú lìn suān tè jǐ zhǐ	10
-甲睾酮或丙睾酮	jiǎ gāo tóng huò bǐng gāo tóng	10
+甲睪酮或丙睪酮	jiǎ gāo tóng huò bǐng gāo tóng	10
 甲磺酸氨氯地平	jiǎ huáng suān ān lǜ dì píng	10
 甲磺酸倍他司汀	jiǎ huáng suān bèi tā sī tīng	10
 甲磺酸比托特羅	jiǎ huáng suān bǐ tuō tè luó	10
@@ -30908,11 +30908,11 @@ sort: by_weight
 甲磺酸齊拉西酮	jiǎ huáng suān qí lā xī tóng	10
 甲磺酸氫麥角胺	jiǎ huáng suān qīng mài jiǎo àn	10
 甲磺酸瑞波西汀	jiǎ huáng suān ruì bō xī tīng	10
-甲磺酸托烷司瓊	jiǎ huáng suān tuō wán sī qióng	10
+甲磺酸託烷司瓊	jiǎ huáng suān tuō wán sī qióng	10
 甲磺酸伊馬替尼	jiǎ huáng suān yī mǎ tì ní	10
 甲基氨基酮戊酸	jiǎ jī ān jī tóng wù suān	10
 甲基巴豆酰輔酶	jiǎ jī bā dòu xiān fǔ méi	10
-甲基苯並噻唑腙	jiǎ jī běn bìng sāi zuò zōng	10
+甲基苯并噻唑腙	jiǎ jī běn bìng sāi zuò zōng	10
 甲基苯環己哌啶	jiǎ jī běn huán jǐ pài dìng	10
 甲基苯基十四酸	jiǎ jī běn jī shí sì suān	10
 甲基苯乙內酰脲	jiǎ jī běn yǐ nèi xiān niào	10
@@ -30994,7 +30994,7 @@ sort: by_weight
 甲羥戊酸焦磷酸	jiǎ qiǎng wù suān jiāo lín suān	10
 甲羥孕酮醋酸酯	jiǎ qiǎng yùn tóng cù suān zhǐ	10
 甲羥孕酮乙酸酯	jiǎ qiǎng yùn tóng yǐ suān zhǐ	10
-甲氫睾酮丙酸酯	jiǎ qīng gāo tóng bǐng suān zhǐ	10
+甲氫睪酮丙酸酯	jiǎ qīng gāo tóng bǐng suān zhǐ	10
 甲巰丙脯酸腎圖	jiǎ qiú bǐng pú suān shèn tú	10
 甲醛次硫酸氫鈉	jiǎ quán cì liú suān qīng nà	10
 假醛固酮減少症	jiǎ quán gù tóng jiǎn shǎo zhèng	10
@@ -31021,7 +31021,7 @@ sort: by_weight
 甲硝唑呋喃唑酮	jiǎ xiāo zuò fū nán zuò tóng	10
 甲硝唑磷酸二鈉	jiǎ xiāo zuò lín suān èr nà	10
 甲雄烯酮庚酸酯	jiǎ xióng xī tóng gēng suān zhǐ	10
-甲氧睾酮丙酸酯	jiǎ yǎng gāo tóng bǐng suān zhǐ	10
+甲氧睪酮丙酸酯	jiǎ yǎng gāo tóng bǐng suān zhǐ	10
 甲氧基苯海拉明	jiǎ yǎng jī běn hǎi lā míng	10
 甲氧基別葉秋鹼	jiǎ yǎng jī bié yè qiū jiǎn	10
 甲氧基補骨脂素	jiǎ yǎng jī bǔ gǔ zhī sù	10
@@ -31072,7 +31072,7 @@ sort: by_weight
 間期希氏束電圖	jiān qī xī shì shù diàn tú	10
 鹼式醋酸鋁溶液	jiǎn shì cù suān lǚ róng yè	10
 減數第一次分裂	jiǎn shù dì yī cì fēn liè	10
-尖頭並指畸形型	jiān tóu bìng zhǐ jī xíng xíng	10
+尖頭併指畸形型	jiān tóu bìng zhǐ jī xíng xíng	10
 間硝基苯磺酸鈉	jiān xiāo jī běn huáng suān nà	12
 間歇發作性焦慮	jiàn xiē fā zuò xìng jiāo lǜ	10
 間歇性房室脫節	jiàn xiē xìng fáng shì tuō jié	10
@@ -31149,8 +31149,8 @@ sort: by_weight
 金屬雜環化合物	jīn shǔ zá huán huà hé wù	10
 禁水加壓素試驗	jìn shuǐ jiā yā sù shì yàn	10
 金斯敦血紅蛋白	jīn sī dūn xuè hóng dàn bái	10
-進行性脊髓麻痹	jìn xíng xìng jǐ suǐ má bì	10
-進行性麻痹痴呆	jìn xíng xìng má bì chī dāi	10
+進行性脊髓麻痺	jìn xíng xìng jǐ suǐ má bì	10
+進行性麻痺痴呆	jìn xíng xìng má bì chī dāi	10
 進行性扭轉痙攣	jìn xíng xìng niǔ zhuǎn jìng luán	10
 進行性週期縮短	jìn xíng xìng zhōu qī suō duǎn	10
 近中鄰頜面深齲	jìn zhōng lín hé miàn shēn qǔ	10
@@ -31350,7 +31350,7 @@ sort: by_weight
 抗壞血酸氧化酶	kàng huài xuè suān yǎng huà méi	10
 抗鏈球菌溶血素	kàng liàn qiú jūn róng xuè sù	10
 康馬二氏培養基	kāng mǎ èr shì péi yǎng jī	10
-抗人幹擾素抗體	kàng rén gān rǎo sù kàng tǐ	10
+抗人干擾素抗體	kàng rén gān rǎo sù kàng tǐ	10
 抗人球蛋白試劑	kàng rén qiú dàn bái shì jì	10
 糠酸莫米松乳膏	kāng suān mò mǐ sōng rǔ gāo	10
 抗心肌抗體測定	kàng xīn jī kàng tǐ cè dìng	10
@@ -31369,7 +31369,7 @@ sort: by_weight
 可操縱導引鋼絲	kě cāo zòng dǎo yǐn gāng sī	10
 髁側方指標刻度	kē cè fāng zhǐ biāo kè dù	10
 可拆卸膝脛裝置	kě chāi xiè xī jìng zhuāng zhì	10
-可動牙科治療臺	kě dòng yá kē zhì liáo tái	10
+可動牙科治療台	kě dòng yá kē zhì liáo tái	10
 氪放射性同位素	kè fàng shè xìng tóng wèi sù	10
 可卡因檢測試劑	kě kǎ yīn jiǎn cè shì jì	10
 克拉克血紅蛋白	kè lā kè xuè hóng dàn bái	10
@@ -31472,9 +31472,9 @@ sort: by_weight
 酪氨酸單加氧酶	lào ān suān dān jiā yǎng méi	10
 酪氨酸激酶受體	lào ān suān jī méi shòu tǐ	10
 勞動時呼吸困難	láo dòng shí hū xī kùn nan	10
-勞裏維二氏侏儒	láo lǐ wéi èr shì zhū rú	10
-勞倫裏二氏侏儒	láo lún lǐ èr shì zhū rú	10
-老年癡呆症患者	lǎo nián chī dāi zhèng huàn zhě	10
+勞裡維二氏侏儒	láo lǐ wéi èr shì zhū rú	10
+勞倫裡二氏侏儒	láo lún lǐ èr shì zhū rú	10
+老年痴呆症患者	lǎo nián chī dāi zhèng huàn zhě	10
 老年高血壓患者	lǎo nián gāo xuè yā huàn zhě	10
 老年前期白內障	lǎo nián qián qī bái nèi zhàng	10
 老年糖尿病患者	lǎo nián táng niào bìng huàn zhě	10
@@ -31493,7 +31493,7 @@ sort: by_weight
 肋橫突外側韌帶	lèi héng tū wài cè rèn dài	10
 雷霍二氏絕緣鑷	léi huò èr shì jué yuán niè	10
 雷基二氏縫合針	léi jī èr shì féng hé zhēn	10
-累積尿排泄曲線	lěi jī niào pái xiè qū xiàn	10
+累積尿排洩曲線	lěi jī niào pái xiè qū xiàn	10
 雷克塞爾伽瑪刀	léi kè sāi ěr gā mǎ dāo	10
 肋軟骨發育不全	lèi ruǎn gǔ fā yù bù quán	10
 肋頭關節內韌帶	lèi tóu guān jié nèi rèn dài	10
@@ -31503,22 +31503,22 @@ sort: by_weight
 冷凍組織包埋劑	lěng dòng zǔ zhī bāo mái jì	10
 冷熱交替直噴浴	lěng rè jiāo tì zhí pēn yù	10
 利巴韋林氯化鈉	lì bā wéi lín lǜ huà nà	10
-裏邦二氏碎胎刀	lǐ bāng èr shì suì tāi dāo	10
+裡邦二氏碎胎刀	lǐ bāng èr shì suì tāi dāo	10
 力長度關係肌肉	lì cháng dù guān xì jī ròu	10
 利多卡因氯己定	lì duō kǎ yīn lǜ jǐ dìng	10
 鋰二氧化錳電池	lǐ èr yǎng huà měng diàn chí	10
 利福黴素氨基弧	lì fú méi sù ān jī hú	10
 利福黴素類中毒	lì fú méi sù lèi zhòng dú	10
-裏霍塔林二氏法	lǐ huò tǎ lín èr shì fǎ	10
+裡霍塔林二氏法	lǐ huò tǎ lín èr shì fǎ	10
 粒巨噬細胞集落	lì jù shì xì bāo jí luò	10
 李卡斯特累瓣膜	lǐ kǎ sī tè lèi bàn mó	10
-李裏二氏培養基	lǐ lǐ èr shì péi yǎng jī	10
+李裡二氏培養基	lǐ lǐ èr shì péi yǎng jī	10
 鋰鎳鈷鋁氧化物	lǐ niè gǔ lǚ yǎng huà wù	10
 利培酮口腔崩解	lì péi tóng kǒu qiāng bēng jiě	10
 利培酮片薄膜衣	lì péi tóng piàn báo mó yī	10
-利紹爾麻痹癱瘓	lì shào ěr má bì tān huàn	10
+利紹爾麻痺癱瘓	lì shào ěr má bì tān huàn	10
 李斯奧二氏試驗	lǐ sī ào èr shì shì yàn	10
-裏斯二氏關節釘	lǐ sī èr shì guān jié dīng	10
+里斯二氏關節釘	lǐ sī èr shì guān jié dīng	10
 李斯二氏巨細胞	lǐ sī èr shì jù xì bāo	10
 立體化學專一性	lì tǐ huà xué zhuān yī xìng	10
 粒細胞刺激因子	lì xì bāo cì jī yīn zǐ	10
@@ -31651,7 +31651,7 @@ sort: by_weight
 硫酸鋇型混懸液	liú suān bèi xíng hùn xuán yè	10
 硫酸二氨基吖啶	liú suān èr ān jī ā dìng	10
 硫酸鎂溶液傳染	liú suān měi róng yè chuán rǎn	10
-硫酸普拉睾酮鈉	liú suān pǔ lā gāo tóng nà	10
+硫酸普拉睪酮鈉	liú suān pǔ lā gāo tóng nà	10
 硫酸氫氯吡格雷	liú suān qīng lǜ bǐ gé léi	10
 硫酸沙丁胺醇吸	liú suān shā dīng àn chún xī	10
 硫酸四氫帕馬丁	liú suān sì qīng pà mǎ dīng	10
@@ -31700,7 +31700,7 @@ sort: by_weight
 氯代琥珀酰亞胺	lǜ dài hǔ pò xiān yà àn	10
 氯代三甲基硅烷	lǜ dài sān jiǎ jī guī wán	10
 氯芬黃敏片糖衣	lǜ fēn huáng mǐn piàn táng yī	10
-氯睾丸素醋酸酯	lǜ gāo wán sù cù suān zhǐ	10
+氯睪丸素醋酸酯	lǜ gāo wán sù cù suān zhǐ	10
 氯化鉀環戊噻嗪	lǜ huà jiǎ huán wù sāi qín	10
 氯化甲基煙酰胺	lǜ huà jiǎ jī yān xiān àn	10
 氯化鉀溶液傳染	lǜ huà jiǎ róng yè chuán rǎn	10
@@ -31723,7 +31723,7 @@ sort: by_weight
 氯黴素控釋眼丸	lǜ méi sù kòng shì yǎn wán	10
 氯黴素藥物反應	lǜ méi sù yào wù fǎn yìng	10
 氯普噻噸片糖衣	lǜ pǔ sāi dūn piàn táng yī	10
-氯醛半縮醛睾酮	lǜ quán bàn suō quán gāo tóng	10
+氯醛半縮醛睪酮	lǜ quán bàn suō quán gāo tóng	10
 氯醛亞硝基萘酚	lǜ quán yà xiāo jī nài fēn	10
 氯三氯甲基吡啶	lǜ sān lǜ jiǎ jī bǐ dìng	10
 氯亞苄基丙二腈	lǜ yà biàn jī bǐng èr jīng	10
@@ -31731,11 +31731,11 @@ sort: by_weight
 氯乙酰乙酸乙酯	lǜ yǐ xiān yǐ suān yǐ zhǐ	10
 氯唑西林鈉顆粒	lǜ zuò xī lín nà kē lì	10
 馬鼻疽假單胞菌	mǎ bí jū jiǎ dān bāo jūn	10
-麻痹性上瞼下垂	má bì xìng shàng jiǎn xià chuí	10
+麻痺性上瞼下垂	má bì xìng shàng jiǎn xià chuí	10
 馬勃樣硫小桿菌	mǎ bó yàng liú xiǎo gǎn jūn	10
 麻黃鹼苯海拉明	má huáng jiǎn běn hǎi lā míng	10
 馬拉瑟上皮剩餘	mǎ lā sè shàng pí shèng yú	10
-馬來酸阿奇黴素	mǎ lái suān ā qí méi sù	10
+馬來酸阿奇霉素	mǎ lái suān ā qí méi sù	10
 馬來酸阿扎他啶	mǎ lái suān ā zhā tā dìng	10
 馬來酸氨氯地平	mǎ lái suān ān lǜ dì píng	10
 馬來酸丙氯拉嗪	mǎ lái suān bǐng lǜ lā qín	10
@@ -31783,7 +31783,7 @@ sort: by_weight
 麥克爾憩室切除	mài kè ěr qì shì qiē chú	10
 脈絡叢後內側支	mài luò cóng hòu nèi cè zhī	10
 脈絡叢後外側支	mài luò cóng hòu wài cè zhī	10
-脈數虛者爲肺痿	mài shù xū zhě wéi fèi wěi	10
+脈數虛者為肺痿	mài shù xū zhě wéi fèi wěi	10
 毛髮硫營養不良	máo fà liú yíng yǎng bù liáng	10
 貓抓病抗原皮試	māo zhuā bìng kàng yuán pí shì	10
 梅奧人工心肺機	méi ào rén gōng xīn fèi jī	10
@@ -31833,7 +31833,7 @@ sort: by_weight
 牡蠣碳酸鈣咀嚼	mǔ lì tàn suān gài jǔ jué	10
 牡蠣碳酸鈣顆粒	mǔ lì tàn suān gài kē lì	10
 幕上下聯合入路	mù shàng xià lián hé rù lù	10
-目視一物爲兩候	mù shì yí wù wéi liǎng hòu	10
+目視一物為兩候	mù shì yí wù wéi liǎng hòu	10
 木糖醇五乙酸酯	mù táng chún wǔ yǐ suān zhǐ	10
 母體苯丙酮尿症	mǔ tǐ běn bǐng tóng niào zhèng	10
 拇指創傷性截斷	mǔ zhǐ chuāng shāng xìng jié duàn	10
@@ -31859,7 +31859,7 @@ sort: by_weight
 腦幹佔位性病變	nǎo gàn zhàn wèi xìng bìng biàn	10
 腦回狀真皮內痣	nǎo huí zhuàng zhēn pí nèi zhì	10
 腦積液鼻漏修補	nǎo jī yè bí lòu xiū bǔ	10
-腦腱膽固醇沉着	nǎo jiàn dǎn gù chún chén zhuó	10
+腦腱膽固醇沉著	nǎo jiàn dǎn gù chún chén zhuó	10
 腦膜後天性缺損	nǎo mó hòu tiān xìng quē sǔn	10
 腦膜炎球菌多糖	nǎo mó yán qiú jūn duō táng	10
 腦膜炎球菌感染	nǎo mó yán qiú jūn gǎn rǎn	10
@@ -31875,7 +31875,7 @@ sort: by_weight
 內皮唾液酸蛋白	nèi pí tuò yè suān dàn bái	10
 內源性激活途徑	nèi yuán xìng jī huó tú jìng	10
 內源性凝血因子	nèi yuán xìng níng xuè yīn zǐ	10
-內源性色素沉着	nèi yuán xìng sè sù chén zhuó	10
+內源性色素沉著	nèi yuán xìng sè sù chén zhuó	10
 內在擬交感活性	nèi zài nǐ jiāo gǎn huó xìng	10
 能近視不能遠視	néng jìn shì bù néng yuǎn shì	10
 能遠視不能近視	néng yuǎn shì bù néng jìn shì	10
@@ -31950,7 +31950,7 @@ sort: by_weight
 起搏導線導引鞘	qǐ bó dǎo xiàn dǎo yǐn qiào	10
 氣道過敏性炎症	qì dào guò mǐn xìng yán zhèng	10
 氣腹用於肺萎陷	qì fù yòng yú fèi wēi xiàn	10
-氣功致精神障礙	qì gōng zhì jīng shén zhàng ài	10
+氣功緻精神障礙	qì gōng zhì jīng shén zhàng ài	10
 器官特異性抗原	qì guān tè yì xìng kàng yuán	10
 七甲基三硅氧烷	qī jiǎ jī sān guī yǎng wán	10
 芪均二苯代乙烯	qí jūn èr běn dài yǐ xī	10
@@ -31998,11 +31998,11 @@ sort: by_weight
 青春期發育延遲	qīng chūn qī fā yù yán chí	10
 青春期未來月經	qīng chūn qī wèi lái yuè jīng	10
 青春型精神痴呆	qīng chūn xíng jīng shén chī dāi	10
-慶大黴素氟米龍	qìng dà méi sù fú mǐ lóng	10
-慶大黴素氯化鈉	qìng dà méi sù lǜ huà nà	10
-慶大黴素碳酸鉍	qìng dà méi sù tàn suān bì	10
-慶大黴素硝酸鉍	qìng dà méi sù xiāo suān bì	10
-輕度高碳酸血症	qīng dù gāo tàn suān xuè zhèng	10
+慶大霉素氟米龍	qìng dà méi sù fú mǐ lóng	10
+慶大霉素氯化鈉	qìng dà méi sù lǜ huà nà	10
+慶大霉素碳酸鉍	qìng dà méi sù tàn suān bì	10
+慶大霉素硝酸鉍	qìng dà méi sù xiāo suān bì	10
+輕度高碳酸血癥	qīng dù gāo tàn suān xuè zhèng	10
 情感性人格疾患	qíng gǎn xìng rén gé jí huàn	10
 情感性人格障礙	qíng gǎn xìng rén gé zhàng ài	10
 青瓜酸乳酪醬汁	qīng guā suān rǔ lào jiàng zhī	10
@@ -32063,7 +32063,7 @@ sort: by_weight
 去甲變腎上腺素	qù jiǎ biàn shèn shàng xiàn sù	10
 去甲氧基薑黃素	qù jiǎ yǎng jī jiāng huáng sù	10
 曲克蘆丁氯化鈉	qǔ kè lú dīng lǜ huà nà	10
-去氫甲基睾丸素	qù qīng jiǎ jī gāo wán sù	10
+去氫甲基睪丸素	qù qīng jiǎ jī gāo wán sù	10
 軀體感覺性癲癇	qū tǐ gǎn jué xìng diān xián	10
 趨酮症性糖尿病	qū tóng zhèng xìng táng niào bìng	10
 去氧胞苷單磷酸	qù yǎng bāo gān dān lín suān	10
@@ -32098,7 +32098,7 @@ sort: by_weight
 缺血性視盤病變	quē xuè xìng shì pán bìng biàn	10
 群聚性眶周粉刺	qún jù xìng kuàng zhōu fěn cì	10
 群體反應性抗體	qún tǐ fǎn yìng xìng kàng tǐ	10
-羣狀硅酸鹽礦物	qún zhuàng guī suān yán kuàng wù	10
+群狀硅酸鹽礦物	qún zhuàng guī suān yán kuàng wù	10
 染色體疏鬆抗原	rǎn sè tǐ shū sōng kàng yuán	10
 染色體顯帶技術	rǎn sè tǐ xiǎn dài jì shù	10
 染色體原位雜交	rǎn sè tǐ yuán wèi zá jiāo	10
@@ -32134,7 +32134,7 @@ sort: by_weight
 乳酸鹽林格溶液	rǔ suān yán lín gé róng yè	10
 乳酸依沙吖啶貼	rǔ suān yī shā ā dìng tiē	10
 乳酸左氧氟沙星	rǔ suān zuǒ yǎng fú shā xīng	10
-乳糖酸阿奇黴素	rǔ táng suān ā qí méi sù	10
+乳糖酸阿奇霉素	rǔ táng suān ā qí méi sù	10
 乳糖酸克拉黴素	rǔ táng suān kè lā méi sù	10
 三醋酸膜透析器	sān cù suān mó tòu xī qì	10
 三碲代亞砷酸鈷	sān dì dài yà shēn suān gǔ	10
@@ -32171,7 +32171,7 @@ sort: by_weight
 色氨酸代謝紊亂	sè ān suān dài xiè wěn luàn	10
 色甘酸鈉滴鼻液	sè gān suān nà dī bí yè	10
 色甘酸鈉滴眼液	sè gān suān nà dī yǎn yè	10
-沙苯立克複合散	shā běn lì kè fù hé sàn	10
+沙苯立克復合散	shā běn lì kè fù hé sàn	10
 山梨醇單油酸酯	shān lí chún dān yóu suān zhǐ	10
 山梨酸及其鉀鹽	shān lí suān jí qí jiǎ yán	10
 哨酸益康唑溶液	shào suān yì kāng zuò róng yè	10
@@ -32192,7 +32192,7 @@ sort: by_weight
 食品六偏碳酸鈉	shí pǐn liù piān tàn suān nà	12
 十硝酸一氧三銥	shí xiāo suān yī yǎng sān yī	10
 嗜鹽外硫紅螺菌	shì yán wài liú hóng luó jūn	10
-十一酸睾酮膠丸	shí yī suān gāo tóng jiāo wán	10
+十一酸睪酮膠丸	shí yī suān gāo tóng jiāo wán	10
 受體酪氨酸激酶	shòu tǐ lào ān suān jī méi	10
 受質階層磷酸化	shòu zhì jiē céng lín suān huà	10
 叔丁基對苯二酚	shū dīng jī duì běn èr fēn	10
@@ -32341,7 +32341,7 @@ sort: by_weight
 土壤酸度探測器	tǔ rǎng suān dù tàn cè qì	10
 推薦型髖關節柄	tuī jiàn xíng kuān guān jié bǐng	10
 妥布黴素氯化鈉	tuǒ bù méi sù lǜ huà nà	10
-托槽粘着定位器	tuō cáo nián zhuó dìng wèi qì	10
+托槽粘著定位器	tuō cáo nián zhuó dìng wèi qì	10
 脫磷酸裸蓋菇素	tuō lín suān luǒ gài gū sù	10
 脫鎂葉綠甲酯酸	tuō měi yè lǜ jiǎ zhǐ suān	10
 托尼萘酸片糖衣	tuō ní nài suān piàn táng yī	10
@@ -32370,7 +32370,7 @@ sort: by_weight
 外陰創傷性切斷	wài yīn chuāng shāng xìng qiē duàn	10
 外陰非炎性疾患	wài yīn fēi yán xìng jí huàn	10
 外源性激活途徑	wài yuán xìng jī huó tú jìng	10
-外源性色素沉着	wài yuán xìng sè sù chén zhuó	10
+外源性色素沉著	wài yuán xìng sè sù chén zhuó	10
 烷化劑抗腫瘤藥	wán huà jì kàng zhǒng liú yào	10
 烷基聯苯化合物	wán jī lián běn huà hé wù	10
 晚期潛伏性梅毒	wǎn qī qián fú xìng méi dú	10
@@ -32468,7 +32468,7 @@ sort: by_weight
 小檗鹼甲氧苄啶	xiǎo bò jiǎn jiǎ yǎng biàn dìng	10
 小動脈性腎硬化	xiǎo dòng mài xìng shèn yìng huà	10
 小分子右旋糖酐	xiǎo fēn zǐ yòu xuán táng gān	10
-小幹擾核糖核酸	xiǎo gān rǎo hé táng hé suān	10
+小干擾核糖核酸	xiǎo gān rǎo hé táng hé suān	10
 消耗臭氧層物質	xiāo hào chòu yǎng céng wù zhì	10
 消耗性凝血障礙	xiāo hào xìng níng xuè zhàng ài	10
 小紅細胞性貧血	xiǎo hóng xì bāo xìng pín xuè	10
@@ -32540,7 +32540,7 @@ sort: by_weight
 溴異丙東莨菪鹼	xiù yì bǐng dōng làng dàng jiǎn	10
 旋盤尾絲蟲感染	xuán pán wěi sī chóng gǎn rǎn	10
 選擇性免疫抑制	xuǎn zé xìng miǎn yì yì zhì	10
-旋轉平臺膝關節	xuán zhuǎn píng tái xī guān jié	10
+旋轉平台膝關節	xuán zhuǎn píng tái xī guān jié	10
 旋轉平台型全膝	xuán zhuǎn píng tái xíng quán xī	10
 雪腐鐮刀菌烯醇	xuě fǔ lián dāo jūn xī chún	10
 血漿皮質醇測定	xuè jiāng pí zhì chún cè dìng	10
@@ -32582,7 +32582,7 @@ sort: by_weight
 顏面骨發育不全	yán miàn gǔ fā yù bù quán	10
 眼前房導管脫落	yǎn qián fáng dǎo guǎn tuō luò	10
 眼前房硅油積存	yǎn qián fáng guī yóu jī cún	10
-眼球後退性斜視	yǎn qiú hòu tuì xìng xié shì	10
+眼球后退性斜視	yǎn qiú hòu tuì xìng xié shì	10
 眼球突出度測量	yǎn qiú tū chū dù cè liáng	10
 鹽酸吖啶黃溶液	yán suān ā dìng huáng róng yè	10
 鹽酸阿撲嗎啡舌	yán suān ā pū mǎ fēi shé	10
@@ -32661,7 +32661,7 @@ sort: by_weight
 鹽酸左氧氟沙星	yán suān zuǒ yǎng fú shā xīng	10
 眼下頜發育不全	yǎn xià hé fā yù bù quán	10
 厭氧菌藥敏試驗	yàn yǎng jūn yào mǐn shì yàn	10
-炎症後色素沉着	yán zhèng hòu sè sù chén zhuó	10
+炎症後色素沉著	yán zhèng hòu sè sù chén zhuó	10
 氧的同素異形體	yǎng de tóng sù yì xíng tǐ	10
 洋地黃藥物反應	yáng dì huáng yào wù fǎn yìng	10
 氧礬多礬酸鹽礦	yǎng fán duō fán suān yán kuàng	10
@@ -32703,7 +32703,7 @@ sort: by_weight
 異常毒性檢查法	yì cháng dú xìng jiǎn chá fǎ	10
 異常肺泡呼吸音	yì cháng fèi pào hū xī yīn	10
 異常巨核細胞症	yì cháng jù hé xì bāo zhèng	10
-異常球蛋白血症	yì cháng qiú dàn bái xuè zhèng	10
+異常球蛋白血癥	yì cháng qiú dàn bái xuè zhèng	10
 異常視網膜對應	yì cháng shì wǎng mó duì yìng	10
 義齒組織麵重襯	yì chǐ zǔ zhī miàn zhòng chèn	10
 遺傳性代謝缺陷	yí chuán xìng dài xiè quē xiàn	10
@@ -32812,7 +32812,7 @@ sort: by_weight
 有機含硫化合物	yǒu jī hán liú huà hé wù	10
 有機金屬化合物	yǒu jī jīn shǔ huà hé wù	10
 有機磷農藥中毒	yǒu jī lín nóng yào zhòng dú	10
-有機氯農藥污染	yǒu jī lǜ nóng yào wū rǎn	10
+有機氯農藥汙染	yǒu jī lǜ nóng yào wū rǎn	10
 有機烷氧基硅烷	yǒu jī wán yǎng jī guī wán	10
 游離組織移植物	yóu lí zǔ zhī yí zhí wù	10
 幽門潰瘍伴穿孔	yōu mén kuì yáng bàn chuān kǒng	10
@@ -32822,7 +32822,7 @@ sort: by_weight
 右束支傳導阻滯	yòu shù zhī chuán dǎo zǔ zhì	10
 有絲分裂不分離	yǒu sī fēn liè bù fēn lí	10
 油酸多相脂質體	yóu suān duō xiàng zhī zhì tǐ	10
-油酸三乙醇胺皁	yóu suān sān yǐ chún àn zào	10
+油酸三乙醇胺皂	yóu suān sān yǐ chún àn zào	10
 右下頜牙槽嵴區	yòu xià hé yá cáo jǐ qū	10
 有效成分溶解度	yǒu xiào chéng fèn róng jiě dù	10
 右旋甲基苯丙胺	yòu xuán jiǎ jī běn bǐng àn	10
@@ -32874,7 +32874,7 @@ sort: by_weight
 增加冠脈血流量	zēng jiā guān mài xuè liú liàng	10
 掌板創傷性破裂	zhǎng bǎn chuāng shāng xìng pò liè	10
 樟腦水合氯醛酊	zhāng nǎo shuǐ hé lǜ quán dīng	10
-着絲粒異染色質	zhe sī lì yì rǎn sè zhì	10
+著絲粒異染色質	zhe sī lì yì rǎn sè zhì	10
 診斷性羊膜穿刺	zhěn duàn xìng yáng mó chuān cì	10
 陣發性心動過速	zhèn fā xìng xīn dòng guò sù	10
 陣發性心房撲動	zhèn fā xìng xīn fáng pū dòng	10
@@ -32916,8 +32916,8 @@ sort: by_weight
 趾足底固有動脈	zhǐ zú dǐ gù yǒu dòng mài	10
 重氮氨基化合物	zhòng dàn ān jī huà hé wù	10
 仲丁氧基化合物	zhòng dīng yǎng jī huà hé wù	10
-中度高碳酸血症	zhōng dù gāo tàn suān xuè zhèng	10
-重度高碳酸血症	zhòng dù gāo tàn suān xuè zhèng	10
+中度高碳酸血癥	zhōng dù gāo tàn suān xuè zhèng	10
+重度高碳酸血癥	zhòng dù gāo tàn suān xuè zhèng	10
 中毒性呼吸困難	zhōng dú xìng hū xī kùn nan	10
 中毒致精神障礙	zhòng dú zhì jīng shén zhàng ài	10
 中耳先天性缺失	zhōng ěr xiān tiān xìng quē shī	10
@@ -32940,7 +32940,7 @@ sort: by_weight
 中性白細胞增多	zhōng xìng bái xì bāo zēng duō	10
 中性粒細胞減少	zhōng xìng lì xì bāo jiǎn shǎo	10
 中性強化戊二醛	zhōng xìng qiáng huà wù èr quán	10
-中着絲粒染色體	zhōng zhe sī lì rǎn sè tǐ	10
+中著絲粒染色體	zhōng zhe sī lì rǎn sè tǐ	10
 主動脈後半月瓣	zhǔ dòng mài hòu bàn yuè bàn	10
 朱莉婭烯烴合成	zhū lì yà xī tīng hé chéng	10
 朱利亞烯烴合成	zhū lì yà xī tīng hé chéng	10

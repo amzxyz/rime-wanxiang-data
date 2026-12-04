@@ -1,7 +1,7 @@
 # Rime dictionary
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
-#t9輸入用簡碼庫
+#t9输入用简码库
 ---
 name: t9_abbrev
 version: "LTS"
@@ -74,7 +74,7 @@ sort: by_weight
 了	l
 立	l
 來	l
-裏	l
+裡	l
 老	l
 樂	l
 沒	m
@@ -138,7 +138,7 @@ sort: by_weight
 知	z
 我	w
 位	w
-爲	w
+為	w
 完	w
 問	w
 無	w
@@ -433,7 +433,7 @@ sort: by_weight
 新津	xj
 頑抗	wk
 詳看	xk
-爲口	wk
+為口	wk
 報道	bd
 部分	bf
 不到	bd
@@ -630,7 +630,7 @@ sort: by_weight
 艾特	at
 奧體	at
 藏書	cs
-挨着	az
+挨著	az
 補水	bs
 辭退	ct
 存摺	cz
@@ -692,7 +692,7 @@ sort: by_weight
 安穩	aw
 愛惜	ax
 操心	cx
-按着	az
+按著	az
 愛玩	aw
 別想	bx
 本位	bw
@@ -1392,15 +1392,15 @@ sort: by_weight
 闡述	cs
 垂直	cz
 後市	hs
-活着	hz
+活著	hz
 很重	hz
 充實	cs
 改正	gz
 國土	gt
 櫃檯	gt
-過着	gz
+過著	gz
 純屬	cs
-掛着	gz
+掛著	gz
 跟上	gs
 轟炸	hz
 海淘	ht
@@ -1531,7 +1531,7 @@ sort: by_weight
 價格	jg
 結果	jg
 客戶	kh
-計畫	jh
+計劃	jh
 兩個	lg
 開車	kc
 考察	kc
@@ -1645,7 +1645,7 @@ sort: by_weight
 綠色	ls
 聊天	lt
 機制	jz
-看着	kz
+看著	kz
 結束	js
 落實	ls
 據說	js
@@ -1667,10 +1667,10 @@ sort: by_weight
 考證	kz
 卡通	kt
 剋制	kz
-留着	lz
+留著	lz
 監聽	jt
 冷水	ls
-拉着	lz
+拉著	lz
 連同	lt
 樂天	lt
 裸體	lt
@@ -1684,7 +1684,7 @@ sort: by_weight
 亂套	lt
 快說	ks
 闊少	ks
-裏面	lm
+裡面	lm
 可能	kn
 技能	jn
 今年	jn
@@ -1870,7 +1870,7 @@ sort: by_weight
 牛市	ns
 某天	mt
 馬桶	mt
-忙着	mz
+忙著	mz
 哪天	nt
 女童	nt
 瞄準	mz
@@ -1882,7 +1882,7 @@ sort: by_weight
 能說	ns
 哪吒	nz
 囊腫	nz
-瞞着	mz
+瞞著	mz
 門市	ms
 凝視	ns
 扭頭	nt
@@ -1910,7 +1910,7 @@ sort: by_weight
 內側	nc
 某次	mc
 明暗	ma
-麻痹	mb
+麻痺	mb
 奴才	nc
 哪邊	nb
 馬鞍	ma
@@ -2072,7 +2072,7 @@ sort: by_weight
 甚至	sz
 如果	rg
 平臺	pt
-隨着	sz
+隨著	sz
 其他	qt
 其中	qz
 身體	st
@@ -2118,11 +2118,11 @@ sort: by_weight
 晴天	qt
 賽制	sz
 灑脫	st
-繞着	rz
+繞著	rz
 睿智	rz
 牆紙	qz
 卡住	qz
-飄着	pz
+飄著	pz
 旁聽	pt
 算術	ss
 橋頭	qt
@@ -2644,7 +2644,7 @@ sort: by_weight
 主體	zt
 漲停	zt
 叔叔	ss
-說着	sz
+說著	sz
 衰退	st
 途中	tz
 中途	zt
@@ -2654,9 +2654,9 @@ sort: by_weight
 太重	tz
 準時	zs
 追逐	zz
-躺着	tz
+躺著	tz
 挑剔	tt
-着重	zz
+著重	zz
 頭上	ts
 這天	zt
 手頭	st
@@ -2716,7 +2716,7 @@ sort: by_weight
 說完	sw
 少於	sy
 這下	zx
-着想	zx
+著想	zx
 繩子	sz
 置業	zy
 張揚	zy
@@ -3022,7 +3022,7 @@ sort: by_weight
 衛生	ws
 增強	zq
 物品	wp
-污染	wr
+汙染	wr
 有所	ys
 依然	yr
 與其	yq
@@ -3147,7 +3147,7 @@ sort: by_weight
 櫻桃	yt
 文書	ws
 武術	ws
-走着	zz
+走著	zz
 玩轉	wz
 雜質	zz
 文體	wt
@@ -3678,7 +3678,7 @@ sort: by_weight
 辯證法	bzf
 白頭髮	btf
 不通風	btf
-挨着的	azd
+挨著的	azd
 包裝費	bzf
 擺攤兒	bte
 不在意	bzy
@@ -4033,7 +4033,7 @@ sort: by_weight
 伴手禮	bsl
 保證金	bzj
 不痛快	btk
-不着急	bzj
+不著急	bzj
 標準庫	bzk
 猜中了	czl
 備註欄	bzl
@@ -4073,7 +4073,7 @@ sort: by_weight
 不只是	bzs
 本質上	bzs
 辦實事	bss
-標誌着	bzz
+標誌著	bzz
 安徒生	ats
 愛誰誰	ass
 阿圖什	ats
@@ -4255,7 +4255,7 @@ sort: by_weight
 大多數	dds
 電風扇	dfs
 地方上	dfs
-等待着	ddz
+等待著	ddz
 東道主	ddz
 多動症	ddz
 反倒是	fds
@@ -4292,7 +4292,7 @@ sort: by_weight
 開放式	kfs
 絕對是	jds
 簡單說	jds
-就等着	jdz
+就等著	jdz
 教輔書	jfs
 肯定是	kds
 看電視	kds
@@ -4381,7 +4381,7 @@ sort: by_weight
 大街上	djs
 倒計時	djs
 電吉他	djt
-頂樑柱	dlz
+頂梁柱	dlz
 第六章	dlz
 道路上	dls
 大理石	dls
@@ -4561,7 +4561,7 @@ sort: by_weight
 大製作	dzz
 分支行	fzx
 對中國	dzg
-對着幹	dzg
+對著幹	dzg
 打招呼	dzh
 大眾化	dzh
 的時候	dsh
@@ -4579,7 +4579,7 @@ sort: by_weight
 大提琴	dtq
 帶他去	dtq
 而生氣	esq
-等着瞧	dzq
+等著瞧	dzq
 發祥地	fxd
 風險低	fxd
 第一份	dyf
@@ -4612,7 +4612,7 @@ sort: by_weight
 法學家	fxj
 撫卹金	fxj
 反映了	fyl
-肚子裏	dzl
+肚子裡	dzl
 帶走了	dzl
 發現了	fxl
 對胃口	dwk
@@ -4687,7 +4687,7 @@ sort: by_weight
 撫養人	fyr
 打砸搶	dzq
 大像素	dxs
-防污染	fwr
+防汙染	fwr
 氟西泮	fxp
 風穴寺	fxs
 第一次	dyc
@@ -4718,7 +4718,7 @@ sort: by_weight
 分布式	fbs
 倒不是	dbs
 防不住	fbz
-犯不着	fbz
+犯不著	fbz
 而不是	ebs
 蛋白質	dbz
 對不住	dbz
@@ -4907,7 +4907,7 @@ sort: by_weight
 好多天	hdt
 跟得上	gds
 股份制	gfz
-管得着	gdz
+管得著	gdz
 高風險	gfx
 規範性	gfx
 光電子	gdz
@@ -4984,7 +4984,7 @@ sort: by_weight
 會很熱	hhr
 剛出去	gcq
 火車站	hcz
-懷揣着	hcz
+懷揣著	hcz
 花果山	hgs
 宏觀上	hgs
 很合適	hhs
@@ -4995,7 +4995,7 @@ sort: by_weight
 工程師	gcs
 合格證	hgz
 剛出生	gcs
-會跟着	hgz
+會跟著	hgz
 好好說	hhs
 活化石	hhs
 回過頭	hgt
@@ -5091,8 +5091,8 @@ sort: by_weight
 擀麵杖	gmz
 混凝土	hnt
 懷念他	hnt
-充滿着	cmz
-沉默着	cmz
+充滿著	cmz
+沉默著	cmz
 跟沒說	gms
 灌米湯	gmt
 重慶市	cqs
@@ -5449,7 +5449,7 @@ sort: by_weight
 高標準	gbz
 跟不上	gbs
 更別說	gbs
-管不着	gbz
+管不著	gbz
 還不是	hbs
 河北省	hbs
 和幫助	hbz
@@ -5546,7 +5546,7 @@ sort: by_weight
 就不去	jbq
 經不住	jbz
 架不住	jbz
-緊挨着	jaz
+緊挨著	jaz
 羅伯特	lbt
 就按照	jaz
 禮拜天	lbt
@@ -5628,7 +5628,7 @@ sort: by_weight
 了過去	lgq
 幾乎是	jhs
 江湖上	jhs
-就跟着	jgz
+就跟著	jgz
 緊箍咒	jgz
 井岡山	jgs
 羅貫中	lgz
@@ -5758,7 +5758,7 @@ sort: by_weight
 勞力士	lls
 垃圾桶	ljt
 領獎台	ljt
-緊接着	jjz
+緊接著	jjz
 佼佼者	jjz
 教科書	jks
 僅僅是	jjs
@@ -5865,8 +5865,8 @@ sort: by_weight
 假如說	jrs
 就特別	jtb
 剪貼板	jtb
-看着吧	kzb
-籠罩着	lzz
+看著吧	kzb
+籠罩著	lzz
 簡直是	jzs
 建築師	jzs
 口水戰	ksz
@@ -6049,7 +6049,7 @@ sort: by_weight
 巨無霸	jwb
 教務部	jwb
 酒糟鼻	jzb
-極坐標	jzb
+極座標	jzb
 可以把	kyb
 來一次	lyc
 另一側	lyc
@@ -6105,14 +6105,14 @@ sort: by_weight
 健忘症	jwz
 老油條	lyt
 旅行者	lxz
-老想着	lxz
+老想著	lxz
 客運站	kyz
 礦物質	kwz
 旅行團	lxt
 練習題	lxt
 科威特	kwt
 看問題	kwt
-渴望着	kwz
+渴望著	kwz
 可以轉	kyz
 露一手	lys
 虧心事	kxs
@@ -6172,8 +6172,8 @@ sort: by_weight
 你不是	nbs
 那不是	nbs
 能幫助	nbz
-摸不着	mbz
-明擺着	mbz
+摸不著	mbz
+明擺著	mbz
 耐不住	nbz
 綿白糖	mbt
 摸不透	mbt
@@ -6275,7 +6275,7 @@ sort: by_weight
 那簡直	njz
 哪幾種	njz
 沒記住	mjz
-面臨着	mlz
+面臨著	mlz
 目錄中	mlz
 馬路上	mls
 奴隸制	nlz
@@ -6311,7 +6311,7 @@ sort: by_weight
 檸檬汁	nmz
 南美洲	nmz
 明明是	mms
-瀰漫着	mmz
+瀰漫著	mmz
 每秒鐘	mmz
 摸摸頭	mmt
 慢慢刷	mms
@@ -6456,7 +6456,7 @@ sort: by_weight
 每天要	mty
 貓頭鷹	mty
 滿天星	mtx
-鬧着玩	nzw
+鬧著玩	nzw
 滿天下	mtx
 你這樣	nzy
 乃至於	nzy
@@ -6693,9 +6693,9 @@ sort: by_weight
 欠費了	qfl
 跑掉了	pdl
 死定了	sdl
-期待着	qdz
+期待著	qdz
 期待值	qdz
-散發着	sfz
+散發著	sfz
 三分鐘	sfz
 所導致	sdz
 所得稅	sds
@@ -6755,7 +6755,7 @@ sort: by_weight
 送果盤	sgp
 繞個圈	rgq
 切過去	qgq
-所公佈	sgb
+所公布	sgb
 青花瓷	qhc
 青花菜	qhc
 三個半	sgb
@@ -6991,7 +6991,7 @@ sort: by_weight
 請見諒	qjl
 四六開	slk
 起來了	qll
-森林裏	sll
+森林裡	sll
 清潔劑	qjj
 去解決	qjj
 潘金蓮	pjl
@@ -7024,7 +7024,7 @@ sort: by_weight
 前腳走	qjz
 三路線	slx
 去送吧	qsb
-牽着手	qzs
+牽著手	qzs
 平台上	pts
 普陀山	pts
 任天堂	rtt
@@ -7114,7 +7114,7 @@ sort: by_weight
 期望值	qwz
 前些天	qxt
 曲線圖	qxt
-期望着	qwz
+期望著	qwz
 前一天	qyt
 日月潭	ryt
 四元數	sys
@@ -7363,7 +7363,7 @@ sort: by_weight
 推土機	ttj
 凸透鏡	ttj
 整條街	ztj
-睡着了	szl
+睡著了	szl
 天主教	tzj
 吞吐量	ttl
 淘汰了	ttl
@@ -7377,7 +7377,7 @@ sort: by_weight
 找找看	zzk
 滲透率	stl
 傷透了	stl
-偷着樂	tzl
+偷著樂	tzl
 太直接	tzj
 彈指間	tzj
 使用權	syq
@@ -7451,13 +7451,13 @@ sort: by_weight
 傻白甜	sbt
 舒伯特	sbt
 特別是	tbs
-睡不着	sbz
+睡不著	sbz
 殊不知	sbz
 談不上	tbs
 疼不疼	tbt
 痛不痛	tbt
 聽不聽	tbt
-找不着	zbz
+找不著	zbz
 上百億	sby
 這輩子	zbz
 時必須	sbx
@@ -7573,7 +7573,7 @@ sort: by_weight
 摔跟頭	sgt
 耍花招	shz
 致力於	zly
-這裏有	zly
+這裡有	zly
 鐵離子	tlz
 同類型	tlx
 這可以	zky
@@ -7630,7 +7630,7 @@ sort: by_weight
 試了試	sls
 這就是	zjs
 這件事	zjs
-這裏是	zls
+這裡是	zls
 設計師	sjs
 實際上	sjs
 這幾天	zjt
@@ -7731,7 +7731,7 @@ sort: by_weight
 少數派	ssp
 上升期	ssq
 豬頭肉	ztr
-上上籤	ssq
+上上簽	ssq
 豬腿肉	ztr
 少壯派	szp
 啥水平	ssp
@@ -7965,7 +7965,7 @@ sort: by_weight
 市中心	szx
 實質性	szx
 他手下	tsx
-周天子	ztz
+週天子	ztz
 上圖為	stw
 豎條紋	stw
 這陣子	zzz
@@ -8032,7 +8032,7 @@ sort: by_weight
 天文臺	twt
 通行證	txz
 提問題	twt
-體現着	txz
+體現著	txz
 受限制	sxz
 攝像頭	sxt
 折線圖	zxt
@@ -8242,7 +8242,7 @@ sort: by_weight
 玩兒命	wem
 五分鐘	wfz
 為防止	wfz
-我帶着	wdz
+我帶著	wdz
 五大洲	wdz
 有多種	ydz
 一分鐘	yfz
@@ -8260,7 +8260,7 @@ sort: by_weight
 新發展	xfz
 閱讀題	ydt
 有點事	yds
-用得着	ydz
+用得著	ydz
 源地址	ydz
 最後就	zhj
 組合鍵	zhj
@@ -8328,7 +8328,7 @@ sort: by_weight
 應該是	ygs
 一個是	ygs
 有各種	ygz
-蘊含着	yhz
+蘊含著	yhz
 與會者	yhz
 小故事	xgs
 西紅柿	xhs
@@ -8338,8 +8338,8 @@ sort: by_weight
 最好是	zhs
 我和他	wht
 萬花筒	wht
-喜歡着	xhz
-維持着	wcz
+喜歡著	xhz
+維持著	wcz
 無產者	wcz
 硬骨頭	ygt
 一個鐘	ygz
@@ -8391,7 +8391,7 @@ sort: by_weight
 自來水	zls
 無厘頭	wlt
 有兩種	ylz
-眼看着	ykz
+眼看著	ykz
 要控制	ykz
 玩兩天	wlt
 心絞痛	xjt
@@ -8507,7 +8507,7 @@ sort: by_weight
 無名指	wmz
 我每天	wmt
 也沒事	yms
-怎麼着	zmz
+怎麼著	zmz
 一碼事	yms
 怎麼找	zmz
 一秒鐘	ymz
@@ -8565,7 +8565,7 @@ sort: by_weight
 則認為	zrw
 無所謂	wsw
 我認為	wrw
-污染源	wry
+汙染源	wry
 一起做	yqz
 一起玩	yqw
 五日遊	wry
@@ -8607,7 +8607,7 @@ sort: by_weight
 眼睜睜	yzz
 線裝書	xzs
 文縐縐	wzz
-捂着頭	wzt
+捂著頭	wzt
 一週後	yzh
 完之後	wzh
 無紙化	wzh
@@ -8642,10 +8642,10 @@ sort: by_weight
 心疼錢	xtq
 意中人	yzr
 下週三	xzs
-走着瞧	zzq
+走著瞧	zzq
 遭天譴	ztq
 行者孫	xzs
-在這裏	zzl
+在這裡	zzl
 增長率	zzl
 自制力	zzl
 一條路	ytl
@@ -8672,7 +8672,7 @@ sort: by_weight
 早說了	zsl
 音樂節	yyj
 坐下來	zxl
-在心裏	zxl
+在心裡	zxl
 左下角	zxj
 最先進	zxj
 我做了	wzl
@@ -8682,7 +8682,7 @@ sort: by_weight
 一系列	yxl
 吸引力	xyl
 我忘了	wwl
-想象力	xxl
+想像力	xxl
 學習了	xxl
 玩完了	wwl
 與外界	ywj
@@ -8710,7 +8710,7 @@ sort: by_weight
 依我看	ywk
 玩玩看	wwk
 壓壓驚	yyj
-園子裏	yzl
+園子裡	yzl
 想歪了	xwl
 寫字間	xzj
 玩一局	wyj
@@ -8718,7 +8718,7 @@ sort: by_weight
 選擇權	xzq
 在一起	zyq
 在眼前	zyq
-微信羣	wxq
+微信群	wxq
 預選賽	yxs
 危險期	wxq
 五線譜	wxp
@@ -8806,7 +8806,7 @@ sort: by_weight
 在網上	zws
 我心中	wxz
 武夷山	wys
-意味着	ywz
+意味著	ywz
 有問題	ywt
 因為他	ywt
 無形中	wxz
@@ -8922,7 +8922,7 @@ sort: by_weight
 相當於	xdy
 因而在	yez
 消防員	xfy
-幺蛾子	yez
+么蛾子	yez
 學法語	xfy
 總擔心	zdx
 一袋子	ydz
@@ -8952,7 +8952,7 @@ sort: by_weight
 徐根寶	xgb
 應該從	ygc
 一個詞	ygc
-小夥伴	xhb
+小伙伴	xhb
 小黑板	xhb
 武侯祠	whc
 一個班	ygb
@@ -9502,7 +9502,7 @@ sort: by_weight
 鳥獸散	nss
 免戰牌	mzp
 民主制	mzz
-沒找着	mzz
+沒找著	mzz
 沒聽說	mts
 馬桶上	mts
 米跳台	mtt
@@ -9575,7 +9575,7 @@ sort: by_weight
 偏重於	pzy
 若真有	rzy
 平順性	psx
-牽着走	qzz
+牽著走	qzz
 朴振英	pzy
 請知悉	qzx
 扔掉的	rdd
@@ -9782,7 +9782,7 @@ sort: by_weight
 除暴安良	cbal
 殘兵敗將	cbbj
 按兵不舉	abbj
-不癡不聾	bcbl
+不痴不聾	bcbl
 匕鬯不驚	bcbj
 步步登高	bbdg
 安邦定國	abdg
@@ -9957,7 +9957,7 @@ sort: by_weight
 衝鋒在前	cfzq
 並非易事	bfys
 不負責任	bfzr
-沈得住氣	cdzq
+沉得住氣	cdzq
 懲惡揚善	ceys
 蠢得要死	cdys
 超度眾生	cdzs
@@ -10316,7 +10316,7 @@ sort: by_weight
 出簡讓全	cjrq
 出口傷人	cksr
 暗箭傷人	ajsr
-髀裏肉生	blrs
+髀裡肉生	blrs
 春露秋霜	clqs
 不解之緣	bjzy
 並肩作戰	bjzz
@@ -10329,7 +10329,7 @@ sort: by_weight
 沉肩墜肘	cjzz
 促進作用	cjzy
 不可逾越	bkyy
-表裏一致	blyz
+表裡一致	blyz
 不可言喻	bkyy
 暴露無遺	blwy
 玻璃纖維	blxw
@@ -10346,7 +10346,7 @@ sort: by_weight
 不見輿薪	bjyx
 不急之務	bjzw
 採蘭贈藥	clzy
-不可想象	bkxx
+不可想像	bkxx
 不堪言狀	bkyz
 炊金饌玉	cjzy
 才兼文武	cjww
@@ -10400,7 +10400,7 @@ sort: by_weight
 差距甚大	cjsd
 布魯塞爾	blse
 百了千當	blqd
-表裏受敵	blsd
+表裡受敵	blsd
 不可思議	bksy
 不盡人意	bjry
 不堪其憂	bkqy
@@ -10409,7 +10409,7 @@ sort: by_weight
 壁壘森嚴	blsy
 不堪設想	bksx
 奧林匹亞	alpy
-表裏如一	blry
+表裡如一	blry
 出將入相	cjrx
 吃了槍子	clqz
 碧空如洗	bkrx
@@ -10546,7 +10546,7 @@ sort: by_weight
 瞠目結舌	cmjs
 觸目皆是	cmjs
 陳年舊事	cnjs
-沈湎酒色	cmjs
+沉湎酒色	cmjs
 才貌俱全	cmjq
 薄命佳人	bmjr
 才貌兼全	cmjq
@@ -10571,7 +10571,7 @@ sort: by_weight
 百年之後	bnzh
 挨門逐戶	amzh
 春夢無痕	cmwh
-不難想象	bnxx
+不難想像	bnxx
 摧眉折腰	cmzy
 百忙之中	bmzz
 查明真相	cmzx
@@ -10681,7 +10681,7 @@ sort: by_weight
 誠實可靠	cskk
 滄桑坎坷	cskk
 杯盤狼藉	bplj
-鞭辟近裏	bpjl
+鞭辟近裡	bpjl
 超群絕倫	cqjl
 安貧樂賤	aplj
 陳師鞠旅	csjl
@@ -10766,7 +10766,7 @@ sort: by_weight
 阿司匹林	aspl
 春去秋來	cqql
 安全起見	aqqj
-鞭辟入裏	bprl
+鞭辟入裡	bprl
 寵辱若驚	crrj
 廁身其間	csqj
 蒼髯如戟	crrj
@@ -10776,7 +10776,7 @@ sort: by_weight
 吹氣勝蘭	cqsl
 春榮秋枯	crqk
 安然入眠	arrm
-癡人說夢	crsm
+痴人說夢	crsm
 不辱使命	brsm
 愛錢如命	aqrm
 北叟失馬	bssm
@@ -11228,7 +11228,7 @@ sort: by_weight
 粗中有細	czyx
 赤子之心	czzx
 成竹在胸	czzx
-藏着掖着	czyz
+藏著掖著	czyz
 別有用心	byyx
 成效顯著	cxxz
 寶相莊嚴	bxzy
@@ -11307,11 +11307,11 @@ sort: by_weight
 卜晝卜夜	bzby
 半信不信	bxbx
 參伍錯縱	cwcz
-沉竈產蛙	czcw
+沉灶產蛙	czcw
 參伍錯綜	cwcz
 必有近憂	byjy
 長效機制	cxjz
-沈魚落雁	cyly
+沉魚落雁	cyly
 畢業論文	bylw
 保外就醫	bwjy
 標新立異	bxly
@@ -11530,7 +11530,7 @@ sort: by_weight
 財政危機	czwj
 垂涎已久	cxyj
 伯仲之間	bzzj
-閉着眼睛	bzyj
+閉著眼睛	bzyj
 報之以李	bzyl
 不遠萬里	bywl
 創業維艱	cywj
@@ -11600,8 +11600,8 @@ sort: by_weight
 備位充數	bwcs
 齒牙春色	cycs
 殘垣斷壁	cydb
-沈鬱頓挫	cydc
-穿着打扮	czdb
+沉鬱頓挫	cydc
+穿著打扮	czdb
 穿衣打扮	cydb
 博學多才	bxdc
 安坐待斃	azdb
@@ -11802,7 +11802,7 @@ sort: by_weight
 不二法門	befm
 不復當年	bfdn
 春風拂面	cffm
-癡兒呆女	cedn
+痴兒呆女	cedn
 充分說明	cfsm
 不負所託	bfst
 不服水土	bfst
@@ -11984,7 +11984,7 @@ sort: by_weight
 持祿養交	clyj
 杵臼之交	cjzj
 不教之教	bjzj
-表裏為奸	blwj
+表裡為奸	blwj
 百家爭鳴	bjzm
 不盡完美	bjwm
 不可以嗎	bkym
@@ -12042,10 +12042,10 @@ sort: by_weight
 初窺門徑	ckmj
 慘絕人寰	cjrh
 成吉思汗	cjsh
-表裏山河	blsh
+表裡山河	blsh
 草間求活	cjqh
 草廬三顧	clsg
-白裏透紅	blth
+白裡透紅	blth
 閉門不出	bmbc
 不明不白	bmbb
 北面稱臣	bmcc
@@ -12075,7 +12075,7 @@ sort: by_weight
 垂名青史	cmqs
 臣門如市	cmrs
 閉門卻掃	bmqs
-白麵書生	bmss
+白面書生	bmss
 搬弄是非	bnsf
 八面受敵	bmsd
 八面駛風	bmsf
@@ -12130,7 +12130,7 @@ sort: by_weight
 悖入悖出	brbc
 變生不測	bsbc
 齒若編貝	crbb
-牀上安牀	csac
+床上安床	csac
 半死不活	bsbh
 不死不活	bsbh
 懲前毖後	cqbh
@@ -12232,7 +12232,7 @@ sort: by_weight
 抱頭痛哭	bttk
 不同之處	btzc
 不提也罷	btyb
-不太贊成	btzc
+不太讚成	btzc
 不同尋常	btxc
 冰天雪地	btxd
 呈堂證供	ctzg
@@ -12265,7 +12265,7 @@ sort: by_weight
 遲疑不決	cybj
 不知不覺	bzbj
 不在此列	bzcl
-不着邊際	bzbj
+不著邊際	bzbj
 保質保量	bzbl
 潮漲潮落	czcl
 霸王別姬	bwbj
@@ -12278,7 +12278,7 @@ sort: by_weight
 川壅必潰	cybk
 鶉衣百結	cybj
 本相畢露	bxbl
-喫着不盡	czbj
+吃著不盡	czbj
 沉吟不決	cybj
 冰雪聰明	bxcm
 百折不撓	bzbn
@@ -12309,7 +12309,7 @@ sort: by_weight
 吃香喝辣	cxhl
 操之過急	czgj
 不以規矩	bygj
-不着痕跡	bzhj
+不著痕跡	bzhj
 差之毫釐	czhl
 差以毫釐	cyhl
 不忘故舊	bwgj
@@ -12367,7 +12367,7 @@ sort: by_weight
 百業蕭條	byxt
 不疑有他	byyt
 促膝夜談	cxyt
-併為一談	bwyt
+並為一談	bwyt
 臭味相投	xwxt
 楚尾吳頭	cwwt
 產業革命	cygm
@@ -12388,7 +12388,7 @@ sort: by_weight
 讒言佞語	cyny
 百萬買宅	bwmz
 晨鐘暮鼓	czmg
-藏污納垢	cwng
+藏汙納垢	cwng
 本性難改	bxng
 不為牛後	bwnh
 查無實據	cwsj
@@ -12452,7 +12452,7 @@ sort: by_weight
 巢毀卵破	chlp
 此恨綿綿	chmm
 春光明媚	cgmm
-藏垢納污	cgnw
+藏垢納汙	cgnw
 湊個熱鬧	cgrn
 豺虎肆虐	chsn
 操戈同室	cgts
@@ -12513,7 +12513,7 @@ sort: by_weight
 打熬筋骨	dajg
 方便之門	fbzm
 敵暗我明	dawm
-大處着墨	dczm
+大處著墨	dczm
 分寸之末	fczm
 短兵相接	dbxj
 大吃一驚	dcyj
@@ -12689,7 +12689,7 @@ sort: by_weight
 都不一樣	dbyy
 非常希望	fcxw
 到此為止	dcwz
-大處着眼	dczy
+大處著眼	dczy
 非常有限	fcyx
 法不責眾	fbzz
 倒不至於	dbzy
@@ -13370,7 +13370,7 @@ sort: by_weight
 東拉西扯	dlxc
 點睛之筆	djzb
 法力無邊	flwb
-棟樑之材	dlzc
+棟梁之材	dlzc
 大力支持	dlzc
 動靜有常	djyc
 分路揚鑣	flyb
@@ -13796,7 +13796,7 @@ sort: by_weight
 大起大落	dqdl
 大權獨攬	dqdl
 分期付款	fqfk
-大廈棟樑	dsdl
+大廈棟梁	dsdl
 縛手縛腳	fsfj
 風驅電擊	fqdj
 俯拾地芥	fsdj
@@ -14039,7 +14039,7 @@ sort: by_weight
 兒童文學	etwx
 東兔西烏	dtxw
 大體相當	dtxd
-佛頭着糞	ftzf
+佛頭著糞	ftzf
 翻天作地	ftzd
 沸天震地	ftzd
 東塗西抹	dtxm
@@ -14226,9 +14226,9 @@ sort: by_weight
 俯仰之間	fyzj
 當之無愧	dzwk
 旦夕之間	dxzj
-放在眼裏	fzyl
+放在眼裡	fzyl
 二者之間	ezzj
-打心眼裏	dxyl
+打心眼裡	dxyl
 負隅頑抗	fywk
 砥柱中流	dzzl
 惡語相加	eyxj
@@ -14303,7 +14303,7 @@ sort: by_weight
 方興未已	fxwy
 腹心相照	fxxz
 匪伊朝夕	fyzx
-盜蹠之物	dzzw
+盜跖之物	dzzw
 複製粘貼	fzzt
 東征西討	dzxt
 大雅之堂	dyzt
@@ -14538,7 +14538,7 @@ sort: by_weight
 等閒之輩	dxzb
 第一現場	dyxc
 方興未艾	fxwa
-飛檐走壁	fyzb
+飛簷走壁	fyzb
 風韻猶存	fyyc
 風月無邊	fywb
 浮語虛辭	fyxc
@@ -14628,7 +14628,7 @@ sort: by_weight
 耳聞目擊	ewmj
 風險投資	fxtz
 風雨同舟	fytz
-扼腕嘆息	ewtx
+扼腕歎息	ewtx
 非常難過	fcng
 風不鳴條	fbmt
 風吹草動	fccd
@@ -14742,7 +14742,7 @@ sort: by_weight
 果不其然	gbqr
 寒蟬淒切	hcqq
 功標青史	gbqs
-膏脣試舌	gcss
+膏唇試舌	gcss
 高岸深谷	gasg
 韓潮蘇海	hcsh
 毫不起眼	hbqy
@@ -15259,7 +15259,7 @@ sort: by_weight
 公共事業	ggsy
 歡呼雀躍	hhqy
 蠱惑人心	ghrx
-含垢忍污	hgrw
+含垢忍汙	hgrw
 冠蓋如雲	ggry
 輝光日新	hgrx
 鶴骨松姿	hgsz
@@ -15386,14 +15386,14 @@ sort: by_weight
 詭計多端	gjdd
 畫梁雕棟	hldd
 恢廓大度	hkdd
-國家棟樑	gjdl
+國家棟梁	gjdl
 畫龍點睛	hldj
 後繼乏力	hjfl
 禍絕福連	hjfl
 國家大事	gjds
 高樓大廈	glds
 後繼乏人	hjfr
-餬口度日	hkdr
+糊口度日	hkdr
 鶴唳風聲	hlfs
 孤軍奮戰	gjfz
 高開低走	gkdz
@@ -15604,7 +15604,7 @@ sort: by_weight
 高見遠識	gjys
 規矩準繩	gjzs
 洪澇災害	hlzh
-話裏有話	hlyh
+話裡有話	hlyh
 禍及無辜	hjwg
 甘苦與共	gkyg
 更进一竿	gjyg
@@ -15697,7 +15697,7 @@ sort: by_weight
 刮目相待	gmxd
 規模效益	gmxy
 回眸一笑	hmyx
-很難想象	hnxx
+很難想像	hnxx
 關門捉賊	gmzz
 還能這樣	hnzy
 光芒萬丈	gmwz
@@ -16094,7 +16094,7 @@ sort: by_weight
 虎珀拾芥	hpsj
 更深人靜	gsrj
 各抒所見	gssj
-歌聲繞樑	gsrl
+歌聲繞梁	gsrl
 渾身濕透	hsst
 功遂身退	gsst
 關山迢遞	gstd
@@ -16418,7 +16418,7 @@ sort: by_weight
 攻心為上	gxws
 公子王孫	gzws
 沆瀣一氣	hxyq
-光豔照人	gyzr
+光艷照人	gyzr
 掛印懸牌	gyxp
 含血噀人	hxxr
 毫無遜色	hwxs
@@ -16529,7 +16529,7 @@ sort: by_weight
 工作環境	gzhj
 化為灰燼	hwhj
 和衷共濟	hzgj
-呼幺喝六	hyhl
+呼么喝六	hyhl
 高位厚祿	gwhl
 核心價值	hxjz
 毫無節制	hwjz
@@ -16620,7 +16620,7 @@ sort: by_weight
 揮之即去	hzjq
 高下立判	gxlp
 含笑九泉	hxjq
-厚着臉皮	hzlp
+厚著臉皮	hzlp
 狗眼看人	gykr
 喊冤叫屈	hyjq
 狠心辣手	hxls
@@ -16655,7 +16655,7 @@ sort: by_weight
 紅裝素裹	hzsg
 後院起火	hyqh
 恨之入骨	hzrg
-含污忍垢	hwrg
+含汙忍垢	hwrg
 後擁前呼	hyqh
 工作態度	gztd
 壺中天地	hztd
@@ -16685,7 +16685,7 @@ sort: by_weight
 或早或遲	hzhc
 何足掛齒	hzgc
 官運亨通	gyht
-懷着鬼胎	hzgt
+懷著鬼胎	hzgt
 何以見得	hyjd
 獲益良多	hyld
 話中有話	hzyh
@@ -16747,7 +16747,7 @@ sort: by_weight
 哈根達斯	hgds
 火海刀山	hhds
 揮戈反日	hgfr
-含垢納污	hgnw
+含垢納汙	hgnw
 含垢匿瑕	hgnx
 火耕水耨	hgsn
 和光同塵	hgtc
@@ -16767,7 +16767,7 @@ sort: by_weight
 胡攪蠻纏	hjmc
 揮金如土	hjrt
 好酒貪杯	hjtb
-糊裏糊塗	hlht
+糊裡糊塗	hlht
 鶴唳華亭	hlht
 黃粱美夢	hlmm
 汗流滿面	hlmm
@@ -16924,7 +16924,7 @@ sort: by_weight
 駒齒未落	jcwl
 履穿踵決	lczj
 開誠相見	kcxj
-裏出外進	lcwj
+裡出外進	lcwj
 了不長進	lbzj
 驕兵之計	jbzj
 露才揚己	lcyj
@@ -17304,7 +17304,7 @@ sort: by_weight
 力大無窮	ldwq
 肌膚之親	jfzq
 夸父逐日	kfzr
-夸父追日	kfzr
+誇父追日	kfzr
 落髮為僧	lfws
 料敵制勝	ldzs
 葭莩之親	jfzq
@@ -17401,7 +17401,7 @@ sort: by_weight
 急功近利	jgjl
 加官晉爵	jgjj
 口感絕佳	kgjj
-架海金樑	jhjl
+架海金梁	jhjl
 襟懷磊落	jhll
 曠古絕倫	kgjl
 假公濟私	jgjs
@@ -17551,7 +17551,7 @@ sort: by_weight
 空谷幽蘭	kgyl
 開國元老	kgyl
 坑灰未冷	khwl
-裏勾外連	lgwl
+裡勾外連	lgwl
 良工心苦	lgxk
 近火先焦	jhxj
 機關用盡	jgyj
@@ -17967,7 +17967,7 @@ sort: by_weight
 林林總總	llzz
 積極營造	jjyz
 拉拉雜雜	llzz
-瞭解一下	ljyx
+了解一下	ljyx
 看了一眼	klyy
 金口玉言	jkyy
 苦苦掙扎	kkzz
@@ -18033,7 +18033,7 @@ sort: by_weight
 亢龍有悔	klyh
 老淚縱橫	llzh
 利令智昏	llzh
-屨賤踊貴	jjyg
+屨賤踴貴	jjyg
 累及無辜	ljwg
 口講指畫	kjzh
 接連不斷	jlbd
@@ -18055,7 +18055,7 @@ sort: by_weight
 開疆拓境	kjtj
 鑒貌辨色	jmbs
 立命安身	lmas
-連蒙帶騙	lmdp
+連矇帶騙	lmdp
 雞鳴而起	jmeq
 簡能而任	jner
 借面吊喪	jmds
@@ -18264,7 +18264,7 @@ sort: by_weight
 快速響應	ksxy
 開山之作	kszz
 力排眾議	lpzy
-瞭然於胸	lryx
+了然於胸	lryx
 旌旗招展	jqzz
 就算這樣	jszy
 令人心折	lrxz
@@ -18297,7 +18297,7 @@ sort: by_weight
 禮尚往來	lswl
 驚人之舉	jrzj
 歷史學家	lsxj
-哭喪着臉	kszl
+哭喪著臉	kszl
 計上心來	jsxl
 金融危機	jrwj
 見錢眼開	jqyk
@@ -18846,7 +18846,7 @@ sort: by_weight
 科頭跣足	ktxz
 交通銀行	jtyh
 進退維谷	jtwg
-裏通外國	ltwg
+裡通外國	ltwg
 兼聽則明	jtzm
 雷霆之怒	ltzn
 金童玉女	jtyn
@@ -19105,7 +19105,7 @@ sort: by_weight
 謹遵教誨	jzjh
 空中樓閣	kzlg
 燎原烈火	lylh
-裏外夾攻	lwjg
+裡外夾攻	lwjg
 鏤心刻骨	lxkg
 連下兩城	lxlc
 禮義廉恥	lylc
@@ -19197,7 +19197,7 @@ sort: by_weight
 敬小慎微	jxsw
 可心如意	kxry
 冷言熱語	lyry
-臼竈生蛙	jzsw
+臼灶生蛙	jzsw
 井中視星	jzsx
 快心遂意	kxsy
 僅以身免	jysm
@@ -19239,7 +19239,7 @@ sort: by_weight
 略遜一籌	lxyc
 就這樣吧	jzyb
 禮儀之邦	lyzb
-夾着尾巴	jzwb
+夾著尾巴	jzwb
 晾在一邊	lzyb
 淪為笑柄	lwxb
 剪燭西窗	jzxc
@@ -19277,7 +19277,7 @@ sort: by_weight
 涇濁渭清	jzwq
 抗顏為師	kyws
 家學淵源	jxyy
-利慾熏心	lyxx
+利慾薰心	lyxx
 潰於蟻穴	kyyx
 金枝玉葉	jzyy
 經驗主義	jyzy
@@ -19318,7 +19318,7 @@ sort: by_weight
 金相玉質	jxyz
 淚眼汪汪	lyww
 蘭質薰心	lzxx
-接着往下	jzwx
+接著往下	jzwx
 抉瑕掩瑜	jxyy
 加膝墜淵	jxzy
 舉止嫻雅	jzxy
@@ -19385,7 +19385,7 @@ sort: by_weight
 機杼一家	jzyj
 戀新忘舊	lxwj
 解衣卸甲	jyxj
-金友玉昆	jyyk
+金友玉崑	jyyk
 落月屋梁	lywl
 舉一反三	jyfs
 六月飛霜	lyfs
@@ -19557,7 +19557,7 @@ sort: by_weight
 可能的話	kndh
 羅馬帝國	lmdg
 康涅狄格	kndg
-連蒙帶唬	lmdh
+連矇帶唬	lmdh
 狂奴故態	kngt
 冷面寒鐵	lmht
 老鼠過街	lsgj
@@ -19589,7 +19589,7 @@ sort: by_weight
 落湯螃蟹	ltpx
 羚羊掛角	lygj
 誇下海口	kxhk
-綠衣黃裏	lyhl
+綠衣黃裡	lyhl
 困心衡慮	kxhl
 寬衣解帶	kyjd
 空穴來風	kxlf
@@ -19632,7 +19632,7 @@ sort: by_weight
 良家婦女	ljfn
 磊落光明	llgm
 龍精虎猛	ljhm
-老年癡呆	lncd
+老年痴呆	lncd
 連綿不斷	lmbd
 黎民百姓	lmbx
 兩面三刀	lmsd
@@ -19663,12 +19663,12 @@ sort: by_weight
 民安物阜	mawf
 姆巴巴內	mbbn
 拿不出手	nbcs
-麻痹不仁	mbbr
+麻痺不仁	mbbr
 莫辨楮葉	mbcy
 謀朝篡位	mccw
 沒齒不忘	mcbw
 磨杵成針	mccz
-麻痹大意	mbdy
+麻痺大意	mbdy
 滿城風雨	mcfy
 名不副實	mbfs
 名不符實	mbfs
@@ -19798,7 +19798,7 @@ sort: by_weight
 末大不掉	mdbd
 迷而不反	mebf
 馬耳春風	mecf
-祕而不宣	mebx
+秘而不宣	mebx
 難分伯仲	nfbz
 昧旦晨興	mdcx
 冒大不韙	mdbw
@@ -19810,7 +19810,7 @@ sort: by_weight
 末大必折	mdbz
 涅而不緇	nebz
 涅而不淄	nebz
-祕而不言	meby
+秘而不言	meby
 怒髮衝冠	nfcg
 馬到成功	mdcg
 那倒不會	ndbh
@@ -19887,7 +19887,7 @@ sort: by_weight
 那倒也是	ndys
 南風不競	nfbj
 磨而不磷	mebl
-祕而不露	mebl
+秘而不露	mebl
 女大當嫁	nddj
 逆風惡浪	nfel
 摩爾定律	medl
@@ -19931,7 +19931,7 @@ sort: by_weight
 女大須嫁	ndxj
 暮鼓晨鐘	mgcz
 目光長遠	mgcy
-納垢藏污	ngcw
+納垢藏汙	ngcw
 迷惑不解	mhbj
 邁古超今	mgcj
 沒過多久	mgdj
@@ -19947,7 +19947,7 @@ sort: by_weight
 木公金母	mgjm
 面黃肌瘦	mhjs
 民貴君輕	mgjq
-名公鉅卿	mgjq
+名公巨卿	mgjq
 名公鉅卿	mgjq
 蒙哥馬利	mgml
 男婚女嫁	nhnj
@@ -20098,13 +20098,13 @@ sort: by_weight
 忙裡忙外	mlmw
 眯了眯眼	mlmy
 抿了抿嘴	mlmz
-沒裏沒外	mlmw
+沒裡沒外	mlmw
 莫可名狀	mkmz
 鳴金收兵	mjsb
 買靜求安	mjqa
 年久失修	njsx
 門禁森嚴	mjsy
-囊裏盛錐	nlsz
+囊裡盛錐	nlsz
 匿跡潛形	njqx
 囊空如洗	nkrx
 訥口少言	nksy
@@ -20179,7 +20179,7 @@ sort: by_weight
 沒金飲羽	mjyy
 摩厲以須	mlyx
 毛將焉附	mjyf
-命裏註定	mlzd
+命裡注定	mlzd
 陌路相逢	mlxf
 描龍繡鳳	mlxf
 民康物阜	mkwf
@@ -20190,7 +20190,7 @@ sort: by_weight
 末路之難	mlzn
 沒看出來	mkcl
 馬可波羅	mkbl
-明裏暗裏	mlal
+明裡暗裡	mlal
 蔑倫悖理	mlbl
 拈斤播兩	njbl
 努力奮鬥	nlfd
@@ -20236,7 +20236,7 @@ sort: by_weight
 念念不忘	nnbw
 滿目瘡痍	mmcy
 呶呶不休	nnbx
-摸門不着	mmbz
+摸門不著	mmbz
 明目達聰	mmdc
 沒毛大蟲	mmdc
 懵懵懂懂	mmdd
@@ -20430,7 +20430,7 @@ sort: by_weight
 內柔外剛	nrwg
 面上有光	msyg
 末如之何	mrzh
-黏皮着骨	npzg
+黏皮著骨	npzg
 馬薩諸塞	mszs
 能人異士	nrys
 能忍則忍	nrzr
@@ -20650,7 +20650,7 @@ sort: by_weight
 墨突不黔	mtbq
 沒頭蒼蠅	mtcy
 漫天遍野	mtby
-摸頭不着	mtbz
+摸頭不著	mtbz
 命途多舛	mtdc
 滿頭大汗	mtdh
 彌天大謊	mtdh
@@ -20776,7 +20776,7 @@ sort: by_weight
 每一個人	mygr
 難以割捨	nygs
 能寫會算	nxhs
-滿嘴胡吣	mzhq
+滿嘴胡唚	mzhq
 沒這回事	mzhs
 每一件事	myjs
 娘要嫁人	nyjr
@@ -20789,7 +20789,7 @@ sort: by_weight
 馬捉老鼠	mzls
 妙語驚人	myjr
 乃我困汝	nwkr
-昧着良心	mzlx
+昧著良心	mzlx
 美味佳餚	mwjy
 內外兼修	nwjx
 嘔心瀝血	oxlx
@@ -20806,13 +20806,13 @@ sort: by_weight
 奴顏媚骨	nymg
 女織男耕	nzng
 沒完沒了	mwml
-沒着沒落	mzml
+沒著沒落	mzml
 靡顏膩理	mynl
 瞞心昧己	mxmj
 難以磨滅	nymm
 忙這忙那	mzmn
 難以名狀	nymz
-忙着忙着	mzmz
+忙著忙著	mzmz
 每一秒鐘	mymz
 沒滋沒味	mzmw
 男左女右	nzny
@@ -20919,7 +20919,7 @@ sort: by_weight
 眠雲臥石	myws
 難言之隱	nyzy
 難以言喻	nyyy
-難以想象	nyxx
+難以想像	nyxx
 難以置信	nyzx
 某種意義	mzyy
 名揚中外	myzw
@@ -20988,7 +20988,7 @@ sort: by_weight
 內外交困	nwjk
 寧為雞口	nwjk
 毛羽零落	myll
-沒屋架樑	mwjl
+沒屋架梁	mwjl
 鉚足了勁	mzlj
 沒心沒肺	mxmf
 難兄難弟	nxnd
@@ -21461,7 +21461,7 @@ sort: by_weight
 奇才異能	qcyn
 棄本逐末	qbzm
 司法程序	sfcx
-破釜沈舟	pfcz
+破釜沉舟	pfcz
 上帝保佑	sdby
 少兒不宜	seby
 屈打成招	qdcz
@@ -21890,7 +21890,7 @@ sort: by_weight
 水火之中	shzz
 人各有志	rgyz
 深耕細作	sgxz
-棋高一着	qgyz
+棋高一著	qgyz
 收官之戰	sgzz
 竊鉤者誅	qgzz
 杞國之憂	qgzy
@@ -21975,7 +21975,7 @@ sort: by_weight
 如假包換	rjbh
 趨利避害	qlbh
 氣急敗壞	qjbh
-曲裏八拐	qlbg
+曲裡八拐	qlbg
 破堅摧剛	pjcg
 秦樓楚館	qlcg
 片甲不回	pjbh
@@ -22139,7 +22139,7 @@ sort: by_weight
 缺斤少兩	qjsl
 聳了聳肩	slsj
 三緘其口	sjqk
-噼裏啪啦	plpl
+噼里啪啦	plpl
 拼盡全力	pjql
 讓開讓開	rkrk
 若即若離	rjrl
@@ -22195,7 +22195,7 @@ sort: by_weight
 人盡其才	rjqc
 牝雞司晨	pjsc
 聲價十倍	sjsb
-撒嬌撒癡	sjsc
+撒嬌撒痴	sjsc
 窮極思變	qjsb
 隨叫隨到	sjsd
 失節事大	sjsd
@@ -22289,7 +22289,7 @@ sort: by_weight
 市井小人	sjxr
 情急智生	qjzs
 普濟眾生	pjzs
-皮裏陽秋	plyq
+皮裡陽秋	plyq
 千慮一失	qlys
 起居無時	qjws
 人己一視	rjys
@@ -22433,7 +22433,7 @@ sort: by_weight
 熱烈歡迎	rlhy
 前腳剛走	qjgz
 人跡罕至	rjhz
-曲裏拐彎	qlgw
+曲裡拐彎	qlgw
 茹苦含辛	rkhx
 秦鏡高懸	qjgx
 泮林革音	plgy
@@ -23013,7 +23013,7 @@ sort: by_weight
 首善之區	sszq
 情深緣淺	qsyq
 腎上腺素	ssxs
-手牽着手	sqzs
+手牽著手	sqzs
 殺人兇手	srxs
 雖死猶生	ssys
 千山萬水	qsws
@@ -23148,7 +23148,7 @@ sort: by_weight
 身輕言微	sqyw
 參商之虞	sszy
 雀屏中選	qpzx
-棋輸先着	qsxz
+棋輸先著	qsxz
 氣數已盡	qsyj
 所剩無幾	sswj
 睡上一覺	ssyj
@@ -23456,7 +23456,7 @@ sort: by_weight
 殺聲震天	sszt
 如日中天	rrzt
 杞人憂天	qryt
-受人之托	srzt
+受人之託	srzt
 欺人之談	qrzt
 聲氣相通	sqxt
 聲氣相投	sqxt
@@ -23764,8 +23764,8 @@ sort: by_weight
 殺豬宰羊	szzy
 飄瓦虛舟	pwxz
 貧無置錐	pwzz
-噴血自污	pxzw
-噴雲泄霧	pyxw
+噴血自汙	pxzw
+噴雲洩霧	pyxw
 平原易野	pyyy
 瓶墜簪折	pzzz
 人自為戰	rzwz
@@ -23874,7 +23874,7 @@ sort: by_weight
 日以繼夜	ryjy
 收為己用	swjy
 清新俊逸	qxjy
-事無鉅細	swjx
+事無巨細	swjx
 說文解字	swjz
 情有可原	qyky
 人言可畏	rykw
@@ -23929,7 +23929,7 @@ sort: by_weight
 趨之若鶩	qzrw
 深陷其中	sxqz
 私營企業	syqy
-說着說着	szsz
+說著說著	szsz
 培養培養	pypy
 窮鄉僻野	qxpy
 耍嘴皮子	szpz
@@ -24027,7 +24027,7 @@ sort: by_weight
 頗有心得	pyxd
 所向無敵	sxwd
 窮於應付	qyyf
-說着玩的	szwd
+說著玩的	szwd
 人心險惡	rxxe
 容膝之地	rxzd
 缺心眼兒	qxye
@@ -24897,7 +24897,7 @@ sort: by_weight
 容頭過身	rtgs
 氣吞湖海	qthh
 去他媽的	qtmd
-去他孃的	qtnd
+去他娘的	qtnd
 肉袒面縛	rtmf
 搔頭摸耳	stme
 傷透腦筋	stnj
@@ -25113,7 +25113,7 @@ sort: by_weight
 士飽馬騰	sbmt
 上躥下跳	scxt
 上竄下跳	scxt
-上不着天	sbzt
+上不著天	sbzt
 生搬硬套	sbyt
 三從四德	scsd
 剩菜剩飯	scsf
@@ -25420,7 +25420,7 @@ sort: by_weight
 歎觀止矣	tgzy
 調和陰陽	thyy
 頭昏眼暈	thyy
-貪官污吏	tgwl
+貪官汙吏	tgwl
 同歸於盡	tgyj
 韜晦之計	thzj
 提綱振領	tgzl
@@ -25475,7 +25475,7 @@ sort: by_weight
 桃僵李代	tjld
 桃來李答	tlld
 挑精揀肥	tjjf
-嘆了口氣	tlkq
+歎了口氣	tlkq
 囤積居奇	tjjq
 攤開來說	tkls
 推己及人	tjjr
@@ -25563,7 +25563,7 @@ sort: by_weight
 螳螂黃雀	tlhq
 拖了後腿	tlht
 通力合作	tlhz
-同流合污	tlhw
+同流合汙	tlhw
 偷梁換柱	tlhz
 嘆老嗟卑	tljb
 屯糧積草	tljc
@@ -25575,7 +25575,7 @@ sort: by_weight
 特拉維夫	tlwf
 徒勞往返	tlwf
 袒露心扉	tlxf
-跳樑小丑	tlxc
+跳梁小丑	tlxc
 同類相從	tlxc
 通南徹北	tncb
 頭沒杯案	tmba
@@ -25800,7 +25800,7 @@ sort: by_weight
 坦坦蕩蕩	ttdd
 通天達地	ttdd
 蜩螗沸羹	ttfg
-田頭地裏	ttdl
+田頭地裡	ttdl
 天塌地陷	ttdx
 天堂地獄	ttdy
 滔天大罪	ttdz
@@ -25975,7 +25975,7 @@ sort: by_weight
 天下大事	txds
 天無二日	twer
 田園風光	tyfg
-貪污腐化	twfh
+貪汙腐化	twfh
 天懸地隔	txdg
 談笑封侯	txfh
 同舟敵國	tzdg
@@ -25995,7 +25995,7 @@ sort: by_weight
 鐵硯磨穿	tymc
 天威難測	twnc
 鐵心木腸	txmc
-貪污受賄	twsh
+貪汙受賄	twsh
 天災人禍	tzrh
 天與人歸	tyrg
 痛心入骨	txrg
@@ -26072,7 +26072,7 @@ sort: by_weight
 掏心掏肺	txtf
 銅心鐵膽	txtd
 挑麼挑六	tytl
-挑幺挑六	tytl
+挑么挑六	tytl
 鐵獄銅籠	tytl
 銅鑄鐵澆	tztj
 同喜同喜	txtx
@@ -26233,11 +26233,11 @@ sort: by_weight
 竹報平安	zbpa
 飲冰茹檗	ybrb
 萬別千差	wbqc
-坐喫山崩	zcsb
+坐吃山崩	zcsb
 歪八豎八	wbsb
 陰差陽錯	ycyc
 陰錯陽差	ycyc
-找不着北	zbzb
+找不著北	zbzb
 支不支持	zbzc
 臥病在床	wbzc
 志不在此	zbzc
@@ -26262,7 +26262,7 @@ sort: by_weight
 也不一定	ybyd
 微不足道	wbzd
 問長問短	wcwd
-下不着地	xbzd
+下不著地	xbzd
 以誠相待	ycxd
 無才無德	wcwd
 也不知道	ybzd
@@ -26274,7 +26274,7 @@ sort: by_weight
 一般無二	ybwe
 築巢引鳳	zcyf
 遊必有方	ybyf
-詐癡佯呆	zcyd
+詐痴佯呆	zcyd
 逐臭之夫	zczf
 坐不住了	zbzl
 只此一家	zcyj
@@ -26578,7 +26578,7 @@ sort: by_weight
 維多利亞	wdly
 下定決心	xdjx
 重大進展	zdjz
-一點就着	ydjz
+一點就著	ydjz
 偉大領袖	wdlx
 有鳳來儀	yfly
 一定可以	ydky
@@ -26742,7 +26742,7 @@ sort: by_weight
 迎風招展	yfzz
 陰風陣陣	yfzz
 直到現在	zdxz
-歪打正着	wdzz
+歪打正著	wdzz
 萬分之一	wfzy
 重大作用	zdzy
 無副作用	wfzy
@@ -26935,7 +26935,7 @@ sort: by_weight
 萬貫家財	wgjc
 萬國來朝	wglc
 銜環結草	xhjc
-外合裏差	whlc
+外合裡差	whlc
 響和景從	xhjc
 血海深仇	xhsc
 自毀前程	zhqc
@@ -27130,7 +27130,7 @@ sort: by_weight
 陟岵陟屺	zhzq
 懸河瀉水	xhxs
 晝耕夜誦	zgys
-眼觀爲實	ygws
+眼觀為實	ygws
 遺害無窮	yhwq
 展翅高飛	zcgf
 學步邯鄲	xbhd
@@ -27271,7 +27271,7 @@ sort: by_weight
 摘金奪銀	zjdy
 耶魯大學	yldx
 心驚膽戰	xjdz
-由裏到外	yldw
+由裡到外	yldw
 浙江大學	zjdx
 一兩分鐘	ylfz
 心理分析	xlfx
@@ -27341,7 +27341,7 @@ sort: by_weight
 西贐南琛	xjnc
 無可奈何	wknh
 自立門戶	zlmh
-着急忙慌	zjmh
+著急忙慌	zjmh
 驛寄梅花	yjmh
 朝令暮改	zlmg
 指雞罵狗	zjmg
@@ -27867,7 +27867,7 @@ sort: by_weight
 鐘鳴漏盡	zmlj
 興滅繼絕	xmjj
 萬念俱寂	wnjj
-屬毛離裏	zmll
+屬毛離裡	zmll
 攢眉苦臉	zmkl
 圓滿落幕	ymlm
 文明禮貌	wmlm
@@ -27996,7 +27996,7 @@ sort: by_weight
 仰慕之情	ymzq
 以你為榮	ynwr
 英明一世	ymys
-污泥濁水	wnzs
+汙泥濁水	wnzs
 完美無缺	wmwq
 以沫相濡	ymxr
 萬木爭榮	wmzr
@@ -28304,7 +28304,7 @@ sort: by_weight
 剜肉成瘡	wrcc
 剜肉補瘡	wrbc
 挖肉補瘡	wrbc
-着手成春	zscc
+著手成春	zscc
 學書不成	xsbc
 因勢乘便	yscb
 信誓旦旦	xsdd
@@ -28849,7 +28849,7 @@ sort: by_weight
 無所不為	wsbw
 烏七八糟	wqbz
 無所不有	wsby
-污七八糟	wqbz
+汙七八糟	wqbz
 有求必應	yqby
 萬世不易	wsby
 用人不疑	yrby
@@ -28950,7 +28950,7 @@ sort: by_weight
 左提右挈	ztyq
 臥榻之上	wtzs
 一彈指頃	ytzq
-知疼着熱	ztzr
+知疼著熱	ztzr
 移天易日	ytyr
 坐視不管	zsbg
 一絲不苟	ysbg
@@ -29106,7 +29106,7 @@ sort: by_weight
 賊心不死	zxbs
 嘖嘖稱奇	zzcq
 自相殘殺	zxcs
-一着不慎	yzbs
+一著不慎	yzbs
 戰無不勝	zwbs
 一線城市	yxcs
 駐足不前	zzbq
@@ -29357,7 +29357,7 @@ sort: by_weight
 心直口快	xzkk
 拽巷囉街	zxlj
 五音六律	wyll
-贓污狼藉	zwlj
+贓汙狼藉	zwlj
 移樽就教	yzjj
 庸中佼佼	yzjj
 依違兩可	ywlk
@@ -29457,7 +29457,7 @@ sort: by_weight
 心癢難耐	xynn
 餘音裊裊	yynn
 心癢難撓	xynn
-皺着眉頭	zzmt
+皺著眉頭	zzmt
 吾之蜜糖	wzmt
 罪責難逃	zznt
 仰之彌高	yzmg
@@ -29614,7 +29614,7 @@ sort: by_weight
 西子捧心	xzpx
 為淵驅魚	wyqy
 子曰詩云	zysy
-威望素着	wwsz
+威望素著	wwsz
 威望素著	wwsz
 物在人亡	wzrw
 顯祖榮宗	xzrz
@@ -29697,7 +29697,7 @@ sort: by_weight
 無憂無慮	wywl
 五險一金	wxyj
 焉有完卵	yywl
-無以爲繼	wywj
+無以為繼	wywj
 行有餘力	xyyl
 無知無覺	wzwj
 學習資料	xxzl
@@ -29782,7 +29782,7 @@ sort: by_weight
 學以致用	xyzy
 亦莊亦諧	yzyx
 搖搖欲墜	yyyz
-由着性子	yzxz
+由著性子	yzxz
 濁者自濁	zzzz
 行之有效	xzyx
 言之無物	yzww
@@ -29818,7 +29818,7 @@ sort: by_weight
 弦外之音	xwzy
 總有一些	zyyx
 宛轉悠揚	wzyy
-想着想着	xzxz
+想著想著	xzxz
 杳無音信	ywyx
 意在言外	yzyw
 一線希望	yxxw
@@ -29847,7 +29847,7 @@ sort: by_weight
 嗡嗡作響	wwzx
 一望無垠	ywwy
 歪歪斜斜	wwxx
-玩着玩着	wzwz
+玩著玩著	wzwz
 相與為一	xywy
 享帚自珍	xzzz
 休息一下	xxyx
@@ -29929,7 +29929,7 @@ sort: by_weight
 無形資產	wxzc
 再下一城	zxyc
 冤冤相報	yyxb
-無以爲報	wywb
+無以為報	wywb
 引以為傲	yywa
 轉危為安	zwwa
 獻言獻策	xyxc
@@ -29941,7 +29941,7 @@ sort: by_weight
 朝夕相伴	zxxb
 無冤無仇	wywc
 無喜無悲	wxwb
-先我着鞭	xwzb
+先我著鞭	xwzb
 一字一板	yzyb
 易與之輩	yyzb
 習與性成	xyxc
@@ -30047,7 +30047,7 @@ sort: by_weight
 越走越偏	yzyp
 萬無一失	wwys
 烏煙瘴氣	wyzq
-無慾無求	wywq
+無欲無求	wywq
 自我意識	zwys
 汪洋自肆	wyzs
 香消玉損	xxys
@@ -30319,13 +30319,13 @@ sort: by_weight
 重望高名	zwgm
 知行合一	zxhy
 一以貫之	yygz
-豔陽高照	yygz
+艷陽高照	yygz
 遙相呼應	yxhy
 欲語還休	yyhx
 以牙還牙	yyhy
 志在高遠	zzgy
 有則改之	yzgz
-污言穢語	wyhy
+汙言穢語	wyhy
 以血還血	yxhx
 秀外慧中	xwhz
 眾星拱月	zxgy
@@ -30396,7 +30396,7 @@ sort: by_weight
 舞文弄法	wwnf
 知小謀大	zxmd
 以指撓沸	yznf
-閒着沒事	xzms
+閒著沒事	xzms
 永無寧日	ywnr
 小有名氣	xymq
 自找沒趣	zzmq
@@ -30498,7 +30498,7 @@ sort: by_weight
 險阻艱難	xzjn
 重於泰山	zyts
 無字天書	wzts
-硬着頭皮	yztp
+硬著頭皮	yztp
 與子同袍	yztp
 以珠彈雀	yztq
 逶迤退食	wyts
@@ -30677,7 +30677,7 @@ sort: by_weight
 五福臨門	wflm
 瓦釜雷鳴	wflm
 一代楷模	ydkm
-小兒麻痹	xemb
+小兒麻痺	xemb
 物阜民安	wfma
 有點麻煩	ydmf
 相當麻煩	xdmf
@@ -30760,7 +30760,7 @@ sort: by_weight
 一個例子	yglz
 王侯將相	whjx
 歪瓜裂棗	wglz
-外合裏應	whly
+外合裡應	whly
 五黃六月	whly
 紙貴洛陽	zgly
 絮果蘭因	xgly
@@ -30771,7 +30771,7 @@ sort: by_weight
 髒活累活	zhlh
 一個兩個	yglg
 以火救火	yhjh
-武功祕籍	wgmj
+武功秘籍	wgmj
 朝歡暮樂	zhml
 欲蓋彌彰	ygmz
 亡國滅種	wgmz
@@ -30781,7 +30781,7 @@ sort: by_weight
 象耕鳥耘	xgny
 外剛內柔	wgnr
 造化弄人	zhnr
-綜覈名實	zhms
+綜核名實	zhms
 五鬼鬧判	wgnp
 心活面軟	xhmr
 文過飾非	wgsf
@@ -30821,7 +30821,7 @@ sort: by_weight
 萬壑爭流	whzl
 憂國忘家	ygwj
 糟糕之極	zgzj
-贓官污吏	zgwl
+贓官汙吏	zgwl
 折槁振落	zgzl
 行號巷哭	xhxk
 自顧不暇	zgbx
@@ -30855,7 +30855,7 @@ sort: by_weight
 萬劫不復	wjbf
 物極必反	wjbf
 意料不到	ylbd
-笑裏藏刀	xlcd
+笑裡藏刀	xlcd
 坐冷板凳	zlbd
 一力承當	ylcd
 一了百當	ylbd

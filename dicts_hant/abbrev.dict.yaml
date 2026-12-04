@@ -1,7 +1,7 @@
 # Rime dictionary
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
-#簡碼庫
+#简码库
 ---
 name: abbrev
 version: "LTS"
@@ -291,7 +291,7 @@ sort: by_weight
 結構	jg
 價格	jg
 幾乎	jh
-計畫	jh
+計劃	jh
 機會	jh
 解決	jj
 漸漸	jj
@@ -568,7 +568,7 @@ sort: by_weight
 溫泉	wq
 微軟	wr
 圍繞	wr
-污染	wr
+汙染	wr
 為啥	wu
 外甥	wu
 文殊	wu
@@ -1130,7 +1130,7 @@ sort: by_weight
 咖喱	gl
 廣州	gv
 改正	gv
-過着	gv
+過著	gv
 港澳	ga
 高傲	ga
 公安	ga
@@ -1198,7 +1198,7 @@ sort: by_weight
 海軍	hj
 漢奸	hj
 或者	hv
-活着	hv
+活著	hv
 很重	hv
 很快	hk
 昏聵	hk
@@ -1300,7 +1300,7 @@ sort: by_weight
 客人	kr
 困擾	kr
 寬容	kr
-看着	kv
+看著	kv
 擴展	kv
 誇張	kv
 口味	kw
@@ -1327,7 +1327,7 @@ sort: by_weight
 靈活	lh
 來回	lh
 拉黑	lh
-裏面	lm
+裡面	lm
 亂碼	lm
 喇嘛	lm
 樓盤	lp
@@ -1343,8 +1343,8 @@ sort: by_weight
 勒索	ls
 朗誦	ls
 兩張	lv
-留着	lv
-拉着	lv
+留著	lv
+拉著	lv
 另外	lw
 辣味	lw
 來往	lw
@@ -1569,7 +1569,7 @@ sort: by_weight
 日日	rr
 柔軟	rr
 認真	rv
-忍着	rv
+忍著	rv
 任職	rv
 然後	rh
 如何	rh
@@ -1606,7 +1606,7 @@ sort: by_weight
 雖然	sr
 騷擾	sr
 酸軟	sr
-隨着	sv
+隨著	sv
 三種	sv
 賽制	sv
 搜索	ss
@@ -1678,7 +1678,7 @@ sort: by_weight
 說了	ul
 設立	ul
 甚至	uv
-說着	uv
+說著	uv
 誰知	uv
 傻子	uz
 涉足	uz
@@ -1859,7 +1859,7 @@ sort: by_weight
 矮墩墩	add
 奧地利	adl
 按道理	adl
-暗地裏	adl
+暗地裡	adl
 奧達曼	adm
 按規定	agd
 愛好者	ahv
@@ -1877,7 +1877,7 @@ sort: by_weight
 安全的	aqd
 安全褲	aqk
 奧特曼	atm
-挨着的	avd
+挨著的	avd
 愛學習	axx
 奧運會	ayh
 哎呦呵	ayh
@@ -1928,7 +1928,7 @@ sort: by_weight
 不對勁	bdj
 被大家	bdj
 不得了	bdl
-背地裏	bdl
+背地裡	bdl
 不打了	bdl
 幫倒忙	bdm
 不定期	bdq
@@ -2152,7 +2152,7 @@ sort: by_weight
 標準版	bvb
 不知道	bvd
 不值得	bvd
-不着調	bvd
+不著調	bvd
 不舒服	buf
 標識符	buf
 把這個	bvg
@@ -2163,7 +2163,7 @@ sort: by_weight
 標準差	bvi
 不正常	bvi
 標準庫	bvk
-板着臉	bvl
+板著臉	bvl
 備註欄	bvl
 標誌牌	bvp
 不正確	bvq
@@ -2177,7 +2177,7 @@ sort: by_weight
 本質上	bvu
 不只是	bvu
 保證書	bvu
-標誌着	bvv
+標誌著	bvv
 標準值	bvv
 不指望	bvw
 杯中物	bvw
@@ -2312,7 +2312,7 @@ sort: by_weight
 多的是	ddu
 東道主	ddv
 對得住	ddv
-等待着	ddv
+等待著	ddv
 的東西	ddx
 大動作	ddz
 打底子	ddz
@@ -2352,7 +2352,7 @@ sort: by_weight
 多虧了	dkl
 打開了	dkl
 大塊頭	dkt
-頂樑柱	dlv
+頂梁柱	dlv
 第六章	dlv
 都沒了	dml
 達美樂	dml
@@ -2407,7 +2407,7 @@ sort: by_weight
 呆住了	dvl
 都這樣	dvy
 黨中央	dvy
-兜着走	dvz
+兜著走	dvz
 大製作	dvz
 等我到	dwd
 低緯度	dwd
@@ -2436,7 +2436,7 @@ sort: by_weight
 倒栽蔥	dzc
 打字機	dzj
 對自己	dzj
-肚子裏	dzl
+肚子裡	dzl
 都走了	dzl
 電子流	dzl
 動作片	dzp
@@ -2539,7 +2539,7 @@ sort: by_weight
 放這吧	fvb
 非主流	fvl
 負債率	fvl
-附着力	fvl
+附著力	fvl
 輔助碼	fvm
 非著名	fvm
 反正是	fvu
@@ -2549,7 +2549,7 @@ sort: by_weight
 副主席	fvx
 服務端	fwd
 服務器	fwq
-防污染	fwr
+防汙染	fwr
 防衛廳	fwt
 發完貼	fwt
 風向標	fxb
@@ -2577,8 +2577,8 @@ sort: by_weight
 各層面	gcm
 乾脆麵	gcm
 搞定了	gdl
-夠得着	gdv
-管得着	gdv
+夠得著	gdv
+管得著	gdv
 過渡性	gdx
 鬼東西	gdx
 古典樂	gdy
@@ -2950,7 +2950,7 @@ H股	hgu
 就給他	jgt
 緊箍咒	jgv
 幾個鐘	jgv
-就跟着	jgv
+就跟著	jgv
 結構性	jgx
 進攻性	jgx
 金龜婿	jgx
@@ -2991,7 +2991,7 @@ H股	hgu
 究竟是	jju
 狙擊手	jju
 舊金山	jju
-緊接着	jjv
+緊接著	jjv
 佼佼者	jjv
 紀檢委	jjw
 拒絕我	jjw
@@ -3142,8 +3142,8 @@ H股	hgu
 開始就	kuj
 口水戰	kuv
 口水仗	kuv
-看着辦	kvb
-看着吧	kvb
+看著辦	kvb
+看著吧	kvb
 驅逐令	qvl
 卡住了	qvl
 開胃菜	kwc
@@ -3260,8 +3260,8 @@ H股	hgu
 沒辦法	mbf
 明白了	mbl
 免不了	mbl
-明擺着	mbv
-摸不着	mbv
+明擺著	mbv
+摸不著	mbv
 沒保障	mbv
 麵包屑	mbx
 沒保險	mbx
@@ -3512,7 +3512,7 @@ H股	hgu
 哪條街	ntj
 你說的	nud
 那時候	nuh
-鬧着玩	nvw
+鬧著玩	nvw
 你找我	nvw
 那陣子	nvz
 難為情	nwq
@@ -3667,7 +3667,7 @@ H股	hgu
 全中國	qvg
 窮折騰	qvt
 去找他	qvt
-牽着手	qvu
+牽著手	qvu
 翹尾巴	qwb
 取消了	qxl
 取下了	qxl
@@ -3741,7 +3741,7 @@ H股	hgu
 三分球	sfq
 私房錢	sfq
 三分鐘	sfv
-散發着	sfv
+散發著	sfv
 死規矩	sgj
 撒個嬌	sgj
 三個人	sgr
@@ -3910,7 +3910,7 @@ H股	hgu
 太直接	tvj
 彈指間	tvj
 通脹率	tvl
-偷着樂	tvl
+偷著樂	tvl
 通知欄	tvl
 統治者	tvv
 挑戰者	tvv
@@ -4032,10 +4032,10 @@ H股	hgu
 滲透壓	uty
 少數派	uup
 啥水平	uup
-上上籤	uuq
+上上簽	uuq
 舒適區	uuq
 上升期	uuq
-睡着了	uvl
+睡著了	uvl
 少壯派	uvp
 水蒸氣	uvq
 生殖器	uvq
@@ -4175,7 +4175,7 @@ H股	hgu
 證明書	vmu
 這麼長	vmv
 中美洲	vmv
-這麼着	vmv
+這麼著	vmv
 這麼想	vmx
 這麼小	vmx
 這麼香	vmx
@@ -4213,7 +4213,7 @@ H股	hgu
 執政黨	vvd
 這種話	vvh
 政治化	vvh
-着重號	vvh
+著重號	vvh
 政治課	vvk
 找找看	vvk
 這陣子	vvz
@@ -4281,7 +4281,7 @@ H股	hgu
 重要性	vyx
 睜眼瞎	vyx
 這也行	vyx
-着眼於	vyy
+著眼於	vyy
 佔有慾	vyy
 著作權	vzq
 重災區	vzq
@@ -4382,7 +4382,7 @@ H股	hgu
 維生素	wus
 無止境	wvj
 王昭君	wvj
-捂着頭	wvt
+捂著頭	wvt
 我找找	wvv
 文縐縐	wvv
 無症狀	wvv
@@ -4458,7 +4458,7 @@ H股	hgu
 習慣上	xgu
 性格上	xgu
 小故事	xgu
-小夥伴	xhb
+小伙伴	xhb
 小匯報	xhb
 小黑板	xhb
 小孩兒	xhe
@@ -4490,7 +4490,7 @@ H股	hgu
 下課鈴	xkl
 性冷淡	xld
 巡邏隊	xld
-心裏話	xlh
+心裡話	xlh
 小狼毫	xlh
 下來了	xll
 血淋淋	xll
@@ -4605,7 +4605,7 @@ H股	hgu
 一定是	ydu
 有道是	ydu
 應當說	ydu
-用得着	ydv
+用得著	ydv
 源地址	ydv
 一黨制	ydv
 有點像	ydx
@@ -4618,7 +4618,7 @@ H股	hgu
 一肚子	ydz
 一袋子	ydz
 一而再	yez
-幺蛾子	yez
+么蛾子	yez
 因而在	yez
 一方面	yfm
 與父母	yfm
@@ -4739,7 +4739,7 @@ H股	hgu
 亞洲人	yvr
 一整天	yvt
 一整套	yvt
-搖着頭	yvt
+搖著頭	yvt
 也只是	yvu
 一隻手	yvu
 一致性	yvx
@@ -4758,7 +4758,7 @@ H股	hgu
 以為是	ywu
 一晚上	ywu
 醫務室	ywu
-意味着	ywv
+意味著	ywv
 有完整	ywv
 魚腥草	yxc
 一小撮	yxc
@@ -4794,7 +4794,7 @@ H股	hgu
 搖搖頭	yyt
 原子量	yzl
 又咋了	yzl
-園子裏	yzl
+園子裡	yzl
 做不到	zbd
 在不斷	zbd
 做不好	zbh
@@ -4807,7 +4807,7 @@ H股	hgu
 做不了	zbl
 資本論	zbl
 走不了	zbl
-坐標系	zbx
+座標系	zbx
 再不行	zbx
 在不在	zbz
 做不做	zbz
@@ -4901,7 +4901,7 @@ H股	hgu
 怎麼送	zms
 怎麼說	zmu
 在面試	zmu
-怎麼着	zmv
+怎麼著	zmv
 造夢者	zmv
 怎麼找	zmv
 怎麼寫	zmx
@@ -4939,17 +4939,17 @@ H股	hgu
 在這個	zvg
 總指揮	zvh
 子賬號	zvh
-在這裏	zvl
+在這裡	zvl
 增長率	zvl
 自制力	zvl
 在這呢	zvn
 自治區	zvq
-走着瞧	zvq
+走著瞧	zvq
 在之前	zvq
 自行車	zxi
 在現場	zxi
 坐下來	zxl
-在心裏	zxl
+在心裡	zxl
 走下去	zxq
 做下去	zxq
 再也不	zyb
@@ -5211,7 +5211,7 @@ H股	hgu
 辯證法	bvf
 補助費	bvf
 保證金	bvj
-不着急	bvj
+不著急	bvj
 不知名	bvm
 標準煤	bvm
 本週末	bvm
@@ -5299,7 +5299,7 @@ H股	hgu
 才不是	cbu
 湊不上	cbu
 藏不住	cbv
-猜不着	cbv
+猜不著	cbv
 存不住	cbv
 錯別字	cbz
 菜包子	cbz
@@ -5573,10 +5573,10 @@ H股	hgu
 都知道	dvd
 地質隊	dvd
 但直到	dvd
-對着幹	dvg
+對著幹	dvg
 動真格	dvg
 對中國	dvg
-等着瞧	dvq
+等著瞧	dvq
 敵佔區	dvq
 讀者群	dvq
 大閘蟹	dvx
@@ -5743,7 +5743,7 @@ H股	hgu
 分不清	fbq
 分布區	fbq
 付不起	fbq
-犯不着	fbv
+犯不著	fbv
 防不住	fbv
 放不下	fbx
 封閉型	fbx
@@ -5821,7 +5821,7 @@ H股	hgu
 翻了船	fli
 分離出	fli
 法拉利	fll
-風裏來	fll
+風裡來	fll
 負利率	fll
 飛利浦	flp
 菲利普	flp
@@ -5960,7 +5960,7 @@ H股	hgu
 趕不上	gbu
 高標準	gbv
 管不住	gbv
-管不着	gbv
+管不著	gbv
 根本性	gbx
 鬼把戲	gbx
 過把癮	gby
@@ -6155,7 +6155,7 @@ H股	hgu
 昏過去	hgq
 好歌曲	hgq
 合格證	hgv
-會跟着	hgv
+會跟著	hgv
 換行符	hhf
 後恢復	hhf
 何海峰	hhf
@@ -6182,7 +6182,7 @@ H股	hgu
 候車室	hiu
 火車上	hiu
 火車站	hiv
-懷揣着	hiv
+懷揣著	hiv
 好幾年	hjn
 海軍呢	hjn
 戶口本	hkb
@@ -6390,8 +6390,8 @@ H股	hgu
 炒麵片	imp
 觸摸式	imu
 場面上	imu
-充滿着	imv
-沉默着	imv
+充滿著	imv
+沉默著	imv
 沉迷於	imy
 沉湎於	imy
 吹牛逼	inb
@@ -6446,7 +6446,7 @@ H股	hgu
 朝陽寺	iys
 創造力	izl
 創造了	izl
-緊挨着	jav
+緊挨著	jav
 就按照	jav
 加班費	jbf
 基本法	jbf
@@ -6486,7 +6486,7 @@ H股	hgu
 緊膚水	jfu
 教輔書	jfu
 幾分鐘	jfv
-肩負着	jfv
+肩負著	jfv
 夾縫中	jfv
 見分曉	jfx
 積分學	jfx
@@ -6625,7 +6625,7 @@ H股	hgu
 建議在	jyz
 腳丫子	jyz
 尖子班	jzb
-極坐標	jzb
+極座標	jzb
 酒糟鼻	jzb
 劇作家	jzj
 就自己	jzj
@@ -6757,7 +6757,7 @@ H股	hgu
 科威特	kwt
 看問題	kwt
 礦物質	kwv
-渴望着	kwv
+渴望著	kwv
 空心菜	kxc
 開小差	kxi
 科學城	kxi
@@ -6904,7 +6904,7 @@ H股	hgu
 離退休	ltx
 兩條線	ltx
 連軸轉	lvv
-籠罩着	lvv
+籠罩著	lvv
 雷陣雨	lvy
 老中醫	lvy
 遛彎兒	lwe
@@ -6920,7 +6920,7 @@ H股	hgu
 淪陷區	lxq
 旅行團	lxt
 練習題	lxt
-老想着	lxv
+老想著	lxv
 旅行者	lxv
 連續性	lxx
 流行性	lxx
@@ -7023,7 +7023,7 @@ H股	hgu
 莫里斯	mls
 馬鈴薯	mlu
 馬路上	mlu
-面臨着	mlv
+面臨著	mlv
 目錄中	mlv
 麻辣味	mlw
 馬拉維	mlw
@@ -7036,7 +7036,7 @@ H股	hgu
 苗木誠	mmi
 每秒鐘	mmv
 冥冥中	mmv
-瀰漫着	mmv
+瀰漫著	mmv
 毛毛雨	mmy
 眯眯眼	mmy
 慕尼黑	mnh
@@ -7098,14 +7098,14 @@ H股	hgu
 瞄準鏡	mvj
 沒主見	mvj
 命中率	mvl
-沒着落	mvl
+沒著落	mvl
 瞄準了	mvl
 沒這麼	mvm
 墓誌銘	mvm
 木製品	mvp
 免戰牌	mvp
 棉織品	mvp
-沒找着	mvv
+沒找著	mvv
 民主制	mvv
 沒指望	mvw
 每週五	mvw
@@ -7399,7 +7399,7 @@ PVP	pvp
 騎單車	qdi
 瞧得起	qdq
 啟動器	qdq
-期待着	qdv
+期待著	qdv
 期待值	qdv
 全封閉	qfb
 千分表	qfb
@@ -7511,11 +7511,11 @@ PVP	pvp
 求助於	qvy
 請注意	qvy
 前陣子	qvz
-牽着走	qvz
+牽著走	qvz
 區位碼	qwm
 前五名	qwm
 期望值	qwv
-期望着	qwv
+期望著	qwv
 情緒化	qxh
 取消後	qxh
 強心劑	qxj
@@ -7709,7 +7709,7 @@ PVP	pvp
 三伏天	sft
 司法廳	sft
 三個半	sgb
-所公佈	sgb
+所公布	sgb
 蘇格蘭	sgl
 送過來	sgl
 算個屁	sgp
@@ -7750,7 +7750,7 @@ PVP	pvp
 斯洛克	slk
 賽璐珞	sll
 酸溜溜	sll
-森林裏	sll
+森林裡	sll
 所羅門	slm
 死了嗎	slm
 蘇里南	sln
@@ -7995,7 +7995,7 @@ PVP	pvp
 通訊社	txu
 調香師	txu
 通行證	txv
-體現着	txv
+體現著	txv
 碳纖維	txw
 銅臭味	txw
 挑釁性	txx
@@ -8037,7 +8037,7 @@ PVP	pvp
 說不清	ubq
 十八歲	ubs
 是白色	ubs
-睡不着	ubv
+睡不著	ubv
 殊不知	ubv
 說不準	ubv
 說不完	ubw
@@ -8220,7 +8220,7 @@ PVP	pvp
 準備看	vbk
 這本書	vbu
 這不是	vbu
-找不着	vbv
+找不著	vbv
 準不準	vbv
 值不值	vbv
 裝不下	vbx
@@ -8259,9 +8259,9 @@ PVP	pvp
 這兩天	vlt
 這兩條	vlt
 蒸餾水	vlu
-這裏是	vlu
+這裡是	vlu
 致力於	vly
-這裏有	vly
+這裡有	vly
 這麼笨	vmb
 這麼棒	vmb
 這麼慢	vmm
@@ -8329,7 +8329,7 @@ PVP	pvp
 主體性	vtx
 摘桃子	vtz
 豬蹄子	vtz
-周天子	vtz
+週天子	vtz
 真實性	vux
 只剩下	vux
 正準備	vvb
@@ -8387,7 +8387,7 @@ PVP	pvp
 我曾在	wcz
 五大洲	wdv
 衛隊長	wdv
-我帶着	wdv
+我帶著	wdv
 穩定性	wdx
 我的心	wdx
 沃爾瑪	wem
@@ -8418,7 +8418,7 @@ PVP	pvp
 五常米	wim
 未成年	win
 無產者	wiv
-維持着	wiv
+維持著	wiv
 偽君子	wjz
 我就在	wjz
 偽科學	wkx
@@ -8465,7 +8465,7 @@ PVP	pvp
 無人跡	wrj
 萬人迷	wrm
 為人民	wrm
-污染源	wry
+汙染源	wry
 五日遊	wry
 外孫女	wsn
 我送你	wsn
@@ -8504,7 +8504,7 @@ PVP	pvp
 五星級	wxj
 五線譜	wxp
 武俠片	wxp
-微信羣	wxq
+微信群	wxq
 無限期	wxq
 危險期	wxq
 無形中	wxv
@@ -8645,7 +8645,7 @@ PVP	pvp
 瞎胡鬧	xhn
 繡花針	xhv
 向後轉	xhv
-喜歡着	xhv
+喜歡著	xhv
 下劃線	xhx
 繡花鞋	xhx
 小戶型	xhx
@@ -8735,7 +8735,7 @@ PVP	pvp
 希望有	xwy
 吸血鬼	xxg
 新鮮感	xxg
-想象力	xxl
+想像力	xxl
 信息量	xxl
 新西蘭	xxl
 笑嘻嘻	xxx
@@ -8824,10 +8824,10 @@ PVP	pvp
 印花稅	yhu
 也還是	yhu
 與會者	yhv
-蘊含着	yhv
+蘊含著	yhv
 一口氣	ykq
 一塊錢	ykq
-眼看着	ykv
+眼看著	ykv
 一刻鐘	ykv
 要控制	ykv
 一兩次	ylc
@@ -8942,7 +8942,7 @@ PVP	pvp
 抑制劑	yvj
 意志力	yvl
 圓周率	yvl
-硬着陸	yvl
+硬著陸	yvl
 驗證碼	yvm
 一週目	yvm
 有這麼	yvm
@@ -8980,7 +8980,7 @@ PVP	pvp
 有想法	yxf
 影響力	yxl
 一系列	yxl
-印象裏	yxl
+印象裡	yxl
 音形碼	yxm
 遊戲嗎	yxm
 預選賽	yxs
@@ -9015,7 +9015,7 @@ PVP	pvp
 再比如	zbr
 坐不住	zbv
 遭不住	zbv
-坐標軸	zbv
+座標軸	zbv
 贊比亞	zby
 在畢業	zby
 最低分	zdf
@@ -9303,7 +9303,7 @@ C語言	cyy
 不靠譜	bkp
 不愧是	bku
 白開水	bku
-鼻樑兒	ble
+鼻梁兒	ble
 不理你	bln
 百靈鳥	bln
 白名單	bmd
@@ -9386,7 +9386,7 @@ CD機	cdj
 採礦業	cky
 材料廠	cli
 測力計	clj
-村裏人	clr
+村裡人	clr
 草綠色	cls
 參謀部	cmb
 催命鬼	cmg
@@ -9687,7 +9687,7 @@ Excel	eks
 放大器	fdq
 防盜鎖	fds
 非導體	fdt
-犯得着	fdv
+犯得著	fdv
 伏爾加	fej
 伏爾泰	fet
 防腐劑	ffj
@@ -9776,7 +9776,7 @@ Excel	eks
 負債人	fvr
 分之三	fvs
 分之四	fvs
-附着物	fvw
+附著物	fvw
 反質子	fvz
 服務部	fwb
 方位詞	fwc
@@ -9961,7 +9961,7 @@ git	git
 高消費	gxf
 共析鋼	gxg
 肝吸蟲	gxi
-幹血漿	gxj
+乾血漿	gxj
 革新派	gxp
 廣西人	gxr
 幹休所	gxs
@@ -10123,7 +10123,7 @@ git	git
 好一些	hyx
 換一下	hyx
 旱鴨子	hyz
-橫坐標	hzb
+橫座標	hzb
 活字典	hzd
 很糟糕	hzg
 火葬場	hzi
@@ -10743,7 +10743,7 @@ Keynote	knt
 陌生人	mur
 魔術師	muu
 沒支持	mvi
-忙着呢	mvn
+忙著呢	mvn
 魔怔人	mvr
 馬尾辮	mwb
 魔物娘	mwn
@@ -10862,7 +10862,7 @@ Keynote	knt
 女主角	nvj
 男主角	nvj
 年終獎	nvj
-黏着力	nvl
+黏著力	nvl
 那隻能	nvn
 奶製品	nvp
 女主人	nvr
@@ -10966,7 +10966,7 @@ PVE	pve
 盤外招	pwv
 拋物線	pwx
 貧血症	pxv
-排泄物	pxw
+排洩物	pxw
 胖小子	pxz
 派用場	pyi
 偏移量	pyl
@@ -11061,7 +11061,7 @@ PVE	pve
 氣味兒	qwe
 群文件	qwj
 潛望鏡	qwj
-去污劑	qwj
+去汙劑	qwj
 輕武器	qwq
 趣味性	qwx
 權威性	qwx
@@ -11140,10 +11140,10 @@ PVE	pve
 熱水澡	ruz
 軟指標	rvb
 肉中刺	rvc
-軟着陸	rvl
+軟著陸	rvl
 肉製品	rvp
 乳製品	rvp
-繞着走	rvz
+繞著走	rvz
 日文版	rwb
 人味兒	rwe
 人物畫	rwh
@@ -11365,7 +11365,7 @@ SD卡	sdk
 天主堂	tvt
 調味包	twb
 同溫層	twc
-貪污犯	twf
+貪汙犯	twf
 天文館	twg
 台灣人	twr
 逃亡者	twv
@@ -11401,7 +11401,7 @@ SD卡	sdk
 水電廠	udi
 聖誕卡	udk
 閃電戰	udv
-數得着	udv
+數得著	udv
 輸電網	udw
 煽動性	udx
 十二點	ued
@@ -11502,7 +11502,7 @@ SD卡	sdk
 收視率	uul
 順時針	uuv
 射手座	uuz
-時裝表	uvb
+時裝錶	uvb
 數值怪	uvg
 雙職工	uvg
 雙週刊	uvk
@@ -11518,7 +11518,7 @@ SD卡	sdk
 生物電	uwd
 耍威風	uwf
 數位屏	uwp
-水污染	uwr
+水汙染	uwr
 生物學	uwx
 啥玩意	uwy
 朔望月	uwy
@@ -11602,7 +11602,7 @@ SD卡	sdk
 真空管	vkg
 制空權	vkq
 之類的	vld
-着力點	vld
+著力點	vld
 直流電	vld
 重力場	vli
 直愣愣	vll
@@ -11724,7 +11724,7 @@ SD卡	sdk
 五六十	wlu
 瓦楞紙	wlv
 外蒙古	wmg
-污名化	wmh
+汙名化	wmh
 誤碼率	wml
 文明戲	wmx
 萬美元	wmy
@@ -11744,8 +11744,8 @@ WPS	wps
 無人車	wri
 萬人坑	wrk
 無人區	wrq
-污染區	wrq
-圍繞着	wrv
+汙染區	wrq
+圍繞著	wrv
 委任狀	wrv
 未遂犯	wsf
 為什麼	wsm
@@ -11858,7 +11858,7 @@ WPS	wps
 修理廠	xli
 行李架	xlj
 小兩口	xlk
-心裏面	xlm
+心裡面	xlm
 系列片	xlp
 學齡前	xlq
 相類似	xls
@@ -11943,7 +11943,7 @@ WPS	wps
 學習機	xxj
 想想看	xxk
 小學生	xxu
-想象中	xxv
+想像中	xxv
 先行者	xxv
 血腥味	xxw
 小心眼	xxy
@@ -11979,7 +11979,7 @@ WPS	wps
 也不算	ybs
 用不上	ybu
 一把手	ybu
-用不着	ybv
+用不著	ybv
 要不要	yby
 隱藏分	ycf
 油菜花	ych
@@ -12208,7 +12208,7 @@ WPS	wps
 遭遇戰	zyv
 怎樣做	zyz
 坐月子	zyz
-縱坐標	zzb
+縱座標	zzb
 自造詞	zzc
 早早兒	zze
 曾祖父	zzf
@@ -12622,7 +12622,7 @@ WPS	wps
 不茶不飯	bibf
 罷黜百家	bibj
 匕鬯不驚	bibj
-不癡不聾	bibl
+不痴不聾	bibl
 不吵不鬧	bibn
 半籌不納	bibn
 百吃不厭	biby
@@ -13092,7 +13092,7 @@ WPS	wps
 不可限量	bkxl
 不可小覷	bkxq
 不可小視	bkxu
-不可想象	bkxx
+不可想像	bkxx
 不可言傳	bkyi
 不可以的	bkyd
 不快也光	bkyg
@@ -13160,23 +13160,23 @@ WPS	wps
 不留情面	blqm
 壁立千仞	blqr
 博覽群書	blqu
-髀裏肉生	blru
-表裏如一	blry
-表裏受敵	blud
+髀裡肉生	blru
+表裡如一	blry
+表裡受敵	blud
 布魯塞爾	blse
-表裏山河	bluh
+表裡山河	bluh
 抱令守律	blul
 不露聲色	blus
 巴勒斯坦	blst
 撥亂視聽	blut
 壁壘森嚴	blsy
-白裏透紅	blth
+白裡透紅	blth
 百里挑一	blty
 不吝指教	blvj
 波瀾壯闊	blvk
 逼良為娼	blwi
 步履維艱	blwj
-表裏為奸	blwj
+表裡為奸	blwj
 白露為霜	blwu
 包羅萬象	blwx
 別來無恙	blwy
@@ -13189,7 +13189,7 @@ WPS	wps
 不留餘地	blyd
 白龍魚服	blyf
 不利因素	blys
-表裏一致	blyv
+表裡一致	blyv
 本來以為	blyw
 不良資產	blzi
 暴戾恣睢	blzs
@@ -13223,7 +13223,7 @@ WPS	wps
 閉門思過	bmsg
 表面上看	bmuk
 不明事理	bmul
-白麵書生	bmuu
+白面書生	bmuu
 閉目塞聽	bmst
 北門鎖鑰	bmsy
 不毛之地	bmvd
@@ -13268,7 +13268,7 @@ WPS	wps
 不寧唯是	bnwu
 笨鳥先飛	bnxf
 百年偕老	bnxl
-不難想象	bnxx
+不難想像	bnxx
 不能自拔	bnzb
 百年之柄	bnvb
 百年之好	bnvh
@@ -13281,10 +13281,10 @@ WPS	wps
 不偏不倚	bpby
 剝皮抽筋	bpij
 補偏救弊	bpjb
-鞭辟近裏	bpjl
+鞭辟近裡	bpjl
 杯盤狼藉	bplj
 賓朋滿座	bpmz
-鞭辟入裏	bprl
+鞭辟入裡	bprl
 抱樸守拙	bpuv
 白跑一趟	bpyt
 不怕一萬	bpyw
@@ -13553,7 +13553,7 @@ WPS	wps
 悲痛欲絕	btyj
 補天浴日	btyr
 不太一樣	btyy
-不太贊成	btzi
+不太讚成	btzi
 不腆之儀	btvy
 不祧之祖	btvz
 包治百病	bvbb
@@ -13561,7 +13561,7 @@ WPS	wps
 百戰不殆	bvbd
 百折不回	bvbh
 不知不覺	bvbj
-不着邊際	bvbj
+不著邊際	bvbj
 不折不扣	bvbk
 保質保量	bvbl
 百折不撓	bvbn
@@ -13575,7 +13575,7 @@ WPS	wps
 本職工作	bvgz
 不知好歹	bvhd
 不知悔改	bvhg
-不着痕跡	bvhj
+不著痕跡	bvhj
 屏住呼吸	bvhx
 白紙黑字	bvhz
 不支持了	bvil
@@ -13619,7 +13619,7 @@ WPS	wps
 不值一顧	bvyg
 秉燭夜話	bvyh
 不知有漢	bvyh
-閉着眼睛	bvyj
+閉著眼睛	bvyj
 報之以李	bvyl
 不值一提	bvyt
 不值一哂	bvyu
@@ -13684,7 +13684,7 @@ WPS	wps
 百無一失	bwyu
 百無一是	bwyu
 不為已甚	bwyu
-併為一談	bwyt
+並為一談	bwyt
 百無一用	bwyy
 抱蔓摘瓜	bwvg
 不舞之鶴	bwvh
@@ -14102,7 +14102,7 @@ WPS	wps
 嘗鼎一臠	idyl
 蠢得要死	idys
 詞鈍意虛	cdyx
-沈得住氣	idvq
+沉得住氣	idvq
 超度眾生	idvu
 遲到早退	idzt
 赤膽忠心	idvx
@@ -14111,7 +14111,7 @@ WPS	wps
 存而不論	cebl
 充耳不聞	iebw
 嫦娥奔月	ieby
-癡兒呆女	iedn
+痴兒呆女	iedn
 出爾反爾	iefe
 懲惡勸善	iequ
 從惡如崩	cerb
@@ -14193,7 +14193,7 @@ WPS	wps
 陳規陋習	iglx
 吃乾抹淨	igmj
 春光明媚	igmm
-藏垢納污	cgnw
+藏垢納汙	cgnw
 藏弓烹狗	cgpg
 才高氣清	cgqq
 出谷遷喬	igqq
@@ -14462,7 +14462,7 @@ WPS	wps
 窗明几淨	imjj
 才貌兼全	cmjq
 才貌俱全	cmjq
-沈湎酒色	imjs
+沉湎酒色	imjs
 瞠目結舌	imju
 觸目皆是	imju
 重門擊柝	imjt
@@ -14624,7 +14624,7 @@ WPS	wps
 蒼髯如戟	crrj
 悵然若失	irru
 出入人罪	irrz
-癡人說夢	irum
+痴人說夢	irum
 誠如斯言	irsy
 出人頭地	irtd
 出如脫兔	irtt
@@ -14645,7 +14645,7 @@ WPS	wps
 從容自若	crzr
 趁人之危	irvw
 乘人之危	irvw
-牀上安牀	iuai
+床上安床	iuai
 傳神阿堵	iuad
 出手不凡	iubf
 寸絲不掛	csbg
@@ -14816,7 +14816,7 @@ WPS	wps
 草長鶯飛	cvyf
 從中漁利	cvyl
 殘渣餘孽	cvyn
-藏着掖着	cvyv
+藏著掖著	cvyv
 粗中有細	cvyx
 從中作梗	cvzg
 存亡安危	cwaw
@@ -14836,7 +14836,7 @@ WPS	wps
 重溫舊夢	iwjm
 存亡絕續	cwjx
 成為可能	iwkn
-藏污納垢	cwng
+藏汙納垢	cwng
 春蛙秋蟬	iwqi
 慘無人道	cwrd
 慘無人理	cwrl
@@ -14965,7 +14965,7 @@ WPS	wps
 此言差矣	cyiy
 殘垣斷壁	cydb
 穿衣打扮	iydb
-沈鬱頓挫	iydc
+沉鬱頓挫	iydc
 差一點點	iydd
 粗衣淡飯	cydf
 沉冤得雪	iydx
@@ -14999,7 +14999,7 @@ WPS	wps
 穿雲裂石	iylu
 粗衣糲食	cylu
 臭魚爛蝦	iylx
-沈魚落雁	iyly
+沉魚落雁	iyly
 裁月鏤雲	cyly
 呲牙咧嘴	zylz
 齜牙咧嘴	zylz
@@ -15044,12 +15044,12 @@ WPS	wps
 長夜之飲	iyvy
 池魚之殃	iyvy
 才占八斗	cvbd
-喫着不盡	ivbj
+吃著不盡	ivbj
 持齋把素	ivbs
 常抓不懈	ivbx
 潮漲潮落	ivil
-沉竈產蛙	iziw
-穿着打扮	ivdb
+沉灶產蛙	iziw
+穿著打扮	ivdb
 長枕大被	ivdb
 沉重代價	ivdj
 殘章斷簡	cvdj
@@ -15225,8 +15225,8 @@ WPS	wps
 達成一致	diyv
 大車以載	diyz
 得寸則寸	dczc
-大處着墨	divm
-大處着眼	divy
+大處著墨	divm
+大處著眼	divy
 點燈熬油	dday
 動蕩不安	ddba
 當斷不斷	ddbd
@@ -15643,7 +15643,7 @@ WPS	wps
 鍛煉身體	dlut
 地老天荒	dlth
 大浪淘沙	dltu
-棟樑之材	dlvc
+棟梁之材	dlvc
 大力支持	dlvi
 獨立王國	dlwg
 得隴望蜀	dlwu
@@ -15829,7 +15829,7 @@ WPS	wps
 大是大非	dudf
 大手大腳	dudj
 讀書得間	dudj
-大廈棟樑	dudl
+大廈棟梁	dudl
 端屎端尿	dudn
 嗲聲嗲氣	dudq
 倒三顛四	dsds
@@ -16076,7 +16076,7 @@ WPS	wps
 東想西想	dxxx
 大學校園	dxxy
 倒屣相迎	dxxy
-打心眼裏	dxyl
+打心眼裡	dxyl
 得心應手	dxyu
 雕心雁爪	dxyv
 旦夕之危	dxvw
@@ -16223,7 +16223,7 @@ WPS	wps
 斷章摘句	dvvj
 砥柱中流	dvvl
 盜憎主人	dzvr
-盜蹠之物	dvvw
+盜跖之物	dvvw
 地主之誼	dvvy
 對症之藥	dvvy
 大杖則走	dvzz
@@ -16354,7 +16354,7 @@ WPS	wps
 耳聞目見	ewmj
 耳聞目擊	ewmj
 耳聞是虛	ewux
-扼腕嘆息	ewtx
+扼腕歎息	ewtx
 鵝王擇乳	ewzr
 額外主事	ewvu
 二線城市	exiu
@@ -17066,7 +17066,7 @@ WPS	wps
 凡胎肉眼	ftry
 奉頭鼠竄	ftuc
 凡桃俗李	ftsl
-佛頭着糞	ftvf
+佛頭著糞	ftvf
 焚天煮海	ftvh
 風頭正勁	ftvj
 風頭正盛	ftvu
@@ -17267,7 +17267,7 @@ WPS	wps
 風雲月露	fyyl
 俯仰由人	fyyr
 發言盈庭	fyyt
-飛檐走壁	fyzb
+飛簷走壁	fyzb
 飛鷹走狗	fyzg
 飛鷹走馬	fyzm
 放鷹逐犬	fyvq
@@ -17305,7 +17305,7 @@ WPS	wps
 方滋未艾	fzwa
 繁枝細節	fvxj
 放在心上	fzxu
-放在眼裏	fzyl
+放在眼裡	fzyl
 方鑿圓枘	fzyr
 付之一嘆	fvyt
 付之一笑	fvyx
@@ -17419,7 +17419,7 @@ WPS	wps
 高城深池	giui
 過從甚密	gcum
 高車駟馬	gism
-膏脣試舌	giuu
+膏唇試舌	giuu
 功成身退	giut
 光彩照人	gcvr
 甘處下流	gixl
@@ -17665,7 +17665,7 @@ WPS	wps
 勾肩搭背	gjdb
 詭譎多變	gjdb
 詭計多端	gjdd
-國家棟樑	gjdl
+國家棟梁	gjdl
 國家大事	gjdu
 革舊鼎新	gjdx
 綱紀廢弛	gjfi
@@ -18005,7 +18005,7 @@ WPS	wps
 各色人等	gsrd
 更深人靜	gurj
 高手如林	gurl
-歌聲繞樑	gurl
+歌聲繞梁	gurl
 拱手讓人	gurr
 高手如雲	gury
 高聳入雲	gsry
@@ -18294,7 +18294,7 @@ WPS	wps
 更有甚者	gyuv
 各有所職	gysv
 膏腴之地	gyvd
-光豔照人	gyvr
+光艷照人	gyvr
 工業文明	gywm
 官樣文章	gywv
 光焰萬丈	gywv
@@ -18620,12 +18620,12 @@ WPS	wps
 華冠麗服	hglf
 鶴骨龍筋	hglj
 紅光滿面	hgmm
-含垢納污	hgnw
+含垢納汙	hgnw
 含垢匿瑕	hgnx
 函蓋乾坤	hgqk
 緩過氣來	hgql
 含垢忍辱	hgrr
-含垢忍污	hgrw
+含垢忍汙	hgrw
 輝光日新	hgrx
 懷古傷今	hguj
 回過神來	hgul
@@ -18755,7 +18755,7 @@ WPS	wps
 惶恐不安	hkba
 虎口拔牙	hkby
 恢廓大度	hkdd
-餬口度日	hkdr
+糊口度日	hkdr
 混口飯吃	hkfi
 花開富貴	hkfg
 航空公司	hkgs
@@ -18795,7 +18795,7 @@ WPS	wps
 呼來喝去	hlhq
 忽冷忽熱	hlhr
 花裡胡哨	hlhu
-糊裏糊塗	hlht
+糊裡糊塗	hlht
 鶴唳華亭	hlht
 慌裡慌張	hlhv
 呼盧喝雉	hlhv
@@ -18828,7 +18828,7 @@ WPS	wps
 何論魏晉	hlwj
 化零為整	hlwv
 海立雲垂	hlyi
-話裏有話	hlyh
+話裡有話	hlyh
 黃粱一夢	hlym
 葫蘆依樣	hlyy
 洪澇災害	hlzh
@@ -18894,7 +18894,7 @@ WPS	wps
 患難之交	hnvj
 還能這樣	hnvy
 海內無雙	hnwu
-很難想象	hnxx
+很難想像	hnxx
 鴻泥雪爪	hnxv
 花鳥魚蟲	hnyi
 患難與共	hnyg
@@ -19169,7 +19169,7 @@ WPS	wps
 呼之即來	hvjl
 揮之即去	hvjq
 花枝亂顫	hvli
-厚着臉皮	hvlp
+厚著臉皮	hvlp
 蕙質蘭心	hvlx
 火中取栗	hvql
 恨之入骨	hvrg
@@ -19205,7 +19205,7 @@ WPS	wps
 宏偉目標	hwmb
 海外奇談	hwqt
 華屋秋墟	hwqx
-含污忍垢	hwrg
+含汙忍垢	hwrg
 好為人師	hwru
 荒無人煙	hwry
 好為事端	hwud
@@ -19323,7 +19323,7 @@ WPS	wps
 誨淫誨盜	hyhd
 行有行規	hyhg
 忽遠忽近	hyhj
-呼幺喝六	hyhl
+呼么喝六	hyhl
 海晏河清	hyhq
 紅顏禍水	hyhu
 繪影繪聲	hyhu
@@ -19380,7 +19380,7 @@ WPS	wps
 涸澤而漁	hzey
 胡作非為	hzfw
 何足掛齒	hzgi
-懷着鬼胎	hvgt
+懷著鬼胎	hvgt
 合作共贏	hzgy
 合作夥伴	hzhb
 或早或遲	hzhi
@@ -19746,7 +19746,7 @@ WPS	wps
 盡歡而散	jhes
 攪海翻江	jhfj
 濟河焚舟	jhfv
-架海金樑	jhjl
+架海金梁	jhjl
 飢寒交迫	jhjp
 積厚流光	jhlg
 襟懷磊落	jhll
@@ -19881,7 +19881,7 @@ WPS	wps
 涓涓細流	jjxl
 見機行事	jjxu
 經濟效益	jjxy
-屨賤踊貴	jjyg
+屨賤踴貴	jjyg
 金漿玉醴	jjyl
 戒急用忍	jjyr
 蒹葭伊人	jjyr
@@ -20409,8 +20409,8 @@ WPS	wps
 近朱者赤	jvvi
 盡忠職守	jvvu
 急轉直下	jvvx
-夾着尾巴	jvwb
-接着往下	jvwx
+夾著尾巴	jvwb
+接著往下	jvwx
 街知巷聞	jvxw
 就這樣吧	jvyb
 僅止於此	jvyc
@@ -20619,7 +20619,7 @@ WPS	wps
 嬌艷欲滴	jyyd
 儉以養德	jyyd
 咎有應得	jyyd
-金友玉昆	jyyk
+金友玉崑	jyyk
 近悅遠來	jyyl
 節用裕民	jyym
 雞鴨魚肉	jyyr
@@ -20656,7 +20656,7 @@ WPS	wps
 君子慎獨	jzud
 九洲四海	jvsh
 敬終慎始	jvuu
-臼竈生蛙	jzuw
+臼灶生蛙	jzuw
 井中視星	jvux
 膠柱調瑟	jvts
 近在咫尺	jzvi
@@ -20779,7 +20779,7 @@ WPS	wps
 看風使舵	kfud
 看風使帆	kfuf
 夸父逐日	kfvr
-夸父追日	kfvr
+誇父追日	kfvr
 口腹之慾	kfvy
 狂風驟雨	kfvy
 口服心服	kfxf
@@ -21061,7 +21061,7 @@ WPS	wps
 開山始祖	kuuz
 客死他鄉	kstx
 客隨主便	ksvb
-哭喪着臉	ksvl
+哭喪著臉	ksvl
 看殺衛玠	kuwj
 口說無憑	kuwp
 口是心非	kuxf
@@ -21286,7 +21286,7 @@ WPS	wps
 屢次三番	lcsf
 鱗次櫛比	lcvb
 零存整取	lcvq
-裏出外進	liwj
+裡出外進	liwj
 落草為寇	lcwk
 臨池學書	lixu
 六畜興旺	lixw
@@ -21432,7 +21432,7 @@ WPS	wps
 靈光乍現	lgvx
 樂觀主義	lgvy
 李廣未封	lgwf
-裏勾外連	lgwl
+裡勾外連	lgwl
 兩個問題	lgwt
 兩瞽相扶	lgxf
 良工心苦	lgxk
@@ -21539,7 +21539,7 @@ WPS	wps
 臨機應變	ljyb
 靈機一動	ljyd
 糧盡援絕	ljyj
-瞭解一下	ljyx
+了解一下	ljyx
 樂極則悲	ljzb
 廉潔自律	ljzl
 劣跡昭著	ljvv
@@ -21644,9 +21644,9 @@ WPS	wps
 連綿不絕	lmbj
 黎民百姓	lmbx
 羅馬帝國	lmdg
-連蒙帶唬	lmdh
+連矇帶唬	lmdh
 羅曼蒂克	lmdk
-連蒙帶騙	lmdp
+連矇帶騙	lmdp
 兩面二舌	lmeu
 聯袂而至	lmev
 勞民費財	lmfc
@@ -21678,7 +21678,7 @@ WPS	wps
 六馬仰秣	lmym
 臨難不懼	lnbj
 流年不利	lnbl
-老年癡呆	lnid
+老年痴呆	lnid
 老年得子	lndz
 力能扛鼎	lngd
 臨難苟免	lngm
@@ -21831,7 +21831,7 @@ WPS	wps
 落日餘暉	lryh
 令人厭惡	lryw
 淚如雨下	lryx
-瞭然於胸	lryx
+了然於胸	lryx
 烈日炎炎	lryy
 令人作嘔	lrzo
 令人咋舌	lrzu
@@ -21992,7 +21992,7 @@ WPS	wps
 力透紙背	ltvb
 樂天知命	ltvm
 雷霆之怒	ltvn
-裏通外國	ltwg
+裡通外國	ltwg
 雷霆萬鈞	ltwj
 離題萬里	ltwl
 拉脫維亞	ltwy
@@ -22025,7 +22025,7 @@ WPS	wps
 臨文不諱	lwbh
 臨危不懼	lwbj
 臨危不亂	lwbl
-裏外夾攻	lwjg
+裡外夾攻	lwjg
 累瓦結繩	lwju
 了無懼意	lwjy
 力挽狂瀾	lwkl
@@ -22147,7 +22147,7 @@ WPS	wps
 另一個人	lygr
 烈焰紅唇	lyhi
 老眼昏花	lyhh
-綠衣黃裏	lyhl
+綠衣黃裡	lyhl
 另一回事	lyhu
 利用厚生	lyhu
 魯魚亥豕	lyhu
@@ -22201,7 +22201,7 @@ WPS	wps
 蘭因絮果	lyxg
 另眼相看	lyxk
 流於形式	lyxu
-利慾熏心	lyxx
+利慾薰心	lyxx
 臨淵羨魚	lyxy
 留有餘地	lyyd
 兩葉掩目	lyym
@@ -22253,9 +22253,9 @@ WPS	wps
 民安國泰	magt
 民安物阜	mawf
 姆巴巴內	mbbn
-麻痹不仁	mbbr
+麻痺不仁	mbbr
 莫辨楮葉	mbiy
-麻痹大意	mbdy
+麻痺大意	mbdy
 名不副實	mbfu
 名不符實	mbfu
 忙不過來	mbgl
@@ -22408,11 +22408,11 @@ WPS	wps
 迷而不返	mebf
 迷而不反	mebf
 磨而不磷	mebl
-祕而不露	mebl
-祕而不宣	mebx
+秘而不露	mebl
+秘而不宣	mebx
 苗而不秀	mebx
 沒而不朽	mebx
-祕而不言	meby
+秘而不言	meby
 滿而不溢	meby
 馬耳春風	meif
 馬爾代夫	medf
@@ -22468,7 +22468,7 @@ WPS	wps
 目光炯炯	mgjj
 木公金母	mgjm
 民貴君輕	mgjq
-名公鉅卿	mgjq
+名公巨卿	mgjq
 名公鉅卿	mgjq
 賣官賣爵	mgmj
 滿谷滿坑	mgmk
@@ -22593,7 +22593,7 @@ WPS	wps
 每況愈下	mkyx
 眉開眼笑	mkyx
 免開尊口	mkzk
-明裏暗裏	mlal
+明裡暗裡	mlal
 明來暗往	mlaw
 蔑倫悖理	mlbl
 名列榜首	mlbu
@@ -22617,7 +22617,7 @@ WPS	wps
 沒臉沒皮	mlmp
 沒老沒少	mlmu
 忙裡忙外	mlmw
-沒裏沒外	mlmw
+沒裡沒外	mlmw
 眯了眯眼	mlmy
 抿了抿嘴	mlmz
 面露難色	mlns
@@ -22634,7 +22634,7 @@ WPS	wps
 滿臉通紅	mlth
 忙裡偷閒	mltx
 蜜裡調油	mlty
-命裏註定	mlvd
+命裡注定	mlvd
 彌留之際	mlvj
 米粒之珠	mlvv
 滿臉皺紋	mlvw
@@ -22658,7 +22658,7 @@ WPS	wps
 綿綿不絕	mmbj
 悶悶不樂	mmbl
 麻木不仁	mmbr
-摸門不着	mmbv
+摸門不著	mmbv
 磨磨蹭蹭	mmcc
 密密層層	mmcc
 滿面春風	mmif
@@ -22947,7 +22947,7 @@ WPS	wps
 謀圖不軌	mtbg
 墨突不黔	mtbq
 漫天遍野	mtby
-摸頭不着	mtbv
+摸頭不著	mtbv
 沒頭蒼蠅	mtcy
 命途多舛	mtdi
 滿頭大汗	mtdh
@@ -23013,11 +23013,11 @@ WPS	wps
 貓捉老鼠	mvlu
 馬捉老鼠	mvlu
 名正理順	mvlu
-昧着良心	mvlx
+昧著良心	mvlx
 民脂民膏	mvmg
-沒着沒落	mvml
+沒著沒落	mvml
 忙這忙那	mvmn
-忙着忙着	mvmv
+忙著忙著	mvmv
 謬之千里	mvql
 夢中情人	mvqr
 賣主求榮	mvqr
@@ -23043,7 +23043,7 @@ WPS	wps
 面無慚色	mwcs
 目無法紀	mwfj
 明文規定	mwgd
-沒屋架樑	mwjl
+沒屋架梁	mwjl
 明文禁止	mwjv
 美味佳餚	mwjy
 美味可口	mwkk
@@ -23202,7 +23202,7 @@ WPS	wps
 銘諸肺腑	mvff
 民族復興	mzfx
 蒙在鼓裡	mzgl
-滿嘴胡吣	mzhq
+滿嘴胡唚	mzhq
 滿紙空言	mvky
 謬種流傳	mvli
 鉚足了勁	mzlj
@@ -23300,7 +23300,7 @@ WPS	wps
 年穀不登	ngbd
 泥古不化	ngbh
 南郭處士	ngiu
-納垢藏污	ngcw
+納垢藏汙	ngcw
 弄鬼掉猴	ngdh
 年高德劭	ngdu
 南國風光	ngfg
@@ -23392,7 +23392,7 @@ WPS	wps
 能力所及	nlsj
 逆來順受	nluu
 年老色衰	nlsu
-囊裏盛錐	nluv
+囊裡盛錐	nluv
 能力突出	nlti
 年老體弱	nltr
 年老體衰	nltu
@@ -23462,7 +23462,7 @@ WPS	wps
 喃喃自語	nnzy
 泥蟠不滓	npbz
 黏皮帶骨	npdg
-黏皮着骨	npvg
+黏皮著骨	npvg
 南腔北調	nqbd
 寧缺不濫	nqbl
 南去北來	nqbl
@@ -23666,7 +23666,7 @@ WPS	wps
 內憂外侮	nyww
 難以形容	nyxr
 奶油小生	nyxu
-難以想象	nyxx
+難以想像	nyxx
 難以下嚥	nyxy
 弄月吟風	nyyf
 農業銀行	nyyh
@@ -23801,7 +23801,7 @@ WPS	wps
 貧而樂道	peld
 貧而無諂	pewi
 貧富差距	pfij
-破釜沈舟	pfiv
+破釜沉舟	pfiv
 剖腹藏珠	pfcv
 捧腹大笑	pfdx
 貧富分化	pffh
@@ -23949,7 +23949,7 @@ WPS	wps
 拼了老命	pllm
 烹龍炮鳳	plpf
 炮龍烹鳳	plpf
-噼裏啪啦	plpl
+噼里啪啦	plpl
 跑來跑去	plpq
 頻來入夢	plrm
 飄零書劍	pluj
@@ -23958,7 +23958,7 @@ WPS	wps
 炮烙之刑	plvx
 蒲柳之姿	plvz
 盤龍臥虎	plwh
-皮裏陽秋	plyq
+皮裡陽秋	plyq
 瞟了一眼	plyy
 片鱗隻甲	plvj
 盤龍之癖	plvp
@@ -24207,7 +24207,7 @@ WPS	wps
 偏信則暗	pxza
 皮相之見	pxvj
 皮相之談	pxvt
-噴血自污	pxzw
+噴血自汙	pxzw
 疲於奔波	pybb
 疲於奔命	pybm
 頗有成效	pyix
@@ -24239,7 +24239,7 @@ WPS	wps
 旁逸斜出	pyxi
 頗有心得	pyxd
 迫於形勢	pyxu
-噴雲泄霧	pyxw
+噴雲洩霧	pyxw
 噴雨噓雲	pyxy
 疲於應付	pyyf
 平原易野	pyyy
@@ -24529,7 +24529,7 @@ WPS	wps
 搶購一空	qgyk
 強弓硬弩	qgyn
 千古一時	qgyu
-棋高一着	qgyv
+棋高一著	qgyv
 千古一轍	qgyv
 其怪自敗	qgzb
 豈敢造次	qgzc
@@ -24667,7 +24667,7 @@ WPS	wps
 千了百當	qlbd
 七老八倒	qlbd
 七了八當	qlbd
-曲裏八拐	qlbg
+曲裡八拐	qlbg
 趨利避害	qlbh
 七零八落	qlbl
 千伶百俐	qlbl
@@ -24682,7 +24682,7 @@ WPS	wps
 槍林彈雨	qldy
 千里鵝毛	qlem
 奇離古怪	qlgg
-曲裏拐彎	qlgw
+曲裡拐彎	qlgw
 喬龍畫虎	qlhh
 黔驢技窮	qljq
 窮理盡性	qljx
@@ -24997,7 +24997,7 @@ WPS	wps
 氣勢洶洶	quxx
 輕聲細語	quxy
 輕鬆寫意	qsxy
-棋輸先着	quxv
+棋輸先著	quxv
 翹首以待	quyd
 青山一髮	quyf
 氣數已盡	quyj
@@ -25033,7 +25033,7 @@ WPS	wps
 窮途末路	qtml
 牆頭馬上	qtmu
 秋荼密網	qtmw
-去他孃的	qtnd
+去他娘的	qtnd
 情天孽海	qtnh
 晴天霹靂	qtpl
 青天霹靂	qtpl
@@ -26217,7 +26217,7 @@ WPS	wps
 失不再來	ubzl
 捨本逐末	ubvm
 松柏之壽	sbvu
-上不着天	ubvt
+上不著天	ubvt
 食不知味	ubvw
 死不足惜	sbzx
 山崩鐘應	ubvy
@@ -26648,7 +26648,7 @@ WPS	wps
 善解人意	ujry
 聳肩縮背	sjsb
 聲價十倍	ujub
-撒嬌撒癡	sjsi
+撒嬌撒痴	sjsi
 失節事大	ujud
 隨叫隨到	sjsd
 生寄死歸	ujsg
@@ -26955,7 +26955,7 @@ WPS	wps
 身輕言微	uqyw
 首屈一指	uqyv
 順其自然	uqzr
-手牽着手	uqvu
+手牽著手	uqvu
 勝券在握	uqzw
 繩其祖武	uqzw
 時日不多	urbd
@@ -27024,7 +27024,7 @@ WPS	wps
 聳入雲霄	sryx
 授人以魚	uryy
 視如珍寶	urvb
-受人之托	urvt
+受人之託	urvt
 失人者亡	urvw
 十日之飲	urvy
 使人昭昭	urvv
@@ -27365,7 +27365,7 @@ WPS	wps
 酸文假醋	swjc
 事無絕對	uwjd
 肆無忌憚	swjd
-事無鉅細	uwjx
+事無巨細	uwjx
 收為己用	uwjy
 說文解字	uwjz
 生無可戀	uwkl
@@ -27720,7 +27720,7 @@ WPS	wps
 生張熟魏	uvuw
 收之桑榆	uvsy
 使智使勇	uvuy
-說着說着	uvuv
+說著說著	uvuv
 失張失智	uvuv
 隋珠彈雀	svtq
 隨珠彈雀	svtq
@@ -27728,7 +27728,7 @@ WPS	wps
 扇枕溫被	uvwb
 手足無措	uzwc
 三智五猜	svwc
-說着玩的	uvwd
+說著玩的	uvwd
 擅作威福	uzwf
 少走彎路	uzwl
 失之我命	uvwm
@@ -27988,7 +27988,7 @@ WPS	wps
 同工同酬	tgti
 頭高頭低	tgtd
 鐵骨錚錚	tgvv
-貪官污吏	tgwl
+貪官汙吏	tgwl
 天乾物燥	tgwz
 偷狗戲雞	tgxj
 彈冠相慶	tgxq
@@ -28115,7 +28115,7 @@ WPS	wps
 螳螂黃雀	tlhq
 拖了後腿	tlht
 偷梁換柱	tlhv
-同流合污	tlhw
+同流合汙	tlhw
 通力合作	tlhz
 嘆老嗟卑	tljb
 屯糧積草	tljc
@@ -28126,7 +28126,7 @@ WPS	wps
 桃李精神	tlju
 涕淚交下	tljx
 脫離苦海	tlkh
-嘆了口氣	tlkq
+歎了口氣	tlkq
 體力勞動	tlld
 桃來李答	tlld
 汰劣留良	tlll
@@ -28160,7 +28160,7 @@ WPS	wps
 貪婪無厭	tlwy
 貪利忘義	tlwy
 桃李無言	tlwy
-跳樑小丑	tlxi
+跳梁小丑	tlxi
 同類相從	tlxc
 袒露心扉	tlxf
 同力協契	tlxq
@@ -28392,7 +28392,7 @@ WPS	wps
 饕餮大餐	ttdc
 坦坦蕩蕩	ttdd
 通天達地	ttdd
-田頭地裏	ttdl
+田頭地裡	ttdl
 天塌地陷	ttdx
 天堂地獄	ttdy
 滔天大罪	ttdz
@@ -28490,7 +28490,7 @@ WPS	wps
 天文地理	twdl
 通文達理	twdl
 天無二日	twer
-貪污腐化	twfh
+貪汙腐化	twfh
 天外飛來	twfl
 天外飛仙	twfx
 歎為觀止	twgv
@@ -28500,7 +28500,7 @@ WPS	wps
 天王老子	twlz
 天威難測	twnc
 跳丸日月	twry
-貪污受賄	twuh
+貪汙受賄	twuh
 天文數字	twuz
 銅圍鐵馬	twtm
 體無完膚	twwf
@@ -28630,7 +28630,7 @@ WPS	wps
 田月桑時	tysu
 探幽索隱	tysy
 挑麼挑六	tytl
-挑幺挑六	tytl
+挑么挑六	tytl
 鐵獄銅籠	tytl
 吞雲吐霧	tytw
 天淵之別	tyvb
@@ -28711,7 +28711,7 @@ WPS	wps
 追本溯源	vbsy
 針砭時弊	vbub
 丈八蛇矛	vbum
-找不着北	vbvb
+找不著北	vbvb
 追奔逐北	vbvb
 知不知道	vbvd
 支不支持	vbvi
@@ -28858,7 +28858,7 @@ WPS	wps
 咫尺天涯	vity
 轉嗔為喜	viwx
 張弛有度	viyd
-詐癡佯呆	viyd
+詐痴佯呆	viyd
 築巢引鳳	viyf
 忠君愛國	vjag
 正經八百	vjbb
@@ -28873,7 +28873,7 @@ WPS	wps
 直截了當	vjld
 中堅力量	vjll
 終極目標	vjmb
-着急忙慌	vjmh
+著急忙慌	vjmh
 專家門診	vjmv
 至今沒有	vjmy
 真假難辨	vjnb
@@ -29147,7 +29147,7 @@ WPS	wps
 錚錚有聲	vvyu
 壯志凌雲	vvly
 朝朝暮暮	vvmm
-皺着眉頭	vvmt
+皺著眉頭	vvmt
 置之腦後	vvnh
 輾轉難眠	vvnm
 轉戰千里	vvql
@@ -29430,7 +29430,7 @@ WPS	wps
 望帝啼鵑	wdtj
 無敵天下	wdtx
 未定之天	wdvt
-歪打正着	wdvv
+歪打正著	wdvv
 問鼎中原	wdvy
 五斗折腰	wdvy
 無動為大	wdwd
@@ -29556,7 +29556,7 @@ WPS	wps
 萬古留芳	wglf
 五穀輪迴	wglh
 歪瓜裂棗	wglz
-武功祕籍	wgmj
+武功秘籍	wgmj
 亡國滅種	wgmv
 五鬼鬧判	wgnp
 外剛內柔	wgnr
@@ -29596,11 +29596,11 @@ WPS	wps
 為虎傅翼	whfy
 違害就利	whjl
 王侯將相	whjx
-外合裏差	whli
+外合裡差	whli
 五合六聚	whlj
 王后盧前	whlq
 五黃六月	whly
-外合裏應	whly
+外合裡應	whly
 萬戶千門	whqm
 微乎其微	whqw
 忘乎其形	whqx
@@ -29865,7 +29865,7 @@ WPS	wps
 烏鳥私情	wnsq
 無能之輩	wnvb
 忘年之交	wnvj
-污泥濁水	wnvu
+汙泥濁水	wnvu
 無奈之下	wnvx
 萬年無疆	wnwj
 無能為力	wnwl
@@ -29884,7 +29884,7 @@ WPS	wps
 無奇不有	wqby
 為期不遠	wqby
 烏七八糟	wqbz
-污七八糟	wqbz
+汙七八糟	wqbz
 忘寢廢食	wqfu
 忘情負義	wqfy
 無權過問	wqgw
@@ -30140,7 +30140,7 @@ WPS	wps
 物質文明	wvwm
 問這問那	wvwn
 完整無缺	wvwq
-玩着玩着	wvwv
+玩著玩著	wvwv
 萬中無一	wvwy
 無晝無夜	wvwy
 穩中向好	wvxh
@@ -30204,7 +30204,7 @@ WPS	wps
 為我所用	wwsy
 玩物喪志	wwsv
 威望素著	wwsv
-威望素着	wwsv
+威望素著	wwsv
 穩穩妥妥	wwtt
 文武之道	wwvd
 蔚為壯觀	wwvg
@@ -30297,7 +30297,7 @@ WPS	wps
 握瑜懷瑾	wyhj
 物慾橫流	wyhl
 汪洋閎肆	wyhs
-污言穢語	wyhy
+汙言穢語	wyhy
 無庸諱言	wyhy
 望眼將穿	wyji
 無言可對	wykd
@@ -30345,16 +30345,16 @@ WPS	wps
 無意之中	wyvv
 毋庸置疑	wyvy
 無庸置疑	wyvy
-無以爲報	wywb
+無以為報	wywb
 無與為比	wywb
 無冤無仇	wywi
 無緣無故	wywg
 無怨無悔	wywh
-無以爲繼	wywj
+無以為繼	wywj
 無依無靠	wywk
 無倚無靠	wywk
 無憂無慮	wywl
-無慾無求	wywq
+無欲無求	wywq
 妄言妄聽	wywt
 無影無形	wywx
 危言危行	wywx
@@ -30449,7 +30449,7 @@ WPS	wps
 小本生意	xbuy
 行不勝衣	xbuy
 信筆塗鴉	xbty
-下不着地	xbvd
+下不著地	xbvd
 相比之下	xbvx
 血本無歸	xbwg
 下不為例	xbwl
@@ -30584,7 +30584,7 @@ WPS	wps
 攜兒帶女	xedn
 洗耳恭聽	xegt
 信而好古	xehg
-小兒麻痹	xemb
+小兒麻痺	xemb
 形而上學	xeux
 懸而未決	xewj
 遐邇聞名	xewm
@@ -30823,7 +30823,7 @@ WPS	wps
 下里巴人	xlbr
 血流不止	xlbv
 興利除弊	xlib
-笑裏藏刀	xlcd
+笑裡藏刀	xlcd
 懸梁刺股	xlcg
 血流成河	xlih
 小廉大法	xldf
@@ -31216,7 +31216,7 @@ WPS	wps
 下逐客令	xvkl
 血債累累	xvll
 細枝末節	xvmj
-閒着沒事	xvmu
+閒著沒事	xvmu
 行政區劃	xvqh
 興致缺缺	xvqq
 險中求勝	xvqu
@@ -31234,7 +31234,7 @@ WPS	wps
 胸中無數	xvwu
 血債血還	xvxh
 先知先覺	xvxj
-想着想着	xvxv
+想著想著	xvxv
 心中一動	xvyd
 心中有鬼	xvyg
 笑逐顏開	xvyk
@@ -31287,7 +31287,7 @@ WPS	wps
 嚇我一跳	xwyt
 弦外有音	xwyy
 霞蔚雲蒸	xwyv
-先我着鞭	xwvb
+先我著鞭	xwvb
 心無雜念	xwzn
 弦外之響	xwvx
 小興安嶺	xxal
@@ -31743,7 +31743,7 @@ WPS	wps
 焉得虎子	ydhz
 一地雞毛	ydjm
 咬釘嚼鐵	ydjt
-一點就着	ydjv
+一點就著	ydjv
 移東就西	ydjx
 元旦快樂	ydkl
 一代楷模	ydkm
@@ -31936,7 +31936,7 @@ WPS	wps
 言歸正傳	ygvv
 憂國忘家	ygwj
 一個晚上	ygwu
-眼觀爲實	ygwu
+眼觀為實	ygwu
 以攻為守	ygwu
 一個問題	ygwt
 因果循環	ygxh
@@ -32154,7 +32154,7 @@ WPS	wps
 揚鈴打鼓	yldg
 輿論大譁	yldh
 一兩點鐘	yldv
-由裏到外	yldw
+由裡到外	yldw
 耶魯大學	yldx
 一來二去	yleq
 一雷二閃	yleu
@@ -32838,7 +32838,7 @@ WPS	wps
 郵政編碼	yvbm
 意志薄弱	yvbr
 與眾不同	yvbt
-一着不慎	yvbu
+一著不慎	yvbu
 抑制不住	yvbv
 义正辞严	yvcy
 一專多能	yvdn
@@ -32870,7 +32870,7 @@ WPS	wps
 銀裝素裹	yvsg
 一展所長	yvsi
 一致通過	yvtg
-硬着頭皮	yvtp
+硬著頭皮	yvtp
 一致同意	yvty
 胭脂水粉	yvuf
 願者上鉤	yvug
@@ -32890,7 +32890,7 @@ WPS	wps
 以壯行色	yvxs
 一樁心事	yvxu
 雲蒸霞蔚	yvxw
-由着性子	yvxz
+由著性子	yvxz
 一週一次	yvyc
 嚴陣以待	yvyd
 一張一弛	yvyi
@@ -33150,7 +33150,7 @@ WPS	wps
 抑鬱寡歡	yygh
 陰陽怪氣	yygq
 褕衣甘食	yygu
-豔陽高照	yygv
+艷陽高照	yygv
 一以貫之	yygv
 一一過問	yygw
 一意孤行	yygx
@@ -33411,7 +33411,7 @@ WPS	wps
 祖傳配方	zipf
 在此期間	zcqj
 重財輕義	vcqy
-坐喫山崩	ziub
+坐吃山崩	ziub
 坐吃山空	ziuk
 在此之前	zcvq
 早出晚歸	ziwg
@@ -33523,7 +33523,7 @@ WPS	wps
 糟糕之極	zgvj
 資格證書	zgvu
 鋥光瓦亮	zgwl
-贓官污吏	zgwl
+贓官汙吏	zgwl
 罪該萬死	zgws
 至高無上	vgwu
 止戈為武	vgww
@@ -33558,7 +33558,7 @@ WPS	wps
 髒活累活	zhlh
 贓貨狼藉	zhlj
 朝歡暮樂	vhml
-綜覈名實	zhmu
+綜核名實	zhmu
 造化弄人	zhnr
 作何評價	zhpj
 自毀前程	zhqi
@@ -33718,7 +33718,7 @@ WPS	wps
 攢眉苦臉	zmkl
 怎麼可能	zmkn
 怎麼可以	zmky
-屬毛離裏	vmll
+屬毛離裡	vmll
 自命清高	zmqg
 鑽木取火	zmqh
 宗廟社稷	zmuj
@@ -33796,7 +33796,7 @@ WPS	wps
 坐視不救	zubj
 讚聲不絕	zubj
 在所不惜	zsbx
-着手成春	vuii
+著手成春	vuii
 作舍道邊	zudb
 彰善癉惡	vude
 築室道謀	vudm
@@ -33897,7 +33897,7 @@ WPS	wps
 自彈自唱	zdzi
 終天之恨	vtvh
 賊頭賊腦	ztzn
-知疼着熱	vtvr
+知疼著熱	vtvr
 錙銖必較	zvbj
 阻止不了	zvbl
 足智多謀	zvdm
@@ -33929,7 +33929,7 @@ WPS	wps
 自我解嘲	zwji
 終為江河	vwjh
 自我介紹	zwju
-贓污狼藉	zwlj
+贓汙狼藉	zwlj
 真偽莫辨	vwmb
 責無旁貸	zwpd
 自我批評	zwpp
