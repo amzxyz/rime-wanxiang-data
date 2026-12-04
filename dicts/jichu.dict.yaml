@@ -14163,7 +14163,6 @@ sort: by_weight
 唱友	chàng yǒu	43
 长油	cháng yóu	20
 常与	cháng yǔ	2013
-长于	cháng yú	1855
 常于	cháng yú	722
 场域	chǎng yù	712
 鲳鱼	chāng yú	113
@@ -145472,8 +145471,8 @@ sort: by_weight
 泄流	xiè liú	102
 邪龙	xié lóng	608
 蟹笼	xiè lóng	25
+泄露	xiè lòu	7847
 泄漏	xiè lòu	2640
-泄露	xiè lù	7847
 邪路	xié lù	117
 斜路	xié lù	93
 蟹卵	xiè luǎn	62
@@ -166960,6 +166959,7 @@ sort: by_weight
 彰银	zhāng yín	94
 长幼	zhǎng yòu	142
 章鱼	zhāng yú	4274
+长于	zhǎng yú	1855
 丈育	zhàng yù	264
 丈余	zhàng yú	103
 掌阅	zhǎng yuè	5746
@@ -203936,8 +203936,8 @@ sort: by_weight
 背斜谷	bèi xié gǔ	50
 背斜脊	bèi xié jǐ	45
 被卸了	bèi xiè le	441
+被泄露	bèi xiè lòu	1170
 被泄漏	bèi xiè lòu	524
-被泄露	bèi xiè lù	1170
 被泄密	bèi xiè mì	364
 被胁迫	bèi xié pò	323
 背斜山	bèi xié shān	59
@@ -223132,8 +223132,8 @@ sort: by_weight
 补写了	bǔ xiě le	68
 捕蟹量	bǔ xiè liàng	52
 捕蟹笼	bǔ xiè lóng	52
+不泄露	bú xiè lòu	837
 不泄漏	bú xiè lòu	500
-不泄露	bú xiè lù	837
 不泄密	bú xiè mì	446
 捕蟹期	bǔ xiè qī	52
 不泄气	bú xiè qì	16
@@ -311086,8 +311086,8 @@ sort: by_weight
 放泄阀	fàng xiè fá	130
 放泄孔	fàng xiè kǒng	45
 放血了	fàng xiě le	423
+防泄露	fáng xiè lòu	400
 防泄漏	fáng xiè lòu	331
-防泄露	fáng xiè lù	400
 方斜路	fāng xié lù	342
 防泄密	fáng xiè mì	432
 仿斜体	fǎng xié tǐ	99
@@ -359272,8 +359272,8 @@ sort: by_weight
 和谐家	hé xié jiā	729
 和谐了	hé xié le	900
 核泄漏	hé xiè lòu	327
+核泄露	hé xiè lòu	294
 和谐路	hé xié lù	342
-核泄露	hé xiè lù	294
 和谐美	hé xié měi	855
 和邪社	hé xié shè	234
 和谐是	hé xié shì	742
@@ -385482,8 +385482,8 @@ sort: by_weight
 回血快	huí xiě kuài	351
 会卸力	huì xiè lì	342
 回血量	huí xiě liàng	378
+会泄露	huì xiè lòu	968
 会泄漏	huì xiè lòu	513
-会泄露	huì xiè lù	968
 会泄密	huì xiè mì	477
 会写明	huì xiě míng	554
 会写那	huì xiě nà	482
@@ -459331,22 +459331,39 @@ sort: by_weight
 两个吧	liǎng gè ba	738
 两个八	liǎng gè bā	578
 两个白	liǎng gè bái	783
+两个百	liǎng gè bǎi	751
 两个半	liǎng gè bàn	1156
 两个班	liǎng gè bān	737
 两个板	liǎng gè bǎn	434
 两个包	liǎng gè bāo	954
 两个宝	liǎng gè bǎo	756
+两个貝	liǎng gè bèi	1
 两个本	liǎng gè běn	783
 两个比	liǎng gè bǐ	950
+两个匕	liǎng gè bǐ	918
 两个逼	liǎng gè bī	217
 两个兵	liǎng gè bīng	576
+两个秉	liǎng gè bǐng	574
+两个不	liǎng gè bù	1420
 两个菜	liǎng gè cài	1228
+两个倉	liǎng gè cāng	1
 两个厂	liǎng gè chǎng	31
+两个昌	liǎng gè chāng	29
 两个场	liǎng gè chǎng	28
+两个巢	liǎng gè cháo	1
 两个车	liǎng gè chē	936
+两个屮	liǎng gè chè	934
+两个車	liǎng gè chē	904
+两个臣	liǎng gè chén	1
+两个齒	liǎng gè chǐ	1
+两个虫	liǎng gè chóng	1
 两个串	liǎng gè chuàn	459
+两个巛	liǎng gè chuān	457
 两个词	liǎng gè cí	1448
+两个朿	liǎng gè cì	1446
 两个大	liǎng gè dà	1457
+两个歹	liǎng gè dǎi	1
+两个呆	liǎng gè dāi	1
 两个蛋	liǎng gè dàn	1080
 两个单	liǎng gè dān	711
 两个岛	liǎng gè dǎo	706
@@ -459357,33 +459374,62 @@ sort: by_weight
 两个店	liǎng gè diàn	692
 两个调	liǎng gè diào	639
 两个洞	liǎng gè dòng	688
+两个東	liǎng gè dōng	686
 两个都	liǎng gè dōu	1849
 两个度	liǎng gè dù	38
 两个队	liǎng gè duì	842
 两个多	liǎng gè duō	1372
 两个二	liǎng gè èr	760
+两个而	liǎng gè ér	728
+两个耳	liǎng gè ěr	698
+两个凡	liǎng gè fán	1
+两个飞	liǎng gè fēi	1
 两个风	liǎng gè fēng	742
+两个風	liǎng gè fēng	740
+两个畐	liǎng gè fú	1
+两个巿	liǎng gè fú	1
+两个夫	liǎng gè fū	1
 两个干	liǎng gè gàn	670
 两个高	liǎng gè gāo	958
+两个戈	liǎng gè gē	1
+两个弓	liǎng gè gōng	1
+两个古	liǎng gè gǔ	1
 两个瓜	liǎng gè guā	418
 两个光	liǎng gè guāng	693
 两个鬼	liǎng gè guǐ	608
 两个锅	liǎng gè guō	756
+两个果	liǎng gè guǒ	754
+两个𢎘	liǎng gè hàn	1
 两个号	liǎng gè hào	1040
 两个好	liǎng gè hǎo	707
+两个禾	liǎng gè hé	1
+两个虎	liǎng gè hǔ	1
+两个户	liǎng gè hù	1
 两个环	liǎng gè huán	846
 两个会	liǎng gè huì	801
 亮个活	liàng gè huó	738
 两个火	liǎng gè huǒ	38
 两个几	liǎng gè jǐ	603
+两个彐	liǎng gè jì	601
+两个吉	liǎng gè jí	571
+两个旡	liǎng gè jì	511
 两个家	liǎng gè jiā	1080
 两个键	liǎng gè jiàn	166
+两个見	liǎng gè jiàn	164
 两个件	liǎng gè jiàn	144
 两个角	liǎng gè jiǎo	1130
 两个脚	liǎng gè jiǎo	559
 两个结	liǎng gè jié	900
+两个卪	liǎng gè jié	898
 两个金	liǎng gè jīn	783
+两个巾	liǎng gè jīn	781
+两个斤	liǎng gè jīn	721
+两个竟	liǎng gè jìng	1
+两个竞	liǎng gè jìng	1
+两个井	liǎng gè jǐng	1
+两个九	liǎng gè jiǔ	1
 两个局	liǎng gè jú	500
+两个句	liǎng gè jù	498
 两个军	liǎng gè jūn	734
 两个坑	liǎng gè kēng	522
 两个孔	liǎng gè kǒng	119
@@ -459391,61 +459437,100 @@ sort: by_weight
 两个快	liǎng gè kuài	644
 两个款	liǎng gè kuǎn	446
 两个来	liǎng gè lái	896
+两个來	liǎng gè lái	864
 两个老	liǎng gè lǎo	1170
 两个了	liǎng gè le	882
 两个雷	liǎng gè léi	454
 两个梨	liǎng gè lí	662
+两个立	liǎng gè lì	630
+两个隶	liǎng gè lì	600
 两个力	liǎng gè lì	426
 两个连	liǎng gè lián	819
 两个脸	liǎng gè liǎn	441
 两个量	liǎng gè liàng	657
 两个零	liǎng gè líng	562
 两个六	liǎng gè liù	522
+两个龙	liǎng gè lóng	1
+两个龍	liǎng gè lóng	1
 两个轮	liǎng gè lún	783
 两个旅	liǎng gè lǚ	675
 两个吗	liǎng gè ma	688
 两个马	liǎng gè mǎ	437
+两个馬	liǎng gè mǎ	405
 两个码	liǎng gè mǎ	283
+两个毛	liǎng gè máo	1
 两个么	liǎng gè me	392
 两个美	liǎng gè měi	855
 两个门	liǎng gè mén	864
 两个梦	liǎng gè mèng	576
 两个米	liǎng gè mǐ	562
 两个面	liǎng gè miàn	909
+两个明	liǎng gè míng	1
+两个牟	liǎng gè móu	1
+两个木	liǎng gè mù	1
+两个目	liǎng gè mù	1
+两个母	liǎng gè mǔ	1
 两个男	liǎng gè nán	1336
 两个你	liǎng gè nǐ	693
+两个𡥦	liǎng gè nǐ	691
 两个年	liǎng gè nián	1112
+两个廿	liǎng gè niàn	1110
+两个卄	liǎng gè niàn	1080
+两个鸟	liǎng gè niǎo	1
 两个牛	liǎng gè niú	652
 两个女	liǎng gè nǚ	1544
 两个派	liǎng gè pài	698
+两个𠂢	liǎng gè pài	696
 两个盘	liǎng gè pán	706
 两个盆	liǎng gè pén	486
+两个片	liǎng gè piàn	1
 两个七	liǎng gè qī	504
+两个启	liǎng gè qǐ	502
+两个桼	liǎng gè qī	472
+两个奇	liǎng gè qí	442
+两个乞	liǎng gè qǐ	412
 两个钱	liǎng gè qián	608
+两个欠	liǎng gè qiàn	606
+两个僉	liǎng gè qiān	576
 两个球	liǎng gè qiú	945
 两个区	liǎng gè qū	981
+两个區	liǎng gè qū	979
 两个圈	liǎng gè quān	662
+两个犬	liǎng gè quǎn	660
 两个群	liǎng gè qún	819
+两个夋	liǎng gè qūn	817
 两个人	liǎng gè rén	52096
 两个日	liǎng gè rì	819
+两个入	liǎng gè rù	1
+两个卅	liǎng gè sà	1
 两个三	liǎng gè sān	918
 两个山	liǎng gè shān	657
+两个善	liǎng gè shàn	625
+两个舌	liǎng gè shé	1
 两个肾	liǎng gè shèn	585
+两个申	liǎng gè shēn	583
 两个省	liǎng gè shěng	204
 两个生	liǎng gè shēng	184
 两个事	liǎng gè shì	972
 两个市	liǎng gè shì	806
+两个尸	liǎng gè shī	804
+两个石	liǎng gè shí	774
+两个示	liǎng gè shì	744
+两个豕	liǎng gè shǐ	714
 两个师	liǎng gè shī	468
 两个十	liǎng gè shí	379
 两个手	liǎng gè shǒu	1076
 两个数	liǎng gè shù	1202
+两个束	liǎng gè shù	1200
 两个双	liǎng gè shuāng	788
 两个水	liǎng gè shuǐ	828
 两个说	liǎng gè shuō	778
 两个四	liǎng gè sì	720
+两个厶	liǎng gè sī	718
 两个他	liǎng gè tā	639
 两个她	liǎng gè tā	456
 两个天	liǎng gè tiān	842
+两个田	liǎng gè tián	840
 两个桶	liǎng gè tǒng	464
 两个头	liǎng gè tóu	273
 两个图	liǎng gè tú	846
@@ -459455,42 +459540,80 @@ sort: by_weight
 两个娃	liǎng gè wá	806
 两个碗	liǎng gè wǎn	662
 两个王	liǎng gè wáng	729
+两个罒	liǎng gè wǎng	727
 两个我	liǎng gè wǒ	981
 两个五	liǎng gè wǔ	814
+两个兀	liǎng gè wù	812
+两个㐅	liǎng gè wǔ	782
 两个无	liǎng gè wú	570
+两个喜	liǎng gè xǐ	1
+两个昔	liǎng gè xī	1
+两个夕	liǎng gè xī	1
+两个习	liǎng gè xí	1
 两个线	liǎng gè xiàn	684
+两个㔾	liǎng gè xiān	682
 两个先	liǎng gè xiān	566
 亮个相	liàng gè xiāng	468
+两个香	liǎng gè xiāng	466
+两个享	liǎng gè xiǎng	436
 两个小	liǎng gè xiǎo	1814
 两个心	liǎng gè xīn	742
+两个辛	liǎng gè xīn	710
 两个姓	liǎng gè xìng	479
+两个兄	liǎng gè xiōng	1
 两个旋	liǎng gè xuán	549
+两个玄	liǎng gè xuán	547
 两个牙	liǎng gè yá	536
 两个眼	liǎng gè yǎn	814
+两个言	liǎng gè yán	812
+两个炎	liǎng gè yán	782
 两个样	liǎng gè yàng	760
+两个羊	liǎng gè yáng	758
+两个幺	liǎng gè yāo	1
+两个堯	liǎng gè yáo	1
 两个亿	liǎng gè yì	352
+两个乂	liǎng gè yì	320
 两个一	liǎng gè yī	317
+两个乙	liǎng gè yǐ	290
+两个亦	liǎng gè yì	260
+两个易	liǎng gè yì	230
+两个㣇	liǎng gè yì	200
+两个邑	liǎng gè yì	170
 两个音	liǎng gè yīn	904
+两个尹	liǎng gè yǐn	872
 两个营	liǎng gè yíng	716
 两个硬	liǎng gè yìng	593
+两个永	liǎng gè yǒng	1
 两个又	liǎng gè yòu	675
 两个鱼	liǎng gè yú	603
+两个魚	liǎng gè yú	601
+两个余	liǎng gè yú	571
+两个予	liǎng gè yǔ	541
+两个禺	liǎng gè yú	511
 两个圆	liǎng gè yuán	792
 两个月	liǎng gè yuè	18849
+两个曰	liǎng gè yuē	18817
 两个灶	liǎng gè zào	6
 两个贼	liǎng gè zéi	459
 两个站	liǎng gè zhàn	824
 两个真	liǎng gè zhēn	810
 两个证	liǎng gè zhèng	756
 两个值	liǎng gè zhí	711
+两个止	liǎng gè zhǐ	709
+两个支	liǎng gè zhī	679
+两个隻	liǎng gè zhī	649
+两个至	liǎng gè zhì	619
 两个中	liǎng gè zhōng	1066
 两个钟	liǎng gè zhōng	695
 两个周	liǎng gè zhōu	792
 两个猪	liǎng gè zhū	558
+两个隹	liǎng gè zhuī	1
 两个字	liǎng gè zì	12736
 两个子	liǎng gè zi	976
 两个走	liǎng gè zǒu	634
 两个组	liǎng gè zǔ	922
+两个足	liǎng gè zú	920
+两个左	liǎng gè zuǒ	1
 两根吧	liǎng gēn ba	220
 两根葱	liǎng gēn cōng	410
 两根毛	liǎng gēn máo	13
@@ -481863,7 +481986,7 @@ sort: by_weight
 梅谢湖	méi xiè hú	50
 没卸净	méi xiè jìng	74
 没写了	méi xiě le	468
-没泄露	méi xiè lù	52
+没泄露	méi xiè lòu	52
 没写明	méi xiě míng	513
 没写呢	méi xiě ne	418
 没泄气	méi xiè qì	6
@@ -493448,6 +493571,7 @@ sort: by_weight
 纳氏泵	nà shì bèng	45
 那势必	nà shì bì	179
 那是不	nà shì bù	1292
+那是蝉	nà shì chán	1
 那是的	nà shì de	1418
 那时的	nà shí de	578
 那事儿	nà shì er	188
@@ -513005,7 +513129,7 @@ sort: by_weight
 你歇会	nǐ xiē huì	423
 你谢家	nǐ xiè jiā	234
 你写了	nǐ xiě le	765
-你泄露	nǐ xiè lù	382
+你泄露	nǐ xiè lòu	382
 你写你	nǐ xiě nǐ	441
 你写上	nǐ xiě shàng	459
 你协商	nǐ xié shāng	338
@@ -524499,6 +524623,7 @@ sort: by_weight
 跑了跑	pǎo le pǎo	52
 泡了泡	pào le pào	52
 泡了汤	pào le tāng	66
+跑了兔	pǎo le tù	1
 跑累了	pǎo lèi le	116
 跑垒员	pǎo lěi yuán	374
 泡冷水	pào lěng shuǐ	486
@@ -558260,6 +558385,7 @@ sort: by_weight
 入武关	rù wǔ guān	279
 入伍后	rù wǔ hòu	50
 入伍了	rù wǔ le	100
+如雾里	rú wù lǐ	1
 如物流	rú wù liú	765
 入伍前	rù wǔ qián	693
 入伍生	rù wǔ shēng	9
@@ -558912,6 +559038,7 @@ sort: by_weight
 软杀伤	ruǎn shā shāng	405
 软珊瑚	ruǎn shān hú	670
 软商品	ruǎn shāng pǐn	454
+软舌头	ruǎn shé tou	1
 软射线	ruǎn shè xiàn	482
 阮生恭	ruǎn shēng gōng	52
 软声子	ruǎn shēng zǐ	4
@@ -561012,11 +561139,13 @@ sort: by_weight
 三个吧	sān gè ba	576
 三个八	sān gè bā	475
 三个白	sān gè bái	594
+三个百	sān gè bǎi	562
 三个半	sān gè bàn	918
 三个班	sān gè bān	597
 三个帮	sān gè bāng	639
 三个包	sān gè bāo	720
 三个宝	sān gè bǎo	600
+三个贝	sān gè bèi	1
 三个本	sān gè běn	608
 三个币	sān gè bì	9
 三个必	sān gè bì	8
@@ -561027,36 +561156,62 @@ sort: by_weight
 三个叉	sān gè chā	315
 三个厂	sān gè chǎng	423
 三个车	sān gè chē	706
+三个屮	sān gè chè	704
+三个車	sān gè chē	674
+三个䖝	sān gè chóng	1
+三个虫	sān gè chóng	1
 三个词	sān gè cí	455
+三个朿	sān gè cì	453
 三个大	sān gè dà	1179
 三个带	sān gè dài	544
 三个蛋	sān gè dàn	562
+三个刀	sān gè dāo	1
 三个灯	sān gè dēng	536
 三个地	sān gè dì	1026
 三个点	sān gè diǎn	914
 三个店	sān gè diàn	498
 三个洞	sān gè dòng	572
+三个動	sān gè dòng	570
 三个都	sān gè dōu	1022
+三个斗	sān gè dòu	1020
 三个堆	sān gè duī	616
 三个队	sān gè duì	255
 三个多	sān gè duō	1134
 三个二	sān gè èr	558
+三个耳	sān gè ěr	556
+三个方	sān gè fāng	1
+三个飛	sān gè fēi	1
 三个分	sān gè fēn	940
+三个風	sān gè fēng	1
+三个盖	sān gè gài	1
 三个高	sān gè gāo	702
 三哥哥	sān gē ge	630
+三个个	sān gè gè	628
 三格格	sān gé gé	293
 三个躬	sān gè gōng	378
+三个弓	sān gè gōng	376
+三个瓜	sān gè guā	1
+三个光	sān gè guāng	1
+三个果	sān gè guǒ	1
+三个寒	sān gè hán	1
 三个好	sān gè hǎo	850
 三个号	sān gè hào	528
 三个红	sān gè hóng	657
 三个湖	sān gè hú	418
+三个户	sān gè hù	416
 三个会	sān gè huì	652
+三个火	sān gè huǒ	1
+三个吉	sān gè jí	1
 三个加	sān gè jiā	626
+三个甲	sān gè jiǎ	624
 三个键	sān gè jiàn	78
 三个角	sān gè jiǎo	909
+三个介	sān gè jiè	1
 三个金	sān gè jīn	648
+三个九	sān gè jiǔ	1
 三个看	sān gè kàn	594
 三个可	sān gè kě	914
+三个客	sān gè kè	882
 三个坑	sān gè kēng	472
 三个空	sān gè kōng	652
 三个孔	sān gè kǒng	388
@@ -561066,69 +561221,146 @@ sort: by_weight
 三阁老	sān gé lǎo	239
 三个了	sān gè le	788
 三哥了	sān gē le	407
+三个雷	sān gè léi	0
 三个梨	sān gè lí	3
 三个力	sān gè lì	2
+三个立	sān gè lì	0
+三个林	sān gè lín	1
 三个零	sān gè líng	464
 三个六	sān gè liù	418
+三个龍	sān gè lóng	1
+三个鹿	sān gè lù	588
+三个圥	sān gè lù	558
 三个路	sān gè lù	486
 三个旅	sān gè lǚ	590
 三个马	sān gè mǎ	540
+三个亇	sān gè ma	508
+三个毛	sān gè máo	1
 三个没	sān gè méi	652
 三个门	sān gè mén	675
+三个門	sān gè mén	673
 三个梦	sān gè mèng	495
+三个米	sān gè mǐ	1
 三个面	sān gè miàn	706
+三个木	sān gè mù	1
+三个目	sān gè mù	1
 三个男	sān gè nán	1053
 三个能	sān gè néng	657
 三个年	sān gè nián	918
+三个鳥	sān gè niǎo	1
+三个鸟	sān gè niǎo	1
+三个㖖	sān gè niè	1
+三个牛	sān gè niú	1
 三个女	sān gè nǚ	1246
+三个丿	sān gè piě	1
+三个七	sān gè qī	1
+三个企	sān gè qǐ	1
+三个欠	sān gè qiàn	1
+三个千	sān gè qiān	1
+三个羗	sān gè qiāng	1
+三个秦	sān gè qín	1
 三个球	sān gè qiú	801
 三个区	sān gè qū	904
 三个去	sān gè qù	483
 三个圈	sān gè quān	747
 三个全	sān gè quán	460
+三个犬	sān gè quǎn	428
+三个𡿨	sān gè quǎn	368
 三个泉	sān gè quán	190
 三个人	sān gè rén	13097
 三个日	sān gè rì	603
+三个若	sān gè ruò	1
 三个三	sān gè sān	724
 三个色	sān gè sè	522
 三个山	sān gè shān	468
+三个少	sān gè shǎo	1
+三个舍	sān gè shě	1
+三个舌	sān gè shé	1
+三个申	sān gè shēn	1
 三个省	sān gè shěng	78
+三个生	sān gè shēng	76
 三个市	sān gè shì	702
 三个师	sān gè shī	570
+三个十	sān gè shí	538
+三个士	sān gè shì	508
+三个石	sān gè shí	478
 三格式	sān gé shì	140
+三个手	sān gè shǒu	1
 三个数	sān gè shù	950
+三个束	sān gè shù	948
+三个水	sān gè shuǐ	1
+三个朔	sān gè shuò	1
 三个四	sān gè sì	608
+三个厶	sān gè sī	606
+三个太	sān gè tài	1
 三个田	sān gè tián	292
+三个天	sān gè tiān	260
+三个𠧪	sān gè tiáo	1
 三个贴	sān gè tiē	351
 三个同	sān gè tóng	837
 三个头	sān gè tóu	778
+三个兔	sān gè tù	1
+三个土	sān gè tǔ	1
 三个团	sān gè tuán	706
+三个妥	sān gè tuǒ	1
 三个娃	sān gè wá	626
 三个王	sān gè wáng	603
+三个罒	sān gè wǎng	601
+三个文	sān gè wén	1
 三个我	sān gè wǒ	788
 三个五	sān gè wǔ	765
 三个无	sān gè wú	490
+三个夏	sān gè xià	1
+三个県	sān gè xiàn	1
+三个㔾	sān gè xiān	1
 三个像	sān gè xiàng	382
+三个香	sān gè xiāng	380
 三个小	sān gè xiǎo	1467
 三个新	sān gè xīn	801
+三个心	sān gè xīn	799
+三个興	sān gè xìng	1
 三个眼	sān gè yǎn	459
+三个言	sān gè yán	457
+三个羊	sān gè yáng	1
+三个頁	sān gè yè	1
+三个也	sān gè yě	1
 三个一	sān gè yī	50
+三个宜	sān gè yí	48
 三个亿	sān gè yì	45
+三个因	sān gè yīn	1
+三个用	sān gè yòng	1
+三个又	sān gè yòu	1
+三个玉	sān gè yù	1
+三个魚	sān gè yú	1
 三个圆	sān gè yuán	608
+三个原	sān gè yuán	606
+三个厡	sān gè yuán	576
 三个月	sān gè yuè	24225
+三个雲	sān gè yún	1
 三个站	sān gè zhàn	616
+三个爪	sān gè zhǎo	1
 三个真	sān gè zhēn	572
 三个值	sān gè zhí	666
+三个止	sān gè zhǐ	664
+三个直	sān gè zhí	634
+三个𠙽	sān gè zhì	604
+三个𦉼	sān gè zhì	574
+三个𣥚	sān gè zhì	544
+三个至	sān gè zhì	514
 三个钟	sān gè zhōng	945
 三个重	sān gè zhòng	570
 三个周	sān gè zhōu	724
 三个主	sān gè zhǔ	1107
+三个丶	sān gè zhǔ	1105
+三个竹	sān gè zhú	1075
 三个桩	sān gè zhuāng	482
 三葛庄	sān gé zhuāng	84
+三个隹	sān gè zhuī	1
 三个字	sān gè zì	5661
 三个子	sān gè zi	819
 三个走	sān gè zǒu	477
 三个组	sān gè zǔ	801
+三个足	sān gè zú	799
 三个最	sān gè zuì	986
 三根吧	sān gēn ba	225
 三根葱	sān gēn cōng	194
@@ -579192,6 +579424,7 @@ sort: by_weight
 是何时	shì hé shí	904
 适合时	shì hé shí	665
 适合谁	shì hé shuí	522
+十和四	shí hé sì	1
 适合他	shì hé tā	1296
 十和田	shí hé tián	742
 适合听	shì hé tīng	846
@@ -582709,6 +582942,7 @@ sort: by_weight
 事实是	shì shí shì	6227
 是事实	shì shì shí	2690
 是是是	shì shì shì	571
+十是十	shí shì shí	569
 实施时	shí shī shí	364
 逝世时	shì shì shí	291
 失事时	shī shì shí	128
@@ -584141,9 +584375,11 @@ sort: by_weight
 时效上	shí xiào shàng	410
 是小事	shì xiǎo shì	672
 失效时	shī xiào shí	408
+史肖石	shǐ xiào shí	406
 是小时	shì xiǎo shí	326
 十小时	shí xiǎo shí	260
 是小说	shì xiǎo shuō	1287
+石小四	shí xiǎo sì	1
 市消协	shì xiāo xié	3
 时效性	shí xiào xìng	3956
 实效性	shí xiào xìng	216
@@ -599573,10 +599809,15 @@ sort: by_weight
 四个半	sì gè bàn	788
 四个班	sì gè bān	490
 四个包	sì gè bāo	603
+四个匕	sì gè bǐ	1
 四个不	sì gè bù	886
 四个菜	sì gè cài	1040
 四个车	sì gè chē	747
+四个車	sì gè chē	745
+四个屮	sì gè chè	715
+四个春	sì gè chūn	1
 四个词	sì gè cí	639
+四个朿	sì gè cì	637
 四个大	sì gè dà	1084
 四个带	sì gè dài	436
 四个档	sì gè dàng	562
@@ -599586,40 +599827,71 @@ sort: by_weight
 四个多	sì gè duō	968
 四个二	sì gè èr	88
 四个分	sì gè fēn	810
+四个風	sì gè fēng	1
 四哥哥	sì gē ge	468
+四个工	sì gè gōng	1
+四个果	sì gè guǒ	1
 四个好	sì gè hǎo	608
 四个号	sì gè hào	31
+四个火	sì gè huǒ	1
+四个甲	sì gè jiǎ	1
 四个角	sì gè jiǎo	936
 四个脚	sì gè jiǎo	464
+四个金	sì gè jīn	1
 四个口	sì gè kǒu	585
+四个困	sì gè kùn	1
+四个老	sì gè lǎo	1
 四个了	sì gè le	603
+四个雷	sì gè léi	0
+四个林	sì gè lín	1
 四个零	sì gè líng	374
+四个龍	sì gè lóng	1
 四个轮	sì gè lún	832
 四个门	sì gè mén	590
+四个門	sì gè mén	588
 四个面	sì gè miàn	626
+四个牛	sì gè niú	1
+四个且	sì gè qiě	1
 四个球	sì gè qiú	612
+四个囚	sì gè qiú	610
 四个区	sì gè qū	806
 四个圈	sì gè quān	1084
+四个泉	sì gè quán	1082
 四个人	sì gè rén	7002
 死个人	sǐ gè rén	122
+四个日	sì gè rì	1
 四个三	sì gè sān	585
 四个色	sì gè sè	392
 四个省	sì gè shěng	38
 四个师	sì gè shī	522
+四个石	sì gè shí	520
 四个数	sì gè shù	738
+四个水	sì gè shuǐ	1
 四个四	sì gè sì	554
+四个厶	sì gè sī	552
+四个田	sì gè tián	1
+四个天	sì gè tiān	1
 四个头	sì gè tóu	500
+四个土	sì gè tǔ	1
 四个五	sì gè wǔ	603
+四个先	sì gè xiān	1
 四个小	sì gè xiǎo	1282
 四个新	sì gè xīn	644
+四个興	sì gè xìng	1
+四个言	sì gè yán	1
 四个一	sì gè yī	75
+四个乂	sì gè yì	73
 四个亿	sì gè yì	68
 四个有	sì gè yǒu	630
 四个又	sì gè yòu	323
+四个魚	sì gè yú	1
 四个月	sì gè yuè	4616
+四个曰	sì gè yuē	4614
+四个雲	sì gè yún	1
 四个站	sì gè zhàn	486
 四个钟	sì gè zhōng	531
 四个主	sì gè zhǔ	896
+四个竹	sì gè zhú	894
 四个字	sì gè zì	6519
 四个子	sì gè zi	702
 四个组	sì gè zǔ	648
@@ -619914,8 +620186,8 @@ sort: by_weight
 他卸了	tā xiè le	82
 他歇了	tā xiē le	65
 他斜了	tā xié le	50
+他泄露	tā xiè lòu	405
 他泄漏	tā xiè lòu	213
-他泄露	tā xiè lù	405
 他邪魅	tā xié mèi	418
 他斜睨	tā xié nì	356
 他胁迫	tā xié pò	328
@@ -670224,8 +670496,8 @@ sort: by_weight
 我卸了	wǒ xiè le	432
 我谢了	wǒ xiè le	389
 我歇了	wǒ xiē le	236
+我泄露	wǒ xiè lòu	400
 我泄漏	wǒ xiè lòu	266
-我泄露	wǒ xiè lù	400
 我谢你	wǒ xiè nǐ	423
 我写篇	wǒ xiě piān	418
 我胁迫	wǒ xié pò	248
@@ -678574,7 +678846,7 @@ sort: by_weight
 无鞋带	wú xié dài	378
 无懈的	wú xiè de	243
 无泄漏	wú xiè lòu	25
-无泄露	wú xiè lù	22
+无泄露	wú xiè lòu	22
 舞鞋刷	wǔ xié shuā	53
 误写为	wù xiě wéi	531
 无协议	wú xié yì	468
@@ -702407,22 +702679,22 @@ sort: by_weight
 邪灵龙	xié líng lóng	270
 斜刘海	xié liú hǎi	107
 写留言	xiě liú yán	1166
+泄露吧	xiè lòu ba	274
+泄露版	xiè lòu bǎn	378
 泄漏点	xiè lòu diǎn	500
+泄露点	xiè lòu diǎn	304
+泄露了	xiè lòu le	1017
 泄漏了	xiè lòu le	562
 写漏了	xiě lòu le	52
 泄漏量	xiè lòu liàng	446
+泄露量	xiè lòu liàng	160
 泄漏率	xiè lòu lǜ	346
 泄漏时	xiè lòu shí	526
+泄露时	xiè lòu shí	407
+泄露者	xiè lòu zhě	310
 写漏字	xiě lòu zì	52
-泄露吧	xiè lù ba	274
-泄露版	xiè lù bǎn	378
 些路迪	xiē lù dí	716
-泄露点	xiè lù diǎn	304
-泄露了	xiè lù le	1017
-泄露量	xiè lù liàng	160
-泄露时	xiè lù shí	407
 薤露行	xiè lù xíng	19
-泄露者	xiè lù zhě	310
 写论文	xiě lùn wén	6770
 写轮眼	xiě lún yǎn	1181
 协律郎	xié lǜ láng	387
@@ -735553,7 +735825,7 @@ sort: by_weight
 依协克	yī xié kè	43
 一些了	yì xiē le	1188
 已写了	yǐ xiě le	372
-已泄露	yǐ xiè lù	446
+已泄露	yǐ xiè lòu	446
 一些吗	yì xiē ma	814
 已泄密	yǐ xiè mì	306
 一些米	yì xiē mǐ	111
@@ -763847,7 +764119,7 @@ sort: by_weight
 早些的	zǎo xiē de	450
 造斜点	zào xié diǎn	4
 早些来	zǎo xiē lái	477
-遭泄露	zāo xiè lù	585
+遭泄露	zāo xiè lòu	585
 早些年	zǎo xiē nián	3316
 造斜器	zào xié qì	45
 早些睡	zǎo xiē shuì	580
@@ -837735,7 +838007,7 @@ sort: by_weight
 不能携带	bù néng xié dài	603
 不能懈怠	bù néng xiè dài	467
 不能泄劲	bù néng xiè jìn	4
-不能泄露	bù néng xiè lù	644
+不能泄露	bù néng xiè lòu	644
 不能亵玩	bù néng xiè wán	288
 不能卸载	bù néng xiè zài	63
 不能心急	bù néng xīn jí	554
@@ -873361,8 +873633,8 @@ sort: by_weight
 大量闲置	dà liàng xián zhì	562
 大量消耗	dà liàng xiāo hào	778
 大量消失	dà liàng xiāo shī	378
+大量泄露	dà liàng xiè lòu	52
 大量泄漏	dà liàng xiè lòu	9
-大量泄露	dà liàng xiè lù	52
 大量信息	dà liàng xìn xī	864
 大量心血	dà liàng xīn xuè	598
 大量酗酒	dà liàng xù jiǔ	279
@@ -938003,7 +938275,7 @@ sort: by_weight
 歌单公开	gē dān gōng kāi	42
 格但斯克	gé dàn sī kè	57
 歌单太好	gē dān tài hǎo	42
-歌单泄露	gē dān xiè lù	42
+歌单泄露	gē dān xiè lòu	42
 歌单预测	gē dān yù cè	42
 鸽蛋圆子	gē dàn yuán zi	220
 格挡等级	gé dǎng děng jí	238
@@ -1084533,8 +1084805,8 @@ sort: by_weight
 密码输入	mì mǎ shū rù	765
 密码忘记	mì mǎ wàng jì	724
 密码忘了	mì mǎ wàng le	63
+密码泄露	mì mǎ xiè lòu	110
 密码泄漏	mì mǎ xiè lòu	99
-密码泄露	mì mǎ xiè lù	110
 密码学会	mì mǎ xué huì	315
 密码验证	mì mǎ yàn zhèng	50
 密码遗忘	mì mǎ yí wàng	374
@@ -1097542,7 +1097814,7 @@ sort: by_weight
 内存问题	nèi cún wèn tí	82
 内存显卡	nèi cún xiǎn kǎ	855
 内存泄漏	nèi cún xiè lòu	264
-内存泄露	nèi cún xiè lù	238
+内存泄露	nèi cún xiè lòu	238
 内存溢出	nèi cún yì chū	148
 内存硬盘	nèi cún yìng pán	927
 内存占用	nèi cún zhàn yòng	951
@@ -1122370,7 +1122642,7 @@ sort: by_weight
 气体陷闭	qì tǐ xiàn bì	50
 气体消防	qì tǐ xiāo fáng	162
 气体泄漏	qì tǐ xiè lòu	634
-气体泄露	qì tǐ xiè lù	315
+气体泄露	qì tǐ xiè lòu	315
 气体星云	qì tǐ xīng yún	328
 气体压力	qì tǐ yā lì	572
 气体压强	qì tǐ yā qiáng	454
@@ -1141170,7 +1141442,7 @@ sort: by_weight
 燃气涡轮	rán qì wō lún	675
 燃起希望	rán qǐ xī wàng	585
 燃气泄漏	rán qì xiè lòu	662
-燃气泄露	rán qì xiè lù	258
+燃气泄露	rán qì xiè lòu	258
 燃气用户	rán qì yòng hù	482
 燃气灶具	rán qì zào jù	540
 燃起战火	rán qǐ zhàn huǒ	396
@@ -1193069,7 +1193341,7 @@ sort: by_weight
 数据线呀	shù jù xiàn ya	99
 数据详实	shù jù xiáng shí	414
 数据翔实	shù jù xiáng shí	308
-数据泄露	shù jù xiè lù	421
+数据泄露	shù jù xiè lòu	421
 数据写入	shù jù xiě rù	778
 数据信息	shù jù xìn xī	1108
 数据修匀	shù jù xiū yún	45
@@ -1278558,49 +1278830,49 @@ sort: by_weight
 斜六面体	xié liù miàn tǐ	45
 写流水账	xiě liú shuǐ zhàng	110
 泄漏报警	xiè lòu bào jǐng	364
+泄露报警	xiè lòu bào jǐng	201
 泄漏测试	xiè lòu cè shì	248
+泄露巢位	xiè lòu cháo wèi	31
 泄漏程度	xiè lòu chéng dù	99
 泄漏电流	xiè lòu diàn liú	500
+泄露电流	xiè lòu diàn liú	194
 泄漏电阻	xiè lòu diàn zǔ	76
 泄漏毒气	xiè lòu dú qì	52
 泄漏功率	xiè lòu gōng lǜ	99
 泄漏迹象	xiè lòu jì xiàng	144
 泄漏机油	xiè lòu jī yóu	52
 泄漏检测	xiè lòu jiǎn cè	423
+泄露检测	xiè lòu jiǎn cè	213
 泄漏煤气	xiè lòu méi qì	52
 泄漏面积	xiè lòu miàn jī	50
 泄漏气体	xiè lòu qì tǐ	52
 泄漏汽油	xiè lòu qì yóu	52
+泄露情报	xiè lòu qíng bào	52
 泄漏情况	xiè lòu qíng kuàng	436
 泄漏燃料	xiè lòu rán liào	52
 泄漏燃气	xiè lòu rán qì	52
 泄漏燃油	xiè lòu rán yóu	52
+泄露身份	xiè lòu shēn fèn	52
 泄漏事故	xiè lòu shì gù	734
+泄露事故	xiè lòu shì gù	407
+泄露事件	xiè lòu shì jiàn	878
 泄漏事件	xiè lòu shì jiàn	551
 泄漏试验	xiè lòu shì yàn	76
 泄漏石油	xiè lòu shí yóu	52
 泄漏损失	xiè lòu sǔn shī	68
 泄漏探测	xiè lòu tàn cè	297
+泄露题目	xiè lòu tí mù	52
+泄露天机	xiè lòu tiān jī	616
 泄漏天机	xiè lòu tiān jī	306
 泄漏问题	xiè lòu wèn tí	52
 泄漏误差	xiè lòu wù chā	50
+泄露信息	xiè lòu xìn xī	113
 泄漏压力	xiè lòu yā lì	130
 泄漏液体	xiè lòu yè tǐ	52
+泄露隐私	xiè lòu yǐn sī	188
 泄漏原因	xiè lòu yuán yīn	248
 泄漏原油	xiè lòu yuán yóu	52
-泄露报警	xiè lù bào jǐng	201
-泄露巢位	xiè lù cháo wèi	31
-泄露电流	xiè lù diàn liú	194
-泄露检测	xiè lù jiǎn cè	213
-泄露情报	xiè lù qíng bào	52
-泄露身份	xiè lù shēn fèn	52
-泄露事故	xiè lù shì gù	407
-泄露事件	xiè lù shì jiàn	878
-泄露题目	xiè lù tí mù	52
-泄露天机	xiè lù tiān jī	616
-泄露信息	xiè lù xìn xī	113
-泄露隐私	xiè lù yǐn sī	188
-泄露资料	xiè lù zī liào	52
+泄露资料	xiè lòu zī liào	52
 谢罗便臣	xiè luó biàn chén	279
 协律都尉	xié lǜ dū wèi	288
 斜率函数	xié lǜ hán shù	4
@@ -1283209,7 +1283481,7 @@ sort: by_weight
 信息消费	xìn xī xiāo fèi	788
 信息协会	xìn xī xié huì	540
 信息泄漏	xìn xī xiè lòu	670
-信息泄露	xìn xī xiè lù	83
+信息泄露	xìn xī xiè lòu	83
 信息信息	xìn xī xìn xī	666
 新戏宣传	xīn xì xuān chuán	266
 心系学生	xīn xì xué shēng	202
@@ -1318058,7 +1318330,7 @@ sort: by_weight
 以死相拼	yǐ sǐ xiàng pīn	356
 一丝笑意	yì sī xiào yì	900
 一丝懈怠	yì sī xiè dài	405
-疑似泄露	yí sì xiè lù	302
+疑似泄露	yí sì xiè lòu	302
 以死谢罪	yǐ sǐ xiè zuì	179
 疑似新冠	yí sì xīn guān	297
 一丝欣慰	yì sī xīn wèi	513
@@ -1325453,7 +1325725,7 @@ sort: by_weight
 隐私收集	yǐn sī shōu jí	328
 隐私问题	yǐn sī wèn tí	509
 隐私小号	yǐn sī xiǎo hào	9
-隐私泄露	yǐn sī xiè lù	358
+隐私泄露	yǐn sī xiè lòu	358
 隐私信息	yǐn sī xìn xī	1130
 隐私政策	yǐn sī zhèng cè	144
 隐私组织	yǐn sī zǔ zhī	162
@@ -1476368,8 +1476640,8 @@ sort: by_weight
 斜井提升机	xié jǐng tí shēng jī	10
 斜井装岩机	xié jǐng zhuāng yán jī	10
 斜刘海发型	xié liú hǎi fà xíng	10
+泄露了天机	xiè lòu le tiān jī	10
 泄漏探测器	xiè lòu tàn cè qì	10
-泄露了天机	xiè lù le tiān jī	10
 邪魅的笑容	xié mèi de xiào róng	10
 邪魅的一笑	xié mèi de yí xiào	10
 写你的名字	xiě nǐ de míng zì	10
@@ -1487167,7 +1487439,7 @@ sort: by_weight
 怎么少得了	zěn me shǎo de le	10
 怎么实现的	zěn me shí xiàn de	10
 怎么忘了她	zěn me wàng le tā	10
-怎么泄露的	zěn me xiè lù de	10
+怎么泄露的	zěn me xiè lòu de	10
 怎么也不听	zěn me yě bù tīng	10
 怎么又漏了	zěn me yòu lòu le	10
 怎么着也得	zěn me zhāo yě děi	10
@@ -1502458,25 +1502730,16 @@ sort: by_weight
 端午节的习俗	duān wǔ jié de xí sú	10
 端午节的由来	duān wǔ jié de yóu lái	10
 端午节的粽子	duān wǔ jié de zòng zi	10
-短小棒状杆菌	duǎn xiǎo bàng zhuàng gǎn jūn	10
-短序大野豌豆	duǎn xù dà yě wān dòu	10
-短须毛七星莲	duǎn xū máo qī xīng lián	10
 断续式给料器	duàn xù shì gěi liào qì	10
 断崖式的下跌	duàn yá shì de xià diē	10
 断崖式的下滑	duàn yá shì de xià huá	10
 断崖式的下降	duàn yá shì de xià jiàng	10
 端砚制作技艺	duān yàn zhì zuò jì yì	10
-短叶江西小檗	duǎn yè jiāng xī xiǎo bò	10
-短叶毛折柄茶	duǎn yè máo zhé bǐng chá	10
-短叶紫晶报春	duǎn yè zǐ jīng bào chūn	10
 段誉和王语嫣	duàn yù hé wáng yǔ yān	10
 段原一丁目站	duàn yuán yī dīng mù zhàn	10
 短暂能量护符	duǎn zàn néng liàng hù fú	10
 锻造政治坚定	duàn zào zhèng zhì jiān dìng	10
 端正入党动机	duān zhèng rù dǎng dòng jī	10
-短枝干星珊瑚	duǎn zhī gàn xīng shān hú	10
-短轴向斜褶皱	duǎn zhóu xiàng xié zhě zhòu	10
-短锥花树萝卜	duǎn zhuī huā shù luó bo	10
 对爱情的向往	duì ài qíng de xiàng wǎng	10
 对百度的批评	duì bǎi dù de pī píng	10
 对暴力的垄断	duì bào lì de lǒng duàn	10
@@ -1506030,7 +1506293,7 @@ sort: by_weight
 个人消费支出	gè rén xiāo fèi zhī chū	10
 个人心得体会	gè rén xīn dé tǐ huì	10
 个人信息收集	gè rén xìn xī shōu jí	10
-个人信息泄露	gè rén xìn xī xiè lù	10
+个人信息泄露	gè rén xìn xī xiè lòu	10
 个人信息主体	gè rén xìn xī zhǔ tǐ	10
 个人英雄主义	gè rén yīng xióng zhǔ yì	10
 各人有各人的	gè rén yǒu gè rén de	10
@@ -1526963,7 +1527226,7 @@ sort: by_weight
 数据实时更新	shù jù shí shí gēng xīn	10
 数据实时上传	shù jù shí shí shàng chuán	10
 数据实时同步	shù jù shí shí tóng bù	10
-数据泄露事件	shù jù xiè lù shì jiàn	10
+数据泄露事件	shù jù xiè lòu shì jiàn	10
 数据智能分析	shù jù zhì néng fēn xī	10
 数据中继卫星	shù jù zhōng jì wèi xīng	10
 数据中台建设	shù jù zhōng tái jiàn shè	10
@@ -1528995,7 +1529258,7 @@ sort: by_weight
 天花板的高度	tiān huā bǎn de gāo dù	10
 天皇明仁退位	tiān huáng míng rén tuì wèi	10
 天绘系列卫星	tiān huì xì liè wèi xīng	10
-天机不可泄露	tiān jī bù kě xiè lù	10
+天机不可泄露	tiān jī bù kě xiè lòu	10
 天基动能武器	tiān jī dòng néng wǔ qì	10
 天基红外系统	tiān jī hóng wài xì tǒng	10
 天基激光武器	tiān jī jī guāng wǔ qì	10
@@ -1530787,7 +1531050,7 @@ sort: by_weight
 危险区平面图	wēi xiǎn qū píng miàn tú	10
 违宪审查制度	wéi xiàn shěn chá zhì dù	10
 危险无处不在	wēi xiǎn wú chù bú zài	10
-危险物质泄露	wēi xiǎn wù zhì xiè lù	10
+危险物质泄露	wēi xiǎn wù zhì xiè lòu	10
 危险物质指令	wēi xiǎn wù zhì zhǐ lìng	10
 微小核糖病毒	wēi xiǎo hé táng bìng dú	10
 魏孝文帝汉化	wèi xiào wén dì hàn huà	10
@@ -1534095,7 +1534358,7 @@ sort: by_weight
 新西兰南北岛	xīn xī lán nán běi dǎo	10
 信息商务学院	xìn xī shāng wù xué yuàn	10
 信息是否真实	xìn xī shì fǒu zhēn shí	10
-信息泄露事件	xìn xī xiè lù shì jiàn	10
+信息泄露事件	xìn xī xiè lòu shì jiàn	10
 新潟运输系统	xīn xì yùn shū xì tǒng	10
 信息中心号码	xìn xī zhōng xīn hào mǎ	10
 心下坚大如盘	xīn xià jiān dà rú pán	10
@@ -1540079,7 +1540342,7 @@ sort: by_weight
 蒸汽机的发明	zhēng qì jī de fā míng	10
 蒸汽凝结速率	zhēng qì níng jié sù lǜ	12
 蒸气杀人实验	zhēng qì shā rén shí yàn	10
-政企数据泄露	zhèng qǐ shù jù xiè lù	10
+政企数据泄露	zhèng qǐ shù jù xiè lòu	10
 蒸气压力曲线	zhēng qì yā lì qū xiàn	10
 蒸气压缩制冷	zhēng qì yā suō zhì lěng	10
 挣钱养家糊口	zhèng qián yǎng jiā hú kǒu	10
@@ -1551113,7 +1551376,7 @@ sort: by_weight
 个人无政府主义	gè rén wú zhèng fǔ zhǔ yì	10
 个人信息的保护	gè rén xìn xī de bǎo hù	10
 个人信息的收集	gè rén xìn xī de shōu jí	10
-个人信息的泄露	gè rén xìn xī de xiè lù	10
+个人信息的泄露	gè rén xìn xī de xiè lòu	10
 个人隐私的保护	gè rén yǐn sī de bǎo hù	10
 个人有个人爱好	gè rén yǒu gè rén ài hào	10
 个人与个人之间	gè rén yǔ gè rén zhī jiān	10
