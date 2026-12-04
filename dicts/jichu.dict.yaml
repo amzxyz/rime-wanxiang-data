@@ -16698,6 +16698,7 @@ sort: by_weight
 虫草	chóng cǎo	590
 重操	chóng cāo	531
 冲厕	chōng cè	796
+重测	chóng cè	90
 冲层	chōng céng	490
 冲茶	chōng chá	756
 重唱	chóng chàng	311
@@ -27343,7 +27344,6 @@ sort: by_weight
 吊货	diào huò	64
 掉货	diào huò	38
 调集	diào jí	964
-调机	diào jī	868
 钓技	diào jì	584
 吊机	diào jī	526
 掉级	diào jí	462
@@ -45038,7 +45038,7 @@ sort: by_weight
 管这	guǎn zhè	826
 灌着	guàn zhe	150
 冠折	guān zhé	121
-冠者	guān zhě	119
+冠者	guàn zhě	119
 关震	guān zhèn	549
 管枕	guǎn zhěn	82
 观政	guān zhèng	1161
@@ -49607,8 +49607,8 @@ sort: by_weight
 和文	hé wén	1011
 贺文	hè wén	374
 和我	hé wǒ	35181
-核武	hé wǔ	647
-何物	hé wù	574
+何物	hé wù	647
+核武	hé wǔ	574
 鹤舞	hè wǔ	524
 河务	hé wù	472
 河西	hé xī	2167
@@ -109311,7 +109311,7 @@ sort: by_weight
 三观	sān guān	12799
 三关	sān guān	571
 散馆	sàn guǎn	398
-三冠	sān guān	138
+三冠	sān guàn	138
 三官	sān guān	110
 三馆	sān guǎn	88
 三管	sān guǎn	70
@@ -117728,7 +117728,7 @@ sort: by_weight
 售股	shòu gǔ	66
 守寡	shǒu guǎ	477
 收官	shōu guān	842
-首冠	shǒu guān	229
+首冠	shǒu guàn	229
 收管	shōu guǎn	141
 授官	shòu guān	112
 首关	shǒu guān	89
@@ -128806,10 +128806,12 @@ sort: by_weight
 跳回	tiào huí	383
 挑货	tiāo huò	34
 调剂	tiáo jì	12510
+调机	tiáo jī	868
 跳级	tiào jí	464
 条基	tiáo jī	371
 跳机	tiào jī	296
 调级	tiáo jí	236
+调机	tiáo jī	72
 调价	tiáo jià	842
 跳价	tiào jià	576
 跳甲	tiào jiǎ	58
@@ -171790,7 +171792,6 @@ sort: by_weight
 种草	zhòng cǎo	4167
 众测	zhòng cè	837
 中策	zhōng cè	113
-重测	zhòng cè	90
 中册	zhōng cè	72
 中层	zhōng céng	5577
 种茶	zhòng chá	223
@@ -213736,6 +213737,7 @@ sort: by_weight
 伯莱塔	bó lái tǎ	69
 波莱特	bō lái tè	364
 博莱特	bó lái tè	304
+珀莱雅	bó lái yǎ	132
 波澜吧	bō lán ba	261
 波兰杯	bō lán bēi	342
 博览城	bó lǎn chéng	648
@@ -289222,10 +289224,8 @@ sort: by_weight
 调几个	diào jǐ gè	531
 调集了	diào jí le	630
 钓急流	diào jí liú	54
-调机器	diào jī qì	42
 掉肌肉	diào jī ròu	544
 钓鲫鱼	diào jì yú	666
-调机员	diào jī yuán	32
 掉价吧	diào jià ba	230
 掉价儿	diào jià er	16
 掉价了	diào jià le	693
@@ -301182,7 +301182,7 @@ sort: by_weight
 多帅呀	duō shuài ya	52
 多爽啊	duō shuǎng a	544
 多爽的	duō shuǎng de	351
-夺双冠	duó shuāng guān	472
+夺双冠	duó shuāng guàn	472
 多爽了	duō shuǎng le	531
 多睡会	duō shuì huì	720
 多睡觉	duō shuì jiào	305
@@ -343867,7 +343867,7 @@ sort: by_weight
 馆陶组	guǎn táo zǔ	50
 关天窗	guān tiān chuāng	93
 观天下	guān tiān xià	706
-冠天下	guān tiān xià	414
+冠天下	guàn tiān xià	414
 观天象	guān tiān xiàng	85
 官厅湖	guān tīng hú	274
 官亭路	guān tíng lù	315
@@ -344374,7 +344374,7 @@ sort: by_weight
 观众灯	guān zhòng dēng	64
 观众多	guān zhòng duō	720
 管中管	guǎn zhōng guǎn	436
-冠中冠	guān zhōng guān	300
+冠中冠	guàn zhōng guàn	300
 观中国	guān zhōng guó	940
 关中话	guān zhōng huà	428
 观众奖	guān zhòng jiǎng	630
@@ -428075,6 +428075,7 @@ sort: by_weight
 句法树	jù fǎ shù	3
 句法学	jù fǎ xué	54
 焗饭啊	jú fàn a	360
+举反例	jǔ fǎn lì	86
 据反映	jù fǎn yìng	724
 巨方便	jù fāng biàn	50
 聚芳园	jù fāng yuán	328
@@ -530616,7 +530617,6 @@ sort: by_weight
 破裤子	pò kù zi	526
 破溃时	pò kuì shí	378
 破困局	pò kùn jú	428
-珀莱雅	pò lái yǎ	132
 破烂的	pò làn de	986
 破烂堆	pò làn duī	79
 破烂儿	pò làn er	66
@@ -560216,7 +560216,7 @@ sort: by_weight
 赛事时	sài shì shí	670
 赛事中	sài shì zhōng	1233
 赛事组	sài shì zǔ	927
-赛首冠	sài shǒu guān	508
+赛首冠	sài shǒu guàn	508
 塞书架	sāi shū jià	68
 噻鼠灵	sāi shǔ líng	50
 塞思黑	sài sī hēi	19
@@ -561181,7 +561181,7 @@ sort: by_weight
 三贯钱	sān guàn qián	3
 三官堂	sān guān táng	9
 三官塘	sān guān táng	8
-三冠王	sān guān wáng	1334
+三冠王	sān guàn wáng	1334
 三观正	sān guān zhèng	990
 散光表	sǎn guāng biǎo	53
 散光度	sàn guāng dù	53
@@ -577968,6 +577968,7 @@ sort: by_weight
 是的了	shì de le	652
 似的了	shì de le	498
 视得乐	shì dé lè	29
+是的嘞	shì de lei	72
 施德楼	shī dé lóu	35
 是的嘛	shì de ma	626
 是的吗	shì de ma	346
@@ -579025,7 +579026,7 @@ sort: by_weight
 十贯钱	shí guàn qián	44
 使馆区	shǐ guǎn qū	157
 试管塞	shì guǎn sāi	82
-世冠赛	shì guān sài	9
+世冠赛	shì guàn sài	9
 士官生	shì guān shēng	454
 试管刷	shì guǎn shuā	25
 十冠王	shí guàn wáng	157
@@ -634142,11 +634143,13 @@ sort: by_weight
 调剂金	tiáo jì jīn	16
 跳级了	tiào jí le	459
 调剂品	tiáo jì pǐn	119
+调机器	tiáo jī qì	42
 调剂群	tiáo jì qún	44
 调剂生	tiáo jì shēng	1102
 调剂时	tiáo jì shí	482
 调剂学	tiáo jì xué	544
 调剂员	tiáo jì yuán	297
+调机员	tiáo jī yuán	32
 调价单	tiáo jià dān	207
 跳加官	tiào jiā guān	310
 调价后	tiáo jià hòu	47
@@ -843560,7 +843563,7 @@ sort: by_weight
 材官将军	cái guān jiāng jūn	270
 材官蹶张	cái guān jué zhāng	76
 财官双美	cái guān shuāng měi	441
-才冠一时	cái guān yì shí	76
+才冠一时	cái guàn yì shí	76
 才广妨身	cái guǎng fáng shēn	45
 采光极好	cǎi guāng jí hǎo	342
 采光极佳	cǎi guāng jí jiā	274
@@ -851298,7 +851301,7 @@ sort: by_weight
 炒股大赛	chǎo gǔ dà sài	603
 炒股的人	chǎo gǔ de rén	680
 炒股高手	chǎo gǔ gāo shǒu	630
-超古冠今	chāo gǔ guān jīn	76
+超古冠今	chāo gǔ guàn jīn	76
 炒股技巧	chǎo gǔ jì qiǎo	634
 超固结土	chāo gù jié tǔ	45
 炒股经验	chǎo gǔ jīng yàn	585
@@ -858347,6 +858350,7 @@ sort: by_weight
 虫草全鸭	chóng cǎo quán yā	76
 虫草参芪	chóng cǎo shēn qí	4
 虫草洋参	chóng cǎo yáng shēn	4
+重测信度	chóng cè xìn dù	256
 冲超成功	chōng chāo chéng gōng	648
 宠成公主	chǒng chéng gōng zhǔ	315
 充斥市面	chōng chì shì miàn	3
@@ -867279,6 +867283,7 @@ sort: by_weight
 慈母溺子	cí mǔ nì zǐ	45
 此木是柴	cǐ mù shì chái	76
 慈母严父	cí mǔ yán fù	238
+此乃何物	cǐ nǎi hé wù	53
 此乃商调	cǐ nǎi shāng diào	50
 此男彼女	cǐ nán bǐ nǚ	4
 词南剑调	cí nán jiàn diào	162
@@ -903466,7 +903471,7 @@ sort: by_weight
 队史第一	duì shǐ dì yī	698
 队史纪录	duì shǐ jì lù	648
 队史首次	duì shǐ shǒu cì	526
-队史首冠	duì shǐ shǒu guān	536
+队史首冠	duì shǐ shǒu guàn	536
 对时系统	duì shí xì tǒng	94
 对视一眼	duì shì yì yǎn	603
 对视之间	duì shì zhī jiān	279
@@ -907592,7 +907597,7 @@ sort: by_weight
 二宫裕子	èr gōng yù zǐ	45
 耳垢栓塞	ěr gòu shuān sè	297
 二顾茅庐	èr gù máo lú	202
-二冠二亚	èr guān èr yà	76
+二冠二亚	èr guàn èr yà	76
 耳光响亮	ěr guāng xiǎng liàng	382
 二鬼把门	èr guǐ bǎ mén	50
 二鬼摔跤	èr guǐ shuāi jiāo	180
@@ -943611,7 +943616,7 @@ sort: by_weight
 攻关课题	gōng guān kè tí	382
 公关礼仪	gōng guān lǐ yí	9
 公关能力	gōng guān néng lì	414
-功冠三军	gōng guān sān jūn	52
+功冠三军	gōng guàn sān jūn	52
 公关事件	gōng guān shì jiàn	472
 公关团队	gōng guān tuán duì	537
 公关危机	gōng guān wēi jī	657
@@ -952715,16 +952720,16 @@ sort: by_weight
 罐式货车	guàn shì huò chē	238
 罐式加油	guàn shì jiā yóu	51
 官式建筑	guān shì jiàn zhù	418
-冠世榴园	guān shì liú yuán	284
-冠世墨玉	guān shì mò yù	171
+冠世榴园	guàn shì liú yuán	284
+冠世墨玉	guàn shì mò yù	171
 观时审势	guān shí shěn shì	45
 关石诗选	guān shí shī xuǎn	76
 贯世文才	guàn shì wén cái	45
 关氏兄弟	guān shì xiōng dì	117
-冠世一战	guān shì yí zhàn	4
+冠世一战	guàn shì yí zhàn	4
 观世音大	guān shì yīn dà	279
 观世音菩	guān shì yīn pú	1076
-冠世之才	guān shì zhī cái	76
+冠世之才	guàn shì zhī cái	76
 贯世之才	guàn shì zhī cái	38
 观世自在	guān shì zì zài	243
 管手管脚	guǎn shǒu guǎn jiǎo	117
@@ -992272,7 +992277,7 @@ sort: by_weight
 机关医院	jī guān yī yuàn	518
 机关用尽	jī guān yòng jìn	117
 籍贯浙江	jí guàn zhè jiāng	580
-及冠之礼	jí guān zhī lǐ	4
+及冠之礼	jí guàn zhī lǐ	4
 机关职能	jī guān zhí néng	490
 鸡冠状的	jī guān zhuàng de	171
 鸡冠子花	jī guān zi huā	130
@@ -1027364,7 +1027369,7 @@ sort: by_weight
 九故十亲	jiǔ gù shí qīn	4
 酒馆打架	jiǔ guǎn dǎ jià	50
 九关虎豹	jiǔ guān hǔ bào	153
-九冠五亚	jiǔ guān wǔ yà	50
+九冠五亚	jiǔ guàn wǔ yà	50
 酒馆小二	jiǔ guǎn xiǎo èr	50
 酒馆主人	jiǔ guǎn zhǔ rén	171
 就管自己	jiù guǎn zì jǐ	320
@@ -1086549,7 +1086554,6 @@ sort: by_weight
 敏迪卡灵	mǐn dí kǎ líng	225
 民电民水	mín diàn mín shuǐ	45
 敏电阻器	mǐn diàn zǔ qì	364
-民调机构	mín diào jī gòu	35
 民调结果	mín diào jié guǒ	31
 民调显示	mín diào xiǎn shì	53
 民定宪法	mín dìng xiàn fǎ	50
@@ -1086979,6 +1086983,7 @@ sort: by_weight
 民俗专家	mín sú zhuān jiā	562
 民宿装修	mín sù zhuāng xiū	171
 民泰银行	mín tài yín háng	230
+民调机构	mín tiáo jī gòu	35
 民通意见	mín tōng yì jiàn	338
 民忘其劳	mín wàng qí láo	76
 民惟邦本	mín wéi bāng běn	19
@@ -1087581,7 +1087586,7 @@ sort: by_weight
 名观世音	míng guān shì yīn	369
 名贯四海	míng guàn sì hǎi	144
 明冠新材	míng guān xīn cái	76
-名冠一时	míng guān yì shí	99
+名冠一时	míng guàn yì shí	99
 明光酒业	míng guāng jiǔ yè	4
 明光烁亮	míng guāng shuò liàng	6
 明光锃亮	míng guāng zèng liàng	3
@@ -1119111,7 +1119116,7 @@ sort: by_weight
 器官切取	qì guān qiè qǔ	189
 气管软骨	qì guǎn ruǎn gǔ	180
 气管软化	qì guǎn ruǎn huà	171
-气冠三军	qì guān sān jūn	4
+气冠三军	qì guàn sān jūn	4
 气贯山河	qì guàn shān hé	212
 气管受压	qì guǎn shòu yā	274
 器官水平	qì guān shuǐ píng	274
@@ -1146906,7 +1146911,6 @@ sort: by_weight
 日丰管业	rì fēng guǎn yè	76
 日服一剂	rì fú yí jì	297
 日复一日	rì fù yí rì	4575
-日干夕惕	rì gān xī tì	4
 日干夜干	rì gān yè gàn	4
 日高三丈	rì gāo sān zhàng	194
 日高万里	rì gāo wàn lǐ	171
@@ -1147168,6 +1147172,7 @@ sort: by_weight
 日前举办	rì qián jǔ bàn	590
 日前披露	rì qián pī lù	608
 日前透露	rì qián tòu lù	590
+日乾夕惕	rì qián xī tì	4
 日前宣布	rì qián xuān bù	868
 日前召开	rì qián zhào kāi	770
 日清日高	rì qīng rì gāo	342
@@ -1153058,7 +1153063,7 @@ sort: by_weight
 三官手书	sān guān shǒu shū	194
 三官堂街	sān guān táng jiē	153
 三官堂桥	sān guān táng qiáo	153
-三冠王者	sān guān wáng zhě	374
+三冠王者	sān guàn wáng zhě	374
 三观相合	sān guān xiāng hé	490
 三管一灭	sān guǎn yí miè	50
 三馆一院	sān guǎn yī yuàn	238
@@ -1154185,7 +1154190,7 @@ sort: by_weight
 三年克之	sān nián kè zhī	144
 三年困难	sān nián kùn nan	52
 三年两度	sān nián liǎng dù	212
-三年两冠	sān nián liǎng guān	28
+三年两冠	sān nián liǎng guàn	28
 三年两载	sān nián liǎng zǎi	310
 三年六班	sān nián liù bān	9
 三年梦冷	sān nián mèng lěng	50
@@ -1173501,7 +1173506,7 @@ sort: by_weight
 圣雅莉思	shèng yǎ lì sī	50
 圣亚拿堂	shèng yà ná táng	144
 生涯首次	shēng yá shǒu cì	783
-生涯首冠	shēng yá shǒu guān	423
+生涯首冠	shēng yá shǒu guàn	423
 升压速度	shēng yā sù dù	3
 升压线圈	shēng yā xiàn quān	50
 生涯新低	shēng yá xīn dī	410
@@ -1175784,7 +1175789,6 @@ sort: by_weight
 市电中断	shì diàn zhōng duàn	189
 视电阻率	shì diàn zǔ lǜ	45
 十点左右	shí diǎn zuǒ yòu	796
-市调机构	shì diào jī gòu	13
 石雕匠师	shí diāo jiàng shī	180
 石雕栏板	shí diāo lán bǎn	189
 石雕龙柱	shí diāo lóng zhù	225
@@ -1177403,7 +1177407,7 @@ sort: by_weight
 食管旁疝	shí guǎn páng shàn	50
 试管胚胎	shì guǎn pēi tāi	117
 试管培养	shì guǎn péi yǎng	3
-世冠皮肤	shì guān pí fū	45
+世冠皮肤	shì guàn pí fū	45
 食管破裂	shí guǎn pò liè	279
 食管憩室	shí guǎn qì shì	230
 市管企业	shì guǎn qǐ yè	279
@@ -1184029,6 +1184033,7 @@ sort: by_weight
 是条后路	shì tiáo hòu lù	45
 十条豁口	shí tiáo huō kǒu	153
 是条活路	shì tiáo huó lù	45
+市调机构	shì tiáo jī gòu	13
 十条建议	shí tiáo jiàn yì	356
 是条捷径	shì tiáo jié jìng	45
 十条诫令	shí tiáo jiè lìng	315
@@ -1202336,7 +1202341,7 @@ sort: by_weight
 思念母亲	sī niàn mǔ qīn	454
 思念女儿	sī niàn nǚ er	378
 思念亲人	sī niàn qīn rén	25
-四年三冠	sì nián sān guān	513
+四年三冠	sì nián sān guàn	513
 四年时间	sì nián shí jiān	672
 思念食品	sī niàn shí pǐn	342
 思念思念	sī niàn sī niàn	400
@@ -1255391,7 +1255396,7 @@ sort: by_weight
 五年级时	wǔ nián jí shí	693
 五年老兵	wǔ nián lǎo bīng	130
 五年乃成	wǔ nián nǎi chéng	52
-五年三冠	wǔ nián sān guān	207
+五年三冠	wǔ nián sān guàn	207
 五年时间	wǔ nián shí jiān	477
 五年十年	wǔ nián shí nián	788
 五年四班	wǔ nián sì bān	162
@@ -1262479,7 +1262484,7 @@ sort: by_weight
 喜提热搜	xǐ tí rè sōu	261
 夕惕若厉	xī tì ruò lì	25
 喜提新车	xǐ tí xīn chē	144
-夕惕朝干	xī tì zhāo qián	243
+夕惕朝乾	xī tì zhāo qián	243
 西体中用	xī tǐ zhōng yòng	22
 蹊田夺牛	xī tián duó niú	6
 西天梵境	xī tiān fàn jìng	225
@@ -1309562,12 +1309567,12 @@ sort: by_weight
 一关了之	yì guān le zhī	410
 衣冠磊落	yī guān lěi luò	50
 易管理性	yì guǎn lǐ xìng	9
-衣冠礼乐	yī guàn lǐ yuè	153
+衣冠礼乐	yī guān lǐ yuè	153
 衣冠沦没	yī guān lún mò	4
 衣冠沐猴	yī guān mù hóu	4
 一罐奶粉	yí guàn nǎi fěn	522
 衣冠南渡	yī guān nán dù	185
-一冠难求	yī guān nán qiú	207
+一冠难求	yí guàn nán qiú	207
 一罐啤酒	yí guàn pí jiǔ	594
 一罐飘香	yí guàn piāo xiāng	238
 衣冠齐楚	yī guān qí chǔ	180
@@ -1314011,7 +1314016,7 @@ sort: by_weight
 意念驱动	yì niàn qū dòng	144
 一年全免	yì nián quán miǎn	212
 一年三班	yì nián sān bān	346
-一年三冠	yì nián sān guān	194
+一年三冠	yì nián sān guàn	194
 一年三季	yì nián sān jì	374
 一年三节	yì nián sān jié	238
 一念三千	yí niàn sān qiān	13
@@ -1329776,7 +1329781,7 @@ sort: by_weight
 甬莞高速	yǒng guǎn gāo sù	378
 永冠股份	yǒng guān gǔ fèn	76
 勇冠三军	yǒng guàn sān jūn	210
-勇冠天下	yǒng guān tiān xià	248
+勇冠天下	yǒng guàn tiān xià	248
 永归不朽	yǒng guī bù xiǔ	76
 永贵电器	yǒng guì diàn qì	603
 用过的纸	yòng guò de zhǐ	38
@@ -1357926,7 +1357931,6 @@ sort: by_weight
 沼气中毒	zhǎo qì zhòng dú	310
 找潜力股	zhǎo qián lì gǔ	320
 赵钱孙李	zhào qián sūn lǐ	82
-朝干夕惕	zhāo qián xī tì	50
 朝乾夕惕	zhāo qián xī tì	44
 赵且伐燕	zhào qiě fá yàn	117
 朝秦暮楚	zhāo qín mù chǔ	94
@@ -1364643,7 +1364647,7 @@ sort: by_weight
 争冠行列	zhēng guàn háng liè	82
 争冠集团	zhēng guàn jí tuán	346
 正冠李下	zhèng guàn lǐ xià	90
-整冠纳履	zhěng guàn nà lǚ	90
+整冠纳履	zhěng guān nà lǚ	90
 正冠纳履	zhèng guàn nà lǚ	76
 争冠拼图	zhēng guàn pīn tú	99
 争冠强队	zhēng guàn qiáng duì	189
@@ -1369734,9 +1369738,9 @@ sort: by_weight
 直观清晰	zhí guān qīng xī	590
 只管去做	zhǐ guǎn qù zuò	432
 直观认识	zhí guān rèn shi	477
-智冠三军	zhì guān sān jūn	52
+智冠三军	zhì guàn sān jūn	52
 只管收钱	zhǐ guǎn shōu qián	428
-智冠天下	zhì guān tiān xià	130
+智冠天下	zhì guàn tiān xià	130
 置管维护	zhì guǎn wéi hù	76
 只管向前	zhǐ guǎn xiàng qián	270
 直观想象	zhí guān xiǎng xiàng	382
@@ -1377005,7 +1377009,6 @@ sort: by_weight
 中策集团	zhōng cè jí tuán	292
 中策轮胎	zhōng cè lún tāi	117
 中策橡胶	zhōng cè xiàng jiāo	387
-重测信度	zhòng cè xìn dù	256
 中策职高	zhōng cè zhí gāo	171
 中层副职	zhōng céng fù zhí	306
 中层钙化	zhōng céng gài huà	76
@@ -1383963,7 +1383966,6 @@ sort: by_weight
 昼伏夜行	zhòu fú yè xíng	16
 昼伏夜游	zhòu fú yè yóu	45
 周副主席	zhōu fù zhǔ xí	320
-昼干夕惕	zhòu gàn xī tì	50
 周刚教授	zhōu gāng jiào shòu	117
 周诰殷盘	zhōu gào yīn pán	52
 皱个眉头	zhòu gè méi tóu	3
@@ -1384194,6 +1384196,7 @@ sort: by_weight
 周期之比	zhōu qī zhī bǐ	252
 周期中断	zhōu qī zhōng duàn	189
 周期状态	zhōu qī zhuàng tài	261
+昼乾夕惕	zhòu qián xī tì	50
 周秦汉唐	zhōu qín hàn táng	490
 周秦行记	zhōu qín xíng jì	50
 周情孔思	zhōu qíng kǒng sī	117
@@ -1426589,7 +1426592,7 @@ sort: by_weight
 官越做越大	guān yuè zuò yuè dà	10
 关张马黄赵	guān zhāng mǎ huáng zhào	10
 关张赵马黄	guān zhāng zhào mǎ huáng	10
-冠者五六人	guān zhě wǔ liù rén	10
+冠者五六人	guàn zhě wǔ liù rén	10
 观枝干植物	guān zhī gàn zhí wù	10
 关中城市群	guān zhōng chéng shì qún	10
 关中大地震	guān zhōng dà dì zhèn	10
@@ -1550741,7 +1550744,7 @@ sort: by_weight
 敢于担当的精神	gǎn yú dān dāng de jīng shén	10
 甘于奉献的精神	gān yú fèng xiàn de jīng shén	10
 敢于拼搏的精神	gǎn yú pīn bó de jīng shén	10
-干燥失重测定法	gān zào shī zhòng cè dìng fǎ	10
+干燥失重测定法	gān zào shī chóng cè dìng fǎ	10
 甘蔗没有两头甜	gān zhè méi yǒu liǎng tóu tián	10
 肝者木也名厥阴	gān zhě mù yě míng jué yīn	10
 甘孜格萨尔机场	gān zī gé sà ěr jī chǎng	10
