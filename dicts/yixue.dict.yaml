@@ -2912,7 +2912,7 @@ sort: by_weight
 回返性抑制	huí fǎn xìng yì zhì	10
 回结肠动脉	huí jié cháng dòng mài	10
 回结肠静脉	huí jié cháng jìng mài	10
-回盲瓣系带	huí máng bàn jì dài	10
+回盲瓣系带	huí máng bàn xì dài	10
 回盲部结核	huí máng bù jié hé	10
 回盲部憩室	huí máng bù qì shì	10
 回盲部肿物	huí máng bù zhǒng wù	10
@@ -3006,9 +3006,6 @@ sort: by_weight
 记波照相术	jì bō zhào xiàng shù	10
 机采血小板	jī cǎi xuè xiǎo bǎn	10
 急促的呼吸	jí cù de hū xī	10
-系带成形术	jì dài chéng xíng shù	10
-系带矫正术	jì dài jiǎo zhèng shù	10
-系带切断术	jì dài qiē duàn shù	10
 吉德综合征	jí dé zōng hé zhēng	10
 基底动脉瘤	jī dǐ dòng mài liú	10
 基底静脉丛	jī dǐ jìng mài cóng	10
@@ -6003,7 +6000,7 @@ sort: by_weight
 上臂截断术	shàng bì jié duàn shù	10
 上臂再植术	shàng bì zài zhí shù	10
 上部胆管癌	shàng bù dǎn guǎn ái	10
-上唇系带区	shàng chún jì dài qū	10
+上唇系带区	shàng chún xì dài qū	10
 上唇正中裂	shàng chún zhèng zhōng liè	10
 尚茨截骨术	shàng cí jié gǔ shù	10
 上段支气管	shàng duàn zhī qì guǎn	10
@@ -6077,12 +6074,12 @@ sort: by_weight
 舌骨上肌群	shé gǔ shàng jī qún	10
 舌骨下肌群	shé gǔ xià jī qún	10
 舌红苔黄腻	shé hóng tái huáng nì	10
-舌系带过短	shé jì dài guò duǎn	10
 社交牛逼症	shè jiāo niú bī zhèng	10
 舌良性肿瘤	shé liáng xìng zhǒng liú	10
 舌淋巴管瘤	shé lín bā guǎn liú	10
 舌乳头萎缩	shé rǔ tóu wěi suō	10
 蛇舌状虫病	shé shé zhuàng chóng bìng	10
+舌系带过短	shé xì dài guò duǎn	10
 舌下管结石	shé xià guǎn jié shí	10
 舌下前置核	shé xià qián zhì hé	10
 舌下神经管	shé xià shén jīng guǎn	10
@@ -7378,6 +7375,9 @@ sort: by_weight
 细胞质基质	xì bāo zhì jī zhì	10
 细胞质遗传	xì bāo zhì yí chuán	10
 膝部挤压伤	xī bù jǐ yā shāng	10
+系带成形术	xì dài chéng xíng shù	10
+系带矫正术	xì dài jiǎo zhèng shù	10
+系带切断术	xì dài qiē duàn shù	10
 洗涤红细胞	xǐ dí hóng xì bāo	10
 洗涤红血球	xǐ dí hóng xuè qiú	10
 希恩综合征	xī ēn zōng hé zhēng	10
@@ -7425,7 +7425,7 @@ sort: by_weight
 下班沉默症	xià bān chén mò zhèng	10
 下半口缺失	xià bàn kǒu quē shī	10
 吓出心脏病	xià chū xīn zàng bìng	10
-下唇系带区	xià chún jì dài qū	10
+下唇系带区	xià chún xì dài qū	10
 下唇正中裂	xià chún zhèng zhōng liè	10
 下橄榄核门	xià gǎn lǎn hé mén	10
 下颔骨骨折	xià hàn gǔ gǔ zhé	10
@@ -7638,7 +7638,7 @@ sort: by_weight
 小叶间静脉	xiǎo yè jiān jìng mài	10
 小叶间小管	xiǎo yè jiān xiǎo guǎn	10
 小叶性肺炎	xiǎo yè xìng fèi yán	10
-小阴唇系带	xiǎo yīn chún jì dài	10
+小阴唇系带	xiǎo yīn chún xì dài	10
 小于胎龄儿	xiǎo yú tāi líng ér	10
 小指短屈肌	xiǎo zhǐ duǎn qū jī	10
 小趾短屈肌	xiǎo zhǐ duǎn qū jī	10
@@ -10581,8 +10581,6 @@ sort: by_weight
 唇部黏液腺炎	chún bù nián yè xiàn yán	10
 唇粉膜移植术	chún fěn mó yí zhí shù	10
 唇沟恶性肿瘤	chún gōu è xìng zhǒng liú	10
-唇系带切除术	chún jì dài qiē chú shù	10
-唇系带切断术	chún jì dài qiē duàn shù	10
 唇基底细胞癌	chún jī dǐ xì bāo ái	10
 唇畸形矫正术	chún jī xíng jiǎo zhèng shù	10
 春季性结膜炎	chūn jì xìng jié mó yán	10
@@ -10597,6 +10595,8 @@ sort: by_weight
 纯钛内固定板	chún tài nèi gù dìng bǎn	10
 唇外翻矫正术	chún wài fān jiǎo zhèng shù	10
 唇外伤修补术	chún wài shāng xiū bǔ shù	10
+唇系带切除术	chún xì dài qiē chú shù	10
+唇系带切断术	chún xì dài qiē duàn shù	10
 纯音衰减试验	chún yīn shuāi jiǎn shì yàn	10
 纯音听阈测定	chún yīn tīng yù cè dìng	10
 唇肿块冷冻术	chún zhǒng kuài lěng dòng shù	10
@@ -14011,16 +14011,16 @@ sort: by_weight
 舌骨下淋巴结	shé gǔ xià lín bā jié	10
 舌会厌外侧襞	shé huì yàn wài cè bì	10
 舌会厌正中襞	shé huì yàn zhèng zhōng bì	10
-舌系带成形术	shé jì dài chéng xíng shù	10
-舌系带切除术	shé jì dài qiē chú shù	10
-舌系带切开术	shé jì dài qiē kāi shù	10
-舌系带修正术	shé jì dài xiū zhèng shù	10
-舌系带延长术	shé jì dài yán cháng shù	10
 舌开放性伤口	shé kāi fàng xìng shāng kǒu	10
 舌裂伤缝合术	shé liè shāng féng hé shù	10
 射频消融手术	shè pín xiāo róng shǒu shù	10
 舌切开引流术	shé qiē kāi yǐn liú shù	10
 舌全部切除术	shé quán bù qiē chú shù	10
+舌系带成形术	shé xì dài chéng xíng shù	10
+舌系带切除术	shé xì dài qiē chú shù	10
+舌系带切开术	shé xì dài qiē kāi shù	10
+舌系带修正术	shé xì dài xiū zhèng shù	10
+舌系带延长术	shé xì dài yán cháng shù	10
 舌下静脉曲张	shé xià jìng mài qū zhāng	10
 舌下良性肿瘤	shé xià liáng xìng zhǒng liú	10
 舌下神经麻痹	shé xià shén jīng má bì	10
@@ -16122,10 +16122,8 @@ sort: by_weight
 唇瓣带蒂移植术	chún bàn dài dì yí zhí shù	10
 唇部疤痕修整术	chún bù bā hén xiū zhěng shù	10
 唇恶性黑色素瘤	chún è xìng hēi sè sù liú	10
-唇系带恶性肿瘤	chún jì dài è xìng zhǒng liú	10
-唇系带良性肿瘤	chún jì dài liáng xìng zhǒng liú	10
 鹑鸡疱疹病毒型	chún jī pào zhěn bìng dú xíng	10
-唇颊系带延长术	chún jiá jì dài yán cháng shù	10
+唇颊系带延长术	chún jiá xì dài yán cháng shù	10
 唇交界恶性肿瘤	chún jiāo jiè è xìng zhǒng liú	10
 唇联合恶性肿瘤	chún lián hé è xìng zhǒng liú	10
 唇裂二次修复术	chún liè èr cì xiū fù shù	10
@@ -16133,7 +16131,9 @@ sort: by_weight
 唇黏膜良性肿瘤	chún nián mó liáng xìng zhǒng liú	10
 唇皮肤恶性肿瘤	chún pí fū è xìng zhǒng liú	10
 唇皮肤良性肿瘤	chún pí fū liáng xìng zhǒng liú	10
-唇舌系带修整术	chún shé jì dài xiū zhěng shù	10
+唇舌系带修整术	chún shé xì dài xiū zhěng shù	10
+唇系带恶性肿瘤	chún xì dài è xìng zhǒng liú	10
+唇系带良性肿瘤	chún xì dài liáng xìng zhǒng liú	10
 唇血管瘤切除术	chún xuè guǎn liú qiē chú shù	10
 唇原位黑色素瘤	chún yuán wèi hēi sè sù liú	10
 磁共振波谱成像	cí gòng zhèn bō pǔ chéng xiàng	10
@@ -19534,11 +19534,11 @@ sort: by_weight
 舌骨上颈清扫术	shé gǔ shàng jǐng qīng sǎo shù	10
 舌骨下咽切开术	shé gǔ xià yàn qiē kāi shù	10
 舌颌突击切除术	shé hé tū jī qiē chú shù	10
-舌系带恶性肿瘤	shé jì dài è xìng zhǒng liú	10
 舌继发恶性肿瘤	shé jì fā è xìng zhǒng liú	10
 舌口涎腺血管瘤	shé kǒu xián xiàn xuè guǎn liú	10
 舌淋巴组织增生	shé lín bā zǔ zhī zēng shēng	10
 社区获得性肺炎	shè qū huò dé xìng fèi yán	10
+舌系带恶性肿瘤	shé xì dài è xìng zhǒng liú	10
 舌下病损切除术	shé xià bìng sǔn qiē chú shù	10
 舌下神经管内口	shé xià shén jīng guǎn nèi kǒu	10
 舌下神经管外口	shé xià shén jīng guǎn wài kǒu	10
