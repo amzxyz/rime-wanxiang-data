@@ -163,9 +163,29 @@
     "yuè kǎo",
     "lè kǎo"
   ],
+  "也忒": [
+    "yě tēi",
+    "yě tuī"
+  ],
+  "也忒多": [
+    "yě tēi duō",
+    "yě tuī duō"
+  ],
+  "也忒好": [
+    "yě tēi hǎo",
+    "yě tuī hǎo"
+  ],
+  "也忒贵": [
+    "yě tēi guì",
+    "yě tuī guì"
+  ],
   "五行": [
     "wǔ xíng",
     "wǔ háng"
+  ],
+  "人忒多": [
+    "rén tēi duō",
+    "rén tuī duō"
   ],
   "他调了": [
     "tā diào le",
@@ -178,6 +198,22 @@
   "会得": [
     "huì de",
     "huì dé"
+  ],
+  "你也忒": [
+    "nǐ yě tēi",
+    "nǐ yě tuī"
+  ],
+  "你忒厉害": [
+    "nǐ tēi lì hai",
+    "nǐ tuī lì hai"
+  ],
+  "你忒可爱": [
+    "nǐ tēi kě ài",
+    "nǐ tuī kě ài"
+  ],
+  "你忒有才": [
+    "nǐ tēi yǒu cái",
+    "nǐ tuī yǒu cái"
   ],
   "你还给": [
     "nǐ huán gěi",
@@ -461,121 +497,432 @@
     "de shì",
     "děi shì"
   ],
+  "忒不听话": [
+    "tēi bù tīng huà",
+    "tuī bù tīng huà"
+  ],
+  "忒不喜欢": [
+    "tēi bù xǐ huan",
+    "tuī bù xǐ huan",
+    "tēi bù xǐ huān"
+  ],
+  "忒不好看": [
+    "tēi bù hǎo kàn",
+    "tuī bù hǎo kàn"
+  ],
+  "忒不好走": [
+    "tēi bù hǎo zǒu",
+    "tuī bù hǎo zǒu"
+  ],
+  "忒不容易": [
+    "tēi bù róng yì",
+    "tuī bù róng yì"
+  ],
+  "忒不方便": [
+    "tēi bù fāng biàn",
+    "tuī bù fāng biàn"
+  ],
+  "忒不是人": [
+    "tēi bú shì rén",
+    "tuī bú shì rén"
+  ],
+  "忒不给力": [
+    "tēi bù gěi lì",
+    "tuī bù gěi lì"
+  ],
+  "忒不要脸": [
+    "tēi bú yào liǎn",
+    "tuī bú yào liǎn"
+  ],
+  "忒不讲究": [
+    "tēi bù jiǎng jiu",
+    "tuī bù jiǎng jiu"
+  ],
+  "忒不靠谱": [
+    "tēi bú kào pǔ",
+    "tuī bú kào pǔ"
+  ],
+  "忒丑了吧": [
+    "tēi chǒu le ba",
+    "tuī chǒu le ba"
+  ],
   "忒他妈的": [
-    "tuī tā mā de",
-    "tēi tā mā de"
+    "tēi tā mā de",
+    "tuī tā mā de"
+  ],
+  "忒会说话": [
+    "tēi huì shuō huà",
+    "tuī huì shuō huà"
   ],
   "忒便宜": [
-    "tuī pián yi",
-    "tēi pián yi"
+    "tēi pián yi",
+    "tuī pián yi"
+  ],
+  "忒便宜了": [
+    "tēi pián yi le",
+    "tuī pián yi le"
   ],
   "忒冷了": [
-    "tuī lěng le",
-    "tēi lěng le"
+    "tēi lěng le",
+    "tuī lěng le"
+  ],
+  "忒冷了吧": [
+    "tēi lěng le ba",
+    "tuī lěng le ba"
   ],
   "忒厉害了": [
-    "tuī lì hai le",
-    "tēi lì hai le"
+    "tēi lì hai le",
+    "tuī lì hai le"
+  ],
+  "忒厚": [
+    "tēi hòu",
+    "tuī hòu"
+  ],
+  "忒厚了吧": [
+    "tēi hòu le ba",
+    "tuī hòu le ba"
   ],
   "忒可爱": [
-    "tuī kě ài",
-    "tēi kě ài"
+    "tēi kě ài",
+    "tuī kě ài"
   ],
   "忒吓人": [
-    "tuī xià rén",
-    "tēi xià rén"
+    "tēi xià rén",
+    "tuī xià rén"
   ],
   "忒喜欢": [
+    "tēi xǐ huan",
     "tuī xǐ huan",
     "tēi xǐ huān"
   ],
+  "忒坏了吧": [
+    "tēi huài le ba",
+    "tuī huài le ba"
+  ],
+  "忒多": [
+    "tēi duō",
+    "tuī duō"
+  ],
+  "忒多了": [
+    "tēi duō le",
+    "tuī duō le"
+  ],
+  "忒多了吧": [
+    "tēi duō le ba",
+    "tuī duō le ba"
+  ],
+  "忒大": [
+    "tēi dà",
+    "tuī dà"
+  ],
+  "忒大了": [
+    "tēi dà le",
+    "tuī dà le"
+  ],
+  "忒大了吧": [
+    "tēi dà le ba",
+    "tuī dà le ba"
+  ],
+  "忒好": [
+    "tēi hǎo",
+    "tuī hǎo"
+  ],
   "忒好了": [
-    "tuī hǎo le",
-    "tēi hǎo le"
+    "tēi hǎo le",
+    "tuī hǎo le"
+  ],
+  "忒好了吧": [
+    "tēi hǎo le ba",
+    "tuī hǎo le ba"
   ],
   "忒好吃": [
-    "tuī hǎo chī",
-    "tēi hǎo chī"
+    "tēi hǎo chī",
+    "tuī hǎo chī"
   ],
   "忒好看": [
-    "tuī hǎo kàn",
-    "tēi hǎo kàn"
+    "tēi hǎo kàn",
+    "tuī hǎo kàn"
+  ],
+  "忒宽了吧": [
+    "tēi kuān le ba",
+    "tuī kuān le ba"
+  ],
+  "忒对不起": [
+    "tēi duì bù qǐ",
+    "tuī duì bù qǐ"
+  ],
+  "忒小": [
+    "tēi xiǎo",
+    "tuī xiǎo"
   ],
   "忒小了": [
-    "tuī xiǎo le",
-    "tēi xiǎo le"
+    "tēi xiǎo le",
+    "tuī xiǎo le"
+  ],
+  "忒小了吧": [
+    "tēi xiǎo le ba",
+    "tuī xiǎo le ba"
+  ],
+  "忒少": [
+    "tēi shǎo",
+    "tuī shǎo"
   ],
   "忒少了": [
-    "tuī shǎo le",
-    "tēi shǎo le"
+    "tēi shǎo le",
+    "tuī shǎo le"
+  ],
+  "忒少了吧": [
+    "tēi shǎo le ba",
+    "tuī shǎo le ba"
+  ],
+  "忒差了": [
+    "tēi chà le",
+    "tuī chà le"
+  ],
+  "忒弱了吧": [
+    "tēi ruò le ba",
+    "tuī ruò le ba"
   ],
   "忒强了": [
-    "tuī qiáng le",
-    "tēi qiáng le"
+    "tēi qiáng le",
+    "tuī qiáng le"
+  ],
+  "忒强了吧": [
+    "tēi qiáng le ba",
+    "tuī qiáng le ba"
+  ],
+  "忒快": [
+    "tēi kuài",
+    "tuī kuài"
   ],
   "忒快了": [
-    "tuī kuài le",
-    "tēi kuài le"
+    "tēi kuài le",
+    "tuī kuài le"
+  ],
+  "忒恶心": [
+    "tēi ě xīn",
+    "tuī ě xīn"
+  ],
+  "忒慢": [
+    "tēi màn",
+    "tuī màn"
   ],
   "忒慢了": [
-    "tuī màn le",
-    "tēi màn le"
+    "tēi màn le",
+    "tuī màn le"
+  ],
+  "忒懒了吧": [
+    "tēi lǎn le ba",
+    "tuī lǎn le ba"
+  ],
+  "忒折腾人": [
+    "tēi zhē teng rén",
+    "tuī zhē teng rén"
+  ],
+  "忒新了吧": [
+    "tēi xīn le ba",
+    "tuī xīn le ba"
+  ],
+  "忒旧了吧": [
+    "tēi jiù le ba",
+    "tuī jiù le ba"
   ],
   "忒早了": [
-    "tuī zǎo le",
-    "tēi zǎo le"
+    "tēi zǎo le",
+    "tuī zǎo le"
   ],
   "忒有意思": [
-    "tuī yǒu yì sī",
-    "tēi yǒu yì sī"
+    "tēi yǒu yì sī",
+    "tuī yǒu yì sī"
   ],
   "忒有才": [
-    "tuī yǒu cái",
-    "tēi yǒu cái"
+    "tēi yǒu cái",
+    "tuī yǒu cái"
+  ],
+  "忒没出息": [
+    "tēi méi chū xi",
+    "tuī méi chū xi",
+    "tēi méi chū xī"
+  ],
+  "忒没意思": [
+    "tēi méi yì sī",
+    "tuī méi yì sī"
+  ],
+  "忒浅了吧": [
+    "tēi qiǎn le ba",
+    "tuī qiǎn le ba"
   ],
   "忒浪漫了": [
-    "tuī làng màn le",
-    "tēi làng màn le"
+    "tēi làng màn le",
+    "tuī làng màn le"
+  ],
+  "忒深了吧": [
+    "tēi shēn le ba",
+    "tuī shēn le ba"
+  ],
+  "忒热": [
+    "tēi rè",
+    "tuī rè"
   ],
   "忒牛逼": [
-    "tuī niú bī",
-    "tēi niú bī"
+    "tēi niú bī",
+    "tuī niú bī"
   ],
   "忒甜了": [
-    "tuī tián le",
-    "tēi tián le"
+    "tēi tián le",
+    "tuī tián le"
+  ],
+  "忒甜了吧": [
+    "tēi tián le ba",
+    "tuī tián le ba"
+  ],
+  "忒白了吧": [
+    "tēi bái le ba",
+    "tuī bái le ba"
   ],
   "忒看的": [
-    "tuī kàn de",
-    "tēi kàn de"
+    "tēi kàn de",
+    "tuī kàn de"
+  ],
+  "忒短了吧": [
+    "tēi duǎn le ba",
+    "tuī duǎn le ba"
+  ],
+  "忒矮了吧": [
+    "tēi ǎi le ba",
+    "tuī ǎi le ba"
+  ],
+  "忒硬了吧": [
+    "tēi yìng le ba",
+    "tuī yìng le ba"
+  ],
+  "忒窄了吧": [
+    "tēi zhǎi le ba",
+    "tuī zhǎi le ba"
+  ],
+  "忒红了吧": [
+    "tēi hóng le ba",
+    "tuī hóng le ba"
   ],
   "忒绿了吧": [
-    "tuī lǜ le ba",
-    "tēi lǜ le ba"
+    "tēi lǜ le ba",
+    "tuī lǜ le ba"
   ],
   "忒美了": [
-    "tuī měi le",
-    "tēi měi le"
+    "tēi měi le",
+    "tuī měi le"
+  ],
+  "忒美了吧": [
+    "tēi měi le ba",
+    "tuī měi le ba"
+  ],
+  "忒能折腾": [
+    "tēi néng zhē teng",
+    "tuī néng zhē teng"
+  ],
+  "忒脏了吧": [
+    "tēi zāng le ba",
+    "tuī zāng le ba"
+  ],
+  "忒苦了吧": [
+    "tēi kǔ le ba",
+    "tuī kǔ le ba"
+  ],
+  "忒蓝了吧": [
+    "tēi lán le ba",
+    "tuī lán le ba"
+  ],
+  "忒薄了吧": [
+    "tēi báo le ba",
+    "tuī báo le ba"
+  ],
+  "忒贱了吧": [
+    "tēi jiàn le ba",
+    "tuī jiàn le ba"
+  ],
+  "忒贵": [
+    "tēi guì",
+    "tuī guì"
+  ],
+  "忒贵了": [
+    "tēi guì le",
+    "tuī guì le"
+  ],
+  "忒贵了吧": [
+    "tēi guì le ba",
+    "tuī guì le ba"
+  ],
+  "忒软了吧": [
+    "tēi ruǎn le ba",
+    "tuī ruǎn le ba"
+  ],
+  "忒轻了吧": [
+    "tēi qīng le ba",
+    "tuī qīng le ba"
   ],
   "忒过瘾": [
-    "tuī guò yǐn",
-    "tēi guò yǐn"
+    "tēi guò yǐn",
+    "tuī guò yǐn"
+  ],
+  "忒近了吧": [
+    "tēi jìn le ba",
+    "tuī jìn le ba"
+  ],
+  "忒远了吧": [
+    "tēi yuǎn le ba",
+    "tuī yuǎn le ba"
+  ],
+  "忒重了吧": [
+    "tēi zhòng le ba",
+    "tuī zhòng le ba"
+  ],
+  "忒长": [
+    "tēi cháng",
+    "tuī cháng"
   ],
   "忒长了": [
+    "tēi cháng le",
     "tuī zhǎng le",
+    "tuī cháng le",
     "tēi zhǎng le"
   ],
   "忒长了吧": [
     "tēi cháng le ba",
+    "tuī cháng le ba",
     "tēi zhǎng le ba"
   ],
   "忒难看": [
-    "tuī nán kàn",
-    "tēi nán kàn"
+    "tēi nán kàn",
+    "tuī nán kàn"
+  ],
+  "忒高": [
+    "tēi gāo",
+    "tuī gāo"
+  ],
+  "忒高了": [
+    "tēi gāo le",
+    "tuī gāo le"
+  ],
+  "忒高了吧": [
+    "tēi gāo le ba",
+    "tuī gāo le ba"
   ],
   "忒麻烦": [
+    "tēi má fan",
     "tuī má fan",
     "tēi má fán"
+  ],
+  "忒黄了吧": [
+    "tēi huáng le ba",
+    "tuī huáng le ba"
+  ],
+  "忒黑了吧": [
+    "tēi hēi le ba",
+    "tuī hēi le ba"
+  ],
+  "忒黑了点": [
+    "tēi hēi le diǎn",
+    "tuī hēi le diǎn"
   ],
   "总长": [
     "zǒng cháng",
@@ -588,6 +935,14 @@
   "我为": [
     "wǒ wèi",
     "wǒ wéi"
+  ],
+  "我忒喜欢": [
+    "wǒ tēi xǐ huan",
+    "wǒ tuī xǐ huan"
+  ],
+  "我忒无聊": [
+    "wǒ tēi wú liáo",
+    "wǒ tuī wú liáo"
   ],
   "我行": [
     "wǒ xíng",
@@ -1816,6 +2171,11 @@
     "zhè me",
     "zhèi me"
   ],
+  "这也忒": [
+    "zhè yě tēi",
+    "zhè yě tuī",
+    "zhèi yě tēi"
+  ],
   "这些": [
     "zhè xiē",
     "zhèi xiē"
@@ -2063,6 +2423,10 @@
   "长虫子": [
     "zhǎng chóng zi",
     "cháng chóng zi"
+  ],
+  "陷得忒深": [
+    "xiàn dé tēi shēn",
+    "xiàn dé tuī shēn"
   ],
   "随行": [
     "suí xíng",

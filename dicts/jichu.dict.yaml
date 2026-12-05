@@ -27309,9 +27309,10 @@ sort: by_weight
 调岗	diào gǎng	813
 吊杠	diào gàng	131
 吊高	diào gāo	531
+调个	diào gè	1211
 掉个	diào gè	1103
-掉格	diào gé	1045
-钓个	diào gè	813
+掉格	diào gé	510
+钓个	diào gè	413
 刁哥	diāo gē	338
 掉跟	diào gēn	81
 雕工	diāo gōng	138
@@ -629679,7 +629680,6 @@ sort: by_weight
 特藏部	tè cáng bù	52
 特藏室	tè cáng shì	52
 特查拉	tè chá lā	88
-忒差了	tè chà le	504
 特产啊	tè chǎn a	490
 特产吧	tè chǎn ba	504
 特产店	tè chǎn diàn	107
@@ -629746,7 +629746,6 @@ sort: by_weight
 特懂事	tè dǒng shì	342
 特逗的	tè dòu de	324
 特恶心	tè ě xīn	190
-忒恶心	tè ě xīn	80
 特恩区	tè ēn qū	274
 特尔佳	tè ěr jiā	364
 特尔纳	tè ěr nà	634
@@ -629768,7 +629767,6 @@ sort: by_weight
 特稿部	tè gǎo bù	3
 特高级	tè gāo jí	544
 特高课	tè gāo kè	446
-忒高了	tè gāo le	9
 特高频	tè gāo pín	482
 特高兴	tè gāo xìng	63
 特高压	tè gāo yā	245
@@ -630334,9 +630332,35 @@ sort: by_weight
 特自豪	tè zì háo	19
 特自恋	tè zì liàn	52
 特自然	tè zì rán	626
+忒差了	tēi chà le	504
+忒长了	tēi cháng le	297
 忒大了	tēi dà le	53
 忒多了	tēi duō le	25
+忒恶心	tēi ě xīn	80
+忒高了	tēi gāo le	9
 忒贵了	tēi guì le	31
+忒过瘾	tēi guò yǐn	266
+忒好吃	tēi hǎo chī	436
+忒好看	tēi hǎo kàn	239
+忒好了	tēi hǎo le	391
+忒看的	tēi kàn de	90
+忒可爱	tēi kě ài	369
+忒快了	tēi kuài le	500
+忒冷了	tēi lěng le	284
+忒麻烦	tēi má fan	346
+忒慢了	tēi màn le	472
+忒美了	tēi měi le	266
+忒难看	tēi nán kàn	297
+忒牛逼	tēi niú bī	261
+忒便宜	tēi pián yi	374
+忒强了	tēi qiáng le	6
+忒少了	tēi shǎo le	429
+忒甜了	tēi tián le	396
+忒喜欢	tēi xǐ huan	356
+忒吓人	tēi xià rén	338
+忒小了	tēi xiǎo le	6
+忒有才	tēi yǒu cái	306
+忒早了	tēi zǎo le	288
 疼爱你	téng ài nǐ	35
 疼爱我	téng ài wǒ	756
 熥包子	tēng bāo zi	52
@@ -643033,15 +643057,11 @@ sort: by_weight
 推过去	tuī guò qù	295
 退过群	tuì guò qún	45
 推过头	tuī guò tóu	38
-忒过瘾	tuī guò yǐn	266
 推行业	tuī háng yè	554
 腿好长	tuǐ hǎo cháng	28
-忒好吃	tuī hǎo chī	436
 腿好粗	tuǐ hǎo cū	22
 腿好看	tuǐ hǎo kàn	594
-忒好看	tuī hǎo kàn	239
 腿好了	tuǐ hǎo le	567
-忒好了	tuī hǎo le	391
 腿好酸	tuǐ hǎo suān	328
 腿好痛	tuǐ hǎo tòng	297
 腿和脚	tuǐ hé jiǎo	666
@@ -643300,14 +643320,12 @@ sort: by_weight
 推开时	tuī kāi shí	428
 推开他	tuī kāi tā	201
 推开我	tuī kāi wǒ	702
-忒可爱	tuī kě ài	369
 退课费	tuì kè fèi	53
 退可守	tuì kě shǒu	502
 推空门	tuī kōng mén	52
 褪裤子	tuì kù zi	52
 退快递	tuì kuài dì	83
 推块机	tuī kuài jī	91
-忒快了	tuī kuài le	500
 退款吧	tuì kuǎn ba	82
 退宽带	tuì kuān dài	83
 退款单	tuì kuǎn dān	13
@@ -643340,7 +643358,6 @@ sort: by_weight
 推了推	tuī le tuī	421
 推了我	tuī le wǒ	630
 退了休	tuì le xiū	69
-忒冷了	tuī lěng le	284
 推理吧	tuī lǐ ba	396
 推力板	tuī lì bǎn	234
 推理本	tuī lǐ běn	482
@@ -643383,13 +643400,10 @@ sort: by_weight
 退路了	tuì lù le	657
 推论吧	tuī lùn ba	220
 推轮椅	tuī lún yǐ	567
-忒麻烦	tuī má fan	346
 腿麻了	tuǐ má le	28
-忒慢了	tuī màn le	472
 腿毛长	tuǐ máo cháng	9
 煺毛了	tuì máo le	52
 褪毛了	tuì máo le	52
-忒美了	tuī měi le	266
 推门进	tuī mén jìn	198
 退门卡	tuì mén kǎ	32
 退门票	tuì mén piào	103
@@ -643406,10 +643420,8 @@ sort: by_weight
 推拿时	tuī ná shí	598
 推拿师	tuī ná shī	331
 推拿学	tuī ná xué	6
-忒难看	tuī nán kàn	297
 腿内侧	tuǐ nèi cè	972
 推你的	tuī nǐ de	78
-忒牛逼	tuī niú bī	261
 推女神	tuī nǚ shén	410
 推牌杆	tuī pái gān	26
 推牌九	tuī pái jiǔ	19
@@ -643419,7 +643431,6 @@ sort: by_weight
 蜕皮时	tuì pí shí	364
 蜕皮素	tuì pí sù	117
 蜕皮酮	tuì pí tóng	284
-忒便宜	tuī pián yi	374
 退票吧	tuì piào ba	212
 退票窗	tuì piào chuāng	42
 退票费	tuì piào fèi	116
@@ -643438,7 +643449,6 @@ sort: by_weight
 退钱吧	tuì qián ba	16
 退钱了	tuì qián le	526
 推铅球	tuī qiān qiú	31
-忒强了	tuī qiáng le	6
 退亲了	tuì qīn le	342
 退秦师	tuì qín shī	9
 退去吧	tuì qù ba	234
@@ -643488,7 +643498,6 @@ sort: by_weight
 推上去	tuī shàng qù	433
 退烧后	tuì shāo hòu	490
 退烧了	tuì shāo le	670
-忒少了	tuī shǎo le	429
 退少了	tuì shǎo le	36
 退烧贴	tuì shāo tiē	459
 退烧药	tuì shāo yào	1042
@@ -643567,7 +643576,6 @@ sort: by_weight
 推特中	tuī tè zhōng	31
 腿疼不	tuǐ téng bù	364
 腿疼了	tuǐ téng le	71
-忒甜了	tuī tián le	396
 推筒子	tuī tǒng zi	234
 推土板	tuī tǔ bǎn	4
 推土铲	tuī tǔ chǎn	3
@@ -643616,7 +643624,6 @@ sort: by_weight
 退伍时	tuì wǔ shí	446
 退伍证	tuì wǔ zhèng	558
 腿细长	tuǐ xì cháng	6
-忒喜欢	tuī xǐ huan	356
 腿细了	tuǐ xì le	459
 退下吧	tuì xià ba	110
 退下场	tuì xià chǎng	53
@@ -643632,7 +643639,6 @@ sort: by_weight
 推下坡	tuī xià pō	42
 推下去	tuī xià qù	462
 退下去	tuì xià qù	416
-忒吓人	tuī xià rén	338
 推下水	tuī xià shuǐ	536
 退现金	tuì xiàn jīn	495
 推想出	tuī xiǎng chū	9
@@ -643647,7 +643653,6 @@ sort: by_weight
 推销到	tuī xiāo dào	450
 推销会	tuī xiāo huì	585
 推销卡	tuī xiāo kǎ	544
-忒小了	tuī xiǎo le	6
 推销了	tuī xiāo le	5
 推销商	tuī xiāo shāng	25
 推销时	tuī xiāo shí	513
@@ -643739,7 +643744,6 @@ sort: by_weight
 退役证	tuì yì zhèng	279
 推移质	tuī yí zhì	274
 推移座	tuī yí zuò	4
-忒有才	tuī yǒu cái	306
 腿又长	tuǐ yòu cháng	486
 腿有点	tuǐ yǒu diǎn	770
 推优惠	tuī yōu huì	436
@@ -643750,11 +643754,9 @@ sort: by_weight
 退运仓	tuì yùn cāng	91
 退运费	tuì yùn fèi	50
 推在了	tuī zài le	468
-忒早了	tuī zǎo le	288
 推责任	tuī zé rèn	477
 腿沾泥	tuǐ zhān ní	42
 腿张开	tuǐ zhāng kāi	536
-忒长了	tuī zhǎng le	297
 退张票	tuì zhāng piào	103
 推着车	tuī zhe chē	229
 推着跑	tuī zhe pǎo	16
@@ -1103201,7 +1103203,9 @@ sort: by_weight
 你特别好	nǐ tè bié hǎo	540
 你特么的	nǐ tè me de	154
 你特娘的	nǐ tè niáng de	302
+你忒可爱	nǐ tēi kě ài	50
 你忒厉害	nǐ tēi lì hai	4
+你忒有才	nǐ tēi yǒu cái	50
 你疼不疼	nǐ téng bù téng	459
 你提到的	nǐ tí dào de	52
 你提的话	nǐ tí de huà	50
@@ -1103276,14 +1103280,12 @@ sort: by_weight
 泥土腥味	ní tǔ xīng wèi	52
 泥涂曳尾	ní tú yè wěi	52
 你退回的	nǐ tuì huí de	76
-你忒可爱	nǐ tuī kě ài	50
 你退了吧	nǐ tuì le ba	306
 你退群吧	nǐ tuì qún ba	9
 你推我让	nǐ tuī wǒ ràng	19
 你推我搡	nǐ tuī wǒ sǎng	378
 你退役后	nǐ tuì yì hòu	225
 你推一下	nǐ tuī yí xià	202
-你忒有才	nǐ tuī yǒu cái	50
 你拖后腿	nǐ tuō hòu tuǐ	100
 你娃不是	nǐ wá bú shì	4
 尼瓦尔人	ní wǎ ěr rén	382
@@ -1215560,30 +1215562,18 @@ sort: by_weight
 特别资助	tè bié zī zhù	212
 特病待遇	tè bìng dài yù	85
 特病认定	tè bìng rèn dìng	85
-忒不方便	tè bù fāng biàn	225
 特不高兴	tè bù gāo xìng	256
-忒不给力	tè bù gěi lì	230
-忒不好看	tè bù hǎo kàn	84
-忒不好走	tè bù hǎo zǒu	4
-忒不讲究	tè bù jiǎng jiu	189
-忒不靠谱	tè bú kào pǔ	346
 特不靠谱	tè bú kào pǔ	75
 特不可能	tè bù kě néng	274
-忒不容易	tè bù róng yì	220
-忒不是人	tè bú shì rén	144
 特布他林	tè bù tā lín	19
 特不特别	tè bú tè bié	130
-忒不听话	tè bù tīng huà	4
 特不喜欢	tè bù xǐ huan	450
-忒不喜欢	tè bù xǐ huan	76
-忒不要脸	tè bú yào liǎn	328
 特不一样	tè bù yí yàng	328
 特不知道	tè bù zhī dào	482
 特产美食	tè chǎn měi shí	536
 特产食品	tè chǎn shí pǐn	490
 特长班的	tè cháng bān de	400
 特长班吗	tè cháng bān ma	4
-忒长了吧	tè cháng le ba	162
 特长隧道	tè cháng suì dào	6
 特长优势	tè cháng yōu shì	31
 特超巨星	tè chāo jù xīng	482
@@ -1215687,7 +1215677,6 @@ sort: by_weight
 特岗教师	tè gǎng jiào shī	855
 特岗考试	tè gǎng kǎo shì	306
 特钢铁路	tè gāng tiě lù	45
-忒高了吧	tè gāo le ba	3
 特高真空	tè gāo zhēn kōng	45
 特供车型	tè gōng chē xíng	428
 特供的水	tè gōng de shuǐ	4
@@ -1215698,15 +1215687,11 @@ sort: by_weight
 特工之王	tè gōng zhī wáng	230
 特供资料	tè gōng zī liào	45
 特工总部	tè gōng zǒng bù	454
-忒黑了吧	tè hēi le ba	130
-忒黑了点	tè hēi le diǎn	153
-忒黄了吧	tè huáng le ba	45
 特黄视频	tè huáng shì pín	45
 特黄特色	tè huáng tè sè	45
 特惠活动	tè huì huó dòng	720
 特回来了	tè huí lái le	248
 特惠税证	tè huì shuì zhèng	4
-忒会说话	tè huì shuō huà	59
 特惠专配	tè huì zhuān pèi	45
 特技表演	tè jì biǎo yǎn	63
 特技车手	tè jì chē shǒu	364
@@ -1215795,18 +1215780,16 @@ sort: by_weight
 特罗姆瑟	tè luó mǔ sè	13
 特罗央群	tè luó yāng qún	45
 特懋克节	tè mào kè jié	76
-忒没出息	tè méi chū xi	130
 特没信心	tè méi xìn xīn	50
 特没意思	tè méi yì sī	504
-忒没意思	tè méi yì sī	252
 特米里克	tè mǐ lǐ kè	45
 特米斯科	tè mǐ sī kē	212
 特免血浆	tè miǎn xuè jiāng	45
 特莫尔斯	tè mò ěr sī	248
 特睦格图	tè mù gé tú	324
+忒木勒哥	tè mù lè gē	6
 特纳里夫	tè nà lǐ fū	202
 特奈罗昂	tè nài luó áng	351
-忒能折腾	tè néng zhē teng	59
 特尼斯特	tè ní sī tè	171
 特派督导	tè pài dū dǎo	50
 特派记者	tè pài jì zhě	44
@@ -1216194,7 +1216177,6 @@ sort: by_weight
 特约撰稿	tè yuē zhuàn gǎo	706
 特约作者	tè yuē zuò zhě	662
 特在路上	tè zài lù shàng	153
-忒脏了吧	tè zāng le ba	99
 特战部队	tè zhàn bù duì	35
 特战大队	tè zhàn dà duì	382
 特战队员	tè zhàn duì yuán	698
@@ -1216205,7 +1216187,6 @@ sort: by_weight
 特战小队	tè zhàn xiǎo duì	207
 特战行动	tè zhàn xíng dòng	230
 特战中队	tè zhàn zhōng duì	256
-忒折腾人	tè zhē teng rén	59
 特珍惜啊	tè zhēn xī a	45
 特征编码	tè zhēng biān mǎ	28
 特征部分	tè zhēng bù fen	333
@@ -1216299,15 +1216280,69 @@ sort: by_weight
 特种作战	tè zhǒng zuò zhàn	188
 特装展台	tè zhuāng zhǎn tái	252
 忒矮了吧	tēi ǎi le ba	45
+忒白了吧	tēi bái le ba	45
+忒薄了吧	tēi báo le ba	99
+忒不方便	tēi bù fāng biàn	225
+忒不给力	tēi bù gěi lì	230
+忒不好看	tēi bù hǎo kàn	84
+忒不好走	tēi bù hǎo zǒu	4
+忒不讲究	tēi bù jiǎng jiu	189
+忒不靠谱	tēi bú kào pǔ	346
+忒不容易	tēi bù róng yì	220
+忒不是人	tēi bú shì rén	144
+忒不听话	tēi bù tīng huà	4
+忒不喜欢	tēi bù xǐ huan	76
+忒不要脸	tēi bú yào liǎn	328
+忒长了吧	tēi cháng le ba	162
 忒丑了吧	tēi chǒu le ba	144
 忒大了吧	tēi dà le ba	25
 忒短了吧	tēi duǎn le ba	117
 忒对不起	tēi duì bù qǐ	130
 忒多了吧	tēi duō le ba	297
+忒高了吧	tēi gāo le ba	3
 忒贵了吧	tēi guì le ba	252
+忒好了吧	tēi hǎo le ba	234
+忒黑了吧	tēi hēi le ba	130
+忒黑了点	tēi hēi le diǎn	153
+忒红了吧	tēi hóng le ba	4
 忒厚了吧	tēi hòu le ba	117
 忒坏了吧	tēi huài le ba	45
+忒黄了吧	tēi huáng le ba	45
+忒会说话	tēi huì shuō huà	59
+忒贱了吧	tēi jiàn le ba	4
+忒近了吧	tēi jìn le ba	50
+忒旧了吧	tēi jiù le ba	45
+忒苦了吧	tēi kǔ le ba	45
+忒宽了吧	tēi kuān le ba	45
+忒懒了吧	tēi lǎn le ba	45
+忒蓝了吧	tēi lán le ba	38
+忒浪漫了	tēi làng màn le	130
+忒冷了吧	tēi lěng le ba	50
+忒厉害了	tēi lì hai le	297
+忒绿了吧	tēi lǜ le ba	45
+忒没出息	tēi méi chū xi	130
+忒美了吧	tēi měi le ba	50
+忒没意思	tēi méi yì sī	252
+忒能折腾	tēi néng zhē teng	59
+忒便宜了	tēi pián yi le	328
+忒浅了吧	tēi qiǎn le ba	50
+忒强了吧	tēi qiáng le ba	4
+忒轻了吧	tēi qīng le ba	45
+忒软了吧	tēi ruǎn le ba	4
+忒弱了吧	tēi ruò le ba	45
+忒少了吧	tēi shǎo le ba	252
+忒深了吧	tēi shēn le ba	4
+忒他妈的	tēi tā mā de	99
+忒甜了吧	tēi tián le ba	50
+忒小了吧	tēi xiǎo le ba	284
+忒新了吧	tēi xīn le ba	45
 忒硬了吧	tēi yìng le ba	4
+忒有意思	tēi yǒu yì sī	171
+忒远了吧	tēi yuǎn le ba	130
+忒脏了吧	tēi zāng le ba	99
+忒窄了吧	tēi zhǎi le ba	4
+忒折腾人	tēi zhē teng rén	59
+忒重了吧	tēi zhòng le ba	4
 疼爱有加	téng ài yǒu jiā	688
 疼爱自己	téng ài zì jǐ	778
 腾安基金	téng ān jī jīn	207
@@ -1230663,9 +1230698,7 @@ sort: by_weight
 抟柱乘梁	tuán zhù chéng liáng	45
 团状花材	tuán zhuàng huā cái	41
 团子编辑	tuán zi biān jí	50
-忒白了吧	tuī bái le ba	45
 退保护瓣	tuì bǎo hù bàn	41
-忒薄了吧	tuī báo le ba	99
 推杯换盏	tuī bēi huàn zhǎn	364
 推本溯源	tuī běn sù yuán	6
 颓壁残垣	tuí bì cán yuán	117
@@ -1231030,9 +1231063,7 @@ sort: by_weight
 推广资源	tuī guǎng zī yuán	657
 退归林下	tuì guī lín xià	76
 腿还抽筋	tuǐ hái chōu jīn	144
-忒好了吧	tuī hǎo le ba	234
 褪黑激素	tuì hēi jī sù	765
-忒红了吧	tuī hóng le ba	4
 退后两步	tuì hòu liǎng bù	621
 退后一步	tuì hòu yí bù	814
 蜕化变质	tuì huà biàn zhì	13
@@ -1231107,7 +1231138,6 @@ sort: by_weight
 推荐几种	tuī jiàn jǐ zhǒng	801
 推荐加点	tuī jiàn jiā diǎn	410
 推荐景点	tuī jiàn jǐng diǎn	792
-忒贱了吧	tuī jiàn le ba	4
 推荐理由	tuī jiàn lǐ yóu	1404
 推荐六肖	tuī jiàn liù xiāo	45
 推荐美食	tuī jiàn měi shí	806
@@ -1231165,7 +1231195,6 @@ sort: by_weight
 推进机制	tuī jìn jī zhì	657
 推进教育	tuī jìn jiào yù	918
 腿筋拉伤	tuǐ jīn lā shāng	346
-忒近了吧	tuī jìn le ba	50
 推进力度	tuī jìn lì dù	9
 推进落实	tuī jìn luò shí	6
 推进民主	tuī jìn mín zhǔ	558
@@ -1231187,7 +1231216,6 @@ sort: by_weight
 推进整治	tuī jìn zhěng zhì	482
 推进智能	tuī jìn zhì néng	706
 推进装置	tuī jìn zhuāng zhì	621
-忒旧了吧	tuī jiù le ba	45
 腿就瘸了	tuǐ jiù qué le	144
 退居次席	tuì jū cì xí	400
 退居二线	tuì jū èr xiàn	628
@@ -1231199,8 +1231227,6 @@ sort: by_weight
 蜕壳激素	tuì ké jī sù	45
 退可以守	tuì kě yǐ shǒu	243
 腿控福利	tuǐ kòng fú lì	171
-忒苦了吧	tuī kǔ le ba	45
-忒宽了吧	tuī kuān le ba	45
 退款请求	tuì kuǎn qǐng qiú	400
 退款审批	tuì kuǎn shěn pī	45
 退款事宜	tuì kuǎn shì yí	446
@@ -1231211,10 +1231237,7 @@ sort: by_weight
 推拉摇移	tuī lā yáo yí	382
 推来推去	tuī lái tuī qù	214
 退来退去	tuì lái tuì qù	193
-忒懒了吧	tuī lǎn le ba	45
-忒蓝了吧	tuī lán le ba	38
 推澜助波	tuī lán zhù bō	153
-忒浪漫了	tuī làng màn le	130
 退了半步	tuì le bàn bù	52
 退了几步	tuì le jǐ bù	950
 推了进来	tuī le jìn lái	52
@@ -1231225,11 +1231248,9 @@ sort: by_weight
 推了一把	tuī le yì bǎ	220
 退了一步	tuì le yí bù	144
 推了一下	tuī le yí xià	52
-忒冷了吧	tuī lěng le ba	50
 推力不足	tuī lì bù zú	382
 推理规则	tuī lǐ guī zé	25
 推理过程	tuī lǐ guò chéng	625
-忒厉害了	tuī lì hai le	297
 推力结构	tuī lì jié gòu	76
 推理解谜	tuī lǐ jiě mí	414
 推理模型	tuī lǐ mó xíng	13
@@ -1231249,8 +1231270,6 @@ sort: by_weight
 推聋妆哑	tuī lóng zhuāng yǎ	117
 推聋做哑	tuī lóng zuò yǎ	45
 推轮捧毂	tuī lún pěng gǔ	4
-忒绿了吧	tuī lǜ le ba	45
-忒美了吧	tuī měi le ba	50
 腿没伸直	tuǐ méi shēn zhí	4
 推门而进	tuī mén ér jìn	544
 推门而入	tuī mén ér rù	641
@@ -1231265,18 +1231284,14 @@ sort: by_weight
 推捧而升	tuī pěng ér shēng	117
 蜕皮激素	tuì pí jī sù	279
 蜕皮甾酮	tuì pí zāi tóng	189
-忒便宜了	tuī pián yi le	328
 推坡换刃	tuī pō huàn rèn	71
 推泼助澜	tuī pō zhù lán	144
 推普废粤	tuī pǔ fèi yuè	234
 推气过宫	tuī qì guò gōng	144
-忒浅了吧	tuī qiǎn le ba	50
 推签名档	tuī qiān míng dàng	45
 退钱一事	tuì qián yí shì	76
-忒强了吧	tuī qiáng le ba	4
 推敲字句	tuī qiāo zì jù	162
 推切剥离	tuī qiè bō lí	45
-忒轻了吧	tuī qīng le ba	45
 褪去冬衣	tuì qù dōng yī	52
 褪去浮华	tuì qù fú huá	324
 腿屈伸机	tuǐ qū shēn jī	51
@@ -1231293,8 +1231308,6 @@ sort: by_weight
 推人犯规	tuī rén fàn guī	31
 退如山移	tuì rú shān yí	22
 推入深渊	tuī rù shēn yuān	432
-忒软了吧	tuī ruǎn le ba	4
-忒弱了吧	tuī ruò le ba	45
 退赛大礼	tuì sài dà lǐ	234
 推三推四	tuī sān tuī sì	9
 推三托四	tuī sān tuō sì	76
@@ -1231312,13 +1231325,11 @@ sort: by_weight
 腿上没劲	tuǐ shàng méi jìn	52
 腿上没力	tuǐ shàng méi lì	52
 推上神坛	tuī shàng shén tán	468
-忒少了吧	tuī shǎo le ba	252
 退烧止痛	tuì shāo zhǐ tòng	297
 推射得手	tuī shè de shǒu	19
 推射破门	tuī shè pò mén	644
 推射远角	tuī shè yuǎn jiǎo	441
 腿伸过来	tuǐ shēn guò lái	194
-忒深了吧	tuī shēn le ba	4
 推深做实	tuī shēn zuò shí	45
 退市博元	tuì shì bó yuán	266
 退食从容	tuì shí cóng róng	4
@@ -1231350,7 +1231361,6 @@ sort: by_weight
 推算价格	tuī suàn jià gé	76
 退缩不前	tuì suō bù qián	16
 推塔节奏	tuī tǎ jié zòu	180
-忒他妈的	tuī tā mā de	99
 推塔能力	tuī tǎ néng lì	266
 推塔速度	tuī tǎ sù dù	6
 推涛作浪	tuī tāo zuò làng	99
@@ -1231359,7 +1231369,6 @@ sort: by_weight
 推特治国	tuī tè zhì guó	360
 退田还湖	tuì tián hái hú	302
 退田还湿	tuì tián hái shī	4
-忒甜了吧	tuī tián le ba	50
 推天抢地	tuī tiān qiǎng dì	45
 退团公演	tuì tuán gōng yǎn	464
 推推挤挤	tuī tuī jǐ jǐ	302
@@ -1231407,13 +1231416,11 @@ sort: by_weight
 推销产品	tuī xiāo chǎn pǐn	421
 推销电话	tuī xiāo diàn huà	756
 推销费用	tuī xiāo fèi yong	10
-忒小了吧	tuī xiǎo le ba	284
 推销人员	tuī xiāo rén yuán	657
 推销商品	tuī xiāo shāng pǐn	630
 推销自己	tuī xiāo zì jǐ	842
 推谢再三	tuī xiè zài sān	4
 推卸责任	tuī xiè zé rèn	1394
-忒新了吧	tuī xīn le ba	45
 推心置腹	tuī xīn zhì fù	509
 腿型不直	tuǐ xíng bù zhí	234
 推行汉法	tuī xíng hàn fǎ	234
@@ -1231477,19 +1231484,15 @@ sort: by_weight
 腿有点粗	tuǐ yǒu diǎn cū	468
 腿有点酸	tuǐ yǒu diǎn suān	52
 推优入党	tuī yōu rù dǎng	234
-忒有意思	tuī yǒu yì sī	171
 退渔还湖	tuì yú hái hú	243
 退渔还湿	tuì yú hái shī	52
 退渔还水	tuì yú hái shuǐ	52
 颓垣败壁	tuí yuán bài bì	4
 颓垣断壁	tuí yuán duàn bì	194
-忒远了吧	tuī yuǎn le ba	130
 退运返修	tuì yùn fǎn xiū	4
 推云童子	tuī yún tóng zǐ	171
-忒窄了吧	tuī zhǎi le ba	4
 腿站麻了	tuǐ zhàn má le	64
 退职人员	tuì zhí rén yuán	522
-忒重了吧	tuī zhòng le ba	4
 推舟于陆	tuī zhōu yú lù	50
 推子卡滞	tuī zi kǎ zhì	64
 退租保洁	tuì zū bǎo jié	79
@@ -1250315,7 +1250318,6 @@ sort: by_weight
 我特娘的	wǒ tè niáng de	202
 我特佩服	wǒ tè pèi fú	243
 我特生气	wǒ tè shēng qì	256
-我忒无聊	wǒ tè wú liáo	4
 我特希望	wǒ tè xī wàng	306
 我特想吃	wǒ tè xiǎng chī	315
 我特想看	wǒ tè xiǎng kàn	266
@@ -1250323,6 +1250325,8 @@ sort: by_weight
 我特想说	wǒ tè xiǎng shuō	297
 我特意的	wǒ tè yì de	243
 我特自豪	wǒ tè zì háo	3
+我忒无聊	wǒ tēi wú liáo	4
+我忒喜欢	wǒ tēi xǐ huan	99
 我滕州的	wǒ téng zhōu de	50
 我提出的	wǒ tí chū de	837
 我踢后卫	wǒ tī hòu wèi	35
@@ -1250408,7 +1250412,6 @@ sort: by_weight
 我推荐下	wǒ tuī jiàn xià	603
 我退了啊	wǒ tuì le a	153
 我退群了	wǒ tuì qún le	162
-我忒喜欢	wǒ tuī xǐ huan	99
 我退休了	wǒ tuì xiū le	22
 我拖不住	wǒ tuō bú zhù	4
 斡脱制度	wò tuō zhì dù	76
@@ -1266724,9 +1266727,9 @@ sort: by_weight
 咸的食物	xián de shí wù	670
 陷得太深	xiàn dé tài shēn	91
 显得特别	xiǎn de tè bié	1212
+陷得忒深	xiàn dé tēi shēn	45
 显得腿长	xiǎn de tuǐ cháng	57
 显得腿短	xiǎn de tuǐ duǎn	63
-陷得忒深	xiàn dé tuī shēn	45
 显得稳重	xiǎn de wěn zhòng	35
 先得我心	xiān dé wǒ xīn	3
 闲得无聊	xián de wú liáo	506
