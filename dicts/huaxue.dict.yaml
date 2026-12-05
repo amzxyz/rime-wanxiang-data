@@ -7012,7 +7012,6 @@ sort: by_weight
 碘乙酰胺	diǎn yǐ xiān àn	180
 碘硬脂酸	diǎn yìng zhī suān	45
 碘正离子	diǎn zhèng lí zǐ	52
-调环酸钙	diào huán suān gài	52
 叠氮硅烷	dié dàn guī wán	230
 迭氮化钡	dié dàn huà bèi	90
 叠氮化钾	dié dàn huà jiǎ	220
@@ -11272,6 +11271,7 @@ sort: by_weight
 天然硼酸	tiān rán péng suān	99
 天然石膏	tiān rán shí gāo	274
 添田霉素	tiān tián méi sù	45
+调环酸钙	tiáo huán suān gài	52
 铁氟化物	tiě fú huà wù	4
 铁氟龙管	tiě fú lóng guǎn	50
 铁硅酸盐	tiě guī suān yán	144
@@ -14695,7 +14695,6 @@ sort: by_weight
 钙标准溶液	gài biāo zhǔn róng yè	10
 钙的同位素	gài de tóng wèi sù	10
 钙的氧化物	gài de yǎng huà wù	12
-钙调磷酸酶	gài diào lín suān méi	10
 盖尔贝反应	gài ěr bèi fǎn yìng	10
 钙硅酸盐岩	gài guī suān yán yán	10
 钙红指示剂	gài hóng zhǐ shì jì	10
@@ -14708,6 +14707,7 @@ sort: by_weight
 钙镁电气石	gài měi diàn qì shí	10
 钙镁指示剂	gài měi zhǐ shì jì	10
 钙羧酸钠盐	gài suō suān nà yán	10
+钙调磷酸酶	gài tiáo lín suān méi	10
 改性共价键	gǎi xìng gòng jià jiàn	10
 改性环氧类	gǎi xìng huán yǎng lèi	10
 改性聚丙烯	gǎi xìng jù bǐng xī	10
@@ -20200,7 +20200,7 @@ sort: by_weight
 蓖麻油脂肪酸	bì má yóu zhī fáng suān	10
 铋镁碳酸氢钠	bì měi tàn suān qīng nà	10
 比浓对数黏度	bǐ nóng duì shù nián dù	10
-吡效隆调吡脲	bǐ xiào lóng diào bǐ niào	10
+吡效隆调吡脲	bǐ xiào lóng tiáo bǐ niào	10
 必需微量元素	bì xū wēi liàng yuán sù	10
 必需脂脂肪酸	bì xū zhī zhī fáng suān	10
 铋杂环茂二烯	bì zá huán mào èr xī	10
@@ -26105,7 +26105,7 @@ sort: by_weight
 双眼视象融合	shuāng yǎn shì xiàng róng hé	10
 双眼运动疾患	shuāng yǎn yùn dòng jí huàn	10
 双氧基阳离子	shuāng yǎng jī yáng lí zǐ	10
-双液法调剖剂	shuāng yè fǎ diào pōu jì	12
+双液法调剖剂	shuāng yè fǎ tiáo pōu jì	12
 双叶型机械瓣	shuāng yè xíng jī xiè bàn	10
 双叶状种植体	shuāng yè zhuàng zhòng zhí tǐ	10
 双乙酸代邻氨	shuāng yǐ suān dài lín ān	10
@@ -30622,7 +30622,6 @@ sort: by_weight
 氟铀碳钾钇氧铀	fú yóu tàn jiǎ yǐ yǎng yóu	10
 腐殖质碳酸盐土	fǔ zhí zhì tàn suān yán tǔ	10
 伽玛刀放射外科	gā mǎ dāo fàng shè wài kē	10
-钙调钙蛋白系统	gài diào gài dàn bái xì tǒng	10
 钙二醇单加氧酶	gài èr chún dān jiā yǎng méi	10
 盖格米勒二氏区	gài gé mǐ lè èr shì qū	10
 钙磷脂结合蛋白	gài lín zhī jié hé dàn bái	10
@@ -30630,6 +30629,7 @@ sort: by_weight
 盖森纤维蛋白原	gài sēn xiān wéi dàn bái yuán	10
 改善胰岛素抵抗	gǎi shàn yí dǎo sù dǐ kàng	10
 盖斯热加和定律	gài sī rè jiā hé dìng lǜ	10
+钙调钙蛋白系统	gài tiáo gài dàn bái xì tǒng	10
 钙调神经磷酸酶	gài tiáo shén jīng lín suān méi	10
 改性氨基甲酸酯	gǎi xìng ān jī jiǎ suān zhǐ	10
 改性变性纤维素	gǎi xìng biàn xìng xiān wéi sù	10

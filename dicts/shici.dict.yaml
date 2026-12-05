@@ -5753,9 +5753,7 @@ sort: by_weight
 颠之倒之	diān zhī dào zhī	44
 吊白居易	diào bái jū yì	44
 调而闲乎	diào ér xián hū	10
-调而应之	diào ér yīng zhī	10
 雕弓笮柳	diāo gōng zé liǔ	10
-调均风雨	diào jūn fēng yǔ	10
 雕栏巧护	diāo lán qiǎo hù	10
 掉弃兵革	diào qì bīng gé	10
 貂裘换酒	diāo qiú huàn jiǔ	44
@@ -6780,7 +6778,7 @@ sort: by_weight
 躬身求之	gōng shēn qiú zhī	10
 公升在堂	gōng shēng zài táng	10
 公室既成	gōng shì jì chéng	10
-弓矢既调	gōng shǐ jì diào	10
+弓矢既调	gōng shǐ jì tiáo	10
 恭疏短引	gōng shū duǎn yǐn	10
 巩树花开	gǒng shù huā kāi	10
 公谁欲与	gōng shuí yù yǔ	10
@@ -13190,9 +13188,11 @@ sort: by_weight
 天子之所	tiān zǐ zhī suǒ	10
 田卒污莱	tián zú wū lái	10
 天尊地卑	tiān zūn dì bēi	44
+调而应之	tiáo ér yīng zhī	10
 条风布暖	tiáo fēng bù nuǎn	10
 鞗革忡忡	tiáo gé chōng chōng	10
 鞗革金厄	tiáo gé jīn è	10
+调均风雨	tiáo jūn fēng yǔ	10
 条其歗矣	tiáo qí xiào yǐ	10
 挑兮达兮	tiāo xī dá xī	44
 迢遥在道	tiáo yáo zài dào	10
@@ -30201,8 +30201,8 @@ sort: by_weight
 草檄嫖姚幕	cǎo xí piáo yáo mù	10
 曹溪有宗旨	cáo xī yǒu zōng zhǐ	10
 草闲长馀绿	cǎo xián cháng yú lǜ	10
-操弦调六气	cāo xián diào liù qì	10
 草羡青袍色	cǎo xiàn qīng páo sè	10
+操弦调六气	cāo xián tiáo liù qì	10
 草向琼筵乐	cǎo xiàng qióng yán lè	10
 操心识卷舒	cāo xīn shí juǎn shū	10
 操行自为薄	cāo xíng zì wèi báo	10
@@ -35072,7 +35072,6 @@ sort: by_weight
 诚欲栽道傍	chéng yù zāi dào bàng	10
 城远迷玄兔	chéng yuǎn mí xuán tù	10
 丞掾颇哀援	chéng yuàn pō āi yuán	10
-乘月调新马	chéng yuè diào xīn mǎ	10
 乘月泛舟还	chéng yuè fàn zhōu hái	10
 乘月溉寒泉	chéng yuè gài hán quán	10
 乘月归田庐	chéng yuè guī tián lú	10
@@ -35083,6 +35082,7 @@ sort: by_weight
 乘月期招寻	chéng yuè qī zhāo xún	10
 乘月且须牵	chéng yuè qiě xū qiān	10
 乘月上方行	chéng yuè shàng fāng xíng	10
+乘月调新马	chéng yuè tiáo xīn mǎ	10
 乘月托宵梦	chéng yuè tuō xiāo mèng	10
 承月委圆辉	chéng yuè wěi yuán huī	10
 乘月夜歌还	chéng yuè yè gē hái	10
@@ -37909,7 +37909,7 @@ sort: by_weight
 出山不见家	chū shān bú jiàn jiā	10
 楚山不可极	chǔ shān bù kě jí	10
 楚山插云青	chǔ shān chā yún qīng	10
-厨膳大官调	chú shàn dà guān diào	10
+厨膳大官调	chú shàn dà guān tiáo	10
 楚山澹无尘	chǔ shān dàn wú chén	10
 出山逢世乱	chū shān féng shì luàn	10
 楚山俯江汉	chǔ shān fǔ jiāng hàn	10
@@ -41440,7 +41440,6 @@ sort: by_weight
 此事从终古	cǐ shì cóng zhōng gǔ	10
 此事粗关身	cǐ shì cū guān shēn	10
 此时寸心里	cǐ shí cùn xīn lǐ	10
-此时调玉烛	cǐ shí diào yù zhú	10
 刺史独留碑	cì shǐ dú liú bēi	10
 刺史二千石	cì shǐ èr qiān dàn	10
 此事耳亦闻	cǐ shì ěr yì wén	10
@@ -41508,6 +41507,7 @@ sort: by_weight
 此时送远人	cǐ shí sòng yuǎn rén	10
 刺史肃蓍蔡	cì shǐ sù shī cài	10
 此事虽无凭	cǐ shì suī wú píng	10
+此时调玉烛	cǐ shí tiáo yù zhú	10
 此时听夜雨	cǐ shí tīng yè yǔ	10
 此时同雁鹜	cǐ shí tóng yàn wù	10
 此时同一醉	cǐ shí tóng yí zuì	10
@@ -43322,7 +43322,7 @@ sort: by_weight
 大府才能会	dà fǔ cái néng huì	10
 大妇裁纨素	dà fù cái wán sù	10
 大妇刺绣文	dà fù cì xiù wén	10
-大妇能调瑟	dà fù néng diào sè	10
+大妇能调瑟	dà fù néng tiáo sè	10
 大腹如鸱夷	dà fù rú chī yí	10
 大府肃无事	dà fǔ sù wú shì	10
 大父无恙时	dà fù wú yàng shí	10
@@ -44023,7 +44023,6 @@ sort: by_weight
 带月乘渔艇	dài yuè chéng yú tǐng	10
 待月出深竹	dài yuè chū shēn zhú	10
 待月登庾楼	dài yuè dēng yǔ lóu	10
-待月调新弩	dài yuè diào xīn nǔ	10
 待月东亭宿	dài yuè dōng tíng sù	10
 待月放杯迟	dài yuè fàng bēi chí	10
 带月飞城上	dài yuè fēi chéng shàng	10
@@ -44038,6 +44037,7 @@ sort: by_weight
 带月轻帆疾	dài yuè qīng fān jí	10
 待月却归来	dài yuè què guī lái	10
 待月水流急	dài yuè shuǐ liú jí	10
+待月调新弩	dài yuè tiáo xīn nǔ	10
 待月未扃扉	dài yuè wèi jiōng fēi	10
 待月魏王堤	dài yuè wèi wáng dī	10
 待月未须回	dài yuè wèi xū huí	10
@@ -45608,7 +45608,7 @@ sort: by_weight
 到海知何日	dào hǎi zhī hé rì	10
 刀好截秋光	dāo hǎo jié qiū guāng	10
 道合赤符先	dào hé chì fú xiān	10
-道合鼎调梅	dào hé dǐng diào méi	10
+道合鼎调梅	dào hé dǐng tiáo méi	10
 道合徽音畅	dào hé huī yīn chàng	10
 叨和愧升堂	dāo hé kuì shēng táng	10
 道合偏多赏	dào hé piān duō shǎng	10
@@ -45638,13 +45638,13 @@ sort: by_weight
 到家春已融	dào jiā chūn yǐ róng	10
 到家弹玉琴	dào jiā dàn yù qín	10
 道家奠灵简	dào jiā diàn líng jiǎn	10
-到家调膳后	dào jiā diào shàn hòu	10
 道家贵至柔	dào jiā guì zhì róu	10
 道家蓬莱馆	dào jiā péng lái guǎn	10
 道家蓬莱山	dào jiā péng lái shān	10
 到家日已曛	dào jiā rì yǐ xūn	10
 道家摄铅汞	dào jiā shè qiān gǒng	10
 到家使人迷	dào jiā shǐ rén mí	10
+到家调膳后	dào jiā tiáo shàn hòu	10
 道家养神气	dào jiā yǎng shén qì	10
 道价直九垓	dào jià zhí jiǔ gāi	10
 刀剑鳄鱼鳞	dāo jiàn è yú lín	10
@@ -46449,8 +46449,8 @@ sort: by_weight
 得罪永泰末	dé zuì yǒng tài mò	10
 得罪于天子	dé zuì yú tiān zǐ	10
 得作白头翁	dé zuò bái tóu wēng	10
-德佐调梅用	dé zuǒ diào méi yòng	10
 得作岭海游	dé zuò lǐng hǎi yóu	10
+德佐调梅用	dé zuǒ tiáo méi yòng	10
 得作自由身	dé zuò zì yóu shēn	10
 得听法王经	děi tīng fǎ wáng jīng	10
 得用汉藩仪	děi yòng hàn fān yí	10
@@ -47851,7 +47851,6 @@ sort: by_weight
 凋此檐下芳	diāo cǐ yán xià fāng	10
 掉荡云门发	diào dàng yún mén fā	10
 钓得六鳖无	diào de liù biē wú	10
-调鼎未和羹	diào dǐng wèi hé gēng	10
 刁斗兼山静	diāo dǒu jiān shān jìng	10
 刁斗皆催晓	diāo dǒu jiē cuī xiǎo	10
 刁斗鸣不息	diāo dǒu míng bù xī	10
@@ -47904,7 +47903,6 @@ sort: by_weight
 调饥坐相望	diào jī zuò xiāng wàng	10
 铫煎黄蕊色	diào jiān huáng ruǐ sè	10
 雕槛系红绦	diāo jiàn xì hóng tāo	10
-调箭又呼鹰	diào jiàn yòu hū yīng	10
 调角断清秋	diào jiǎo duàn qīng qiū	10
 雕金得旧编	diāo jīn dé jiù biān	10
 雕镌荆玉盏	diāo juān jīng yù zhǎn	10
@@ -47969,14 +47967,10 @@ sort: by_weight
 凋散民里阔	diāo sàn mín lǐ kuò	10
 凋丧尽馀喘	diāo sàng jìn yú chuǎn	10
 凋丧先蒲柳	diāo sàng xiān pú liǔ	10
-调瑟在张弦	diào sè zài zhāng xián	10
-调膳过花下	diào shàn guò huā xià	10
-调膳亦芳鲜	diào shàn yì fāng xiān	10
 凋伤感所思	diāo shāng gǎn suǒ sī	10
 凋伤共此情	diāo shāng gòng cǐ qíng	10
 掉舌翻红焰	diào shé fān hóng yàn	10
 雕声带晚悲	diāo shēng dài wǎn bēi	10
-调笙更炙簧	diào shēng gèng zhì huáng	10
 钓石俯春流	diào shí fǔ chūn liú	10
 雕饰让侯家	diāo shì ràng hòu jiā	10
 钓时如有待	diào shí rú yǒu dài	10
@@ -47984,8 +47978,6 @@ sort: by_weight
 雕疏采后桑	diāo shū cǎi hòu sāng	10
 钓水路非远	diào shuǐ lù fēi yuǎn	10
 吊死不及哀	diào sǐ bù jí āi	10
-调丝竞短歌	diào sī jìng duǎn gē	10
-调酥煮乳糜	diào sū zhǔ rǔ mí	10
 钓台碧云中	diào tái bì yún zhōng	10
 雕台控紫岑	diāo tái kòng zǐ cén	10
 钓台寻暮烟	diào tái xún mù yān	10
@@ -48043,7 +48035,6 @@ sort: by_weight
 凋瘵满膏肓	diāo zhài mǎn gāo huāng	10
 凋瘵筵初秩	diāo zhài yán chū zhì	10
 雕章五色笔	diāo zhāng wǔ sè bǐ	10
-调轸坐相于	diào zhěn zuò xiāng yú	10
 钓筑乘时用	diào zhù chéng shí yòng	10
 钓渚发晴霓	diào zhǔ fā qíng ní	10
 钓渚故池平	diào zhǔ gù chí píng	10
@@ -48122,7 +48113,7 @@ sort: by_weight
 叠障数百里	dié zhàng shù bǎi lǐ	10
 叠嶂忆清猿	dié zhàng yì qīng yuán	10
 蹀足惧骅骝	dié zú jù huá liú	10
-鼎罢调梅久	dǐng bà diào méi jiǔ	10
+鼎罢调梅久	dǐng bà tiáo méi jiǔ	10
 定卜瀼西居	dìng bo ráng xī jū	10
 定不学丹砂	dìng bù xué dān shā	10
 定策神龙后	dìng cè shén lóng hòu	10
@@ -53658,7 +53649,7 @@ sort: by_weight
 方寸如虚空	fāng cùn rú xū kōng	10
 方寸虽浩然	fāng cùn suī hào rán	10
 方寸悬高鉴	fāng cùn xuán gāo jiàn	10
-方寸由自调	fāng cùn yóu zì diào	10
+方寸由自调	fāng cùn yóu zì tiáo	10
 方寸寓羲轩	fāng cùn yù xī xuān	10
 方寸语形骸	fāng cùn yǔ xíng hái	10
 方寸伫瑶华	fāng cùn zhù yáo huá	10
@@ -57609,7 +57600,6 @@ sort: by_weight
 风烟标迥秀	fēng yān biāo jiǒng xiù	10
 风烟别几年	fēng yān bié jǐ nián	10
 风烟出绮疏	fēng yān chū qǐ shū	10
-风筵调桂轸	fēng yán diào guì zhěn	10
 风烟二十年	fēng yān èr shí nián	10
 风烟迩台殿	fēng yān ěr tái diàn	10
 风烟废宫秋	fēng yān fèi gōng qiū	10
@@ -57643,6 +57633,7 @@ sort: by_weight
 风烟深寂寂	fēng yān shēn jì jì	10
 风烟是观津	fēng yān shì guān jīn	10
 风燕双双飞	fēng yàn shuāng shuāng fēi	10
+风筵调桂轸	fēng yán tiáo guì zhěn	10
 风烟通地轴	fēng yān tōng dì zhóu	10
 风烟万里愁	fēng yān wàn lǐ chóu	10
 风烟万里隔	fēng yān wàn lǐ gé	10
@@ -59354,8 +59345,8 @@ sort: by_weight
 祓禊向中流	fú xì xiàng zhōng liú	10
 覆溪窈窕波	fù xī yǎo tiǎo bō	10
 复喜迎朝暾	fù xǐ yíng zhāo tūn	10
-拂匣调珠柱	fú xiá diào zhū zhù	10
 符下敛钱急	fú xià liǎn qián jí	10
+拂匣调珠柱	fú xiá tiáo zhū zhù	10
 拂匣先临镜	fú xiá xiān lín jìng	10
 拂霞疑电落	fú xiá yí diàn luò	10
 拂匣照西施	fú xiá zhào xī shī	10
@@ -62444,7 +62435,6 @@ sort: by_weight
 耕地人来早	gēng dì rén lái zǎo	10
 耕地桑柘间	gēng dì sāng zhè jiān	10
 耕钓方自逸	gēng diào fāng zì yì	10
-更调金鼎膳	gèng diào jīn dǐng shàn	10
 耕钓起海隅	gēng diào qǐ hǎi yú	10
 耕钓陶天真	gēng diào táo tiān zhēn	10
 耕钓以为事	gēng diào yǐ wéi shì	10
@@ -62735,6 +62725,7 @@ sort: by_weight
 耕田秋雨足	gēng tián qiū yǔ zú	10
 耕田虞讼寝	gēng tián yú sòng qǐn	10
 更添砧引思	gèng tiān zhēn yǐn sī	10
+更调金鼎膳	gèng tiáo jīn dǐng shàn	10
 更听春燕语	gèng tīng chūn yàn yǔ	10
 更听猿夜啼	gèng tīng yuán yè tí	10
 更通未悟书	gèng tōng wèi wù shū	10
@@ -63695,7 +63686,6 @@ sort: by_weight
 公为柱下史	gōng wéi zhù xià shǐ	10
 恭闻褒赠诏	gōng wén bāo zèng zhào	10
 攻文朝矻矻	gōng wén cháo kū kū	10
-共闻调膳日	gòng wén diào shàn rì	10
 攻文还守真	gōng wén hái shǒu zhēn	10
 恭闻黄竹篇	gōng wén huáng zhú piān	10
 攻文继前烈	gōng wén jì qián liè	10
@@ -63709,6 +63699,7 @@ sort: by_weight
 恭闻清庙篇	gōng wén qīng miào piān	10
 恭闻侍直时	gōng wén shì zhí shí	10
 恭闻天子孝	gōng wén tiān zǐ xiào	10
+共闻调膳日	gòng wén tiáo shàn rì	10
 恭闻魏夫人	gōng wén wèi fū rén	10
 公文雄万夫	gōng wén xióng wàn fū	10
 恭闻咏方叔	gōng wén yǒng fāng shū	10
@@ -63946,7 +63937,6 @@ sort: by_weight
 工拙性不同	gōng zhuō xìng bù tóng	10
 公子爱忘疲	gōng zǐ ài wàng pí	10
 公子表独立	gōng zǐ biǎo dú lì	10
-公子调冰水	gōng zǐ diào bīng shuǐ	10
 公子贵初还	gōng zǐ guì chū huán	10
 公子过我游	gōng zǐ guò wǒ yóu	10
 公子好追随	gōng zǐ hǎo zhuī suí	10
@@ -63967,6 +63957,7 @@ sort: by_weight
 公子生人秀	gōng zǐ shēng rén xiù	10
 公子盛西京	gōng zǐ shèng xī jīng	10
 公子谁料理	gōng zǐ shuí liào lǐ	10
+公子调冰水	gōng zǐ tiáo bīng shuǐ	10
 功自萧曹来	gōng zì xiāo cáo lái	10
 公子焉得寒	gōng zǐ yān dé hán	10
 公子亦改官	gōng zǐ yì gǎi guān	10
@@ -65102,9 +65093,9 @@ sort: by_weight
 古墙犹竹色	gǔ qiáng yóu zhú sè	10
 骨峭老益劲	gǔ qiào lǎo yì jìn	10
 孤妾长自怜	gū qiè cháng zì lián	10
-孤妾调玉瑟	gū qiè diào yù sè	10
 孤妾守空闺	gū qiè shǒu kōng guī	10
 孤妾谁与俦	gū qiè shuí yǔ chóu	10
+孤妾调玉瑟	gū qiè tiáo yù sè	10
 古琴藏虚匣	gǔ qín cáng xū xiá	10
 孤衾寒不暖	gū qīn hán bù nuǎn	10
 孤寝红罗帐	gū qǐn hóng luó zhàng	10
@@ -67905,7 +67896,7 @@ sort: by_weight
 归来五六月	guī lái wǔ liù yuè	10
 归来无人识	guī lái wú rén shí	10
 归来物外情	guī lái wù wài qíng	10
-归来喜调膳	guī lái xǐ diào shàn	10
+归来喜调膳	guī lái xǐ tiáo shàn	10
 归来兮逍遥	guī lái xī xiāo yáo	10
 归来献明主	guī lái xiàn míng zhǔ	10
 归来献所获	guī lái xiàn suǒ huò	10
@@ -75743,9 +75734,9 @@ sort: by_weight
 呼儿疏孳畦	hū ér shū zī qí	10
 忽尔枉兰荃	hū ěr wǎng lán quán	10
 呼儿为佳客	hū ér wéi jiā kè	10
-忽尔闻调笙	hū ěr wén diào shēng	10
 呼儿问狼藉	hū ér wèn láng jí	10
 呼儿问朔风	hū ér wèn shuò fēng	10
+忽尔闻调笙	hū ěr wén tiáo shēng	10
 呼儿问辛苦	hū ér wèn xīn kǔ	10
 呼儿问煮鱼	hū ér wèn zhǔ yú	10
 忽尔弦断绝	hū ěr xián duàn jué	10
@@ -81616,7 +81607,6 @@ sort: by_weight
 疾风吹征帆	jí fēng chuī zhēng fān	10
 疾风春雨作	jí fēng chūn yǔ zuò	10
 疾风从东起	jí fēng cóng dōng qǐ	10
-集凤调鸣律	jí fèng diào míng lǜ	10
 疾风高冈裂	jí fēng gāo gāng liè	10
 疾风坏我宇	jí fēng huài wǒ yǔ	10
 疾风江上起	jí fēng jiāng shàng qǐ	10
@@ -81624,6 +81614,7 @@ sort: by_weight
 急烽连夜过	jí fēng lián yè guò	10
 疾风扫秋树	jí fēng sǎo qiū shù	10
 寄沣上两弟	jì fēng shàng liǎng dì	10
+集凤调鸣律	jí fèng tiáo míng lǜ	10
 几峰轩户前	jǐ fēng xuān hù qián	10
 稽峰雪尚残	jī fēng xuě shàng cán	10
 既逢杨得意	jì féng yáng dé yì	10
@@ -82729,7 +82720,6 @@ sort: by_weight
 几日到南荆	jǐ rì dào nán jīng	10
 几日到山阴	jǐ rì dào shān yīn	10
 几日到扬州	jǐ rì dào yáng zhōu	10
-几日调金鼎	jǐ rì diào jīn dǐng	10
 几日东城陌	jǐ rì dōng chéng mò	10
 几日东林去	jǐ rì dōng lín qù	10
 计日方夷寇	jì rì fāng yí kòu	10
@@ -82743,6 +82733,7 @@ sort: by_weight
 几日试龙泉	jǐ rì shì lóng quán	10
 吉日四黄马	jí rì sì huáng mǎ	10
 几日孙弘阁	jǐ rì sūn hóng gé	10
+几日调金鼎	jǐ rì tiáo jīn dǐng	10
 几日同携手	jǐ rì tóng xié shǒu	10
 几日投关郡	jǐ rì tóu guān jùn	10
 计日五戎平	jì rì wǔ róng píng	10
@@ -86165,7 +86156,6 @@ sort: by_weight
 将底求名宦	jiāng dǐ qiú míng huàn	10
 江堤阅暗流	jiāng dī yuè àn liú	10
 讲殿辟书帷	jiǎng diàn bì shū wéi	10
-将调梅铉实	jiāng diào méi xuàn shí	10
 江东才俊多	jiāng dōng cái jùn duō	10
 江东客未还	jiāng dōng kè wèi huán	10
 江东日暮云	jiāng dōng rì mù yún	10
@@ -87258,6 +87248,7 @@ sort: by_weight
 江天正落潮	jiāng tiān zhèng luò cháo	10
 江天自有涯	jiāng tiān zì yǒu yá	10
 江天足芰荷	jiāng tiān zú jì hé	10
+将调梅铉实	jiāng tiáo méi xuàn shí	10
 江亭当废国	jiāng tíng dāng fèi guó	10
 江亭临水关	jiāng tíng lín shuǐ guān	10
 江亭且留宴	jiāng tíng qiě liú yàn	10
@@ -89395,7 +89386,7 @@ sort: by_weight
 近代多离乱	jìn dài duō lí luàn	10
 今代多秀士	jīn dài duō xiù shì	10
 今代顾虎头	jīn dài gù hǔ tóu	10
-锦袋归调箭	jǐn dài guī diào jiàn	10
+锦袋归调箭	jǐn dài guī tiáo jiàn	10
 今代横戈矛	jīn dài héng gē máo	10
 锦带横龙泉	jǐn dài héng lóng quán	10
 襟带两京同	jīn dài liǎng jīng tóng	10
@@ -96405,13 +96396,13 @@ sort: by_weight
 君为柱下史	jūn wéi zhù xià shǐ	10
 君为著作郎	jūn wéi zhù zuò láng	10
 君为著作诗	jūn wéi zhù zuò shī	10
-君问调金鼎	jūn wèn diào jīn dǐng	10
 君闻祈招什	jūn wén qí zhāo shí	10
 君问前程事	jūn wèn qián chéng shì	10
 君问穷通理	jūn wèn qióng tōng lǐ	10
 君问穷源处	jūn wèn qióng yuán chù	10
 君问伤春句	jūn wèn shāng chūn jù	10
 君闻苏公诗	jūn wén sū gōng shī	10
+君问调金鼎	jūn wèn tiáo jīn dǐng	10
 君闻薰风操	jūn wén xūn fēng cāo	10
 君问渔人意	jūn wèn yú rén yì	10
 君文照今古	jūn wén zhào jīn gǔ	10
@@ -104766,8 +104757,8 @@ sort: by_weight
 两耳生长毫	liǎng ěr shēng cháng háo	10
 两耳是知音	liǎng ěr shì zhī yīn	10
 两蕃静无虞	liǎng fān jìng wú yú	10
-谅非调鼎手	liàng fēi diào dǐng shǒu	10
 谅非伏辕姿	liàng fēi fú yuán zī	10
+谅非调鼎手	liàng fēi tiáo dǐng shǒu	10
 良非卫霍侔	liáng fēi wèi huò móu	10
 梁分肘腋兵	liáng fēn zhǒu yè bīng	10
 量分紫禁师	liàng fēn zǐ jìn shī	10
@@ -110597,7 +110588,7 @@ sort: by_weight
 落宿含楼近	luò sù hán lóu jìn	10
 裸体青林中	luǒ tǐ qīng lín zhōng	10
 落涕为荆卿	luò tì wéi jīng qīng	10
-洛童调金管	luò tóng diào jīn guǎn	10
+洛童调金管	luò tóng tiáo jīn guǎn	10
 罗袜步微澜	luó wà bù wēi lán	10
 罗袜共凌波	luó wà gòng líng bō	10
 罗袜红蕖艳	luó wà hóng qú yàn	10
@@ -118418,7 +118409,7 @@ sort: by_weight
 难寻白道士	nán xún bái dào shì	10
 南巡竟不返	nán xún jìng bù fǎn	10
 难寻旧径还	nán xún jiù jìng hái	10
-南薰气序调	nán xūn qì xù diào	10
+南薰气序调	nán xūn qì xù tiáo	10
 南巡务逸游	nán xún wù yì yóu	10
 南檐半床日	nán yán bàn chuáng rì	10
 南雁不知数	nán yàn bù zhī shù	10
@@ -119620,7 +119611,7 @@ sort: by_weight
 念子抱沉疾	niàn zǐ bào chén jí	10
 念兹川路阔	niàn zī chuān lù kuò	10
 念子从此终	niàn zǐ cóng cǐ zhōng	10
-念子羹未调	niàn zǐ gēng wèi diào	10
+念子羹未调	niàn zǐ gēng wèi tiáo	10
 念兹宫故宇	niàn zī gōng gù yǔ	10
 念子何当归	niàn zǐ hé dāng guī	10
 念兹弥懒放	niàn zī mí lǎn fàng	10
@@ -120271,7 +120262,7 @@ sort: by_weight
 牛斗何足干	niú dòu hé zú gàn	10
 牛斗三分国	niú dòu sān fēn guó	10
 牛斗天垂象	niú dòu tiān chuí xiàng	10
-牛铎调黄锺	niú duó diào huáng zhōng	10
+牛铎调黄锺	niú duó tiáo huáng zhōng	10
 牛儿朝共载	niú ér cháo gòng zài	10
 牛耳徒湿湿	niú ěr tú shī shī	10
 牛公济世贤	niú gōng jì shì xián	10
@@ -120508,7 +120499,6 @@ sort: by_weight
 怒狸朝搏雁	nù lí cháo bó yàn	10
 奴隶乘朱轩	nú lì chéng zhū xuān	10
 努力持所趣	nǔ lì chí suǒ qù	10
-努力调羽仪	nǔ lì diào yǔ yí	10
 努力副畴咨	nǔ lì fù chóu zī	10
 努力各自爱	nǔ lì gè zì ài	10
 努力黄云北	nǔ lì huáng yún běi	10
@@ -120523,6 +120513,7 @@ sort: by_weight
 努力慎风水	nǔ lì shèn fēng shuǐ	10
 努力事戎行	nǔ lì shì róng háng	10
 努力输肝胆	nǔ lì shū gān dǎn	10
+努力调羽仪	nǔ lì tiáo yǔ yí	10
 努力勿自轻	nǔ lì wù zì qīng	10
 努力新丛艳	nǔ lì xīn cóng yàn	10
 奴隶厌肥豚	nú lì yàn féi tún	10
@@ -127728,7 +127719,7 @@ sort: by_weight
 遣奴迫王事	qiǎn nú pò wáng shì	10
 遣奴送一束	qiǎn nú sòng yí shù	10
 前陪看花处	qián péi kàn huā chù	10
-前篇戏调公	qián piān xì diào gōng	10
+前篇戏调公	qián piān xì tiáo gōng	10
 千品会簪裾	qiān pǐn huì zān jū	10
 堑平陈叶满	qiàn píng chén yè mǎn	10
 牵迫限修途	qiān pò xiàn xiū tú	10
@@ -128407,10 +128398,10 @@ sort: by_weight
 前者驿使来	qián zhě yì shǐ lái	10
 潜蒸气转香	qián zhēng qì zhuǎn xiāng	10
 千枝次第开	qiān zhī cì dì kāi	10
-千指调丝簧	qiān zhǐ diào sī huáng	10
 潜知寒燠间	qián zhī hán yù jiān	10
 千知千不还	qiān zhī qiān bù huán	10
 前志庶不易	qián zhì shù bú yì	10
+千指调丝簧	qiān zhǐ tiáo sī huáng	10
 潜知血气融	qián zhī xuè qì róng	10
 潜知阳和功	qián zhī yáng hé gōng	10
 千钟合尧禹	qiān zhōng hé yáo yǔ	10
@@ -143273,7 +143264,7 @@ sort: by_weight
 山间非吾心	shān jiān fēi wú xīn	10
 山见巨灵开	shān jiàn jù líng kāi	10
 山槛凭南望	shān jiàn píng nán wàng	10
-膳减思调鼎	shàn jiǎn sī diào dǐng	10
+膳减思调鼎	shàn jiǎn sī tiáo dǐng	10
 山涧依硗瘠	shān jiàn yī qiāo jí	10
 善建者不拔	shàn jiàn zhě bù bá	10
 山间转去舟	shān jiān zhuàn qù zhōu	10
@@ -145145,7 +145136,6 @@ sort: by_weight
 上月芝兰径	shàng yuè zhī lán jìng	10
 上云归碧落	shàng yún guī bì luò	10
 上云天下乱	shàng yún tiān xià luàn	10
-上宰调梅寄	shàng zǎi diào méi jì	10
 尚在东陵傍	shàng zài dōng líng bàng	10
 伤哉何足道	shāng zāi hé zú dào	10
 上宰既伤旧	shàng zǎi jì shāng jiù	10
@@ -145154,6 +145144,7 @@ sort: by_weight
 尚宰茂陵人	shàng zǎi mào líng rén	10
 上在蓬莱宫	shàng zài péng lái gōng	10
 上在青山顶	shàng zài qīng shān dǐng	10
+上宰调梅寄	shàng zǎi tiáo méi jì	10
 伤哉文儒士	shāng zāi wén rú shì	10
 尚在乌兰戍	shàng zài wū lán shù	10
 上宰无为化	shàng zǎi wú wéi huà	10
@@ -148674,7 +148665,6 @@ sort: by_weight
 时得白鹤翎	shí dé bái hè líng	10
 贳得村中酒	shì dé cūn zhōng jiǔ	10
 时得到山行	shí dé dào shān xíng	10
-世德调金鼎	shì dé diào jīn dǐng	10
 失德而后仁	shī dé ér hòu rén	10
 适得而几矣	shì dé ér jǐ yǐ	10
 适得府君书	shì dé fǔ jūn shū	10
@@ -148687,6 +148677,7 @@ sort: by_weight
 始得凌仙坛	shǐ dé líng xiān tán	10
 始得赏心谐	shǐ dé shǎng xīn xié	10
 始得上瑶台	shǐ dé shàng yáo tái	10
+世德调金鼎	shì dé tiáo jīn dǐng	10
 时得闻至尊	shí dé wén zhì zūn	10
 始得香满襟	shǐ dé xiāng mǎn jīn	10
 贳得新丰酒	shì dé xīn fēng jiǔ	10
@@ -150506,7 +150497,7 @@ sort: by_weight
 石色凝秋藓	shí sè níng qiū xiǎn	10
 失色羲和恐	shī sè xī hé kǒng	10
 石莎寒覆水	shí shā hán fù shuǐ	10
-侍膳曾调鼎	shì shàn céng diào dǐng	10
+侍膳曾调鼎	shì shàn céng tiáo dǐng	10
 石扇横闪倏	shí shàn héng shǎn shū	10
 视膳铜楼下	shì shàn tóng lóu xià	10
 始擅文三捷	shǐ shàn wén sān jié	10
@@ -150971,7 +150962,6 @@ sort: by_weight
 世俗自无常	shì sú zì wú cháng	10
 莳梀最高茂	shí sù zuì gāo mào	10
 石虽不能言	shí suī bù néng yán	10
-石髓调金鼎	shí suǐ diào jīn dǐng	10
 石髓非一岩	shí suǐ fēi yī yán	10
 石髓隔花香	shí suǐ gé huā xiāng	10
 石髓换粳香	shí suǐ huàn jīng xiāng	10
@@ -150990,6 +150980,7 @@ sort: by_weight
 时虽属丧乱	shí suī shǔ sāng luàn	10
 使遂睢阳志	shǐ suì suī yáng zhì	10
 是岁太和八	shì suì tài hé bā	10
+石髓调金鼎	shí suǐ tiáo jīn dǐng	10
 是随香趁烛	shì suí xiāng chèn zhú	10
 石髓香如饭	shí suǐ xiāng rú fàn	10
 事随心未得	shì suí xīn wèi dé	10
@@ -151144,7 +151135,6 @@ sort: by_weight
 师为持戒尊	shī wéi chí jiè zūn	10
 时危出处难	shí wēi chū chù nán	10
 时危当雪耻	shí wēi dāng xuě chǐ	10
-始谓调金鼎	shǐ wèi diào jīn dǐng	10
 时危独萧然	shí wēi dú xiāo rán	10
 是谓反其真	shì wèi fǎn qí zhēn	10
 时危赋敛数	shí wēi fù liǎn shù	10
@@ -151179,6 +151169,7 @@ sort: by_weight
 时危思报主	shí wēi sī bào zhǔ	10
 誓为天出力	shì wéi tiān chū lì	10
 是谓天地根	shì wèi tiān dì gēn	10
+始谓调金鼎	shǐ wèi tiáo jīn dǐng	10
 失为庭前雪	shī wéi tíng qián xuě	10
 时危未授钺	shí wēi wèi shòu yuè	10
 试为问大钧	shì wéi wèn dà jūn	10
@@ -152625,7 +152616,7 @@ sort: by_weight
 收身反摧藏	shōu shēn fǎn cuī cáng	10
 收身渺江湖	shōu shēn miǎo jiāng hú	10
 受脤清边服	shòu shèn qīng biān fú	10
-受脤仍调鼎	shòu shèn réng diào dǐng	10
+受脤仍调鼎	shòu shèn réng tiáo dǐng	10
 受脤事专征	shòu shèn shì zhuān zhēng	10
 收神天上游	shōu shén tiān shàng yóu	10
 收身卧书林	shōu shēn wò shū lín	10
@@ -153982,10 +153973,10 @@ sort: by_weight
 树摇金掌露	shù yáo jīn zhǎng lù	10
 戍摇旗影动	shù yáo qí yǐng dòng	10
 树叶本能吹	shù yè běn néng chuī	10
-枢掖调梅暇	shū yē diào méi xiá	10
 叔夜近无书	shū yè jìn wú shū	10
 树叶霜红日	shù yè shuāng hóng rì	10
 暑夜宿南城	shǔ yè sù nán chéng	10
+枢掖调梅暇	shū yē tiáo méi xiá	10
 叔夜未可量	shū yè wèi kě liàng	10
 暑夜醉相和	shǔ yè zuì xiāng hé	10
 庶以白黑谗	shù yǐ bái hēi chán	10
@@ -158162,7 +158153,6 @@ sort: by_weight
 泗州中秋作	sì zhōu zhōng qiū zuò	10
 丝竹传新声	sī zhú chuán xīn shēng	10
 丝竹促飞觞	sī zhú cù fēi shāng	10
-丝竹调六律	sī zhú diào liù lǜ	10
 思逐断猿哀	sī zhú duàn yuán āi	10
 丝竹发歌响	sī zhú fā gē xiǎng	10
 丝竹废生尘	sī zhú fèi shēng chén	10
@@ -158174,6 +158164,7 @@ sort: by_weight
 丝竹闹邻保	sī zhú nào lín bǎo	10
 丝竹岂云乐	sī zhú qǐ yún lè	10
 思逐朔风翔	sī zhú shuò fēng xiáng	10
+丝竹调六律	sī zhú tiáo liù lǜ	10
 丝竹徒轰轰	sī zhú tú hōng hōng	10
 丝竹吐郊衢	sī zhú tǔ jiāo qú	10
 丝竹写烦哇	sī zhú xiě fán wa	10
@@ -165131,6 +165122,7 @@ sort: by_weight
 迢递照秋山	tiáo dì zhào qiū shān	10
 迢递终南顶	tiáo dì zhōng nán dǐng	10
 迢递舟中赏	tiáo dì zhōu zhōng shǎng	10
+调鼎未和羹	tiáo dǐng wèi hé gēng	10
 条短称低廊	tiáo duǎn chēng dī láng	10
 条风开献节	tiáo fēng kāi xiàn jié	10
 调高时慷慨	tiáo gāo shí kāng kǎi	10
@@ -165147,6 +165139,7 @@ sort: by_weight
 挑鬟玉钗髻	tiāo huán yù chāi jì	10
 蜩甲有何知	tiáo jiǎ yǒu hé zhī	10
 髫荐楚言多	tiáo jiàn chǔ yán duō	10
+调箭又呼鹰	tiáo jiàn yòu hū yīng	10
 眺迥二流明	tiào jiǒng èr liú míng	10
 眺迥分吴乘	tiào jiǒng fēn wú chéng	10
 眺迥情依依	tiào jiǒng qíng yī yī	10
@@ -165161,8 +165154,14 @@ sort: by_weight
 跳趫井蛙喜	tiào qiáo jǐng wā xǐ	10
 龆容花共妍	tiáo róng huā gòng yán	10
 条桑腊月下	tiáo sāng là yuè xià	10
+调瑟在张弦	tiáo sè zài zhāng xián	10
+调膳过花下	tiáo shàn guò huā xià	10
+调膳亦芳鲜	tiáo shàn yì fāng xiān	10
 条山映吏人	tiáo shān yìng lì rén	10
 调神和玉烛	tiáo shén hé yù zhú	10
+调笙更炙簧	tiáo shēng gèng zhì huáng	10
+调丝竞短歌	tiáo sī jìng duǎn gē	10
+调酥煮乳糜	tiáo sū zhǔ rǔ mí	10
 蜩螗定相扰	tiáo táng dìng xiāng rǎo	10
 蜩螗沸如羹	tiáo táng fèi rú gēng	10
 迢迢晻霭中	tiáo tiáo àn ǎi zhōng	10
@@ -165285,6 +165284,7 @@ sort: by_weight
 条疑逐风去	tiáo yí zhú fēng qù	10
 调元方翼圣	tiáo yuán fāng yì shèng	10
 跳跃随姮娥	tiào yuè suí héng é	10
+调轸坐相于	tiáo zhěn zuò xiāng yú	10
 眺瞩尽良游	tiào zhǔ jìn liáng yóu	10
 跳珠乱碧荷	tiào zhū luàn bì hé	10
 眺瞩散灵襟	tiào zhǔ sàn líng jīn	10
@@ -166397,7 +166397,6 @@ sort: by_weight
 同心不同赏	tóng xīn bù tóng shǎng	10
 同心不在宴	tóng xīn bú zài yàn	10
 痛心曾受业	tòng xīn céng shòu yè	10
-同心调玉烛	tóng xīn diào yù zhú	10
 同心而早世	tóng xīn ér zǎo shì	10
 同心奉我皇	tóng xīn fèng wǒ huáng	10
 同心奉至尊	tóng xīn fèng zhì zūn	10
@@ -166415,6 +166414,7 @@ sort: by_weight
 同心如可赠	tóng xīn rú kě zèng	10
 同心尚弼违	tóng xīn shàng bì wéi	10
 同心私自怜	tóng xīn sī zì lián	10
+同心调玉烛	tóng xīn tiáo yù zhú	10
 同心勿遽游	tóng xīn wù jù yóu	10
 同心相见稀	tóng xīn xiāng jiàn xī	10
 童心幸不羁	tóng xīn xìng bù jī	10
@@ -170360,7 +170360,6 @@ sort: by_weight
 王子从边服	wáng zǐ cóng biān fú	10
 王子窜炎洲	wáng zǐ cuàn yán zhōu	10
 王子耽玄言	wáng zǐ dān xuán yán	10
-王子调清管	wáng zǐ diào qīng guǎn	10
 枉兹芳兰藻	wǎng zī fāng lán zǎo	10
 忘子迹要赊	wàng zǐ jì yào shē	10
 王子渺湖湘	wáng zǐ miǎo hú xiāng	10
@@ -170368,6 +170367,7 @@ sort: by_weight
 王子事黄老	wáng zǐ shì huáng lǎo	10
 忘兹适越意	wàng zī shì yuè yì	10
 王子思归日	wáng zǐ sī guī rì	10
+王子调清管	wáng zǐ tiáo qīng guǎn	10
 王子停凤管	wáng zǐ tíng fèng guǎn	10
 王子吐佳句	wáng zǐ tǔ jiā jù	10
 往子为御史	wǎng zǐ wéi yù shǐ	10
@@ -170888,7 +170888,6 @@ sort: by_weight
 微风吹绣衣	wēi fēng chuī xiù yī	10
 微风吹药案	wēi fēng chuī yào àn	10
 微风淡水竹	wēi fēng dàn shuǐ zhú	10
-未逢调鼎用	wèi féng diào dǐng yòng	10
 微风动涟漪	wēi fēng dòng lián yī	10
 微风动疏薄	wēi fēng dòng shū báo	10
 微风动珠帘	wēi fēng dòng zhū lián	10
@@ -170922,6 +170921,7 @@ sort: by_weight
 危峰石作龛	wēi fēng shí zuō kān	10
 微风送荷气	wēi fēng sòng hé qì	10
 威凤虽在薮	wēi fèng suī zài sǒu	10
+未逢调鼎用	wèi féng tiáo dǐng yòng	10
 威凤徒参差	wēi fèng tú cēn cī	10
 畏逢乡里亲	wèi féng xiāng lǐ qīn	10
 威凤翔双阙	wēi fèng xiáng shuāng quē	10
@@ -172292,11 +172292,11 @@ sort: by_weight
 为万祀依凭	wéi wàn sì yī píng	10
 未忘尘俗虑	wèi wàng chén sú lǜ	10
 魏王堤下水	wèi wáng dī xià shuǐ	10
-维王调玉烛	wéi wáng diào yù zhú	10
 为亡妇题照	wéi wáng fù tí zhào	10
 危亡故远归	wēi wáng gù yuǎn guī	10
 唯望魂归去	wéi wàng hún guī qù	10
 未忘旧交亲	wèi wàng jiù jiāo qīn	10
+维王调玉烛	wéi wáng tiáo yù zhú	10
 魏王铜雀妓	wèi wáng tóng què jì	10
 惟王心不宁	wéi wáng xīn bù níng	10
 未枉周王驾	wèi wǎng zhōu wáng jià	10
@@ -178744,7 +178744,7 @@ sort: by_weight
 无以话中肠	wú yǐ huà zhōng cháng	10
 无义还他人	wú yì huán tā rén	10
 物役会有时	wù yì huì yǒu shí	10
-物议将调鼎	wù yì jiāng diào dǐng	10
+物议将调鼎	wù yì jiāng tiáo dǐng	10
 吾亦江乡子	wú yì jiāng xiāng zǐ	10
 忤意皆诛死	wǔ yì jiē zhū sǐ	10
 吾意久情忿	wú yì jiǔ qíng fèn	10
@@ -179544,7 +179544,6 @@ sort: by_weight
 隙地治场圃	xì dì zhì chǎng pǔ	10
 席地自乾坤	xí dì zì qián kūn	10
 夕殿别君王	xī diàn bié jūn wáng	10
-戏调初微拒	xì diào chū wēi jù	10
 夕凋纷漠漠	xī diāo fēn mò mò	10
 夕钓江澄练	xī diào jiāng chéng liàn	10
 系牒公侯裔	xì dié gōng hóu yì	10
@@ -179684,13 +179683,13 @@ sort: by_weight
 郗公不易胜	xī gōng bú yì shèng	10
 西宫草诏殚	xī gōng cǎo zhào dān	10
 西宫朝圣母	xī gōng cháo shèng mǔ	10
-昔公调鼎实	xī gōng diào dǐng shí	10
 西宫复道悬	xī gōng fù dào xuán	10
 西宫宫树绿	xī gōng gōng shù lǜ	10
 昔公居夏邑	xī gōng jū xià yì	10
 昔功恐唐捐	xī gōng kǒng táng juān	10
 昔公怜我直	xī gōng lián wǒ zhí	10
 喜公勤博约	xǐ gōng qín bó yuē	10
+昔公调鼎实	xī gōng tiáo dǐng shí	10
 昔公孝父母	xī gōng xiào fù mǔ	10
 习公有遗坐	xí gōng yǒu yí zuò	10
 喜构大厦成	xǐ gòu dà shà chéng	10
@@ -179716,7 +179715,7 @@ sort: by_weight
 喜观班瑞礼	xǐ guān bān ruì lǐ	10
 西关乘紫云	xī guān chéng zǐ yún	10
 细管吹藂竹	xì guǎn chuī cóng zhú	10
-细管调歌曲	xì guǎn diào gē qǔ	10
+细管调歌曲	xì guǎn tiáo gē qǔ	10
 昔观文苑传	xī guān wén yuàn chuán	10
 西观五丈原	xī guān wǔ zhàng yuán	10
 细管杂青丝	xì guǎn zá qīng sī	10
@@ -180726,6 +180725,7 @@ sort: by_weight
 昔忝南宫郎	xī tiǎn nán gōng láng	10
 溪田未得苗	xī tián wèi dé miáo	10
 西天有狼星	xī tiān yǒu láng xīng	10
+戏调初微拒	xì tiáo chū wēi jù	10
 犀帖钉窗油	xī tiē dīng chuāng yóu	10
 昔听东武吟	xī tīng dōng wǔ yín	10
 西亭送别津	xī tíng sòng bié jīn	10
@@ -188098,7 +188098,6 @@ sort: by_weight
 新殿集贤初	xīn diàn jí xián chū	10
 新簟六尺床	xīn diàn liù chǐ chuáng	10
 新簟青箭筠	xīn diàn qīng jiàn yún	10
-新调赭白马	xīn diào zhě bái mǎ	10
 心定有天游	xīn dìng yǒu tiān yóu	10
 心蠹已空朽	xīn dù yǐ kōng xiǔ	10
 心断白眉人	xīn duàn bái méi rén	10
@@ -188901,6 +188900,7 @@ sort: by_weight
 新田辟荒莱	xīn tián pì huāng lái	10
 新添一线长	xīn tiān yí xiàn cháng	10
 新条窣草垂	xīn tiáo sū cǎo chuí	10
+新调赭白马	xīn tiáo zhě bái mǎ	10
 新亭结构罢	xīn tíng jié gòu bà	10
 新亭未有客	xīn tíng wèi yǒu kè	10
 新亭延客步	xīn tíng yán kè bù	10
@@ -189802,7 +189802,6 @@ sort: by_weight
 星见欲销云	xīng jiàn yù xiāo yún	10
 行见雨遮院	xíng jiàn yǔ zhē yuàn	10
 幸见终南山	xìng jiàn zhōng nán shān	10
-幸将调鼎味	xìng jiāng diào dǐng wèi	10
 行将何所从	xíng jiāng hé suǒ cóng	10
 行将鹿女游	xíng jiāng lù nǚ yóu	10
 形将鸾镜隐	xíng jiāng luán jìng yǐn	10
@@ -189811,6 +189810,7 @@ sort: by_weight
 行将亲爱别	xíng jiāng qīn ài bié	10
 行将时不群	xíng jiāng shí bù qún	10
 性将时共背	xìng jiāng shí gòng bèi	10
+幸将调鼎味	xìng jiāng tiáo dǐng wèi	10
 幸将仙子去	xìng jiāng xiān zǐ qù	10
 星教置阵名	xīng jiào zhì zhèn míng	10
 幸结白花了	xìng jié bái huā le	10
@@ -189869,7 +189869,6 @@ sort: by_weight
 行看草露滋	xíng kàn cǎo lù zī	10
 行看楚汉事	xíng kàn chǔ hàn shì	10
 行看楚云隔	xíng kàn chǔ yún gé	10
-幸堪调鼎用	xìng kān diào dǐng yòng	10
 行看二十载	xíng kàn èr shí zǎi	10
 行看氛祲息	xíng kàn fēn jìn xī	10
 行看风景异	xíng kàn fēng jǐng yì	10
@@ -189888,6 +189887,7 @@ sort: by_weight
 行看蓬鬓稀	xíng kàn péng bìn xī	10
 行看软轮起	xíng kàn ruǎn lún qǐ	10
 行看石头戍	xíng kàn shí tou shù	10
+幸堪调鼎用	xìng kān tiáo dǐng yòng	10
 行看万垄空	xíng kàn wàn lǒng kōng	10
 行看望已几	xíng kàn wàng yǐ jǐ	10
 行看武昌柳	xíng kàn wǔ chāng liǔ	10
@@ -196155,7 +196155,7 @@ sort: by_weight
 养树既如此	yǎng shù jì rú cǐ	10
 杨疏奏伎楼	yáng shū zòu jì lóu	10
 漾水向东去	yàng shuǐ xiàng dōng qù	10
-仰思调玉烛	yǎng sī diào yù zhú	10
+仰思调玉烛	yǎng sī tiáo yù zhú	10
 养松无触鹿	yǎng sōng wú chù lù	10
 阳台隔楚水	yáng tái gé chǔ shuǐ	10
 阳台归路直	yáng tái guī lù zhí	10
@@ -199774,7 +199774,6 @@ sort: by_weight
 衣冠当在斯	yī guān dāng zài sī	10
 衣冠道如坠	yī guān dào rú zhuì	10
 一官叨下秩	yì guān dāo xià zhì	10
-欹冠调玉琴	yī guān diào yù qín	10
 衣冠动缙绅	yī guān dòng jìn shēn	10
 衣冠奉月游	yī guān fèng yuè yóu	10
 衣冠汉制新	yī guān hàn zhì xīn	10
@@ -199816,6 +199815,7 @@ sort: by_weight
 衣冠事至此	yī guān shì zhì cǐ	10
 一官虽隔水	yì guān suī gé shuǐ	10
 衣冠锁月游	yī guān suǒ yuè yóu	10
+欹冠调玉琴	yī guān tiáo yù qín	10
 衣冠痛百罹	yī guān tòng bǎi lí	10
 一官同北去	yì guān tóng běi qù	10
 衣冠投草莽	yī guān tóu cǎo mǎng	10
@@ -205013,7 +205013,6 @@ sort: by_weight
 因言辛庾辈	yīn yán xīn yǔ bèi	10
 阴阳不停驭	yīn yáng bù tíng yù	10
 阴阳不择物	yīn yáng bù zé wù	10
-阴阳调历象	yīn yáng diào lì xiàng	10
 阴阳迭用事	yīn yáng dié yòng shì	10
 阴阳复贞观	yīn yáng fù zhēn guàn	10
 阴阳割昏晓	yīn yáng gē hūn xiǎo	10
@@ -205024,6 +205023,7 @@ sort: by_weight
 阴阳深浅叶	yīn yáng shēn qiǎn yè	10
 阴阳始遇蒙	yīn yáng shǐ yù méng	10
 阴阳炭暗熬	yīn yáng tàn àn áo	10
+阴阳调历象	yīn yáng tiáo lì xiàng	10
 阴阳无停机	yīn yáng wú tíng jī	10
 阴阳相烹然	yīn yáng xiāng pēng rán	10
 阴阳相主客	yīn yáng xiāng zhǔ kè	10
@@ -205038,7 +205038,6 @@ sort: by_weight
 隐叶栖承露	yǐn yè qī chéng lù	10
 因以乘是非	yīn yǐ chéng shì fēi	10
 因以此名之	yīn yǐ cǐ míng zhī	10
-因以调麹糵	yīn yǐ diào qū niè	10
 因依多士子	yīn yī duō shì zǐ	10
 因依方纪绪	yīn yī fāng jì xù	10
 因依汉使槎	yīn yī hàn shǐ chá	10
@@ -205059,6 +205058,7 @@ sort: by_weight
 因以死偿节	yīn yǐ sǐ cháng jié	10
 因依似永久	yīn yī sì yǒng jiǔ	10
 因以鹔鹴裘	yīn yǐ sù shuāng qiú	10
+因以调麹糵	yīn yǐ tiáo qū niè	10
 因以为波流	yīn yǐ wéi bō liú	10
 因以为弟靡	yīn yǐ wéi dì mí	10
 因以缘源穷	yīn yǐ yuán yuán qióng	10
@@ -210394,7 +210394,7 @@ sort: by_weight
 渔钓往年逢	yú diào wǎng nián féng	10
 玉牒宏图表	yù dié hóng tú biǎo	10
 玉牒启玄机	yù dié qǐ xuán jī	10
-遇鼎还能调	yù dǐng hái néng diào	10
+遇鼎还能调	yù dǐng hái néng tiáo	10
 玉鼎升黄阁	yù dǐng shēng huáng gé	10
 於东此日逢	yú dōng cǐ rì féng	10
 玉洞多神仙	yù dòng duō shén xiān	10
@@ -210954,7 +210954,6 @@ sort: by_weight
 羽节朝玉帝	yǔ jié cháo yù dì	10
 玉节垂云长	yù jié chuí yún cháng	10
 吁嗟此路难	yù jiē cǐ lù nán	10
-玉节调笙管	yù jié diào shēng guǎn	10
 玉节度萧关	yù jié dù xiāo guān	10
 吁嗟断头将	yù jiē duàn tóu jiāng	10
 羽节分明授	yǔ jié fēn míng shòu	10
@@ -210985,6 +210984,7 @@ sort: by_weight
 玉节随东阁	yù jié suí dōng gé	10
 吁嗟岁月催	yù jiē suì yuè cuī	10
 吁嗟岁月阑	yù jiē suì yuè lán	10
+玉节调笙管	yù jié tiáo shēng guǎn	10
 吁嗟为之久	yù jiē wéi zhī jiǔ	10
 玉阶文物盛	yù jiē wén wù shèng	10
 玉阶闻坠叶	yù jiē wén zhuì yè	10
@@ -211064,7 +211064,6 @@ sort: by_weight
 御酒百壶催	yù jiǔ bǎi hú cuī	10
 欲救齿发弊	yù jiù chǐ fà bì	10
 欲究丹砂理	yù jiū dān shā lǐ	10
-御酒调甘露	yù jiǔ diào gān lù	10
 遇酒多先醉	yù jiǔ duō xiān zuì	10
 玉酒泛云罍	yù jiǔ fàn yún léi	10
 御酒飞觞洽	yù jiǔ fēi shāng qià	10
@@ -211073,6 +211072,7 @@ sort: by_weight
 御酒菊犹黄	yù jiǔ jú yóu huáng	10
 语旧苦谆谆	yǔ jiù kǔ zhūn zhūn	10
 欲就林中醉	yù jiù lín zhōng zuì	10
+御酒调甘露	yù jiǔ tiáo gān lù	10
 御酒舞薰风	yù jiǔ wǔ xūn fēng	10
 玉酒仙垆酿	yù jiǔ xiān lú niàng	10
 欲究先儒教	yù jiū xiān rú jiào	10
@@ -212197,7 +212197,7 @@ sort: by_weight
 于水亭独酌	yú shuǐ tíng dú zhuó	10
 雨水洗荒竹	yǔ shuǐ xǐ huāng zhú	10
 虞舜罢弹琴	yú shùn bà tán qín	10
-虞舜调清管	yú shùn diào qīng guǎn	10
+虞舜调清管	yú shùn tiáo qīng guǎn	10
 雨顺物亦康	yǔ shùn wù yì kāng	10
 欲说昆虫苦	yù shuō kūn chóng kǔ	10
 欲说且止止	yù shuō qiě zhǐ zhǐ	10
@@ -213153,7 +213153,6 @@ sort: by_weight
 欲折月中桂	yù zhé yuè zhōng guì	10
 欲折枝枝赠	yù zhé zhī zhī zèng	10
 鬻者自为鬻	yù zhě zì wèi yù	10
-玉砧调鸣杵	yù zhēn diào míng chǔ	10
 玉振含清晖	yù zhèn hán qīng huī	10
 玉轸黄金徽	yù zhěn huáng jīn huī	10
 玉真连翠微	yù zhēn lián cuì wēi	10
@@ -213164,6 +213163,7 @@ sort: by_weight
 玉枕双文簟	yù zhěn shuāng wén diàn	10
 玉枕双纹簟	yù zhěn shuāng wén diàn	10
 虞箴遂孔彰	yú zhēn suì kǒng zhāng	10
+玉砧调鸣杵	yù zhēn tiáo míng chǔ	10
 玉真仙人词	yù zhēn xiān rén cí	10
 玉振先推美	yù zhèn xiān tuī měi	10
 玉枕拥孤衾	yù zhěn yōng gū qīn	10
@@ -213188,8 +213188,6 @@ sort: by_weight
 预知大人赋	yù zhī dà rén fù	10
 舆致但求去	yú zhì dàn qiú qù	10
 逾知道思精	yú zhī dào sī jīng	10
-玉指调真声	yù zhǐ diào zhēn shēng	10
-玉指调筝柱	yù zhǐ diào zhēng zhù	10
 欲知多暇日	yù zhī duō xiá rì	10
 寓直恩徽重	yù zhí ēn huī zhòng	10
 欲知恩煦多	yù zhī ēn xù duō	10
@@ -213236,6 +213234,8 @@ sort: by_weight
 语之所贵者	yǔ zhī suǒ guì zhě	10
 寓直索居时	yù zhí suǒ jū shí	10
 欲知天下贵	yù zhī tiān xià guì	10
+玉指调真声	yù zhǐ tiáo zhēn shēng	10
+玉指调筝柱	yù zhǐ tiáo zhēng zhù	10
 与之同饥寒	yǔ zhī tóng jī hán	10
 与之同野居	yǔ zhī tóng yě jū	10
 欲知忘味处	yù zhī wàng wèi chù	10
@@ -213328,7 +213328,6 @@ sort: by_weight
 玉柱剥葱手	yù zhù bō cōng shǒu	10
 玉柱琤瑽韵	yù zhù chēng cōng yùn	10
 欲翥摧劲翮	yù zhù cuī jìn hé	10
-玉烛调寒暑	yù zhú diào hán shǔ	10
 玉柱调须品	yù zhù diào xū pǐn	10
 玉舳泛中流	yù zhú fàn zhōng liú	10
 与主共富贵	yǔ zhǔ gòng fù guì	10
@@ -213349,6 +213348,7 @@ sort: by_weight
 玉柱十三弦	yù zhù shí sān xián	10
 玉烛收寒气	yù zhú shōu hán qì	10
 玉烛四时和	yù zhú sì shí hé	10
+玉烛调寒暑	yù zhú tiáo hán shǔ	10
 与主为疣疮	yǔ zhǔ wéi yóu chuāng	10
 玉柱斜飞雁	yù zhù xié fēi yàn	10
 欲住心不安	yù zhù xīn bù ān	10
@@ -214574,9 +214574,9 @@ sort: by_weight
 园蔬稚子掊	yuán shū zhì zǐ póu	10
 远戍宗侣泊	yuǎn shù zōng lǚ pō	10
 元帅待雕戈	yuán shuài dài diāo gē	10
-元帅调新律	yuán shuài diào xīn lǜ	10
 元帅归龙种	yuán shuài guī lóng zhǒng	10
 元帅见手格	yuán shuài jiàn shǒu gé	10
+元帅调新律	yuán shuài tiáo xīn lǜ	10
 元帅许提携	yuán shuài xǔ tí xié	10
 源水不离秦	yuán shuǐ bù lí qín	10
 远水沉西日	yuǎn shuǐ chén xī rì	10
@@ -216980,10 +216980,10 @@ sort: by_weight
 云兴碧山留	yún xīng bì shān liú	10
 云行不能雨	yún xíng bù néng yǔ	10
 云行出山易	yún xíng chū shān yì	10
-运行调玉烛	yùn xíng diào yù zhú	10
 运兴匪人谋	yùn xīng fěi rén móu	10
 云行类动波	yún xíng lèi dòng bō	10
 云兴灵怪聚	yún xīng líng guài jù	10
+运行调玉烛	yùn xíng tiáo yù zhú	10
 运行无穷期	yùn xíng wú qióng qī	10
 云行信长风	yún xíng xìn zhǎng fēng	10
 云行雁弟兄	yún xíng yàn dì xiōng	10
@@ -217451,7 +217451,7 @@ sort: by_weight
 在山不在深	zài shān bú zài shēn	10
 在山怀绮季	zài shān huái qǐ jì	10
 在山难免愁	zài shān nán miǎn chóu	10
-在山琴易调	zài shān qín yì diào	10
+在山琴易调	zài shān qín yì tiáo	10
 在山泉水清	zài shān quán shuǐ qīng	10
 再上庾楼行	zài shàng yǔ lóu xíng	10
 再射万夫开	zài shè wàn fū kāi	10
@@ -217712,7 +217712,7 @@ sort: by_weight
 暂劳期永逸	zàn láo qī yǒng yì	10
 暂离仙掖务	zàn lí xiān yē wù	10
 暂令风雨散	zàn lìng fēng yǔ sàn	10
-暂令身心调	zàn lìng shēn xīn diào	10
+暂令身心调	zàn lìng shēn xīn tiáo	10
 暂留鱼复浦	zàn liú yú fù pǔ	10
 暂弭西园盖	zàn mǐ xī yuán gài	10
 攒木承危柱	zǎn mù chéng wēi zhù	10
@@ -217752,7 +217752,7 @@ sort: by_weight
 暂似少年时	zàn sì shào nián shí	10
 暂泰还长穷	zàn tài hái cháng qióng	10
 暂叹同心阻	zàn tàn tóng xīn zǔ	10
-暂忝身心调	zàn tiǎn shēn xīn diào	10
+暂忝身心调	zàn tiǎn shēn xīn tiáo	10
 暂停随梗浪	zàn tíng suí gěng làng	10
 暂停渔子沟	zàn tíng yú zǐ gōu	10
 暂同风景心	zàn tóng fēng jǐng xīn	10
@@ -221447,7 +221447,7 @@ sort: by_weight
 争先各有心	zhēng xiān gè yǒu xīn	10
 争衔弯环飞	zhēng xián wān huán fēi	10
 征贤一台上	zhēng xián yì tái shàng	10
-筝弦玉指调	zhēng xián yù zhǐ diào	10
+筝弦玉指调	zhēng xián yù zhǐ tiáo	10
 争向巴山夜	zhēng xiàng bā shān yè	10
 正想滑流匙	zhèng xiǎng huá liú shi	10
 蒸湘今石鼓	zhēng xiāng jīn shí gǔ	10
@@ -221659,7 +221659,7 @@ sort: by_weight
 枝长南庭树	zhī cháng nán tíng shù	10
 知常谢先欲	zhī cháng xiè xiān yù	10
 置陈北堂上	zhì chén běi táng shàng	10
-直臣调鼎餗	zhí chén diào dǐng sù	10
+直臣调鼎餗	zhí chén tiáo dǐng sù	10
 至诚必招感	zhì chéng bì zhāo gǎn	10
 直城风日美	zhí chéng fēng rì měi	10
 指程赋所恋	zhǐ chéng fù suǒ liàn	10
@@ -224434,7 +224434,7 @@ sort: by_weight
 重任虽大过	zhòng rèn suī dà guò	10
 中人未达情	zhōng rén wèi dá qíng	10
 中人玉箸齐	zhōng rén yù zhù qí	10
-中仍费调燮	zhōng réng fèi diào xiè	10
+中仍费调燮	zhōng réng fèi tiáo xiè	10
 终日白云深	zhōng rì bái yún shēn	10
 终日伴闲居	zhōng rì bàn xián jū	10
 终日闭苍苔	zhōng rì bì cāng tái	10
@@ -226199,8 +226199,8 @@ sort: by_weight
 诸侯各罢戏	zhū hóu gè bà xì	10
 诸侯皆爱才	zhū hóu jiē ài cái	10
 诸侯尽西来	zhū hóu jìn xī lái	10
-诸侯旧调鼎	zhū hóu jiù diào dǐng	10
 诸侯旧上计	zhū hóu jiù shàng jì	10
+诸侯旧调鼎	zhū hóu jiù tiáo dǐng	10
 诸侯具万方	zhū hóu jù wàn fāng	10
 诸侯莫不闻	zhū hóu mò bù wén	10
 诸侯莫敢言	zhū hóu mò gǎn yán	10
@@ -226279,11 +226279,10 @@ sort: by_weight
 诸将备戎装	zhū jiàng bèi róng zhuāng	10
 诸将出冷陉	zhū jiàng chū lěng xíng	10
 诸将但争名	zhū jiàng dàn zhēng míng	10
-伫将调玉铉	zhù jiāng diào yù xuàn	10
 主将动谗疑	zhǔ jiàng dòng chán yí	10
 诸将多失律	zhū jiàng duō shī lǜ	10
 诸将封侯尽	zhū jiàng fēng hóu jìn	10
-主将归调鼎	zhǔ jiàng guī diào dǐng	10
+主将归调鼎	zhǔ jiàng guī tiáo dǐng	10
 诸将归应尽	zhū jiàng guī yīng jìn	10
 诸将候轩车	zhū jiàng hòu xuān chē	10
 诸将皆承恩	zhū jiàng jiē chéng ēn	10
@@ -226294,6 +226293,7 @@ sort: by_weight
 诸将如羸奔	zhū jiàng rú léi bēn	10
 诸将射猎时	zhū jiàng shè liè shí	10
 主将收才子	zhǔ jiàng shōu cái zǐ	10
+伫将调玉铉	zhù jiāng tiáo yù xuàn	10
 主将位益崇	zhǔ jiàng wèi yì chóng	10
 伫将文绮色	zhù jiāng wén qǐ sè	10
 主将晓逆顺	zhǔ jiàng xiǎo nì shùn	10
@@ -227375,7 +227375,7 @@ sort: by_weight
 转喉空婀娜	zhuǎn hóu kōng ē nuó	10
 转化日已盈	zhuǎn huà rì yǐ yíng	10
 转怀方外踪	zhuǎn huái fāng wài zōng	10
-转箭初调筈	zhuǎn jiàn chū diào kuò	10
+转箭初调筈	zhuǎn jiàn chū tiáo kuò	10
 转见风云来	zhuǎn jiàn fēng yún lái	10
 转见乌来集	zhuǎn jiàn wū lái jí	10
 转江云栈细	zhuǎn jiāng yún zhàn xì	10
@@ -231105,7 +231105,6 @@ sort: by_weight
 作诗宠行色	zuò shī chǒng xíng sè	10
 作诗当鸣鼓	zuò shī dāng míng gǔ	10
 左史蹈前贤	zuǒ shǐ dǎo qián xián	10
-佐时调四气	zuǒ shí diào sì qì	10
 作事多迍邅	zuò shì duō zhūn zhān	10
 昨事方成昔	zuó shì fāng chéng xī	10
 坐使干戈戢	zuò shǐ gān gē jí	10
@@ -231139,6 +231138,7 @@ sort: by_weight
 作诗盛推赏	zuò shī shèng tuī shǎng	10
 坐尸十年禄	zuò shī shí nián lù	10
 作诗颂其美	zuò shī sòng qí měi	10
+佐时调四气	zuǒ shí tiáo sì qì	10
 作诗通小雅	zuò shī tōng xiǎo yǎ	10
 坐石未倾壸	zuò shí wèi qīng kǔn	10
 作诗相楚挽	zuò shī xiāng chǔ wǎn	10
@@ -231271,7 +231271,7 @@ sort: by_weight
 坐想离居人	zuò xiǎng lí jū rén	10
 坐啸非更张	zuò xiào fēi gēng zhāng	10
 昨宵凤池客	zuó xiāo fèng chí kè	10
-坐啸风自调	zuò xiào fēng zì diào	10
+坐啸风自调	zuò xiào fēng zì tiáo	10
 坐啸获两君	zuò xiào huò liǎng jūn	10
 坐啸看潮起	zuò xiào kàn cháo qǐ	10
 昨宵雷雨恶	zuó xiāo léi yǔ è	10
@@ -237542,7 +237542,6 @@ sort: by_weight
 羡长江之无穷	xiàn cháng jiāng zhī wú qióng	10
 咸池九韶之乐	xián chí jiǔ sháo zhī lè	10
 先德谦撝冠昔	xiān dé qiān huī guān xī	10
-闲调宝瑟波中	xián diào bǎo sè bō zhōng	10
 先读经后读史	xiān dú jīng hòu dú shǐ	10
 献封大夫岑参	xiàn fēng dài fū cén shēn	10
 先风起月含晕	xiān fēng qǐ yuè hán yūn	10
@@ -237561,6 +237560,7 @@ sort: by_weight
 先生杖履无事	xiān shēng zhàng lǚ wú shì	10
 闲时又来镜里	xián shí yòu lái jìng lǐ	10
 献寿彤庭万国	xiàn shòu tóng tíng wàn guó	10
+闲调宝瑟波中	xián tiáo bǎo sè bō zhōng	10
 先王之陈迹也	xiān wáng zhī chén jì yě	10
 先王之蘧庐也	xiān wáng zhī qú lú yě	10
 闲卧寄刘同州	xián wò jì liú tóng zhōu	10
@@ -250749,7 +250749,7 @@ sort: by_weight
 大老教政于中台	dà lǎo jiào zhèng yú zhōng tái	10
 答乐天所寄咏怀	dá lè tiān suǒ jì yǒng huái	10
 大历才臣有此州	dà lì cái chén yǒu cǐ zhōu	10
-大历二年调玉烛	dà lì èr nián diào yù zhú	10
+大历二年调玉烛	dà lì èr nián tiáo yù zhú	10
 大历年中没落蕃	dà lì nián zhōng mò luò fān	10
 大历年中骑竹马	dà lì nián zhōng qí zhú mǎ	10
 大梁卜肆倾宾客	dà liáng bo sì qīng bīn kè	10
@@ -252749,7 +252749,6 @@ sort: by_weight
 雕鹊填河已作梁	diāo què tián hé yǐ zuò liáng	10
 掉却甜桃摘醋梨	diào què tián táo zhāi cù lí	10
 调少情多似有因	diào shǎo qíng duō sì yǒu yīn	10
-调丝独弹声未移	diào sī dú dàn shēng wèi yí	10
 钓台惊涛可昼眠	diào tái jīng tāo kě zhòu mián	10
 钓台水渌荷已生	diào tái shuǐ lù hé yǐ shēng	10
 钓台渔父褐为裘	diào tái yú fǔ hè wéi qiú	10
@@ -252766,8 +252765,6 @@ sort: by_weight
 雕舆藻卫拥千官	diāo yú zǎo wèi yōng qiān guān	10
 钓鱼坐上谁家子	diào yú zuò shàng shuí jiā zǐ	10
 调云阕兮神座兴	diào yún què xī shén zuò xīng	10
-调砧乱杵思自伤	diào zhēn luàn chǔ sī zì shāng	10
-调筝夜坐灯光里	diào zhēng yè zuò dēng guāng lǐ	10
 调之以自然之命	diào zhī yǐ zì rán zhī mìng	10
 钓周猎秦安黎元	diào zhōu liè qín ān lí yuán	10
 蝶碍芳丛舞不前	dié ài fāng cóng wǔ bù qián	10
@@ -254407,7 +254404,7 @@ sort: by_weight
 夺尽人工更有香	duó jìn rén gōng gèng yǒu xiāng	10
 多景楼上弹神曲	duō jǐng lóu shàng dàn shén qǔ	10
 多君此去从仙隐	duō jūn cǐ qù cóng xiān yǐn	10
-多开石髓供调膳	duō kāi shí suǐ gōng diào shàn	10
+多开石髓供调膳	duō kāi shí suǐ gōng tiáo shàn	10
 多恐君王不忍看	duō kǒng jūn wáng bù rěn kàn	10
 多来中国收妇女	duō lái zhōng guó shōu fù nǚ	10
 堕兰谁泛相经过	duò lán shuí fàn xiāng jīng guò	10
@@ -256254,7 +256251,7 @@ sort: by_weight
 风撼篔簹宫应商	fēng hàn yún dāng gōng yīng shāng	10
 风浩寒溪照胆明	fēng hào hán xī zhào dǎn míng	10
 风号沙宿潇湘浦	fēng hào shā sù xiāo xiāng pǔ	10
-风豪雨横费调燮	fēng háo yǔ héng fèi diào xiè	10
+风豪雨横费调燮	fēng háo yǔ héng fèi tiáo xiè	10
 奉和赐曹美人诗	fèng hé cì cáo měi rén shī	10
 奉和法筵应诏诗	fèng hé fǎ yán yìng zhào shī	10
 风荷老叶萧条绿	fēng hé lǎo yè xiāo tiáo lǜ	10
@@ -261381,7 +261378,7 @@ sort: by_weight
 还将明月送君回	hái jiāng míng yuè sòng jūn huí	10
 还将绮席代阳春	hái jiāng qǐ xí dài yáng chūn	10
 还将祇苑当秋汾	hái jiāng qí yuàn dāng qiū fén	10
-还将石溜调琴曲	hái jiāng shí liū diào qín qǔ	10
+还将石溜调琴曲	hái jiāng shí liū tiáo qín qǔ	10
 还将桃李更相宜	hái jiāng táo lǐ gèng xiāng yí	10
 还将天竺一峰去	hái jiāng tiān zhú yī fēng qù	10
 还将万庾答尧心	hái jiāng wàn yǔ dá yáo xīn	10
@@ -269797,7 +269794,7 @@ sort: by_weight
 金貂玉铉奉君恩	jīn diāo yù xuàn fèng jūn ēn	10
 金貂再领三公府	jīn diāo zài lǐng sān gōng fǔ	10
 金貂主人汉三老	jīn diāo zhǔ rén hàn sān lǎo	10
-金鼎对筵调野膳	jīn dǐng duì yán diào yě shàn	10
+金鼎对筵调野膳	jīn dǐng duì yán tiáo yě shàn	10
 金鼎发色正焜煌	jīn dǐng fà sè zhèng kūn huáng	10
 金鼎调和天膳美	jīn dǐng tiáo hé tiān shàn měi	10
 金鼎转丹光吐夜	jīn dǐng zhuǎn dān guāng tǔ yè	10
@@ -271440,7 +271437,7 @@ sort: by_weight
 泾水桥南柳欲黄	jīng shuǐ qiáo nán liǔ yù huáng	10
 镜水绕山山尽白	jìng shuǐ rào shān shān jìn bái	10
 镜水无风也自波	jìng shuǐ wú fēng yě zì bō	10
-净水仙童调玉液	jìng shuǐ xiān tóng diào yù yè	10
+净水仙童调玉液	jìng shuǐ xiān tóng tiáo yù yè	10
 镜水鸳鸯暖共游	jìng shuǐ yuān yāng nuǎn gòng yóu	10
 精思道心缘境熟	jīng sī dào xīn yuán jìng shú	10
 静思堪喜亦堪嗟	jìng sī kān xǐ yì kān jiē	10
@@ -285204,7 +285201,7 @@ sort: by_weight
 扁舟自在不须篙	piān zhōu zì zài bù xū gāo	10
 偏逐山行水宿人	piān zhú shān xíng shuǐ sù rén	10
 偏啄山行求一虫	piān zhuó shān xíng qiú yī chóng	10
-偏坐金鞍调白羽	piān zuò jīn ān diào bái yǔ	10
+偏坐金鞍调白羽	piān zuò jīn ān tiáo bái yǔ	10
 飘泊风尘少滋味	piāo bó fēng chén shǎo zī wèi	10
 漂泊风沙万里身	piāo bó fēng shā wàn lǐ shēn	10
 飘泊浮萍自我身	piāo bó fú píng zì wǒ shēn	10
@@ -288420,7 +288417,7 @@ sort: by_weight
 清都紫微醉云璈	qīng dōu zǐ wēi zuì yún áo	10
 青墩溪畔龙钟客	qīng dūn xī pàn lóng zhōng kè	10
 青蛾不得在床前	qīng é bù dé zài chuáng qián	10
-青蛾侧座调双管	qīng é cè zuò diào shuāng guǎn	10
+青蛾侧座调双管	qīng é cè zuò tiáo shuāng guǎn	10
 青娥弹瑟白纻舞	qīng é dàn sè bái zhù wǔ	10
 青娥递舞应争妙	qīng é dì wǔ yīng zhēng miào	10
 青蛾皓齿在楼船	qīng é hào chǐ zài lóu chuán	10
@@ -291598,7 +291595,6 @@ sort: by_weight
 日啖荔支三百颗	rì dàn lì zhī sān bǎi kē	10
 日啖荔枝三百颗	rì dàn lì zhī sān bǎi kē	10
 日籴太仓五升米	rì dí tài cāng wǔ shēng mǐ	10
-日调金鼎阅芳香	rì diào jīn dǐng yuè fāng xiāng	10
 日短江湖白发前	rì duǎn jiāng hú bái fà qián	10
 日短天阴坊曲遥	rì duǎn tiān yīn fāng qǔ yáo	10
 日对三峰自有期	rì duì sān fēng zì yǒu qī	10
@@ -291826,6 +291822,7 @@ sort: by_weight
 日试曾磨汉水边	rì shì céng mó hàn shuǐ biān	10
 日师日弟子云者	rì shī rì dì zǐ yún zhě	10
 日瘦鬼门关外天	rì shòu guǐ mén guān wài tiān	10
+日调金鼎阅芳香	rì tiáo jīn dǐng yuè fāng xiāng	10
 日暾暾其西舍兮	rì tūn tūn qí xī shè xī	10
 日晚爱行深竹里	rì wǎn ài xíng shēn zhú lǐ	10
 日晚长秋帘外报	rì wǎn cháng qiū lián wài bào	10
@@ -296493,7 +296490,7 @@ sort: by_weight
 时苦渴羌冲热来	shí kǔ kě qiāng chōng rè lái	10
 师旷不世而无闻	shī kuàng bú shì ér wú wén	10
 诗狂克念作酒圣	shī kuáng kè niàn zuò jiǔ shèng	10
-师旷应律调黄钟	shī kuàng yīng lǜ diào huáng zhōng	10
+师旷应律调黄钟	shī kuàng yīng lǜ tiáo huáng zhōng	10
 时窥清鉴旅愁多	shí kuī qīng jiàn lǚ chóu duō	10
 始愧夕郎题凤来	shǐ kuì xī láng tí fèng lái	10
 石匮渚傍还启圣	shí kuì zhǔ bàng hái qǐ shèng	10
@@ -298838,8 +298835,6 @@ sort: by_weight
 水调何人吹笛声	shuǐ diào hé rén chuī dí shēng	10
 水调声长醉里听	shuǐ diào shēng cháng zuì lǐ tīng	10
 水调数声持酒听	shuǐ diào shù shēng chí jiǔ tīng	10
-谁调妍妆回翠蛾	shuí diào yán zhuāng huí cuì é	10
-谁调妍妆回翠娥	shuí diào yán zhuāng huí cuì é	10
 水叠鸣珂树如帐	shuǐ dié míng kē shù rú zhàng	10
 谁定当时荡寇勋	shuí dìng dāng shí dàng kòu xūn	10
 水冻草枯为一年	shuǐ dòng cǎo kū wéi yì nián	10
@@ -299318,6 +299313,8 @@ sort: by_weight
 睡添乡梦客床冷	shuì tiān xiāng mèng kè chuáng lěng	10
 水天向晚碧沉沉	shuǐ tiān xiàng wǎn bì chén chén	10
 水天一色玉空明	shuǐ tiān yí sè yù kōng míng	10
+谁调妍妆回翠蛾	shuí tiáo yán zhuāng huí cuì é	10
+谁调妍妆回翠娥	shuí tiáo yán zhuāng huí cuì é	10
 水亭今日又同游	shuǐ tíng jīn rì yòu tóng yóu	10
 水亭暮雨寒犹在	shuǐ tíng mù yǔ hán yóu zài	10
 睡听晚衙无一事	shuì tīng wǎn yá wú yī shì	10
@@ -302699,6 +302696,7 @@ sort: by_weight
 条枯叶落任风吹	tiáo kū yè luò rèn fēng chuī	10
 条理品汇皆得宜	tiáo lǐ pǐn huì jiē dé yí	10
 条桑初绿即为别	tiáo sāng chū lǜ jí wéi bié	10
+调丝独弹声未移	tiáo sī dú dàn shēng wèi yí	10
 迢迢碧落断氛埃	tiáo tiáo bì luò duàn fēn āi	10
 迢迢不断如春水	tiáo tiáo bú duàn rú chūn shuǐ	10
 迢迢不缓复不急	tiáo tiáo bù huǎn fù bù jí	10
@@ -302723,6 +302721,8 @@ sort: by_weight
 岧峣太华俯咸京	tiáo yáo tài huá fǔ xián jīng	10
 迢遥西塞恨东关	tiáo yáo xī sài hèn dōng guān	10
 蜩与学鸠笑之曰	tiáo yǔ xué jiū xiào zhī yuē	10
+调砧乱杵思自伤	tiáo zhēn luàn chǔ sī zì shāng	10
+调筝夜坐灯光里	tiáo zhēng yè zuò dēng guāng lǐ	10
 跳枝窜叶树木中	tiào zhī cuàn yè shù mù zhōng	10
 跳踯缘冈马断羁	tiào zhí yuán gāng mǎ duàn jī	10
 调中幽意起春情	tiáo zhōng yōu yì qǐ chūn qíng	10
@@ -304428,7 +304428,7 @@ sort: by_weight
 网虫不见乘鸾子	wǎng chóng bú jiàn chéng luán zǐ	10
 王出三山按五湖	wáng chū sān shān àn wǔ hú	10
 辋川图上看春暮	wǎng chuān tú shàng kàn chūn mù	10
-王春正月调玉烛	wáng chūn zhēng yuè diào yù zhú	10
+王春正月调玉烛	wáng chūn zhēng yuè tiáo yù zhú	10
 往从之游愿心足	wǎng cóng zhī yóu yuàn xīn zú	10
 望大河之洲渚兮	wàng dà hé zhī zhōu zhǔ xī	10
 王道荡荡用无为	wáng dào dàng dàng yòng wú wéi	10
@@ -310215,7 +310215,7 @@ sort: by_weight
 闲花照月愁洞房	xián huā zhào yuè chóu dòng fáng	10
 衔花纵有报恩时	xián huā zòng yǒu bào ēn shí	10
 衔欢不觉银河曙	xián huān bù jué yín hé shǔ	10
-先皇圣功调玉烛	xiān huáng shèng gōng diào yù zhú	10
+先皇圣功调玉烛	xiān huáng shèng gōng tiáo yù zhú	10
 先皇行处不曾过	xiān huáng xíng chù bù céng guò	10
 先皇一去无回驾	xiān huáng yí qù wú huí jià	10
 先皇诏下征还日	xiān huáng zhào xià zhēng hái rì	10
@@ -312545,7 +312545,6 @@ sort: by_weight
 新堤旧井各无恙	xīn dī jiù jǐng gè wú yàng	10
 新第谁来作并邻	xīn dì shuí lái zuò bìng lín	10
 心地忘机酒半酣	xīn dì wàng jī jiǔ bàn hān	10
-新调白马怕鞭声	xīn diào bái mǎ pà biān shēng	10
 新读兵书事护羌	xīn dú bīng shū shì hù qiāng	10
 新短方裙叠作棱	xīn duǎn fāng qún dié zuò léng	10
 心断洛阳三两处	xīn duàn luò yáng sān liǎng chù	10
@@ -312621,7 +312620,7 @@ sort: by_weight
 新酒又添残酒困	xīn jiǔ yòu tiān cán jiǔ kùn	10
 新句得公还有赖	xīn jù dé gōng hái yǒu lài	10
 新居未换一根椽	xīn jū wèi huàn yì gēn chuán	10
-新开金埒看调马	xīn kāi jīn liè kàn diào mǎ	10
+新开金埒看调马	xīn kāi jīn liè kàn tiáo mǎ	10
 新开潭洞疑仙境	xīn kāi tán dòng yí xiān jìng	10
 心空客疾本无根	xīn kōng kè jí běn wú gēn	10
 信口自比契与稷	xìn kǒu zì bǐ qì yǔ jì	10
@@ -312815,6 +312814,7 @@ sort: by_weight
 新添几卷好篇章	xīn tiān jǐ juǎn hǎo piān zhāng	10
 心田洒扫净无尘	xīn tián sǎ sǎo jìng wú chén	10
 新添水槛供垂钓	xīn tiān shuǐ jiàn gōng chuí diào	10
+新调白马怕鞭声	xīn tiáo bái mǎ pà biān shēng	10
 心铁已从干镆利	xīn tiě yǐ cóng gàn mò lì	10
 新亭举目风景切	xīn tíng jǔ mù fēng jǐng qiè	10
 新亭云构压中流	xīn tíng yún gòu yā zhōng liú	10
@@ -313560,7 +313560,7 @@ sort: by_weight
 胸中垒块正须酒	xiōng zhōng lěi kuài zhèng xū jiǔ	10
 胸中梨枣初未栽	xiōng zhōng lí zǎo chū wèi zāi	10
 胸中矛戟何森森	xiōng zhōng máo jǐ hé sēn sēn	10
-胸中猛虎自调服	xiōng zhōng měng hǔ zì diào fú	10
+胸中猛虎自调服	xiōng zhōng měng hǔ zì tiáo fú	10
 胸中日月常新美	xiōng zhōng rì yuè cháng xīn měi	10
 胸中水镜是人材	xiōng zhōng shuǐ jìng shì rén cái	10
 胸中似记故人面	xiōng zhōng sì jì gù rén miàn	10
@@ -314575,7 +314575,7 @@ sort: by_weight
 宴安往往欢侵夜	yàn ān wǎng wǎng huān qīn yè	10
 严安召见天嗟晚	yán ān zhào jiàn tiān jiē wǎn	10
 宴安鸩毒因奢惑	yàn ān zhèn dú yīn shē huò	10
-宴罢调筝奏离鹤	yàn bà diào zhēng zòu lí hè	10
+宴罢调筝奏离鹤	yàn bà tiáo zhēng zòu lí hè	10
 厌伴老儒烹瓠叶	yàn bàn lǎo rú pēng hù yè	10
 掩鼻谁忧郑姬谤	yǎn bí shuí yōu zhèng jī bàng	10
 眼边江舸何匆促	yǎn biān jiāng gě hé cōng cù	10
@@ -321993,7 +321993,6 @@ sort: by_weight
 欲将船尾载君行	yù jiāng chuán wěi zài jūn xíng	10
 欲将此意凭回棹	yù jiāng cǐ yì píng huí zhào	10
 欲将此意与君论	yù jiāng cǐ yì yǔ jūn lùn	10
-欲将调鼎献明光	yù jiāng diào dǐng xiàn míng guāng	10
 欲将独立夸万世	yù jiāng dú lì kuā wàn shì	10
 欲将何力助强秦	yù jiāng hé lì zhù qiáng qín	10
 欲将何物献寿酒	yù jiāng hé wù xiàn shòu jiǔ	10
@@ -322008,6 +322007,7 @@ sort: by_weight
 欲将诗句绊馀晖	yù jiāng shī jù bàn yú huī	10
 欲将俗眼为洗湔	yù jiāng sú yǎn wéi xǐ jiān	10
 玉浆倘惠故人饮	yù jiāng tǎng huì gù rén yǐn	10
+欲将调鼎献明光	yù jiāng tiáo dǐng xiàn míng guāng	10
 欲将同异较锱铢	yù jiāng tóng yì jiào zī zhū	10
 欲将文服却还君	yù jiāng wén fú què hái jūn	10
 欲将文集与它谁	yù jiāng wén jí yǔ tā shuí	10
@@ -322660,7 +322660,7 @@ sort: by_weight
 渔市孤烟袅寒碧	yú shì gū yān niǎo hán bì	10
 欲使何人杀李园	yù shǐ hé rén shā lǐ yuán	10
 于是乎斤锯制焉	yú shì hū jīn jù zhì yān	10
-于是乎为之调瑟	yú shì hū wéi zhī diào sè	10
+于是乎为之调瑟	yú shì hū wéi zhī tiáo sè	10
 于是乎喜怒相疑	yú shì hū xǐ nù xiāng yí	10
 于是乎有雷有霆	yú shì hū yǒu léi yǒu tíng	10
 雨湿江城不见春	yǔ shī jiāng chéng bú jiàn chūn	10
@@ -326047,7 +326047,7 @@ sort: by_weight
 招招瑶母来庭闱	zhāo zhāo yáo mǔ lái tíng wéi	10
 朝朝伊水听笙簧	zhāo zhāo yī shuǐ tīng shēng huáng	10
 朝朝饮酒黄公垆	zhāo zhāo yǐn jiǔ huáng gōng lú	10
-朝朝伫望懒调梭	zhāo zhāo zhù wàng lǎn diào suō	10
+朝朝伫望懒调梭	zhāo zhāo zhù wàng lǎn tiáo suō	10
 照着失眠的人儿	zhào zhe shī mián de rén er	10
 朝真暮伪何人辨	zhāo zhēn mù wěi hé rén biàn	10
 照之可以事明主	zhào zhī kě yǐ shì míng zhǔ	10
@@ -330293,7 +330293,7 @@ sort: by_weight
 髭须虽白体轻健	zī xū suī bái tǐ qīng jiàn	10
 髭须雪白向明州	zī xū xuě bái xiàng míng zhōu	10
 髭须早白亦无儿	zī xū zǎo bái yì wú ér	10
-自许作鼎调盐梅	zì xǔ zuò dǐng diào yán méi	10
+自许作鼎调盐梅	zì xǔ zuò dǐng tiáo yán méi	10
 自宣城赴官上京	zì xuān chéng fù guān shàng jīng	10
 眦血被面无时曦	zì xuè bèi miàn wú shí xī	10
 自学坐禅休服药	zì xué zuò chán xiū fú yào	10
@@ -332620,7 +332620,7 @@ sort: by_weight
 匹夫匹妇有不被尧	pǐ fū pǐ fù yǒu bú bèi yáo	10
 譬犹饮药以加病也	pì yóu yǐn yào yǐ jiā bìng yě	10
 譬之若载鼷以车马	pì zhī ruò zài xī yǐ chē mǎ	10
-飘风不可以调宫商	piāo fēng bù kě yǐ diào gōng shāng	10
+飘风不可以调宫商	piāo fēng bù kě yǐ tiáo gōng shāng	10
 飘风振海而不能惊	piāo fēng zhèn hǎi ér bù néng jīng	10
 飘飘乎如遗世独立	piāo piāo hū rú yí shì dú lì	10
 平平平平平平平平	píng píng píng píng píng píng píng píng	10
