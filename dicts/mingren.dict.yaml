@@ -11587,13 +11587,13 @@ sort: by_weight
 特洛瓦	tè luò wǎ	323
 特吕弗	tè lǚ fú	594
 特梅尔	tè méi ěr	69
-忒弥斯	tè mí sī	50
 特松加	tè sōng jiā	75
 特土良	tè tǔ liáng	450
 特维斯	tè wéi sī	458
 特谢拉	tè xiè lā	747
-忒修斯	tè xiū sī	157
 特薛禅	tè xuē chán	320
+忒弥斯	tēi mí sī	50
+忒修斯	tēi xiū sī	157
 藤本弘	téng běn hóng	72
 藤本树	téng běn shù	713
 滕成公	téng chéng gōng	266
@@ -13316,6 +13316,7 @@ sort: by_weight
 邢元敏	xíng yuán mǐn	310
 邢云路	xíng yún lù	129
 邢肇棠	xíng zhào táng	351
+行者孙	xíng zhě sūn	12
 邢质斌	xíng zhì bīn	6
 熊彼特	xióng bǐ tè	433
 熊秉坤	xióng bǐng kūn	9
@@ -14037,7 +14038,7 @@ sort: by_weight
 叶树姗	yè shù shān	364
 耶书亚	yé shū yà	261
 也速该	yě sù gāi	104
-叶忒罗	yè tè luó	274
+叶忒罗	yè tēi luó	274
 叶天帝	yè tiān dì	252
 叶天士	yè tiān shì	308
 叶天行	yè tiān xíng	356
@@ -15851,7 +15852,7 @@ sort: by_weight
 艾迪霍尔	ài dí huò ěr	171
 埃迪库里	āi dí kù lǐ	256
 埃迪琼斯	āi dí qióng sī	364
-埃厄忒斯	āi è tè sī	356
+埃厄忒斯	āi è tēi sī	356
 埃尔多安	āi ěr duō ān	229
 艾尔海森	ài ěr hǎi sēn	13
 爱尔凯因	ài ěr kǎi yīn	45
@@ -17062,8 +17063,8 @@ sort: by_weight
 德莱尼人	dé lái ní rén	495
 德龄公主	dé líng gōng zhǔ	360
 德鲁大叔	dé lǔ dà shū	382
-得墨忒耳	dé mò tè ěr	22
-德墨忒尔	dé mò tè ěr	20
+得墨忒耳	dé mò tēi ěr	22
+德墨忒尔	dé mò tēi ěr	20
 德仁天皇	dé rén tiān huáng	351
 德山宣鉴	dé shān xuān jiàn	212
 德韶国师	dé sháo guó shī	153
@@ -20870,7 +20871,7 @@ sort: by_weight
 完颜孰辇	wán yán shú niǎn	171
 完颜素兰	wán yán sù lán	153
 完颜绥可	wán yán suí kě	220
-完颜忒邻	wán yán tè lín	202
+完颜忒邻	wán yán tēi lín	202
 完颜铁哥	wán yán tiě gē	50
 完颜兀鲁	wán yán wù lǔ	180
 完颜兀术	wán yán wù zhú	346
@@ -21073,7 +21074,7 @@ sort: by_weight
 武陵仙君	wǔ líng xiān jūn	117
 五柳先生	wǔ liǔ xiān shēng	38
 兀鲁斯汗	wù lǔ sī hàn	207
-雾满拦江	wù mǎn lán jiāng	544
+雾满拦江	wù mǎn lán jiāng	44
 乌曼斯基	wū màn sī jī	207
 乌姆蒂蒂	wū mǔ dì dì	160
 乌姆里奇	wū mǔ lǐ qí	35
