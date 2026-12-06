@@ -14380,6 +14380,7 @@ sort: by_weight
 潮高	cháo gāo	64
 超哥	chāo gē	967
 炒个	chǎo gè	461
+抄个	chāo gè	366
 抄给	chāo gěi	468
 炒更	chǎo gèng	22
 朝贡	cháo gòng	710
@@ -23126,6 +23127,7 @@ sort: by_weight
 带水	dài shuǐ	367
 待水	dài shuǐ	330
 带谁	dài shuí	297
+歹说	dǎi shuō	133
 黛丝	dài sī	129
 代送	dài sòng	585
 怠速	dài sù	1046
@@ -41277,6 +41279,7 @@ sort: by_weight
 歌吟	gē yín	1007
 膈应	gè ying	1256
 各营	gè yíng	810
+硌硬	gè yìng	210
 葛婴	gé yīng	24
 各用	gè yòng	264
 歌咏	gē yǒng	169
@@ -43363,8 +43366,8 @@ sort: by_weight
 骨骺	gǔ hóu	1098
 顾后	gù hòu	840
 古湖	gǔ hú	72
-固话	gù huà	4967
-固化	gù huà	693
+固化	gù huà	4967
+固话	gù huà	693
 古话	gǔ huà	392
 骨化	gǔ huà	282
 古画	gǔ huà	222
@@ -55453,6 +55456,7 @@ sort: by_weight
 会宁	huì níng	126
 会弄	huì nòng	891
 惠农	huì nóng	86
+溃脓	huì nóng	80
 回暖	huí nuǎn	1674
 会怕	huì pà	245
 挥拍	huī pāi	1215
@@ -55462,6 +55466,9 @@ sort: by_weight
 悔拍	huǐ pāi	58
 回盘	huí pán	778
 会胖	huì pàng	301
+会配	huì pèi	91
+会赔	huì péi	82
+会陪	huì péi	53
 灰片	huī piàn	50
 汇票	huì piào	1378
 会飘	huì piāo	855
@@ -91853,8 +91860,9 @@ sort: by_weight
 能拍	néng pāi	819
 能跑	néng pǎo	3033
 能泡	néng pào	891
-能陪	néng péi	160
-能配	néng pèi	153
+能陪	néng péi	228
+能配	néng pèi	163
+能赔	néng péi	153
 能喷	néng pēn	855
 能碰	néng pèng	1382
 能批	néng pī	878
@@ -92730,6 +92738,7 @@ sort: by_weight
 黏鞋	nián xié	55
 年薪	nián xīn	16598
 黏性	nián xìng	1300
+粘性	nián xìng	320
 年休	nián xiū	82
 年许	nián xǔ	990
 年选	nián xuǎn	1269
@@ -93187,6 +93196,7 @@ sort: by_weight
 宁缺	níng quē	75
 凝然	níng rán	16
 凝乳	níng rǔ	119
+拧入	níng rù	52
 宁陕	níng shǎn	13
 拧上	níng shàng	179
 宁绍	níng shào	590
@@ -99345,8 +99355,9 @@ sort: by_weight
 漆皮	qī pí	248
 起批	qǐ pī	198
 欺骗	qī piàn	14240
-七篇	qī piān	178
-七片	qī piàn	142
+七篇	qī piān	778
+七片	qī piàn	242
+鳍片	qí piàn	106
 弃票	qì piào	132
 期票	qī piào	35
 七品	qī pǐn	144
@@ -104401,7 +104412,7 @@ sort: by_weight
 区间	qū jiān	3152
 去见	qù jiàn	715
 去捡	qù jiǎn	361
-曲江	qǔ jiāng	521
+曲江	qū jiāng	521
 衢江	qú jiāng	469
 渠江	qú jiāng	422
 去浆	qù jiāng	103
@@ -104783,7 +104794,7 @@ sort: by_weight
 去燥	qù zào	220
 曲泽	qǔ zé	6
 区长	qū zhǎng	650
-曲张	qǔ zhāng	125
+曲张	qū zhāng	125
 取章	qǔ zhāng	52
 去找	qù zhǎo	38810
 曲折	qū zhé	5379
@@ -104985,8 +104996,8 @@ sort: by_weight
 泉谷	quán gǔ	722
 全挂	quán guà	706
 全怪	quán guài	855
-拳馆	quán guǎn	879
-全关	quán guān	298
+全关	quán guān	879
+拳馆	quán guǎn	298
 全馆	quán guǎn	210
 全冠	quán guān	168
 全光	quán guāng	38
@@ -127025,7 +127036,9 @@ sort: by_weight
 特疾	tè jí	125
 特价	tè jià	1912
 特佳	tè jiā	680
-特检	tè jiǎn	64
+特检	tè jiǎn	164
+特尖	tè jiān	94
+特贱	tè jiàn	66
 特奖	tè jiǎng	141
 特将	tè jiāng	94
 特教	tè jiào	364
@@ -153994,6 +154007,7 @@ sort: by_weight
 夜想	yè xiǎng	128
 夜翔	yè xiáng	102
 夜宵	yè xiāo	2603
+也小	yě xiǎo	533
 夜校	yè xiào	317
 也写	yě xiě	540
 野心	yě xīn	9618
@@ -267628,7 +267642,6 @@ sort: by_weight
 但爆发	dàn bào fā	432
 蛋包饭	dàn bāo fàn	245
 担保方	dān bǎo fāng	295
-但包房	dàn bāo fáng	266
 担保费	dān bǎo fèi	311
 但保费	dàn bǎo fèi	280
 但报告	dàn bào gào	580
@@ -334889,8 +334902,8 @@ sort: by_weight
 更高尚	gèng gāo shàng	626
 更高时	gèng gāo shí	518
 更高速	gèng gāo sù	774
-更搞笑	gèng gǎo xiào	1544
-更高效	gèng gāo xiào	654
+更高效	gèng gāo xiào	1544
+更搞笑	gèng gǎo xiào	654
 更高些	gèng gāo xiē	528
 更高兴	gèng gāo xìng	157
 更高呀	gèng gāo ya	450
@@ -438877,6 +438890,7 @@ sort: by_weight
 珂罗版	kē luó bǎn	19
 克洛德	kè luò dé	371
 可落地	kě luò dì	349
+克罗恩	kè luó ēn	16
 科洛尔	kē luò ěr	594
 科罗尔	kē luó ěr	270
 克罗格	kè luó gé	31
@@ -546963,19 +546977,19 @@ sort: by_weight
 去见证	qù jiàn zhèng	590
 去兼职	qù jiān zhí	729
 去江边	qù jiāng biān	639
-曲江池	qǔ jiāng chí	69
-曲江的	qǔ jiāng de	428
-曲江店	qǔ jiāng diàn	266
+曲江池	qū jiāng chí	69
+曲江的	qū jiāng de	428
+曲江店	qū jiāng diàn	266
 取浆框	qǔ jiāng kuàng	32
-曲江路	qǔ jiāng lù	266
+曲江路	qū jiāng lù	266
 去江南	qù jiāng nán	729
 取浆器	qǔ jiāng qì	32
 去江山	qù jiāng shān	428
 去讲述	qù jiǎng shù	603
 取浆台	qǔ jiāng tái	32
 去江滩	qù jiāng tān	346
-曲江头	qǔ jiāng tóu	266
-曲江系	qǔ jiāng xì	51
+曲江头	qū jiāng tóu	266
+曲江系	qū jiāng xì	51
 衢江组	qú jiāng zǔ	45
 去交大	qù jiāo dà	562
 取角度	qǔ jiǎo dù	378
@@ -567769,6 +567783,7 @@ sort: by_weight
 上点水	shàng diǎn shuǐ	423
 上电梯	shàng diàn tī	176
 商店外	shāng diàn wài	490
+上点锡	shàng diǎn xī	52
 上点心	shàng diǎn xīn	792
 商店中	shāng diàn zhōng	940
 上吊了	shàng diào le	273
@@ -650199,7 +650214,8 @@ sort: by_weight
 伪大师	wěi dà shī	364
 伪大叔	wěi dà shū	99
 未打通	wèi dǎ tōng	468
-胃大弯	wèi dà wān	9
+未打完	wèi dǎ wán	78
+未答完	wèi dá wán	41
 喂大象	wèi dà xiàng	306
 为答谢	wèi dá xiè	44
 魏大爷	wèi dà ye	274
@@ -729006,6 +729022,8 @@ sort: by_weight
 已断绝	yǐ duàn jué	428
 已断开	yǐ duàn kāi	418
 已断了	yǐ duàn le	396
+已锻炼	yǐ duàn liàn	75
+已断连	yǐ duàn lián	46
 已断裂	yǐ duàn liè	702
 易断裂	yì duàn liè	342
 一段路	yí duàn lù	798
@@ -770450,6 +770468,8 @@ sort: by_weight
 这代人	zhè dài rén	528
 折带式	zhé dài shì	45
 这待遇	zhè dài yù	770
+这单子	zhè dān zi	97
+这胆子	zhè dǎn zi	87
 这当儿	zhè dāng er	41
 遮挡角	zhē dǎng jiǎo	39
 这当口	zhè dāng kou	50
@@ -1007254,6 +1007274,7 @@ sort: by_weight
 见他一面	jiàn tā yí miàn	122
 见他在线	jiàn tā zài xiàn	50
 践踏尊严	jiàn tà zūn yán	315
+剪太短了	jiǎn tài duǎn le	54
 煎太阳蛋	jiān tài yáng dàn	81
 减碳行动	jiǎn tàn xíng dòng	202
 腱糖蛋白	jiàn táng dàn bái	45
@@ -1029225,7 +1029246,7 @@ sort: by_weight
 九日对菊	jiǔ rì duì jú	50
 九日焚天	jiǔ rì fén tiān	45
 久日化学	jiǔ rì huà xué	162
-九日曲江	jiǔ rì qǔ jiāng	4
+九日曲江	jiǔ rì qū jiāng	4
 九日食糕	jiǔ rì shí gāo	4
 九日闲居	jiǔ rì xián jū	189
 久日新材	jiǔ rì xīn cái	117
@@ -1041679,6 +1041700,7 @@ sort: by_weight
 科伦医药	kē lún yī yào	99
 克罗地亚	kè luó dì yà	3190
 克罗恩病	kè luó ēn bìng	911
+克罗恩症	kè luó ēn zhèng	10
 克罗夫茨	kè luó fū cí	52
 克罗夫顿	kè luó fū dùn	52
 克罗夫特	kè luó fū tè	57
@@ -1066863,6 +1066885,7 @@ sort: by_weight
 六角螺母	liù jiǎo luó mǔ	9
 六角螺丝	liù jiǎo luó sī	396
 六角铝棒	liù jiǎo lǚ bàng	45
+六角批头	liù jiǎo pī tóu	35
 六角亭街	liù jiǎo tíng jiē	189
 六角亭路	liù jiǎo tíng lù	4
 流胶现象	liú jiāo xiàn xiàng	99
@@ -1075054,7 +1075077,7 @@ sort: by_weight
 脉管复康	mài guǎn fù kāng	45
 买官卖官	mǎi guān mài guān	670
 卖官卖爵	mài guān mài jué	99
-脉管曲张	mài guǎn qǔ zhāng	45
+脉管曲张	mài guǎn qū zhāng	45
 脉管神经	mài guǎn shén jīng	50
 脉管系统	mài guǎn xì tǒng	31
 买罐新的	mǎi guàn xīn de	45
@@ -1136825,13 +1136848,13 @@ sort: by_weight
 区间震荡	qū jiān zhèn dàng	1062
 渠江北路	qú jiāng běi lù	50
 去江边了	qù jiāng biān le	256
-曲江池馆	qǔ jiāng chí guǎn	144
-曲江春望	qǔ jiāng chūn wàng	4
-曲江大河	qǔ jiāng dà hé	4
-曲江对雨	qǔ jiāng duì yǔ	189
-曲江二首	qǔ jiāng èr shǒu	153
-曲江感秋	qǔ jiāng gǎn qiū	4
-曲江意境	qǔ jiāng yì jìng	130
+曲江池馆	qū jiāng chí guǎn	144
+曲江春望	qū jiāng chūn wàng	4
+曲江大河	qū jiāng dà hé	4
+曲江对雨	qū jiāng duì yǔ	189
+曲江二首	qū jiāng èr shǒu	153
+曲江感秋	qū jiāng gǎn qiū	4
+曲江意境	qū jiāng yì jìng	130
 去交订金	qù jiāo dìng jīn	194
 去交流啊	qù jiāo liú a	52
 去交流会	qù jiāo liú huì	225
@@ -1144514,6 +1144537,7 @@ sort: by_weight
 人皆为之	rén jiē wéi zhī	243
 人皆掩鼻	rén jiē yǎn bí	99
 人皆仰之	rén jiē yǎng zhī	252
+任接一个	rèn jiē yí gè	15
 人皆有之	rén jiē yǒu zhī	220
 人进不去	rén jìn bú qù	522
 人进得来	rén jìn de lái	202
@@ -1189043,6 +1189067,7 @@ sort: by_weight
 师资培训	shī zī péi xùn	85
 师资培养	shī zī péi yǎng	567
 师资配置	shī zī pèi zhì	436
+十字批头	shí zì pī tóu	35
 石子破碎	shí zǐ pò suì	45
 十字祈祷	shí zì qí dǎo	76
 十字起子	shí zì qǐ zi	212
@@ -1251746,6 +1251771,8 @@ sort: by_weight
 我在偃师	wǒ zài yǎn shī	4
 我在遥望	wǒ zài yáo wàng	3
 我再也不	wǒ zài yě bù	1196
+我再一次	wǒ zài yí cì	72
+我在一次	wǒ zài yí cì	43
 我在一起	wǒ zài yì qǐ	1310
 我在一汽	wǒ zài yī qì	175
 我在异性	wǒ zài yì xìng	225
@@ -1292085,7 +1292112,7 @@ sort: by_weight
 血管腔隙	xuè guǎn qiāng xì	4
 血管球瘤	xuè guǎn qiú liú	266
 血管球体	xuè guǎn qiú tǐ	4
-血管曲张	xuè guǎn qǔ zhāng	324
+血管曲张	xuè guǎn qū zhāng	324
 血管肉瘤	xuè guǎn ròu liú	320
 血管蠕变	xuè guǎn rú biàn	45
 血管烧伤	xuè guǎn shāo shāng	90

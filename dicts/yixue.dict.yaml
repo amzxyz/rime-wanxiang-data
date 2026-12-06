@@ -9,7 +9,9 @@ sort: by_weight
 ...
 疰夏	zhù xià	140
 痰浊证	tán zhuó zhèng	4
+胃大弯	wèi dà wān	9
 疰夏病	zhù xià bìng	50
+克罗恩症	kè luó ēn zhèng	10
 输卵管癌	shū luǎn guǎn ái	486
 输卵管襞	shū luǎn guǎn bì	45
 输卵管端	shū luǎn guǎn duān	117
@@ -4359,7 +4361,7 @@ sort: by_weight
 淋巴管发炎	lín bā guǎn fā yán	10
 淋巴管肌瘤	lín bā guǎn jī liú	10
 淋巴管畸形	lín bā guǎn jī xíng	10
-淋巴管曲张	lín bā guǎn qǔ zhāng	10
+淋巴管曲张	lín bā guǎn qū zhāng	10
 淋巴活检术	lín bā huó jiǎn shù	10
 淋巴结发炎	lín bā jié fā yán	10
 淋巴结结核	lín bā jié jié hé	10
@@ -5601,7 +5603,7 @@ sort: by_weight
 驱血止血带	qū xuè zhǐ xuè dài	10
 去眼袋手术	qù yǎn dài shǒu shù	10
 祛眼袋手术	qū yǎn dài shǒu shù	10
-曲张静脉炎	qǔ zhāng jìng mài yán	10
+曲张静脉炎	qū zhāng jìng mài yán	10
 屈掌指关节	qū zhǎng zhǐ guān jié	10
 全鼻再造术	quán bí zài zào shù	10
 全病毒疫苗	quán bìng dú yì miáo	10
@@ -19206,7 +19208,7 @@ sort: by_weight
 躯干异物取出术	qū gàn yì wù qǔ chū shù	10
 曲霉菌病曲菌病	qū méi jūn bìng qū jūn bìng	10
 躯体运动性癫痫	qū tǐ yùn dòng xìng diān xián	10
-曲张静脉切除术	qǔ zhāng jìng mài qiē chú shù	10
+曲张静脉切除术	qū zhāng jìng mài qiē chú shù	10
 屈指功能重建术	qū zhǐ gōng néng chóng jiàn shù	10
 屈指浅肌切除术	qū zhǐ qiǎn jī qiē chú shù	10
 屈肘功能重建术	qū zhǒu gōng néng chóng jiàn shù	10

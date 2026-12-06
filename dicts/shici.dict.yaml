@@ -10976,12 +10976,12 @@ sort: by_weight
 去国旬月	qù guó xún yuè	10
 驱诃魑魅	qū hē chī mèi	10
 取即不得	qǔ jí bù dé	10
-曲江独行	qǔ jiāng dú xíng	10
-曲江三章	qǔ jiāng sān zhāng	10
-曲江夜归	qǔ jiāng yè guī	10
-曲江有感	qǔ jiāng yǒu gǎn	10
-曲江早春	qǔ jiāng zǎo chūn	10
-曲江早秋	qǔ jiāng zǎo qiū	10
+曲江独行	qū jiāng dú xíng	10
+曲江三章	qū jiāng sān zhāng	10
+曲江夜归	qū jiāng yè guī	10
+曲江有感	qū jiāng yǒu gǎn	10
+曲江早春	qū jiāng zǎo chūn	10
+曲江早秋	qū jiāng zǎo qiū	10
 去来无疵	qù lái wú cī	10
 劬劳于野	qú láo yú yě	10
 曲龙山仙	qǔ lóng shān xiān	10
@@ -25310,7 +25310,7 @@ sort: by_weight
 薄暮起劳歌	bó mù qǐ láo gē	10
 薄暮青苔巷	bó mù qīng tái xiàng	10
 薄暮秋风至	bó mù qiū fēng zhì	10
-薄暮曲江头	bó mù qǔ jiāng tóu	10
+薄暮曲江头	bó mù qū jiāng tóu	10
 薄暮入空亭	bó mù rù kōng tíng	10
 薄暮上林栖	bó mù shàng lín qī	10
 薄暮湿征衣	bó mù shī zhēng yī	10
@@ -26091,7 +26091,7 @@ sort: by_weight
 不惯起来听	bú guàn qǐ lái tīng	10
 不关轻绂冕	bù guān qīng fú miǎn	10
 不关秋水事	bù guān qiū shuǐ shì	10
-不管曲江花	bù guǎn qǔ jiāng huā	10
+不管曲江花	bù guǎn qū jiāng huā	10
 不观松柏茂	bù guān sōng bǎi mào	10
 不归丹掖去	bù guī dān yē qù	10
 不贵芳桂枝	bú guì fāng guì zhī	10
@@ -29904,7 +29904,7 @@ sort: by_weight
 草黄秋半分	cǎo huáng qiū bàn fēn	10
 草荒三径断	cǎo huāng sān jìng duàn	10
 草际成棋局	cǎo jì chéng qí jú	10
-草际曲江流	cǎo jì qǔ jiāng liú	10
+草际曲江流	cǎo jì qū jiāng liú	10
 草间商君陌	cǎo jiān shāng jūn mò	10
 草见蹋春心	cǎo jiàn tà chūn xīn	10
 操将金石固	cāo jiāng jīn shí gù	10
@@ -31888,7 +31888,7 @@ sort: by_weight
 常苦野火厄	cháng kǔ yě huǒ è	10
 常苦易销铄	cháng kǔ yì xiāo shuò	10
 常夸云月好	cháng kuā yún yuè hǎo	10
-猖狂曲江曲	chāng kuáng qǔ jiāng qǔ	10
+猖狂曲江曲	chāng kuáng qū jiāng qǔ	10
 猖狂已复来	chāng kuáng yǐ fù lái	10
 长来白鼻騧	cháng lái bái bí guā	10
 长来逢九日	cháng lái féng jiǔ rì	10
@@ -35157,7 +35157,7 @@ sort: by_weight
 城中美年少	chéng zhōng měi nián shào	10
 城中秦氏河	chéng zhōng qín shì hé	10
 城中轻薄子	chéng zhōng qīng bó zǐ	10
-城中曲江水	chéng zhōng qǔ jiāng shuǐ	10
+城中曲江水	chéng zhōng qū jiāng shuǐ	10
 城中山下别	chéng zhōng shān xià bié	10
 城中十二衢	chéng zhōng shí èr qú	10
 城中十万户	chéng zhōng shí wàn hù	10
@@ -35749,7 +35749,7 @@ sort: by_weight
 池上千尺柳	chí shàng qiān chǐ liǔ	10
 池上青莲宇	chí shàng qīng lián yǔ	10
 池上秋又来	chí shàng qiū yòu lái	10
-池上曲江流	chí shàng qǔ jiāng liú	10
+池上曲江流	chí shàng qū jiāng liú	10
 持觞劝侯嬴	chí shāng quàn hóu yíng	10
 池上日相待	chí shàng rì xiāng dài	10
 池上随风舟	chí shàng suí fēng zhōu	10
@@ -39297,7 +39297,7 @@ sort: by_weight
 春半南阳西	chūn bàn nán yáng xī	10
 春半年已除	chūn bàn nián yǐ chú	10
 春半平江雨	chūn bàn píng jiāng yǔ	10
-春傍曲江行	chūn bàng qǔ jiāng xíng	10
+春傍曲江行	chūn bàng qū jiāng xíng	10
 春被薄亦暖	chūn bèi báo yì nuǎn	10
 春杯浮竹叶	chūn bēi fú zhú yè	10
 春变烟波色	chūn biàn yān bō sè	10
@@ -39434,7 +39434,7 @@ sort: by_weight
 春到浣溪家	chūn dào huàn xī jiā	10
 春刀解若榴	chūn dāo jiě ruò liú	10
 春到清明好	chūn dào qīng míng hǎo	10
-春到曲江池	chūn dào qǔ jiāng chí	10
+春到曲江池	chūn dào qū jiāng chí	10
 春得水衡钱	chūn dé shuǐ héng qián	10
 春堤芳草积	chūn dī fāng cǎo jī	10
 春堤杨柳发	chūn dī yáng liǔ fā	10
@@ -42953,7 +42953,7 @@ sort: by_weight
 村边草市桥	cūn biān cǎo shì qiáo	10
 村边杏花白	cūn biān xìng huā bái	10
 寸步不往来	cùn bù bù wǎng lái	10
-寸步曲江头	cùn bù qǔ jiāng tóu	10
+寸步曲江头	cùn bù qū jiāng tóu	10
 寸步音尘隔	cùn bù yīn chén gé	10
 寸长堪缱绻	cùn cháng kān qiǎn quǎn	10
 存诚期有感	cún chéng qī yǒu gǎn	10
@@ -50336,7 +50336,7 @@ sort: by_weight
 独有秋涧声	dú yǒu qiū jiàn shēng	10
 独有秋江水	dú yǒu qiū jiāng shuǐ	10
 独有求珠客	dú yǒu qiú zhū kè	10
-独有曲江秋	dú yǒu qǔ jiāng qiū	10
+独有曲江秋	dú yǒu qū jiāng qiū	10
 独有人鬓毛	dú yǒu rén bìn máo	10
 独有汝南君	dú yǒu rǔ nán jūn	10
 独有三川路	dú yǒu sān chuān lù	10
@@ -51330,7 +51330,7 @@ sort: by_weight
 多士尽儒冠	duō shì jìn rú guān	10
 多士谅推今	duō shì liàng tuī jīn	10
 多士期标准	duō shì qī biāo zhǔn	10
-多是曲江池	duō shì qǔ jiāng chí	10
+多是曲江池	duō shì qū jiāng chí	10
 多士如珪璋	duō shì rú guī zhāng	10
 多士如星攒	duō shì rú xīng zǎn	10
 多士侍金闺	duō shì shì jīn guī	10
@@ -52571,7 +52571,7 @@ sort: by_weight
 二月频送客	èr yuè pín sòng kè	10
 二月青草深	èr yuè qīng cǎo shēn	10
 二月清江外	èr yuè qīng jiāng wài	10
-二月曲江头	èr yuè qǔ jiāng tóu	10
+二月曲江头	èr yuè qū jiāng tóu	10
 二月戎马息	èr yuè róng mǎ xī	10
 二月上林期	èr yuè shàng lín qī	10
 二月韶春半	èr yuè sháo chūn bàn	10
@@ -69838,7 +69838,7 @@ sort: by_weight
 还忆两心违	hái yì liǎng xīn wéi	10
 还一梦烟霄	hái yí mèng yān xiāo	10
 还以皮自煮	hái yǐ pí zì zhǔ	10
-还忆曲江春	hái yì qǔ jiāng chūn	10
+还忆曲江春	hái yì qū jiāng chūn	10
 还疑上汉津	hái yí shàng hàn jīn	10
 还疑上苑春	hái yí shàng yuàn chūn	10
 还依水光殿	hái yī shuǐ guāng diàn	10
@@ -71850,7 +71850,7 @@ sort: by_weight
 好在长淮水	hǎo zài cháng huái shuǐ	10
 浩哉迷所至	hào zāi mí suǒ zhì	10
 好在漆园吏	hǎo zài qī yuán lì	10
-好在曲江春	hǎo zài qǔ jiāng chūn	10
+好在曲江春	hǎo zài qū jiāng chūn	10
 好在阮元瑜	hǎo zài ruǎn yuán yú	10
 好在水中人	hǎo zài shuǐ zhōng rén	10
 好在王员外	hǎo zài wáng yuán wài	10
@@ -74200,7 +74200,7 @@ sort: by_weight
 荷衣且漫裁	hé yī qiě màn cái	10
 何异清凉山	hé yì qīng liáng shān	10
 何意秋风来	hé yì qiū fēng lái	10
-何异曲江池	hé yì qǔ jiāng chí	10
+何异曲江池	hé yì qū jiāng chí	10
 何意人之望	hé yì rén zhī wàng	10
 何以荣我门	hé yǐ róng wǒ mén	10
 褐衣入承明	hè yī rù chéng míng	10
@@ -100835,7 +100835,7 @@ sort: by_weight
 来访赤县仙	lái fǎng chì xiàn xiān	10
 来访蓬蒿门	lái fǎng péng hāo mén	10
 来访漆园人	lái fǎng qī yuán rén	10
-来访曲江滨	lái fǎng qǔ jiāng bīn	10
+来访曲江滨	lái fǎng qū jiāng bīn	10
 来访雁邱处	lái fǎng yàn qiū chù	10
 来访张隐君	lái fǎng zhāng yǐn jūn	10
 来访真人居	lái fǎng zhēn rén jū	10
@@ -107337,7 +107337,7 @@ sort: by_weight
 留跸望征尘	liú bì wàng zhēng chén	10
 柳边孤负月	liǔ biān gū fù yuè	10
 柳变金堤畔	liǔ biàn jīn dī pàn	10
-柳变曲江头	liǔ biàn qǔ jiāng tóu	10
+柳变曲江头	liǔ biàn qū jiāng tóu	10
 刘表虽遗恨	liú biǎo suī yí hèn	10
 刘表焉得取	liú biǎo yān dé qǔ	10
 留别龚处士	liú bié gōng chǔ shì	10
@@ -119411,7 +119411,7 @@ sort: by_weight
 年年妾独栖	nián nián qiè dú qī	10
 年年庆一回	nián nián qìng yì huí	10
 年年秋意绪	nián nián qiū yì xù	10
-年年曲江望	nián nián qǔ jiāng wàng	10
+年年曲江望	nián nián qū jiāng wàng	10
 年年任霜霰	nián nián rèn shuāng xiàn	10
 年年日自长	nián nián rì zì cháng	10
 年年入海行	nián nián rù hǎi xíng	10
@@ -122333,7 +122333,7 @@ sort: by_weight
 偏宜酒瓮香	piān yí jiǔ wèng xiāng	10
 偏宜留野客	piān yí liú yě kè	10
 偏宜绿绮琴	piān yí lǜ qǐ qín	10
-偏宜曲江上	piān yí qǔ jiāng shàng	10
+偏宜曲江上	piān yí qū jiāng shàng	10
 片议杀身轻	piàn yì shā shēn qīng	10
 偏宜上酒楼	piān yí shàng jiǔ lóu	10
 偏宜黍稷良	piān yí shǔ jì liáng	10
@@ -134625,19 +134625,19 @@ sort: by_weight
 去剪故园莱	qù jiǎn gù yuán lái	10
 曲槛小栏边	qǔ jiàn xiǎo lán biān	10
 取鉴在贤良	qǔ jiàn zài xián liáng	10
-曲江池上情	qǔ jiāng chí shàng qíng	10
-曲江池四畔	qǔ jiāng chí sì pàn	10
-曲江春意多	qǔ jiāng chūn yì duō	10
-曲江东北隅	qǔ jiāng dōng běi yú	10
-曲江水复结	qǔ jiāng shuǐ fù jié	10
-曲江亭晚望	qǔ jiāng tíng wǎn wàng	10
-曲江相近住	qǔ jiāng xiāng jìn zhù	10
-曲江新溜暖	qǔ jiāng xīn liū nuǎn	10
-曲江新岁后	qǔ jiāng xīn suì hòu	10
-曲江一会时	qǔ jiāng yí huì shí	10
-曲江忆元九	qǔ jiāng yì yuán jiǔ	10
-曲江有病客	qǔ jiāng yǒu bìng kè	10
-曲江湛不流	qǔ jiāng zhàn bù liú	10
+曲江池上情	qū jiāng chí shàng qíng	10
+曲江池四畔	qū jiāng chí sì pàn	10
+曲江春意多	qū jiāng chūn yì duō	10
+曲江东北隅	qū jiāng dōng běi yú	10
+曲江水复结	qū jiāng shuǐ fù jié	10
+曲江亭晚望	qū jiāng tíng wǎn wàng	10
+曲江相近住	qū jiāng xiāng jìn zhù	10
+曲江新溜暖	qū jiāng xīn liū nuǎn	10
+曲江新岁后	qū jiāng xīn suì hòu	10
+曲江一会时	qū jiāng yí huì shí	10
+曲江忆元九	qū jiāng yì yuán jiǔ	10
+曲江有病客	qū jiāng yǒu bìng kè	10
+曲江湛不流	qū jiāng zhàn bù liú	10
 趋阶手板齐	qū jiē shǒu bǎn qí	10
 曲尽长松声	qū jìn cháng sōng shēng	10
 曲尽河星稀	qū jìn hé xīng xī	10
@@ -139497,7 +139497,7 @@ sort: by_weight
 儒道两相妨	rú dào liǎng xiāng fáng	10
 如到南徐州	rú dào nán xú zhōu	10
 入道求真侣	rù dào qiú zhēn lǚ	10
-如到曲江头	rú dào qǔ jiāng tóu	10
+如到曲江头	rú dào qū jiāng tóu	10
 入道士馆诗	rù dào shì guǎn shī	10
 儒道虽异门	rú dào suī yì mén	10
 入道无来去	rù dào wú lái qù	10
@@ -158293,7 +158293,7 @@ sort: by_weight
 送醇父归蔡	sòng chún fù guī cài	10
 送春经野坞	sòng chūn jīng yě wù	10
 送春君何在	sòng chūn jūn hé zài	10
-送春曲江上	sòng chūn qǔ jiāng shàng	10
+送春曲江上	sòng chūn qū jiāng shàng	10
 送春曲三首	sòng chūn qǔ sān shǒu	10
 送春唯有酒	sòng chūn wéi yǒu jiǔ	10
 送此杯中物	sòng cǐ bēi zhōng wù	10
@@ -163330,7 +163330,7 @@ sort: by_weight
 啼狖抱山月	tí yòu bào shān yuè	10
 缇油泛行幔	tí yóu fàn xíng màn	10
 题舆何俊发	tí yú hé jùn fā	10
-题于曲江路	tí yú qǔ jiāng lù	10
+题于曲江路	tí yú qū jiāng lù	10
 体与心同舒	tǐ yǔ xīn tóng shū	10
 题舆佐一方	tí yú zuǒ yì fāng	10
 题元八溪居	tí yuán bā xī jū	10
@@ -183546,7 +183546,7 @@ sort: by_weight
 闲行觅戴逵	xián xíng mì dài kuí	10
 闲行旁村落	xián xíng páng cūn luò	10
 闲行去步妨	xián xíng qù bù fáng	10
-闲行曲江岸	xián xíng qǔ jiāng àn	10
+闲行曲江岸	xián xíng qū jiāng àn	10
 闲行绕作蹊	xián xíng rào zuò xī	10
 闲行人事绝	xián xíng rén shì jué	10
 闲行蹋草芽	xián xíng tà cǎo yá	10
@@ -189530,7 +189530,7 @@ sort: by_weight
 兴悼今如此	xīng dào jīn rú cǐ	10
 行道临孤壁	xíng dào lín gū bì	10
 幸到龙门下	xìng dào lóng mén xià	10
-行到曲江头	xíng dào qǔ jiāng tóu	10
+行到曲江头	xíng dào qū jiāng tóu	10
 行到水穷处	xíng dào shuǐ qióng chù	10
 行道异穷申	xíng dào yì qióng shēn	10
 行道众香焚	xíng dào zhòng xiāng fén	10
@@ -194198,7 +194198,7 @@ sort: by_weight
 沿洄千嶂间	yán huí qiān zhàng jiān	10
 沿洄且不定	yán huí qiě bú dìng	10
 艳回秦女目	yàn huí qín nǚ mù	10
-宴会曲江滨	yàn huì qǔ jiāng bīn	10
+宴会曲江滨	yàn huì qū jiāng bīn	10
 烟晦泉门闭	yān huì quán mén bì	10
 沿洄滩草色	yán huí tān cǎo sè	10
 沿洄无滞碍	yán huí wú zhì ài	10
@@ -215232,7 +215232,7 @@ sort: by_weight
 远自夏小正	yuǎn zì xià xiǎo zhèng	10
 愿子着朱鸢	yuàn zǐ zhe zhū yuān	10
 愿子致一斛	yuàn zǐ zhì yī hú	10
-远醉曲江花	yuǎn zuì qǔ jiāng huā	10
+远醉曲江花	yuǎn zuì qū jiāng huā	10
 愿作城上乌	yuàn zuò chéng shàng wū	10
 愿作枫林叶	yuàn zuò fēng lín yè	10
 愿作黑头公	yuàn zuò hēi tóu gōng	10
@@ -217113,7 +217113,7 @@ sort: by_weight
 芸芸观此归	yún yún guān cǐ guī	10
 氲氲腊酒香	yūn yūn là jiǔ xiāng	10
 沄沄逆素浪	yún yún nì sù làng	10
-沄沄曲江水	yún yún qǔ jiāng shuǐ	10
+沄沄曲江水	yún yún qū jiāng shuǐ	10
 沄沄深不测	yún yún shēn bú cè	10
 芸芸物争时	yún yún wù zhēng shí	10
 沄沄洲外田	yún yún zhōu wài tián	10
@@ -232660,7 +232660,7 @@ sort: by_weight
 独倚西风寥廓	dú yǐ xī fēng liáo kuò	10
 独阴崖结茅屋	dú yīn yá jié máo wū	10
 独幽怨而沉迷	dú yōu yuàn ér chén mí	10
-读张曲江集作	dú zhāng qǔ jiāng jí zuò	10
+读张曲江集作	dú zhāng qū jiāng jí zuò	10
 读诸葛武侯传	dú zhū gě wǔ hòu zhuàn	10
 独酌步屦深梅	dú zhuó bù jù shēn méi	10
 独自怎生得黑	dú zì zěn shēng de hēi	10
@@ -233214,7 +233214,7 @@ sort: by_weight
 更移舟向甚处	gèng yí zhōu xiàng shèn chù	10
 更有潺潺流水	gèng yǒu chán chán liú shuǐ	10
 更有多少凄凉	gèng yǒu duō shǎo qī liáng	10
-更有曲江胜地	gèng yǒu qǔ jiāng shèng dì	10
+更有曲江胜地	gèng yǒu qū jiāng shèng dì	10
 更於何处参玄	gèng yú hé chù cān xuán	10
 更欲留君久住	gèng yù liú jūn jiǔ zhù	10
 更知何处相寻	gèng zhī hé chù xiāng xún	10
@@ -235074,7 +235074,7 @@ sort: by_weight
 木平和尚真赞	mù píng hé shàng zhēn zàn	10
 沐青兰兮白芷	mù qīng lán xī bái zhǐ	10
 目琼琼兮情感	mù qióng qióng xī qíng gǎn	10
-暮秋独游曲江	mù qiū dú yóu qǔ jiāng	10
+暮秋独游曲江	mù qiū dú yóu qū jiāng	10
 暮秋山行节选	mù qiū shān xíng jié xuǎn	10
 慕为人劝事君	mù wéi rén quàn shì jūn	10
 目吴会于云间	mù wú huì yú yún jiān	10
@@ -235615,8 +235615,8 @@ sort: by_weight
 鸲掇千日为鸟	qú duō qiān rì wéi niǎo	10
 去官我岂曼容	qù guān wǒ qǐ màn róng	10
 屈贾谊于长沙	qū jiǎ yì yú cháng shā	10
-曲江感秋二首	qǔ jiāng gǎn qiū èr shǒu	10
-曲江忆李十一	qǔ jiāng yì lǐ shí yī	10
+曲江感秋二首	qū jiāng gǎn qiū èr shǒu	10
+曲江忆李十一	qū jiāng yì lǐ shí yī	10
 取酒虾蟆陵下	qǔ jiǔ há ma líng xià	10
 去年长恨舟晚	qù nián cháng hèn zhōu wǎn	10
 去年春似今年	qù nián chūn sì jīn nián	10
@@ -238814,7 +238814,7 @@ sort: by_weight
 皂盖却迎朝日	zào gài què yíng zhāo rì	10
 早寒江上有怀	zǎo hán jiāng shàng yǒu huái	10
 凿户牖以为室	záo hù yǒu yǐ wéi shì	10
-早秋曲江感怀	zǎo qiū qǔ jiāng gǎn huái	10
+早秋曲江感怀	zǎo qiū qū jiāng gǎn huái	10
 早是败荷衰柳	zǎo shì bài hé shuāi liǔ	10
 早送举人入试	zǎo sòng jǔ rén rù shì	10
 造天关闻天语	zào tiān guān wén tiān yǔ	10
@@ -241753,7 +241753,7 @@ sort: by_weight
 本事诗征异第五	běn shì shī zhēng yì dì wǔ	10
 本是馨香比君子	běn shì xīn xiāng bǐ jūn zǐ	10
 本是诸生守文墨	běn shì zhū shēng shǒu wén mò	10
-本寺门前曲江碧	běn sì mén qián qǔ jiāng bì	10
+本寺门前曲江碧	běn sì mén qián qū jiāng bì	10
 奔霆飞熛歼人子	bēn tíng fēi biāo jiān rén zǐ	10
 本为留侯慕赤松	běn wéi liú hòu mù chì sōng	10
 奔星乱下花场里	bēn xīng luàn xià huā chǎng lǐ	10
@@ -247691,7 +247691,7 @@ sort: by_weight
 艟艨巨舰直东指	chōng méng jù jiàn zhí dōng zhǐ	10
 崇明对马衣带水	chóng míng duì mǎ yī dài shuǐ	10
 冲泥蹋水就君来	chōng ní tà shuǐ jiù jūn lái	10
-冲泥蹋雨曲江头	chōng ní tà yǔ qǔ jiāng tóu	10
+冲泥蹋雨曲江头	chōng ní tà yǔ qū jiāng tóu	10
 重泉若有双鱼寄	chóng quán ruò yǒu shuāng yú jì	10
 虫全性命缘无毒	chóng quán xìng mìng yuán wú dú	10
 重泉一念一伤神	chóng quán yí niàn yì shāng shén	10
@@ -249001,7 +249001,7 @@ sort: by_weight
 春光几度晋阳关	chūn guāng jǐ dù jìn yáng guān	10
 春光懒困倚微风	chūn guāng lǎn kùn yǐ wēi fēng	10
 春光冉冉归何处	chūn guāng rǎn rǎn guī hé chù	10
-春光深处曲江西	chūn guāng shēn chù qǔ jiāng xī	10
+春光深处曲江西	chūn guāng shēn chù qū jiāng xī	10
 春光潭沱度千门	chūn guāng tán tuó dù qiān mén	10
 春光绣画秦川明	chūn guāng xiù huà qín chuān míng	10
 春光应不负今年	chūn guāng yīng bú fù jīn nián	10
@@ -249186,7 +249186,7 @@ sort: by_weight
 春日凝妆上翠楼	chūn rì níng zhuāng shàng cuì lóu	10
 春日偏能惹恨长	chūn rì piān néng rě hèn cháng	10
 春日平原荠菜花	chūn rì píng yuán jì cài huā	10
-春日潜行曲江曲	chūn rì qián xíng qǔ jiāng qǔ	10
+春日潜行曲江曲	chūn rì qián xíng qū jiāng qǔ	10
 春日融融池上暖	chūn rì róng róng chí shàng nuǎn	10
 春日虽迟不再中	chūn rì suī chí bú zài zhōng	10
 春日迢迢如线长	chūn rì tiáo tiáo rú xiàn cháng	10
@@ -253870,7 +253870,7 @@ sort: by_weight
 渡却人间多少人	dù què rén jiān duō shǎo rén	10
 度却醒时一夜愁	dù què xǐng shí yí yè chóu	10
 独绕回廊行复歇	dú rào huí láng xíng fù xiē	10
-独绕曲江行一匝	dú rào qǔ jiāng xíng yī zā	10
+独绕曲江行一匝	dú rào qū jiāng xíng yī zā	10
 独忍长饥把书卷	dú rěn cháng jī bǎ shū juàn	10
 独任朔方无限功	dú rèn shuò fāng wú xiàn gōng	10
 独任天机摧格律	dú rèn tiān jī cuī gé lǜ	10
@@ -253979,7 +253979,7 @@ sort: by_weight
 独笑依依临野水	dú xiào yī yī lín yě shuǐ	10
 独携天上小团月	dú xié tiān shàng xiǎo tuán yuè	10
 独醒从古笑灵均	dú xǐng cóng gǔ xiào líng jūn	10
-独行独语曲江头	dú xíng dú yǔ qǔ jiāng tóu	10
+独行独语曲江头	dú xíng dú yǔ qū jiāng tóu	10
 独行心绪愁无尽	dú xíng xīn xù chóu wú jìn	10
 独行窈窕浮云车	dú xíng yǎo tiǎo fú yún chē	10
 独行以死当虎命	dú xíng yǐ sǐ dàng hǔ mìng	10
@@ -255062,7 +255062,7 @@ sort: by_weight
 二月江南花满枝	èr yuè jiāng nán huā mǎn zhī	10
 二月兰皋绿未还	èr yuè lán gāo lǜ wèi huán	10
 二月六夜春水生	èr yuè liù yè chūn shuǐ shēng	10
-二月曲江连旧宅	èr yuè qǔ jiāng lián jiù zhái	10
+二月曲江连旧宅	èr yuè qū jiāng lián jiù zhái	10
 二月饶睡昏昏然	èr yuè ráo shuì hūn hūn rán	10
 二月三月花如霰	èr yuè sān yuè huā rú xiàn	10
 二月桑津期结伴	èr yuè sāng jīn qī jié bàn	10
@@ -256093,7 +256093,7 @@ sort: by_weight
 烽沉灶减静边亭	fēng chén zào jiǎn jìng biān tíng	10
 风尘之士深可亲	fēng chén zhī shì shēn kě qīn	10
 凤城初日照红楼	fèng chéng chū rì zhào hóng lóu	10
-凤城春报曲江头	fèng chéng chūn bào qǔ jiāng tóu	10
+凤城春报曲江头	fèng chéng chūn bào qū jiāng tóu	10
 凤城寒尽怕春宵	fèng chéng hán jìn pà chūn xiāo	10
 凤城何处有花枝	fèng chéng hé chù yǒu huā zhī	10
 凤城景色已含韶	fèng chéng jǐng sè yǐ hán sháo	10
@@ -260880,7 +260880,7 @@ sort: by_weight
 归来挂壁从高栖	guī lái guà bì cóng gāo qī	10
 归来挂衲高林下	guī lái guà nà gāo lín xià	10
 归来归来胡为斯	guī lái guī lái hú wéi sī	10
-归来还见曲江春	guī lái hái jiàn qǔ jiāng chūn	10
+归来还见曲江春	guī lái hái jiàn qū jiāng chūn	10
 归来豪健踞胡床	guī lái háo jiàn jù hú chuáng	10
 归来何以得卿卿	guī lái hé yǐ dé qīng qīng	10
 归来红叶满征衣	guī lái hóng yè mǎn zhēng yī	10
@@ -262608,7 +262608,7 @@ sort: by_weight
 何处少年吹玉笛	hé chù shào nián chuī yù dí	10
 何处拭目穷表里	hé chù shì mù qióng biǎo lǐ	10
 何处霜眉碧眼客	hé chù shuāng méi bì yǎn kè	10
-何处送春曲江曲	hé chù sòng chūn qǔ jiāng qǔ	10
+何处送春曲江曲	hé chù sòng chūn qū jiāng qǔ	10
 何处送客洛桥头	hé chù sòng kè luò qiáo tóu	10
 何处题衣远信回	hé chù tí yī yuǎn xìn huí	10
 何处天涯是乡国	hé chù tiān yá shì xiāng guó	10
@@ -263123,7 +263123,7 @@ sort: by_weight
 何事纷纷客此身	hé shì fēn fēn kè cǐ shēn	10
 何时各得自由去	hé shí gè dé zì yóu qù	10
 何时更得到京华	hé shí gèng dé dào jīng huá	10
-何时更得曲江游	hé shí gèng děi qǔ jiāng yóu	10
+何时更得曲江游	hé shí gèng děi qū jiāng yóu	10
 何时共到天台里	hé shí gòng dào tiān tái lǐ	10
 何时共泛春溪月	hé shí gòng fàn chūn xī yuè	10
 何时共乐升平事	hé shí gòng lè shēng píng shì	10
@@ -281046,7 +281046,7 @@ sort: by_weight
 梦觉真同鹿覆蕉	mèng jué zhēn tóng lù fù jiāo	10
 梦君频问向南行	mèng jūn pín wèn xiàng nán xíng	10
 蒙君数饮松醪春	méng jūn shù yǐn sōng láo chūn	10
-梦君同绕曲江头	mèng jūn tóng rào qǔ jiāng tóu	10
+梦君同绕曲江头	mèng jūn tóng rào qū jiāng tóu	10
 梦来何处更为云	mèng lái hé chù gēng wéi yún	10
 梦阑半枕听飘瓦	mèng lán bàn zhěn tīng piāo wǎ	10
 梦阑尘里功名晚	mèng lán chén lǐ gōng míng wǎn	10
@@ -289894,23 +289894,23 @@ sort: by_weight
 曲几团蒲听煮汤	qǔ jǐ tuán pú tīng zhǔ tāng	10
 去家百里不得归	qù jiā bǎi lǐ bù dé guī	10
 曲槛回轩深且邃	qǔ jiàn huí xuān shēn qiě suì	10
-曲江岸北凭栏干	qǔ jiāng àn běi píng lán gān	10
+曲江岸北凭栏干	qū jiāng àn běi píng lán gān	10
 取将白金为鼎器	qǔ jiāng bái jīn wéi dǐng qì	10
-曲江北海今何处	qǔ jiāng běi hǎi jīn hé chù	10
-曲江池畔时时到	qǔ jiāng chí pàn shí shí dào	10
-曲江池畔杏园边	qǔ jiāng chí pàn xìng yuán biān	10
-曲江船舫月灯球	qǔ jiāng chuán fǎng yuè dēng qiú	10
-曲江翠幕排银榜	qǔ jiāng cuì mù pái yín bǎng	10
-曲江柳条渐无力	qǔ jiāng liǔ tiáo jiàn wú lì	10
-曲江满园不可到	qǔ jiāng mǎn yuán bù kě dào	10
+曲江北海今何处	qū jiāng běi hǎi jīn hé chù	10
+曲江池畔时时到	qū jiāng chí pàn shí shí dào	10
+曲江池畔杏园边	qū jiāng chí pàn xìng yuán biān	10
+曲江船舫月灯球	qū jiāng chuán fǎng yuè dēng qiú	10
+曲江翠幕排银榜	qū jiāng cuì mù pái yín bǎng	10
+曲江柳条渐无力	qū jiāng liǔ tiáo jiàn wú lì	10
+曲江满园不可到	qū jiāng mǎn yuán bù kě dào	10
 渠江明净峡逶迤	qú jiāng míng jìng xiá wēi yí	10
-曲江碾草钿车行	qǔ jiāng niǎn cǎo diàn chē háng	10
-曲江僧向松江见	qǔ jiāng sēng xiàng sōng jiāng jiàn	10
-曲江丝柳变烟条	qǔ jiāng sī liǔ biàn yān tiáo	10
-曲江亭畔碧婆娑	qǔ jiāng tíng pàn bì pó suō	10
-曲江西岸杏园东	qǔ jiāng xī àn xìng yuán dōng	10
-曲江西岸又春风	qǔ jiāng xī àn yòu chūn fēng	10
-曲江萧条秋气高	qǔ jiāng xiāo tiáo qiū qì gāo	10
+曲江碾草钿车行	qū jiāng niǎn cǎo diàn chē háng	10
+曲江僧向松江见	qū jiāng sēng xiàng sōng jiāng jiàn	10
+曲江丝柳变烟条	qū jiāng sī liǔ biàn yān tiáo	10
+曲江亭畔碧婆娑	qū jiāng tíng pàn bì pó suō	10
+曲江西岸杏园东	qū jiāng xī àn xìng yuán dōng	10
+曲江西岸又春风	qū jiāng xī àn yòu chūn fēng	10
+曲江萧条秋气高	qū jiāng xiāo tiáo qiū qì gāo	10
 驱尽豺狼宇宙闲	qū jìn chái láng yǔ zhòu xián	10
 曲尽欢终夜将半	qǔ jìn huān zhōng yè jiāng bàn	10
 曲尽连敲三四下	qū jìn lián qiāo sān sì xià	10
@@ -290160,7 +290160,7 @@ sort: by_weight
 瞿塘石城草萧瑟	qú táng shí chéng cǎo xiāo sè	10
 瞿塘五月谁敢过	qú táng wǔ yuè shuí gǎn guò	10
 瞿塘峡口冷烟低	qú táng xiá kǒu lěng yān dī	10
-瞿唐峡口曲江头	qú táng xiá kǒu qǔ jiāng tóu	10
+瞿唐峡口曲江头	qú táng xiá kǒu qū jiāng tóu	10
 瞿唐峡口水烟低	qú táng xiá kǒu shuǐ yān dī	10
 去天尺五君家别	qù tiān chǐ wǔ jūn jiā bié	10
 去天尺五张公子	qù tiān chǐ wǔ zhāng gōng zǐ	10
@@ -298247,7 +298247,7 @@ sort: by_weight
 数仞丘墙不见山	shù rèn qiū qiáng bú jiàn shān	10
 蜀人生疏不下箸	shǔ rén shēng shū bú xià zhù	10
 蜀人十日画一水	shǔ rén shí rì huà yì shuǐ	10
-数人同傍曲江头	shù rén tóng bàng qǔ jiāng tóu	10
+数人同傍曲江头	shù rén tóng bàng qū jiāng tóu	10
 蜀人文赋楚人辞	shǔ rén wén fù chǔ rén cí	10
 蜀人闻之皆起立	shǔ rén wén zhī jiē qǐ lì	10
 蜀人衣食常苦艰	shǔ rén yī shí cháng kǔ jiān	10
@@ -311753,7 +311753,7 @@ sort: by_weight
 晓来泉上东风急	xiǎo lái quán shàng dōng fēng jí	10
 晓来宿雨鸣孤枕	xiǎo lái sù yǔ míng gū zhěn	10
 晓来庭院半残红	xiǎo lái tíng yuàn bàn cán hóng	10
-小来同在曲江头	xiǎo lái tóng zài qǔ jiāng tóu	10
+小来同在曲江头	xiǎo lái tóng zài qū jiāng tóu	10
 小来托身攀贵游	xiǎo lái tuō shēn pān guì yóu	10
 晓来唯欠骊山雨	xiǎo lái wéi qiàn lí shān yǔ	10
 小阑干外寂无声	xiǎo lán gān wài jì wú shēng	10
@@ -313098,7 +313098,7 @@ sort: by_weight
 星河欲转千帆舞	xīng hé yù zhuǎn qiān fān wǔ	10
 醒后纷纷如宿草	xǐng hòu fēn fēn rú sù cǎo	10
 醒后却书书不得	xǐng hòu què shū shū bù dé	10
-杏花春尽曲江闲	xìng huā chūn jìn qǔ jiāng xián	10
+杏花春尽曲江闲	xìng huā chūn jìn qū jiāng xián	10
 杏花飞帘散馀春	xìng huā fēi lián sàn yú chūn	10
 杏花寒食的同行	xìng huā hán shí de tóng háng	10
 杏花结子春深后	xìng huā jié zǐ chūn shēn hòu	10
@@ -315576,7 +315576,7 @@ sort: by_weight
 遥飞一醆贺江山	yáo fēi yī zhǎn hè jiāng shān	10
 要分清暑一壶冰	yào fēn qīng shǔ yì hú bīng	10
 摇风荡日曲河边	yáo fēng dàng rì qǔ hé biān	10
-摇风荡日曲江边	yáo fēng dàng rì qǔ jiāng biān	10
+摇风荡日曲江边	yáo fēng dàng rì qū jiāng biān	10
 摇风细柳萦驰道	yáo fēng xì liǔ yíng chí dào	10
 摇风杂佩耿华烛	yáo fēng zá pèi gěng huá zhú	10
 腰腹空大何能为	yāo fù kōng dà hé néng wèi	10
@@ -321806,7 +321806,7 @@ sort: by_weight
 玉钩栏下香案前	yù gōu lán xià xiāng àn qián	10
 玉钩栏下香阶畔	yù gōu lán xià xiāng jiē pàn	10
 玉钩帘下影沉沉	yù gōu lián xià yǐng chén chén	10
-御沟桥畔曲江亭	yù gōu qiáo pàn qǔ jiāng tíng	10
+御沟桥畔曲江亭	yù gōu qiáo pàn qū jiāng tíng	10
 御沟泉合如环素	yù gōu quán hé rú huán sù	10
 玉钩素手两纤纤	yù gōu sù shǒu liǎng xiān xiān	10
 玉钩斜路近迷楼	yù gōu xié lù jìn mí lóu	10
@@ -323572,7 +323572,7 @@ sort: by_weight
 远空霞破露月轮	yuǎn kōng xiá pò lù yuè lún	10
 远愧尚方曾赐履	yuǎn kuì shàng fāng céng cì lǚ	10
 远愧知几穆生醴	yuǎn kuì zhī jǐ mù shēng lǐ	10
-远来莫恨曲江张	yuǎn lái mò hèn qǔ jiāng zhāng	10
+远来莫恨曲江张	yuǎn lái mò hèn qū jiāng zhāng	10
 远来书信隔年闻	yuǎn lái shū xìn gé nián wén	10
 远来无物可相赠	yuǎn lái wú wù kě xiāng zèng	10
 远来醉侠匆匆去	yuǎn lái zuì xiá cōng cōng qù	10
@@ -330851,7 +330851,7 @@ sort: by_weight
 嘴尖皮厚腹中空	zuǐ jiān pí hòu fù zhōng kōng	10
 醉脚踏倒青天低	zuì jiǎo tà dào qīng tiān dī	10
 最近东头是白家	zuì jìn dōng tóu shì bái jiā	10
-醉看还与曲江同	zuì kàn hái yǔ qǔ jiāng tóng	10
+醉看还与曲江同	zuì kàn hái yǔ qū jiāng tóng	10
 醉看梅雪清香过	zuì kàn méi xuě qīng xiāng guò	10
 醉看万物汹崩奔	zuì kàn wàn wù xiōng bēng bēn	10
 醉客满船歌白苎	zuì kè mǎn chuán gē bái zhù	10
@@ -332496,7 +332496,7 @@ sort: by_weight
 厉风济则众窍为虚	lì fēng jì zé zhòng qiào wéi xū	10
 栗林虞人以吾为戮	lì lín yú rén yǐ wú wéi lù	10
 吏能不如赵张三王	lì néng bù rú zhào zhāng sān wáng	10
-立秋日曲江忆元九	lì qiū rì qǔ jiāng yì yuán jiǔ	10
+立秋日曲江忆元九	lì qiū rì qū jiāng yì yuán jiǔ	10
 犁然有当于人之心	lí rán yǒu dāng yú rén zhī xīn	10
 李少府与杨九再来	lǐ shào fǔ yǔ yáng jiǔ zài lái	10
 李司徒愿罢镇闲居	lǐ sī tú yuàn bà zhèn xián jū	10
@@ -332749,7 +332749,7 @@ sort: by_weight
 去而来不知其所止	qù ér lái bù zhī qí suǒ zhǐ	10
 去妇词一作顾况诗	qù fù cí yī zuò gù kuàng shī	10
 区虎豹犀象而远之	qū hǔ bào xī xiàng ér yuǎn zhī	10
-曲江醉后赠诸亲故	qǔ jiāng zuì hòu zèng zhū qīn gù	10
+曲江醉后赠诸亲故	qū jiāng zuì hòu zèng zhū qīn gù	10
 去就取与知能六者	qù jiù qǔ yǔ zhī néng liù zhě	10
 去汝躬矜与汝容知	qù rǔ gōng jīn yǔ rǔ róng zhī	10
 去之岐山之下居焉	qù zhī qí shān zhī xià jū yān	10
