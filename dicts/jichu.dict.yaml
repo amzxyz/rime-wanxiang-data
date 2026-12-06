@@ -127167,6 +127167,7 @@ sort: by_weight
 特装	tè zhuāng	900
 特准	tè zhǔn	35
 特作	tè zuò	13
+忒长	tēi cháng	6
 忒大	tēi dà	44
 忒多	tēi duō	47
 忒高	tēi gāo	13
@@ -127178,7 +127179,6 @@ sort: by_weight
 忒热	tēi rè	3
 忒少	tēi shǎo	9
 忒小	tēi xiǎo	6
-忒长	tēi zhǎng	6
 疼啊	téng a	73
 疼爱	téng ài	1382
 藤本	téng běn	553
@@ -630474,6 +630474,7 @@ sort: by_weight
 特自恋	tè zì liàn	52
 特自然	tè zì rán	626
 忒差了	tēi chà le	504
+忒长了	tēi cháng le	297
 忒大了	tēi dà le	53
 忒多了	tēi duō le	25
 忒恶心	tēi ě xīn	80
@@ -630487,7 +630488,7 @@ sort: by_weight
 忒可爱	tēi kě ài	369
 忒快了	tēi kuài le	500
 忒冷了	tēi lěng le	284
-忒麻烦	tēi má fán	346
+忒麻烦	tēi má fan	346
 忒慢了	tēi màn le	472
 忒美了	tēi měi le	266
 忒难看	tēi nán kàn	297
@@ -630496,12 +630497,11 @@ sort: by_weight
 忒强了	tēi qiáng le	6
 忒少了	tēi shǎo le	429
 忒甜了	tēi tián le	396
-忒喜欢	tēi xǐ huān	356
+忒喜欢	tēi xǐ huan	356
 忒吓人	tēi xià rén	338
 忒小了	tēi xiǎo le	6
 忒有才	tēi yǒu cái	306
 忒早了	tēi zǎo le	288
-忒长了	tēi zhǎng le	297
 疼爱你	téng ài nǐ	35
 疼爱我	téng ài wǒ	756
 熥包子	tēng bāo zi	52
@@ -772145,6 +772145,7 @@ sort: by_weight
 这也是	zhè yě shì	102731
 这也算	zhè yě suàn	1278
 这也太	zhè yě tài	977
+这也忒	zhè yě tēi	531
 这也行	zhè yě xíng	122
 这也许	zhè yě xǔ	2650
 这也要	zhè yě yào	323
@@ -772501,7 +772502,6 @@ sort: by_weight
 这座岛	zhè zuò dǎo	747
 这座山	zhè zuò shān	976
 这作者	zhè zuò zhě	626
-这也忒	zhèi yě tēi	531
 真爱啊	zhēn ài a	792
 真爱吧	zhēn ài ba	572
 真爱才	zhēn ài cái	500
