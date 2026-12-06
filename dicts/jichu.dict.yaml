@@ -65786,7 +65786,7 @@ sort: by_weight
 景幕	jǐng mù	53
 精萘	jīng nài	130
 京南	jīng nán	1238
-靖难	jìng nán	1176
+靖难	jìng nàn	1176
 荆南	jīng nán	1114
 精囊	jīng náng	63
 境内	jìng nèi	12664
@@ -127144,7 +127144,6 @@ sort: by_weight
 特装	tè zhuāng	900
 特准	tè zhǔn	35
 特作	tè zuò	13
-忒长	tēi cháng	6
 忒大	tēi dà	44
 忒多	tēi duō	47
 忒高	tēi gāo	13
@@ -127156,6 +127155,7 @@ sort: by_weight
 忒热	tēi rè	3
 忒少	tēi shǎo	9
 忒小	tēi xiǎo	6
+忒长	tēi zhǎng	6
 疼啊	téng a	73
 疼爱	téng ài	1382
 藤本	téng běn	553
@@ -374896,6 +374896,7 @@ sort: by_weight
 欢迎您	huān yíng nín	663
 欢迎牌	huān yíng pái	6
 换硬盘	huàn yìng pán	702
+幻影纱	huàn yǐng shā	21
 欢迎时	huān yíng shí	454
 欢迎他	huān yíng tā	896
 换影厅	huàn yǐng tīng	36
@@ -418129,6 +418130,7 @@ sort: by_weight
 金钢桥	jīn gāng qiáo	382
 金刚拳	jīn gāng quán	441
 金刚砂	jīn gāng shā	57
+金刚纱	jīn gāng shā	42
 金刚山	jīn gāng shān	22
 金刚神	jīn gāng shén	576
 金刚石	jīn gāng shí	1086
@@ -452927,8 +452929,8 @@ sort: by_weight
 乐陶陶	lè táo táo	327
 乐淘网	lè táo wǎng	28
 勒特河	lè tè hé	189
+勒忒河	lè tè hé	110
 勒特湖	lè tè hú	153
-勒忒河	lè tēi hé	110
 勒滕河	lè téng hé	50
 了疼了	le téng le	436
 了提了	le tí le	454
@@ -498881,6 +498883,7 @@ sort: by_weight
 能寄到	néng jì dào	428
 能几度	néng jǐ dù	230
 能激发	néng jī fā	967
+能及格	néng jí gé	92
 能寄回	néng jì huí	374
 能激活	néng jī huó	860
 能积累	néng jī lěi	846
@@ -630258,6 +630261,7 @@ sort: by_weight
 特意让	tè yì ràng	163
 特异性	tè yì xìng	2628
 特异型	tè yì xíng	266
+忒伊亚	tè yī yà	85
 特一营	tè yì yíng	328
 特异元	tè yì yuán	153
 特异质	tè yì zhì	230
@@ -630334,7 +630338,6 @@ sort: by_weight
 特自恋	tè zì liàn	52
 特自然	tè zì rán	626
 忒差了	tēi chà le	504
-忒长了	tēi cháng le	297
 忒大了	tēi dà le	53
 忒多了	tēi duō le	25
 忒恶心	tēi ě xīn	80
@@ -630348,7 +630351,7 @@ sort: by_weight
 忒可爱	tēi kě ài	369
 忒快了	tēi kuài le	500
 忒冷了	tēi lěng le	284
-忒麻烦	tēi má fan	346
+忒麻烦	tēi má fán	346
 忒慢了	tēi màn le	472
 忒美了	tēi měi le	266
 忒难看	tēi nán kàn	297
@@ -630357,12 +630360,12 @@ sort: by_weight
 忒强了	tēi qiáng le	6
 忒少了	tēi shǎo le	429
 忒甜了	tēi tián le	396
-忒喜欢	tēi xǐ huan	356
+忒喜欢	tēi xǐ huān	356
 忒吓人	tēi xià rén	338
 忒小了	tēi xiǎo le	6
-忒伊亚	tēi yī yà	85
 忒有才	tēi yǒu cái	306
 忒早了	tēi zǎo le	288
+忒长了	tēi zhǎng le	297
 疼爱你	téng ài nǐ	35
 疼爱我	téng ài wǒ	756
 熥包子	tēng bāo zi	52
@@ -644478,7 +644481,7 @@ sort: by_weight
 托特河	tuō tè hé	153
 托特兰	tuō tè lán	266
 托特里	tuō tè lǐ	382
-托忒文	tuō tēi wén	351
+托忒文	tuō tè wén	351
 妥帖了	tuǒ tiē le	369
 脱桶机	tuō tǒng jī	45
 拖头车	tuō tóu chē	252
@@ -738745,6 +738748,7 @@ sort: by_weight
 银江路	yín jiāng lù	194
 阴角处	yīn jiǎo chù	238
 银胶菊	yín jiāo jú	342
+引脚区	yǐn jiǎo qū	53
 阴角条	yīn jiǎo tiáo	69
 引脚图	yǐn jiǎo tú	234
 音教系	yīn jiào xì	364
@@ -771968,7 +771972,6 @@ sort: by_weight
 这也是	zhè yě shì	102731
 这也算	zhè yě suàn	1278
 这也太	zhè yě tài	977
-这也忒	zhè yě tēi	531
 这也行	zhè yě xíng	122
 这也许	zhè yě xǔ	2650
 这也要	zhè yě yào	323
@@ -772325,6 +772328,7 @@ sort: by_weight
 这座岛	zhè zuò dǎo	747
 这座山	zhè zuò shān	976
 这作者	zhè zuò zhě	626
+这也忒	zhèi yě tēi	531
 真爱啊	zhēn ài a	792
 真爱吧	zhēn ài ba	572
 真爱才	zhēn ài cái	500
@@ -773303,6 +773307,7 @@ sort: by_weight
 真狡猾	zhēn jiǎo huá	382
 真娇气	zhēn jiāo qì	297
 真矫情	zhēn jiáo qing	500
+针脚区	zhēn jiǎo qū	57
 真叫人	zhēn jiào rén	157
 针脚数	zhēn jiǎo shù	346
 真胶体	zhēn jiāo tǐ	4
@@ -803992,7 +803997,7 @@ sort: by_weight
 阿索斯山	ā suǒ sī shān	531
 阿塔卡马	ā tǎ kǎ mǎ	35
 阿塔兰塔	ā tǎ lán tǎ	270
-阿塔兰忒	ā tǎ lán tēi	6
+阿塔兰忒	ā tǎ lán tè	6
 阿糖胞苷	ā táng bāo gān	50
 阿特拉托	ā tè lā tuō	52
 阿特兰大	ā tè lán dà	522
@@ -928037,6 +928042,8 @@ sort: by_weight
 父母在家	fù mǔ zài jiā	698
 父母早逝	fù mǔ zǎo shì	536
 父母长辈	fù mǔ zhǎng bèi	251
+父母之爱	fù mǔ zhī ài	40
+父母挚爱	fù mǔ zhì ài	20
 父母之邦	fù mǔ zhī bāng	41
 父母支持	fù mǔ zhī chí	621
 父母知道	fù mǔ zhī dào	891
@@ -931251,7 +931258,7 @@ sort: by_weight
 概括综述	gài kuò zōng shù	45
 盖拉尔多	gài lā ěr duō	144
 盖拉克斯	gài lā kè sī	220
-该拉忒亚	gāi lā tēi yà	130
+该拉忒亚	gāi lā tè yà	130
 盖莱尔特	gài lái ěr tè	130
 改来改去	gǎi lái gǎi qù	502
 该来例假	gāi lái lì jià	238
@@ -1024444,11 +1024451,11 @@ sort: by_weight
 经南二路	jīng nán èr lù	50
 经南三路	jīng nán sān lù	144
 经南五路	jīng nán wǔ lù	153
-靖难遗孤	jìng nán yí gū	45
+靖难遗孤	jìng nàn yí gū	45
 京南一品	jīng nán yī pǐn	117
-靖难之变	jìng nán zhī biàn	454
-靖难之役	jìng nán zhī yì	264
-靖难之战	jìng nán zhī zhàn	6
+靖难之变	jìng nàn zhī biàn	454
+靖难之役	jìng nàn zhī yì	264
+靖难之战	jìng nàn zhī zhàn	6
 精囊结核	jīng náng jié hé	153
 精囊结石	jīng náng jié shí	76
 精囊梅毒	jīng náng méi dú	45
@@ -1066750,7 +1066757,7 @@ sort: by_weight
 留军壁邺	liú jūn bì yè	50
 六君生发	liù jūn shēng fà	45
 六颗宝石	liù kē bǎo shí	302
-琉科忒亚	liú kē tēi yà	194
+琉科忒亚	liú kē tè yà	194
 六颗子弹	liù kē zǐ dàn	212
 流控设备	liú kòng shè bèi	76
 流空信号	liú kōng xìn hào	130
@@ -1215170,7 +1215177,7 @@ sort: by_weight
 讨要说法	tǎo yào shuō fǎ	702
 陶窑遗址	táo yáo yí zhǐ	180
 陶冶情操	táo yě qíng cāo	597
-逃也似的	táo yě sì de	666
+逃也似的	táo yě shì de	666
 逃也似地	táo yě sì dì	396
 陶冶性灵	táo yě xìng líng	6
 陶冶性情	táo yě xìng qíng	53
@@ -1403865,7 +1403872,7 @@ sort: by_weight
 阿尔泰语系	ā ěr tài yǔ xì	10
 阿法骨化醇	ā fǎ gǔ huà chún	10
 阿飞和巴弟	ā fēi hé bā dì	10
-阿佛洛狄忒	ā fó luò dí tēi	10
+阿佛洛狄忒	ā fó luò dí tè	10
 阿格二氏法	ā gé èr shì fǎ	10
 阿格兰德法	ā gé lán dé fǎ	10
 啊还有后续	a hái yǒu hòu xù	10
@@ -1442142,9 +1442149,9 @@ sort: by_weight
 拉斯维加斯	lā sī wéi jiā sī	10
 邋遢的外表	lā ta de wài biǎo	10
 腊塔纳基里	là tǎ nà jī lǐ	10
+拉忒兰条约	lā tè lán tiáo yuē	10
 拉特兰条约	lā tè lán tiáo yuē	10
 拉特朗条约	lā tè lǎng tiáo yuē	10
-拉忒兰条约	lā tēi lán tiáo yuē	10
 拉廷格定理	lā tíng gé dìng lǐ	10
 腊味煲仔饭	là wèi bāo zǎi fàn	10
 拉西地平片	lā xī dì píng piàn	10
@@ -1452715,7 +1452722,7 @@ sort: by_weight
 七剑下天山	qī jiàn xià tiān shān	10
 期间限定店	qī jiān xiàn dìng diàn	10
 綦江博物馆	qí jiāng bó wù guǎn	10
-七将攻忒拜	qī jiāng gōng tēi bài	10
+七将攻忒拜	qī jiāng gōng tè bài	10
 其解决方案	qí jiě jué fāng àn	10
 七劫斩龙决	qī jié zhǎn lóng jué	10
 旗津天后宫	qí jīn tiān hòu gōng	10
@@ -1453030,7 +1453037,7 @@ sort: by_weight
 七星山黑塔	qī xīng shān hēi tǎ	10
 七星螳螂拳	qī xīng táng láng quán	10
 七星岩牌坊	qī xīng yán pái fāng	10
-七雄攻忒拜	qī xióng gōng tēi bài	10
+七雄攻忒拜	qī xióng gōng tè bài	10
 骑熊猫登月	qí xióng māo dēng yuè	10
 其续航能力	qí xù háng néng lì	10
 齐宣王问曰	qí xuān wáng wèn yuē	10
@@ -1465486,11 +1465493,11 @@ sort: by_weight
 四太梁安琪	sì tài liáng ān qí	10
 丝炭化基质	sī tàn huà jī zhì	10
 斯特藩常量	sī tè fān cháng liàng	12
+斯忒藩常数	sī tè fān cháng shù	10
+斯忒藩定律	sī tè fān dìng lǜ	10
 斯特莱默岛	sī tè lái mò dǎo	10
 斯特歇斯岛	sī tè xiē sī dǎo	10
 思特雅大学	sī tè yǎ dà xué	10
-斯忒藩常数	sī tēi fān cháng shù	10
-斯忒藩定律	sī tēi fān dìng lǜ	10
 四体康且直	sì tǐ kāng qiě zhí	10
 斯廷罗德幂	sī tíng luó dé mì	10
 斯通波利岛	sī tōng bō lì dǎo	10
@@ -1467212,6 +1467219,7 @@ sort: by_weight
 特定的情境	tè dìng de qíng jìng	10
 特定物之债	tè dìng wù zhī zhài	10
 特定域语言	tè dìng yù yǔ yán	10
+忒耳西科瑞	tè ěr xī kē ruì	10
 特发性房颤	tè fā xìng fáng chàn	10
 特发性痛风	tè fā xìng tòng fēng	10
 特非那丁片	tè fēi nà dīng piàn	10
@@ -1467231,6 +1467239,7 @@ sort: by_weight
 特朗普主义	tè lǎng pǔ zhǔ yì	10
 特勒尔效应	tè lè ěr xiào yìng	10
 特勒方程式	tè lè fāng chéng shì	10
+忒勒玛科斯	tè lè mǎ kē sī	10
 特利加压素	tè lì jiā yā sù	10
 特立尼达岛	tè lì ní dá dǎo	10
 特林达迪岛	tè lín dá dí dǎo	10
@@ -1467239,6 +1467248,7 @@ sort: by_weight
 特尼里弗岛	tè ní lǐ fú dǎo	10
 特勤机甲队	tè qín jī jiǎ duì	10
 特瑞堡集团	tè ruì bǎo jí tuán	10
+忒瑞西阿斯	tè ruì xī ā sī	10
 特色的美食	tè sè de měi shí	10
 特色和优势	tè sè hé yōu shì	10
 特色与优良	tè sè yǔ yōu liáng	10
@@ -1467271,6 +1467281,7 @@ sort: by_weight
 特性的指数	tè xìng de zhǐ shù	10
 特性和优势	tè xìng hé yōu shì	10
 特型驱逐舰	tè xíng qū zhú jiàn	10
+忒修斯之船	tè xiū sī zhī chuán	10
 特许权折让	tè xǔ quán zhé ràng	10
 特巡警支队	tè xún jǐng zhī duì	10
 特邀监察员	tè yāo jiān chá yuán	10
@@ -1467300,10 +1467311,6 @@ sort: by_weight
 特种兵纵队	tè zhǒng bīng zòng duì	10
 特种动力酌	tè zhǒng dòng lì zhuó	10
 特种任务营	tè zhǒng rèn wù yíng	10
-忒耳西科瑞	tēi ěr xī kē ruì	10
-忒勒玛科斯	tēi lè mǎ kē sī	10
-忒瑞西阿斯	tēi ruì xī ā sī	10
-忒修斯之船	tēi xiū sī zhī chuán	10
 腾冲黑河线	téng chōng hēi hé xiàn	10
 腾飞的翅膀	téng fēi de chì bǎng	10
 腾飞的巨龙	téng fēi de jù lóng	10
@@ -1501657,7 +1501664,7 @@ sort: by_weight
 德罗斯特效应	dé luó sī tè xiào yìng	10
 德摩尔根定律	dé mó ěr gēn dìng lǜ	10
 德摩根恒等式	dé mó gēn héng děng shì	10
-得墨忒耳定律	dé mò tēi ěr dìng lǜ	10
+得墨忒耳定律	dé mò tè ěr dìng lǜ	10
 德勤关黄陈方	dé qín guān huáng chén fāng	10
 德曲妥珠单抗	dé qǔ tuǒ zhū dān kàng	10
 德上高速公路	dé shàng gāo sù gōng lù	10
@@ -1516668,9 +1516675,9 @@ sort: by_weight
 乐天玛特超市	lè tiān mǎ tè chāo shì	10
 乐天株式会社	lè tiān zhū shì huì shè	10
 乐喜金星集团	lè xǐ jīn xīng jí tuán	10
+勒下忒列原理	lè xià tè liè yuán lǐ	10
 勒夏特列原理	lè xià tè liè yuán lǐ	10
 勒夏特谢原理	lè xià tè xiè yuán lǐ	10
-勒下忒列原理	lè xià tēi liè yuán lǐ	10
 勒谢科格尔山	lè xiè kē gé ěr shān	10
 乐雅高速公路	lè yǎ gāo sù gōng lù	10
 乐宜高速公路	lè yí gāo sù gōng lù	10
@@ -1518379,8 +1518386,8 @@ sort: by_weight
 驴头不对马嘴	lǘ tóu bú duì mǎ zuǐ	10
 绿湾包装工队	lǜ wān bāo zhuāng gōng duì	10
 吕文斯基丑闻	lǚ wén sī jī chǒu wén	10
-吕西斯特拉忒	lǚ xī sī tè lā tēi	10
-吕西斯忒拉忒	lǚ xī sī tēi lā tēi	10
+吕西斯忒拉忒	lǚ xī sī tè lā tè	10
+吕西斯特拉忒	lǚ xī sī tè lā tè	10
 履行保供天职	lǚ xíng bǎo gōng tiān zhí	10
 履行党员义务	lǚ xíng dǎng yuán yì wù	10
 履行法定义务	lǚ xíng fǎ dìng yì wù	10
@@ -1529359,6 +1529366,7 @@ sort: by_weight
 掏心窝子的话	tāo xīn wō zi de huà	10
 逃债追踪服务	táo zhài zhuī zōng fú wù	10
 陶喆音乐专辑	táo zhé yīn yuè zhuān jí	10
+忒奥克里托斯	tè ào kè lǐ tuō sī	10
 特巴科技集团	tè bā kē jì jí tuán	10
 特比萘芬搽剂	tè bǐ nài fēn chá jì	10
 特比萘芬凝胶	tè bǐ nài fēn níng jiāo	10
@@ -1529385,6 +1529393,8 @@ sort: by_weight
 特储物资管理	tè chǔ wù zī guǎn lǐ	10
 特大刑事案件	tè dà xíng shì àn jiàn	10
 特定人的权利	tè dìng rén de quán lì	10
+忒尔普西科瑞	tè ěr pǔ xī kē ruì	10
+忒耳普西科瑞	tè ěr pǔ xī kē ruì	10
 特非那丁胶囊	tè fēi nà dīng jiāo náng	10
 特非那定胶囊	tè fēi nà dìng jiāo náng	10
 特非那丁颗粒	tè fēi nà dīng kē lì	10
@@ -1529446,9 +1529456,6 @@ sort: by_weight
 特种球多项式	tè zhǒng qiú duō xiàng shì	10
 特种舟艇中队	tè zhǒng zhōu tǐng zhōng duì	10
 特种作战部队	tè zhǒng zuò zhàn bù duì	10
-忒奥克里托斯	tēi ào kè lǐ tuō sī	10
-忒尔普西科瑞	tēi ěr pǔ xī kē ruì	10
-忒耳普西科瑞	tēi ěr pǔ xī kē ruì	10
 腾冲高速公路	téng chōng gāo sù gōng lù	10
 腾冲国殇墓园	téng chōng guó shāng mù yuán	10
 疼得死去活来	téng de sǐ qù huó lái	10
