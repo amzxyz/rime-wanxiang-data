@@ -1384,8 +1384,8 @@ sort: by_weight
 八瓣	bā bàn	46
 霸榜	bà bǎng	1002
 八宝	bā bǎo	490
-八杯	bā bēi	855
-八倍	bā bèi	812
+八倍	bā bèi	855
+八杯	bā bēi	812
 八辈	bā bèi	770
 八本	bā běn	878
 芭比	bā bǐ	471
@@ -1785,8 +1785,8 @@ sort: by_weight
 把谁	bǎ shuí	1762
 把水	bǎ shuǐ	273
 爸说	bà shuō	1426
-八四	bā sì	1377
 拔丝	bá sī	1308
+八四	bā sì	977
 钯丝	bǎ sī	26
 巴松	bā sōng	192
 八艘	bā sōu	13
@@ -1891,8 +1891,8 @@ sort: by_weight
 八样	bā yàng	729
 巴扬	bā yáng	693
 把药	bǎ yào	754
-八爷	bā yé	1008
-霸业	bà yè	715
+霸业	bà yè	1008
+八爷	bā yé	715
 八页	bā yè	638
 八夜	bā yè	444
 八一	bā yī	1209
@@ -2013,8 +2013,8 @@ sort: by_weight
 白鲳	bái chāng	90
 白场	bái chǎng	50
 摆长	bǎi cháng	39
-白扯	bái chě	1275
-掰扯	bāi chě	640
+掰扯	bāi chě	1275
+白扯	bái chě	640
 白车	bái chē	638
 摆成	bǎi chéng	452
 掰成	bāi chéng	439
@@ -79267,9 +79267,9 @@ sort: by_weight
 岭口	lǐng kǒu	513
 领扣	lǐng kòu	462
 陵口	líng kǒu	121
+领款	lǐng kuǎn	82
+零宽	líng kuān	50
 领宽	lǐng kuān	43
-领款	lǐng kuǎn	22
-零宽	líng kuān	20
 领来	lǐng lái	50
 绫濑	líng lài	45
 铃兰	líng lán	380
@@ -148405,7 +148405,7 @@ sort: by_weight
 休整	xiū zhěng	1513
 修整	xiū zhěng	1500
 修证	xiū zhèng	628
-休止	xiū zhǐ	125
+休止	xiū zhǐ	425
 秀芝	xiù zhī	100
 绣制	xiù zhì	80
 修志	xiū zhì	64
@@ -149044,8 +149044,8 @@ sort: by_weight
 炫迈	xuàn mài	572
 选美	xuǎn měi	427
 选煤	xuǎn méi	116
-券门	xuàn mén	666
-玄门	xuán mén	195
+玄门	xuán mén	666
+券门	xuàn mén	195
 玄米	xuán mǐ	878
 玄秘	xuán mì	834
 轩冕	xuān miǎn	405
@@ -158880,8 +158880,8 @@ sort: by_weight
 勇蜜	yǒng mì	1009
 永眠	yǒng mián	41
 永民	yǒng mín	25
-用命	yòng mìng	735
-永明	yǒng míng	106
+永明	yǒng míng	735
+用命	yòng mìng	106
 用名	yòng míng	84
 永铭	yǒng míng	67
 用墨	yòng mò	305
@@ -158949,8 +158949,8 @@ sort: by_weight
 永森	yǒng sēn	3
 用啥	yòng shá	1143
 涌砂	yǒng shā	82
-永善	yǒng shàn	1035
-用膳	yòng shàn	983
+用膳	yòng shàn	1035
+永善	yǒng shàn	983
 用上	yòng shàng	6465
 涌上	yǒng shàng	728
 用勺	yòng sháo	1206
@@ -158981,8 +158981,8 @@ sort: by_weight
 涌水	yǒng shuǐ	311
 壅水	yōng shuǐ	204
 永顺	yǒng shùn	53
-永硕	yǒng shuò	1
-用说	yòng shuō	0
+用说	yòng shuō	220
+永硕	yǒng shuò	18
 永嗣	yǒng sì	378
 庸俗	yōng sú	3171
 泳速	yǒng sù	46
@@ -160427,10 +160427,10 @@ sort: by_weight
 右叶	yòu yè	320
 幼叶	yòu yè	288
 幽咽	yōu yè	239
-有一	yǒu yī	12189
+友谊	yǒu yì	12189
 有益	yǒu yì	7397
-友谊	yǒu yì	6361
 有意	yǒu yì	3846
+有一	yǒu yī	3361
 又一	yòu yī	2618
 优异	yōu yì	2326
 又以	yòu yǐ	2226
@@ -162433,8 +162433,8 @@ sort: by_weight
 元角	yuán jiǎo	48
 远教	yuǎn jiào	38
 原胶	yuán jiāo	30
-元姐	yuán jiě	1062
-袁姐	yuán jiě	175
+袁姐	yuán jiě	1062
+元姐	yuán jiě	175
 原结	yuán jié	62
 远近	yuǎn jìn	2346
 缘尽	yuán jìn	97
@@ -166839,7 +166839,7 @@ sort: by_weight
 涨过	zhǎng guò	283
 长过	zhǎng guò	178
 涨海	zhǎng hǎi	464
-章邯	zhāng hán	1224
+章邯	zhāng hán	724
 账号	zhàng hào	50080
 长好	zhǎng hǎo	845
 漳河	zhāng hé	3328
@@ -172404,7 +172404,7 @@ sort: by_weight
 种内	zhǒng nèi	1264
 种嫩	zhǒng nèn	77
 终能	zhōng néng	286
-中尼	zhōng ní	891
+中尼	zhōng ní	191
 中年	zhōng nián	7068
 终年	zhōng nián	1023
 种鸟	zhǒng niǎo	1102
@@ -172852,7 +172852,8 @@ sort: by_weight
 冢宰	zhǒng zǎi	303
 重责	zhòng zé	2298
 重则	zhòng zé	128
-钟宅	zhōng zhái	446
+中债	zhōng zhài	58
+钟宅	zhōng zhái	46
 终站	zhōng zhàn	1089
 终战	zhōng zhàn	1035
 中站	zhōng zhàn	980
@@ -173287,8 +173288,9 @@ sort: by_weight
 贮藏	zhù cáng	688
 驻藏	zhù cáng	295
 主仓	zhǔ cāng	236
-猪槽	zhū cáo	44
-猪草	zhū cǎo	42
+主操	zhǔ cāo	106
+猪草	zhū cǎo	44
+猪槽	zhū cáo	40
 主槽	zhǔ cáo	36
 贮槽	zhù cáo	32
 注册	zhù cè	39966
@@ -188279,7 +188281,7 @@ sort: by_weight
 爸说了	bà shuō le	724
 拔槊泉	bá shuò quán	194
 把硕士	bǎ shuò shì	392
-八四八	bā sì bā	1138
+八四八	bā sì bā	113
 拔丝厂	bá sī chǎng	225
 把四川	bǎ sì chuān	508
 把四大	bǎ sì dà	549
@@ -459429,6 +459431,7 @@ sort: by_weight
 量多不	liàng duō bù	585
 梁垛河	liáng duǒ hé	99
 两朵花	liǎng duǒ huā	41
+晾多久	liàng duō jiǔ	31
 量多了	liàng duō le	774
 亮多了	liàng duō le	642
 量多少	liàng duō shǎo	927
@@ -1406271,11 +1406274,9 @@ sort: by_weight
 巴斯卡定律	bā sī kǎ dìng lǜ	10
 八司马事件	bā sī mǎ shì jiàn	10
 八四消毒液	bā sì xiāo dú yè	10
-八岁的爸爸	bā suì de bà ba	10
 八岁的孩子	bā suì de hái zi	10
+把他带回家	bǎ tā dài huí jiā	12
 把它带回家	bǎ tā dài huí jiā	10
-把他带回家	bǎ tā dài huí jiā	10
-把她带回家	bǎ tā dài huí jiā	10
 巴塔哥尼亚	bā tǎ gē ní yà	58
 把他揪出来	bǎ tā jiū chū lái	10
 把他们杀了	bǎ tā men shā le	10
@@ -1406403,19 +1406404,12 @@ sort: by_weight
 白点宽吻鲀	bái diǎn kuān wěn tún	10
 白点石砌体	bái diǎn shí qì tǐ	10
 白点症病毒	bái diǎn zhèng bìng dú	10
-白碟海扇蛤	bái dié hǎi shàn há	10
-白蝶珍珠蛤	bái dié zhēn zhū há	10
-白顶刺铠虾	bái dǐng cì kǎi xiā	10
-白顶峰尺蛾	bái dǐng fēng chǐ é	10
-白顶玄燕鸥	bái dǐng xuán yàn ōu	10
-白顶早熟禾	bái dǐng zǎo shú hé	10
 摆动锤投影	bǎi dòng chuí tóu yǐng	10
 摆动负重相	bǎi dòng fù zhòng xiāng	10
 百度百家号	bǎi dù bǎi jiā hào	10
 百度百科中	bǎi dù bǎi kē zhōng	10
 百度的技术	bǎi dù de jì shù	10
 百度的搜索	bǎi dù de sōu suǒ	10
-白毒鹅膏菌	bái dú é gāo jūn	10
 百度研究院	bǎi dù yán jiū yuàn	10
 白垩刺皮耳	bái è cì pí ěr	10
 白垩纪地质	bái è jì dì zhì	10
@@ -1406423,7 +1406417,6 @@ sort: by_weight
 白垩纪海进	bái è jì hǎi jìn	10
 白垩纪海路	bái è jì hǎi lù	10
 白垩纪末期	bái è jì mò qī	10
-白垩纪事件	bái è jì shì jiàn	10
 白垩纪蜥蜴	bái è jì xī yì	10
 白垩假木贼	bái è jiǎ mù zéi	10
 白俄罗斯裔	bái é luó sī yì	10
@@ -1417688,7 +1417681,6 @@ sort: by_weight
 第八十四集	dì bā shí sì jí	10
 第八十五回	dì bā shí wǔ huí	10
 第八十一回	dì bā shí yī huí	10
-狄百瑞教授	dí bǎi ruì jiào shòu	10
 狄宝娜摩亚	dí bǎo nà mó yà	10
 低倍显微镜	dī bèi xiǎn wēi jìng	10
 蒂比达博山	dì bǐ dá bó shān	10
