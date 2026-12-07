@@ -6,7 +6,6 @@ name: jichu
 version: "LTS"
 sort: by_weight
 ...
-清	qīng
 阿爸	ā bà	716
 阿坝	ā bà	207
 阿巴	ā bā	166
@@ -809856,6 +809855,9 @@ sort: by_weight
 把我房子	bǎ wǒ fáng zi	279
 把握分寸	bǎ wò fēn cùn	608
 把握风险	bǎ wò fēng xiǎn	482
+把握个性	bǎ wò gè xìng	171
+把握更大	bǎ wò gèng dà	500
+把握更多	bǎ wò gèng duō	441
 把握构图	bǎ wò gòu tú	171
 把我怪罪	bǎ wǒ guài zuì	4
 把握关键	bǎ wò guān jiàn	522
@@ -809881,7 +809883,9 @@ sort: by_weight
 把握今天	bǎ wò jīn tiān	522
 把我紧张	bǎ wǒ jǐn zhāng	220
 扒我警服	bā wǒ jǐng fú	45
+把握精髓	bǎ wò jīng suǐ	288
 把我惊吓	bǎ wǒ jīng xià	99
+把握精准	bǎ wò jīng zhǔn	558
 把我纠结	bǎ wǒ jiū jié	162
 把我看的	bǎ wǒ kàn de	459
 把我看得	bǎ wǒ kàn de	357
@@ -809904,6 +809908,7 @@ sort: by_weight
 把握命运	bǎ wò mìng yùn	486
 把握目标	bǎ wò mù biāo	396
 把我难受	bǎ wǒ nán shòu	212
+把握能力	bǎ wò néng lì	734
 把我弄得	bǎ wǒ nòng de	486
 把我跑的	bǎ wǒ pǎo de	4
 把我抛弃	bǎ wǒ pāo qì	482
@@ -809972,6 +809977,7 @@ sort: by_weight
 把握战略	bǎ wò zhàn lüè	446
 把我着急	bǎ wǒ zháo jí	144
 把我照片	bǎ wǒ zhào piān	351
+把我这个	bǎ wǒ zhè ge	126
 把我震了	bǎ wǒ zhèn le	243
 把握政策	bǎ wò zhèng cè	562
 把我整的	bǎ wǒ zhěng de	292
@@ -814350,6 +814356,8 @@ sort: by_weight
 办理情况	bàn lǐ qíng kuàng	19
 办理犬证	bàn lǐ quǎn zhèng	202
 板栗肉粽	bǎn lì ròu zòng	6
+办理入院	bàn lǐ rù yuàn	464
+办理入住	bàn lǐ rù zhù	878
 半离散法	bàn lí sàn fǎ	45
 半离散化	bàn lí sàn huà	45
 办理丧事	bàn lǐ sāng shì	486
@@ -817400,11 +817408,14 @@ sort: by_weight
 包括国债	bāo kuò guó zhài	675
 包括韩国	bāo kuò hán guó	675
 包括红股	bāo kuò hóng gǔ	130
+包括机架	bāo kuò jī jià	162
 包括基金	bāo kuò jī jīn	882
 包括吉利	bāo kuò jí lì	338
 包括技术	bāo kuò jì shù	1022
 包括急性	bāo kuò jí xìng	513
 包括记者	bāo kuò jì zhě	464
+包括家具	bāo kuò jiā jù	616
+包括家居	bāo kuò jiā jū	407
 包括金融	bāo kuò jīn róng	976
 包括经济	bāo kuò jīng jì	1125
 包括美国	bāo kuò měi guó	722
@@ -941350,6 +941361,13 @@ sort: by_weight
 给你幸福	gěi nǐ xìng fú	31
 给你扬了	gěi nǐ yáng le	66
 给你钥匙	gěi nǐ yào shi	13
+给你一点	gěi nǐ yì diǎn	521
+给你一发	gěi nǐ yì fā	194
+给你一个	gěi nǐ yí gè	5526
+给你一脚	gěi nǐ yì jiǎo	270
+给你一生	gěi nǐ yì shēng	400
+给你一张	gěi nǐ yì zhāng	295
+给你一种	gěi nǐ yì zhǒng	650
 给你扎起	gěi nǐ zā qǐ	171
 给你整成	gěi nǐ zhěng chéng	202
 给你助力	gěi nǐ zhù lì	16
@@ -941490,6 +941508,7 @@ sort: by_weight
 给我钱花	gěi wǒ qián huā	338
 给我巧粉	gěi wǒ qiǎo fěn	43
 给我瞧瞧	gěi wǒ qiáo qiáo	52
+给我三朵	gěi wǒ sān duǒ	4
 给我闪个	gěi wǒ shǎn gè	50
 给我捎上	gěi wǒ shāo shàng	162
 给我盛点	gěi wǒ shèng diǎn	52
@@ -941514,6 +941533,14 @@ sort: by_weight
 给我信儿	gěi wǒ xìn er	76
 给我行了	gěi wǒ xíng le	144
 给我钥匙	gěi wǒ yào shi	328
+给我一刀	gěi wǒ yì dāo	16
+给我一点	gěi wǒ yì diǎn	305
+给我一发	gěi wǒ yì fā	50
+给我一个	gěi wǒ yí gè	2798
+给我一脚	gěi wǒ yì jiǎo	230
+给我一张	gěi wǒ yì zhāng	873
+给我一支	gěi wǒ yì zhī	558
+给我一种	gěi wǒ yì zhǒng	1636
 给我站住	gěi wǒ zhàn zhù	31
 给我整得	gěi wǒ zhěng de	202
 给我做伴	gěi wǒ zuò bàn	230
@@ -1130997,6 +1131024,7 @@ sort: by_weight
 情报指挥	qíng bào zhǐ huī	396
 情报中队	qíng bào zhōng duì	306
 情报中心	qíng bào zhōng xīn	173
+清包装修	qīng bāo zhuāng xiū	194
 情报资料	qíng bào zī liào	28
 情报总局	qíng bào zǒng jú	648
 情报组织	qíng bào zǔ zhī	182
@@ -1494392,6 +1494420,7 @@ sort: by_weight
 把握发展机遇	bǎ wò fā zhǎn jī yù	10
 把握核心要义	bǎ wò hé xīn yào yì	10
 把握机会能力	bǎ wò jī huì néng lì	10
+把握精神实质	bǎ wò jīng shén shí zhì	10
 把握客户需求	bǎ wò kè hù xū qiú	10
 把握历史机遇	bǎ wò lì shǐ jī yù	10
 把握时代机遇	bǎ wò shí dài jī yù	10
@@ -1494399,6 +1494428,7 @@ sort: by_weight
 把握时间节点	bǎ wò shí jiān jié diǎn	10
 把我吓了一跳	bǎ wǒ xià le yí tiào	10
 爸我永远爱你	bà wǒ yǒng yuǎn ài nǐ	10
+把握这个机会	bǎ wò zhè ge jī huì	10
 把握正确方向	bǎ wò zhèng què fāng xiàng	10
 把握住了机会	bǎ wò zhù le jī huì	10
 八五年的秋天	bā wǔ nián de qiū tiān	10
@@ -1494739,6 +1494769,7 @@ sort: by_weight
 办理进出口权	bàn lǐ jìn chū kǒu quán	10
 办理军机事务	bàn lǐ jūn jī shì wù	10
 办理取保候审	bàn lǐ qǔ bǎo hòu shěn	10
+办理入院手续	bàn lǐ rù yuàn shǒu xù	10
 办理失业登记	bàn lǐ shī yè dēng jì	10
 办理刑事案件	bàn lǐ xíng shì àn jiàn	10
 办理行政案件	bàn lǐ xíng zhèng àn jiàn	10
@@ -1505742,6 +1505773,7 @@ sort: by_weight
 给你打电话了	gěi nǐ dǎ diàn huà le	10
 给你打个电话	gěi nǐ dǎ gè diàn huà	10
 给你钱就是了	gěi nǐ qián jiù shì le	10
+给你一个交代	gěi nǐ yí gè jiāo dài	10
 给你遮风挡雨	gěi nǐ zhē fēng dǎng yǔ	10
 给彭德怀同志	gěi péng dé huái tóng zhì	10
 给时光以生命	gěi shí guāng yǐ shēng mìng	10
@@ -1505759,6 +1505791,7 @@ sort: by_weight
 给我打一电话	gěi wǒ dǎ yí diàn huà	10
 给我戴高帽子	gěi wǒ dài gāo mào zi	10
 给我们的孩子	gěi wǒ men de hái zi	10
+给我一个支点	gěi wǒ yí gè zhī diǎn	10
 给我租个房子	gěi wǒ zū gè fáng zi	10
 给心灵放个假	gěi xīn líng fàng gè jiǎ	10
 给蓄电池充电	gěi xù diàn chí chōng diàn	10
@@ -1550049,6 +1550082,7 @@ sort: by_weight
 给我打几个电话	gěi wǒ dǎ jǐ gè diàn huà	10
 给我来个小和尚	gěi wǒ lái gè xiǎo hé shang	10
 给我你的手机号	gěi wǒ nǐ de shǒu jī hào	10
+给我一杯忘情水	gěi wǒ yì bēi wàng qíng shuǐ	10
 给我最好的疼爱	gěi wǒ zuì hǎo de téng ài	10
 给我最亲爱的你	gěi wǒ zuì qīn ài de nǐ	10
 给牺牲者的通告	gěi xī shēng zhě de tōng gào	10
