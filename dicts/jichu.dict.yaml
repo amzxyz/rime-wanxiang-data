@@ -29636,7 +29636,6 @@ sort: by_weight
 毒妇	dú fù	69
 独夫	dú fū	55
 杜甫	dù fǔ	46
-杜伽	dù gā	96
 读稿	dú gǎo	41
 读个	dú gè	4927
 独个	dú gè	226
@@ -29700,6 +29699,7 @@ sort: by_weight
 独家	dú jiā	3136
 毒驾	dú jià	2508
 杜家	dù jiā	953
+杜伽	dù jiā	96
 肚尖	dù jiān	774
 毒箭	dú jiàn	735
 都监	dū jiān	593
@@ -38462,7 +38462,6 @@ sort: by_weight
 咖喱	gā lí	7907
 尬聊	gà liáo	1130
 噶伦	gá lún	3
-伽罗	gā luó	1004
 伽马	gā mǎ	571
 戛纳	gā nà	1953
 嘎纳	gā nà	526
@@ -43350,7 +43349,6 @@ sort: by_weight
 姑父	gū fu	1168
 姑夫	gū fū	617
 鼓腹	gǔ fù	520
-骨伽	gǔ gā	96
 咕嘎	gū gā	27
 股改	gǔ gǎi	270
 菇盖	gū gài	28
@@ -43439,6 +43437,7 @@ sort: by_weight
 骨痂	gǔ jiā	273
 孤家	gū jiā	218
 故家	gù jiā	142
+骨伽	gǔ jiā	96
 鼓架	gǔ jià	72
 谷价	gǔ jià	72
 菇架	gū jià	28
@@ -47352,6 +47351,7 @@ sort: by_weight
 海参	hǎi shēn	1259
 海神	hǎi shén	1117
 海深	hǎi shēn	1020
+还深	hái shēn	661
 还剩	hái shèng	6698
 还生	hái shēng	1066
 海盛	hǎi shèng	740
@@ -59291,6 +59291,7 @@ sort: by_weight
 甲龙	jiǎ lóng	889
 嘉隆	jiā lóng	842
 加仑	jiā lún	521
+伽罗	jiā luó	1004
 嘉旅	jiā lǚ	724
 加氯	jiā lǜ	498
 加码	jiā mǎ	1614
@@ -213209,7 +213210,6 @@ sort: by_weight
 博福斯	bó fú sī	66
 波弗特	bō fú tè	594
 博福特	bó fú tè	327
-博伽茹	bó gā rú	292
 拨改贷	bō gǎi dài	306
 拨杆儿	bō gǎn er	52
 波干扰	bō gān rǎo	3
@@ -213354,6 +213354,7 @@ sort: by_weight
 簸箕掌	bò ji zhǎng	324
 波加曼	bō jiā màn	66
 薄伽丘	bó jiā qiū	46
+博伽茹	bó jiā rú	292
 波江座	bō jiāng zuò	44
 跛脚鸭	bǒ jiǎo yā	13
 波杰克	bō jié kè	680
@@ -257014,8 +257015,6 @@ sort: by_weight
 大附子	dà fù zǐ	77
 大噶好	dà gá hǎo	60
 达伽马	dá gā mǎ	46
-大伽倻	dà gā yē	324
-大伽耶	dà gā yé	84
 大概吧	dà gài ba	770
 大改版	dà gǎi bǎn	572
 大改变	dà gǎi biàn	170
@@ -258476,6 +258475,8 @@ sort: by_weight
 大家学	dà jiā xué	138
 大家要	dà jiā yào	1395
 大家也	dà jiā yě	12312
+大伽倻	dà jiā yē	324
+大伽耶	dà jiā yé	84
 大加伊	dà jiā yī	84
 大家用	dà jiā yòng	1071
 大家有	dà jiā yǒu	2211
@@ -321154,7 +321155,6 @@ sort: by_weight
 嘎嘎声	gā gā shēng	3
 嘎嘎香	gā gā xiāng	464
 嘎嘎响	gā gā xiǎng	331
-伽古拉	gā gǔ lā	490
 嘎哈啊	gā hā a	256
 嘎哈呢	gā hā ne	274
 嘎哈呀	gā hā ya	234
@@ -321167,7 +321167,6 @@ sort: by_weight
 嘎拉卡	gā lā kǎ	43
 旮旯里	gā lá lǐ	738
 嘎拉山	gā lā shān	490
-伽勒尔	gā lè ěr	436
 咖喱啊	gā lí a	468
 咖喱吧	gā lí ba	423
 咖喱棒	gā lí bàng	122
@@ -321179,7 +321178,6 @@ sort: by_weight
 咖喱酱	gā lí jiàng	999
 咖喱饺	gā lí jiǎo	3
 咖喱块	gā lí kuài	490
-伽利玛	gā lì mǎ	450
 咖喱面	gā lí miàn	31
 咖喱汤	gā lí tāng	738
 咖喱味	gā lí wèi	314
@@ -321188,12 +321186,9 @@ sort: by_weight
 嘎丽娅	gā lì yà	117
 咖喱叶	gā lí yè	52
 咖喱汁	gā lí zhī	100
-伽辽金	gā liáo jīn	292
 嘎隆拉	gā lóng lā	292
 嘎鲁图	gā lǔ tú	400
 嘎仑河	gā lún hé	50
-伽罗明	gā luó míng	76
-伽罗奢	gā luó shē	315
 噶玛巴	gá mǎ bā	734
 伽马暴	gā mǎ bào	50
 伽马刀	gā mǎ dāo	100
@@ -321205,11 +321200,9 @@ sort: by_weight
 伽马值	gā mǎ zhí	310
 尕马子	gǎ mǎ zi	45
 尕面片	gǎ miàn piàn	346
-伽楠香	gā nán xiāng	220
 噶朋友	gá péng you	508
 尕日塘	gǎ rì táng	52
 噶三胡	gá sān hú	418
-伽色尼	gā sè ní	360
 噶时候	gá shí hou	783
 尬死了	gà sǐ le	52
 嘎酸碱	gā suān jiǎn	90
@@ -321217,7 +321210,6 @@ sort: by_weight
 尬笑了	gà xiào le	508
 嘎呀河	gā ya hé	306
 噶腰子	gá yāo zi	31
-伽倻琴	gā yē qín	410
 呷一口	gā yì kǒu	540
 嘎吱地	gā zhī de	387
 嘎吱声	gā zhī shēng	495
@@ -395323,6 +395315,7 @@ sort: by_weight
 加固剂	jiā gù jì	58
 加固件	jiā gù jiàn	207
 加固胶	jiā gù jiāo	74
+伽古拉	jiā gǔ lā	490
 加固了	jiā gù le	657
 加古隆	jiā gǔ lóng	252
 假姑妈	jiǎ gū mā	225
@@ -395865,6 +395858,7 @@ sort: by_weight
 迦勒底	jiā lè dǐ	239
 加了点	jiā le diǎn	550
 嘉乐殿	jiā lè diàn	200
+伽勒尔	jiā lè ěr	436
 加了分	jiā le fēn	75
 家乐福	jiā lè fú	958
 嘉乐福	jiā lè fú	220
@@ -395936,6 +395930,7 @@ sort: by_weight
 家里乱	jiā lǐ luàn	688
 伽利略	jiā lì lüè	46
 家里吗	jiā lǐ ma	585
+伽利玛	jiā lì mǎ	450
 家里买	jiā lǐ mǎi	958
 加里曼	jiā lǐ màn	77
 家里忙	jiā lǐ máng	567
@@ -395997,6 +395992,7 @@ sort: by_weight
 加料槽	jiā liào cáo	45
 加料斗	jiā liào dǒu	130
 加料机	jiā liào jī	171
+伽辽金	jiā liáo jīn	292
 加料酒	jiā liào jiǔ	104
 加料口	jiā liào kǒu	32
 加料量	jiā liào liàng	162
@@ -396050,7 +396046,9 @@ sort: by_weight
 加仑盆	jiā lún pén	110
 加罗林	jiā luó lín	657
 加洛林	jiā luò lín	52
+伽罗明	jiā luó míng	76
 加洛普	jiā luò pǔ	364
+伽罗奢	jiā luó shē	315
 加洛韦	jiā luò wéi	44
 加绿茶	jiā lǜ chá	450
 家旅馆	jiā lǚ guǎn	842
@@ -396223,6 +396221,7 @@ sort: by_weight
 迦南地	jiā nán dì	35
 嫁男人	jià nán rén	518
 迦南人	jiā nán rén	308
+伽楠香	jiā nán xiāng	220
 假男友	jiǎ nán yǒu	378
 颊囊炎	jiá náng yán	118
 假囊肿	jiǎ náng zhǒng	100
@@ -396605,6 +396604,7 @@ sort: by_weight
 夹嗓子	jiā sǎng zi	43
 加色法	jiā sè fǎ	44
 加色剂	jiā sè jì	45
+伽色尼	jiā sè ní	360
 加色素	jiā sè sù	644
 加沙城	jiā shā chéng	396
 袈裟泉	jiā shā quán	234
@@ -397336,6 +397336,7 @@ sort: by_weight
 加腋梁	jiā yè liáng	50
 加液瓶	jiā yè píng	45
 加液器	jiā yè qì	4
+伽倻琴	jiā yē qín	410
 假叶树	jiǎ yè shù	23
 嘉业堂	jiā yè táng	414
 加业务	jiā yè wù	612
@@ -437560,9 +437561,9 @@ sort: by_weight
 柯列斯	kē liè sī	43
 科列斯	kē liè sī	43
 克列特	kè liè tè	585
-科林伽	kē lín gā	43
 克林贡	kè lín gòng	706
 科林湖	kē lín hú	50
+科林伽	kē lín jiā	43
 克林姆	kè lín mǔ	61
 科琳娜	kē lín nà	387
 科林森	kē lín sēn	234
@@ -448319,7 +448320,7 @@ sort: by_weight
 蓝墨水	lán mò shuǐ	50
 栏目吧	lán mù ba	288
 蓝姆波	lán mǔ bō	45
-兰姆伽	lán mǔ gā	230
+兰姆伽	lán mǔ jiā	230
 兰姆酒	lán mǔ jiǔ	19
 栏目剧	lán mù jù	603
 栏目名	lán mù míng	16
@@ -467747,8 +467748,6 @@ sort: by_weight
 罗夫诺	luó fū nuò	774
 罗浮山	luó fú shān	35
 罗福兴	luó fú xīng	43
-珞伽山	luò gā shān	328
-洛伽山	luò gā shān	4
 裸盖菇	luǒ gài gū	441
 螺杆泵	luó gǎn bèng	374
 螺杆机	luó gǎn jī	360
@@ -467897,8 +467896,10 @@ sort: by_weight
 洛迦诺	luò jiā nuò	353
 裸甲派	luǒ jiǎ pài	4
 罗家人	luó jiā rén	472
+珞伽山	luò jiā shān	328
 珞珈山	luò jiā shān	201
 洛迦山	luò jiā shān	181
+洛伽山	luò jiā shān	4
 落件口	luò jiàn kǒu	91
 落肩款	luò jiān kuǎn	47
 落肩袖	luò jiān xiù	28
@@ -469680,7 +469681,6 @@ sort: by_weight
 马夫人	mǎ fū rén	97
 马腹一	mǎ fù yī	52
 马嘎得	mǎ gā dé	10
-马伽术	mǎ gā shù	477
 麻杆腿	má gǎn tuǐ	450
 麻秆腿	má gǎn tuǐ	52
 妈个逼	mā gè bī	13
@@ -469777,6 +469777,7 @@ sort: by_weight
 马家街	mǎ jiā jiē	100
 玛嘉烈	mǎ jiā liè	43
 马佳氏	mǎ jiā shì	426
+马伽术	mǎ jiā shù	477
 马甲线	mǎ jiǎ xiàn	1148
 马甲竹	mǎ jiǎ zhú	130
 马甲子	mǎ jiǎ zǐ	284
@@ -487146,8 +487147,8 @@ sort: by_weight
 摸的鱼	mō de yú	109
 摸得着	mō de zháo	301
 摩登范	mó dēng fàn	396
-摩登伽	mó dēng gā	441
 摩登感	mó dēng gǎn	477
+摩登伽	mó dēng jiā	441
 末等奖	mò děng jiǎng	464
 摩登女	mó dēng nǚ	608
 摩登舞	mó dēng wǔ	9
@@ -487353,7 +487354,6 @@ sort: by_weight
 莫负了	mò fù le	243
 莫夫人	mò fū rén	464
 末伏天	mò fú tiān	52
-摩伽陀	mó gā tuó	324
 魔改版	mó gǎi bǎn	418
 莫甘湖	mò gān hú	76
 抹干净	mǒ gān jìng	60
@@ -487591,6 +487591,7 @@ sort: by_weight
 磨甲器	mó jiǎ qì	69
 馍夹肉	mó jiā ròu	441
 魔甲术	mó jiǎ shù	256
+摩伽陀	mó jiā tuó	324
 膜间部	mó jiān bù	50
 磨剪刀	mó jiǎn dāo	428
 墨涧花	mò jiàn huā	351
@@ -493782,7 +493783,6 @@ sort: by_weight
 南府街	nán fǔ jiē	230
 南辅路	nán fǔ lù	284
 难复制	nán fù zhì	626
-南伽峰	nán gā fēng	52
 难改吧	nán gǎi ba	171
 难改变	nán gǎi biàn	999
 难改了	nán gǎi le	441
@@ -494126,6 +494126,7 @@ sort: by_weight
 南佳保	nán jiā bǎo	382
 男嘉宾	nán jiā bīn	958
 南加大	nán jiā dà	680
+南伽峰	nán jiā fēng	52
 难加工	nán jiā gōng	432
 南甲宫	nán jiǎ gōng	84
 南甲海	nán jiǎ hǎi	248
@@ -519549,7 +519550,7 @@ sort: by_weight
 欧盟法	ōu méng fǎ	702
 欧盟区	ōu méng qū	446
 欧盟外	ōu méng wài	702
-欧米伽	ōu mǐ gā	873
+欧米伽	ōu mǐ jiā	873
 欧米加	ōu mǐ jiā	508
 欧米奇	ōu mǐ qí	423
 欧米茄	ōu mǐ qié	1030
@@ -539977,7 +539978,6 @@ sort: by_weight
 轻抚着	qīng fǔ zhe	100
 轻拂着	qīng fú zhe	90
 请复制	qǐng fù zhì	66
-殑伽河	qíng gā hé	171
 青咖喱	qīng gā lí	58
 请改价	qǐng gǎi jià	76
 请概括	qǐng gài kuò	580
@@ -540313,6 +540313,7 @@ sort: by_weight
 请假单	qǐng jià dān	44
 请加分	qǐng jiā fēn	549
 亲家公	qìng jia gōng	28
+殑伽河	qíng jiā hé	171
 请家教	qǐng jiā jiào	680
 庆佳节	qìng jiā jié	572
 请假了	qǐng jià le	801
@@ -562454,6 +562455,7 @@ sort: by_weight
 森永制	sēn yǒng zhì	518
 森之宫	sēn zhī gōng	504
 森茱莉	sēn zhū lì	225
+僧伽罗	sēng jiā luó	752
 僧录司	sēng lù sī	400
 僧侣们	sēng lǚ men	608
 僧帽壶	sēng mào hú	351
@@ -562463,7 +562465,6 @@ sort: by_weight
 僧伽歌	sēng qié gē	76
 僧伽蓝	sēng qié lán	346
 僧伽梨	sēng qié lí	220
-僧伽罗	sēng qié luó	752
 僧伽咤	sēng qié zhà	418
 僧伽证	sēng qié zhèng	4
 僧佉论	sēng qū lùn	45
@@ -808767,7 +808768,6 @@ sort: by_weight
 百夫之特	bǎi fū zhī tè	50
 百夫之御	bǎi fū zhī yù	50
 百福庄严	bǎi fú zhuāng yán	153
-柏伽索斯	bǎi gā suǒ sī	130
 百感丛生	bǎi gǎn cóng shēng	162
 百感交集	bǎi gǎn jiāo jí	989
 百感俱集	bǎi gǎn jù jí	45
@@ -809116,6 +809116,7 @@ sort: by_weight
 白家食品	bái jiā shí pǐn	144
 百家熟食	bǎi jiā shú shí	99
 百家碎戏	bǎi jiā suì xì	45
+柏伽索斯	bǎi jiā suǒ sī	130
 白家塘街	bái jiā táng jiē	144
 败家玩意	bài jiā wán yì	526
 败家媳妇	bài jiā xí fù	356
@@ -837883,8 +837884,8 @@ sort: by_weight
 不桃之祖	bù táo zhī zǔ	4
 不特定的	bú tè dìng de	621
 不特定人	bú tè dìng rén	526
-补特伽罗	bǔ tè gā luó	572
 布特哈旗	bù tè hā qí	338
+补特伽罗	bǔ tè jiā luó	572
 布特莱齐	bù tè lái qí	225
 布特林特	bù tè lín tè	369
 不疼不痛	bù téng bú tòng	3
@@ -902835,7 +902836,6 @@ sort: by_weight
 多服务器	duō fú wù qì	22
 多福庄严	duō fú zhuāng yán	50
 多幅作品	duō fú zuò pǐn	590
-多伽罗香	duō gā luó xiāng	99
 多干点活	duō gàn diǎn huó	459
 多感动的	duō gǎn dòng de	414
 多干多错	duō gàn duō cuò	52
@@ -903077,6 +903077,7 @@ sort: by_weight
 多加练习	duō jiā liàn xí	958
 多加留心	duō jiā liú xīn	423
 多加留意	duō jiā liú yì	693
+多伽罗香	duō jiā luó xiāng	99
 多家媒体	duō jiā méi tǐ	1053
 多家门店	duō jiā mén diàn	729
 多家平台	duō jiā píng tái	648
@@ -928561,7 +928562,6 @@ sort: by_weight
 嘎啦嘎啦	gā lā gā lā	25
 旮旯拐角	gā lá guǎi jiǎo	202
 嘎啦苹果	gā lā píng guǒ	261
-伽拉泰亚	gā lā tài yà	194
 呷了口酒	gā le kǒu jiǔ	59
 呷了一口	gā le yì kǒu	590
 咖喱菜花	gā lí cài huā	189
@@ -928573,9 +928573,6 @@ sort: by_weight
 咖喱小厨	gā lí xiǎo chú	130
 咖喱小姐	gā lí xiǎo jiě	99
 呷两口水	gā liǎng kǒu shuǐ	59
-伽罗瓦论	gā luó wǎ lùn	45
-伽罗瓦群	gā luó wǎ qún	464
-伽罗瓦域	gā luó wǎ yù	225
 伽马测井	gā mǎ cè jǐng	50
 伽马测量	gā mǎ cè liáng	45
 尕玛多吉	gǎ mǎ duō jí	288
@@ -928602,12 +928599,8 @@ sort: by_weight
 噶斯哈丹	gá sī hā dān	117
 尕斯库勒	gǎ sī kù lè	243
 呷完放下	gā wán fàng xià	59
-伽西莫夫	gā xī mò fū	76
 尬性十足	gà xìng shí zú	45
 噶许多人	gá xǔ duō rén	230
-伽耶迦叶	gā yé jiā shè	130
-伽耶麻品	gā yé má pǐn	279
-伽耶舍多	gā yé shě duō	99
 呷一小口	gā yì xiǎo kǒu	59
 噶匝纳齐	gá zā nà qí	76
 呷着热茶	gā zhe rè chá	59
@@ -947819,7 +947812,7 @@ sort: by_weight
 古灵侦探	gǔ líng zhēn tàn	99
 固硫型煤	gù liú xíng méi	45
 古龙明珠	gǔ lóng míng zhū	99
-古龙那伽	gǔ lóng nà gā	90
+古龙那伽	gǔ lóng nà jiā	90
 古龙全集	gǔ lóng quán jí	342
 古龙书迷	gǔ lóng shū mí	4
 古龙作品	gǔ lóng zuò pǐn	482
@@ -999251,6 +999244,7 @@ sort: by_weight
 加拉瀑布	jiā lā pù bù	796
 加拉塞克	jiā lā sāi kè	230
 加拉塔尔	jiā lā tǎ ěr	76
+伽拉泰亚	jiā lā tài yà	194
 加拉瓦尼	jiā lā wǎ ní	202
 加拉维托	jiā lā wéi tuō	279
 加拉希娜	jiā lā xī nà	50
@@ -999410,7 +999404,7 @@ sort: by_weight
 嘉陵江路	jiā líng jiāng lù	387
 假令脉浮	jiǎ lìng mài fú	4
 嘉陵摩托	jiā líng mó tuō	310
-迦陵频伽	jiā líng pín gā	364
+迦陵频伽	jiā líng pín jiā	364
 迦陵频迦	jiā líng pín jiā	50
 假令瘦人	jiǎ lìng shòu rén	45
 假令下利	jiǎ lìng xià lì	45
@@ -999438,6 +999432,9 @@ sort: by_weight
 加罗律师	jiā luó lǜ shī	162
 迦罗摩巴	jiā luó mó bā	284
 加洛斯赛	jiā luò sī sài	99
+伽罗瓦论	jiā luó wǎ lùn	45
+伽罗瓦群	jiā luó wǎ qún	464
+伽罗瓦域	jiā luó wǎ yù	225
 加氯处理	jiā lǜ chǔ lǐ	162
 假绿泥石	jiǎ lǜ ní shí	45
 嘉绿西苑	jiā lǜ xī yuàn	45
@@ -1000619,6 +1000616,7 @@ sort: by_weight
 加息概率	jiā xī gài lǜ	864
 加西红柿	jiā xī hóng shì	468
 家系拉面	jiā xì lā miàn	10
+伽西莫夫	jiā xī mò fū	76
 嘉熙木桶	jiā xī mù tǒng	76
 加细网格	jiā xì wǎng gé	45
 加洗一张	jiā xǐ yì zhāng	117
@@ -1000816,7 +1000814,10 @@ sort: by_weight
 家也不远	jiā yě bù yuǎn	644
 甲野靛碱	jiǎ yě diàn jiǎn	45
 夹页广告	jiā yè guǎng gào	171
+伽耶迦叶	jiā yé jiā shè	130
+伽耶麻品	jiā yé má pǐn	279
 家也没人	jiā yě méi rén	436
+伽耶舍多	jiā yé shě duō	99
 佳冶窈窕	jiā yě yǎo tiǎo	3
 加一把火	jiā yì bǎ huǒ	436
 加一把劲	jiā yì bǎ jìn	428
@@ -1029682,7 +1029683,6 @@ sort: by_weight
 举例发凡	jǔ lì fā fán	117
 聚力发力	jù lì fā lì	4
 聚力发展	jù lì fā zhǎn	261
-俱利伽罗	jù lì gā luó	468
 聚力攻坚	jù lì gōng jiān	396
 距离公理	jù lí gōng lǐ	45
 距离过近	jù lí guò jìn	626
@@ -1029691,6 +1029691,7 @@ sort: by_weight
 距离很远	jù lí hěn yuǎn	747
 巨力挥舞	jù lì huī wǔ	76
 巨力集团	jù lì jí tuán	44
+俱利伽罗	jù lì jiā luó	468
 俱利迦罗	jù lì jiā luó	130
 居里家族	jū lǐ jiā zú	171
 距离较大	jù lí jiào dà	468
@@ -1087724,8 +1087725,8 @@ sort: by_weight
 摩登粑粑	mó dēng bā bā	6
 摩登保镖	mó dēng bǎo biāo	266
 摩登范儿	mó dēng fàn er	356
-摩登伽经	mó dēng gā jīng	189
-摩登伽女	mó dēng gā nǚ	405
+摩登伽经	mó dēng jiā jīng	189
+摩登伽女	mó dēng jiā nǚ	405
 摩登女郎	mó dēng nǚ láng	522
 摩登时代	mó dēng shí dài	323
 摩登石佛	mó dēng shí fó	45
@@ -1088037,8 +1088038,8 @@ sort: by_weight
 抹黑中国	mǒ hēi zhōng guó	305
 墨痕锦书	mò hén jǐn shū	45
 抹厚了点	mǒ hòu le diǎn	55
-摩睺罗伽	mó hóu luó gā	315
-摩侯罗伽	mó hóu luó gā	129
+摩睺罗伽	mó hóu luó jiā	315
+摩侯罗伽	mó hóu luó jiā	129
 膜厚偏差	mó hòu piān chā	53
 抹厚一点	mǒ hòu yì diǎn	81
 模糊背景	mó hu bèi jǐng	19
@@ -1115675,8 +1115676,8 @@ sort: by_weight
 葡萄座腔	pú tao zuò qiāng	248
 菩提大道	pú tí dà dào	212
 菩提道场	pú tí dào chǎng	171
-菩提伽耶	pú tí gā yé	500
 菩提袈裟	pú tí jiā shā	117
+菩提伽耶	pú tí jiā yé	500
 菩提迦耶	pú tí jiā yé	19
 菩提老祖	pú tí lǎo zǔ	273
 菩提妙法	pú tí miào fǎ	4
@@ -1338479,8 +1338480,6 @@ sort: by_weight
 预付账款	yù fù zhàng kuǎn	770
 迂腐之见	yū fǔ zhī jiàn	162
 迂腐之人	yū fǔ zhī rén	310
-御伽草纸	yù gā cǎo zhǐ	288
-御伽草子	yù gā cǎo zǐ	454
 欲盖而彰	yù gài ér zhāng	45
 欲盖弥彰	yù gài mí zhāng	531
 欲盖弄潮	yù gài nòng cháo	180
@@ -1338866,6 +1338865,8 @@ sort: by_weight
 雨季之后	yǔ jì zhī hòu	315
 预计中的	yù jì zhōng de	387
 逾假不归	yú jiǎ bù guī	76
+御伽草纸	yù jiā cǎo zhǐ	288
+御伽草子	yù jiā cǎo zǐ	454
 愈加昌盛	yù jiā chāng shèng	45
 愈加成熟	yù jiā chéng shú	468
 瑜伽达人	yú jiā dá rén	3
@@ -1406699,7 +1406700,7 @@ sort: by_weight
 不打电话了	bù dǎ diàn huà le	10
 不打电话我	bù dǎ diàn huà wǒ	10
 不打价格战	bù dǎ jià gé zhàn	10
-补怛洛伽山	bǔ dá luò gā shān	10
+补怛洛伽山	bǔ dá luò jiā shān	10
 不打扰您了	bù dǎ rǎo nín le	10
 不大声喧哗	bú dà shēng xuān huá	10
 不大也不小	bú dà yě bù xiǎo	10
@@ -1417220,7 +1417221,6 @@ sort: by_weight
 多夫多妻制	duō fū duō qī zhì	10
 多辐式轮圈	duō fú shì lún quān	10
 剁斧石做法	duò fǔ shí zuò fǎ	10
-多伽玛函数	duō gā mǎ hán shù	10
 多缸发动机	duō gāng fā dòng jī	10
 多高的智商	duō gāo de zhì shāng	10
 多哥共和国	duō gē gòng hé guó	10
@@ -1417253,6 +1417253,7 @@ sort: by_weight
 多剂量包装	duō jì liàng bāo zhuāng	10
 多剂量贮库	duō jì liàng zhù kù	10
 多基因遗传	duō jī yīn yí chuán	10
+多伽玛函数	duō jiā mǎ hán shù	10
 多架无人机	duō jià wú rén jī	10
 多简单的事	duō jiǎn dān de shì	10
 多结交朋友	duō jié jiāo péng you	10
@@ -1418468,7 +1418469,6 @@ sort: by_weight
 反符合线路	fǎn fú hé xiàn lù	10
 反服贸游行	fǎn fú mào yóu xíng	10
 反腐维权网	fǎn fǔ wéi quán wǎng	10
-反伽玛函数	fǎn gā mǎ hán shù	10
 饭冈佳奈子	fàn gāng jiā nài zǐ	10
 饭冈加奈子	fàn gāng jiā nài zǐ	10
 凡高博物馆	fán gāo bó wù guǎn	10
@@ -1418523,6 +1418523,7 @@ sort: by_weight
 反鸡奸条例	fǎn jī jiān tiáo lì	10
 樊记腊汁肉	fán jì là zhī ròu	10
 樊家圐圙站	fán jiā kū lüè zhàn	10
+反伽玛函数	fǎn jiā mǎ hán shù	10
 反家庭暴力	fǎn jiā tíng bào lì	10
 繁简一对多	fán jiǎn yí duì duō	10
 繁简转换器	fán jiǎn zhuǎn huàn qì	10
@@ -1421618,29 +1421619,17 @@ sort: by_weight
 噶尔丹策零	gá ěr dān cè líng	10
 嘎嘎乌孜语	gā gā wū zī yǔ	10
 噶韭菜一样	gá jiǔ cài yí yàng	10
-伽兰德步枪	gā lán dé bù qiāng	10
-伽利尔步枪	gā lì ěr bù qiāng	10
-伽列里乌斯	gā liè lǐ wū sī	10
-伽罗瓦代数	gā luó wǎ dài shù	10
-伽罗瓦对应	gā luó wǎ duì yìng	10
-伽罗瓦扩张	gā luó wǎ kuò zhāng	10
-伽罗瓦连接	gā luó wǎ lián jiē	10
 伽马刀治疗	gā mǎ dāo zhì liáo	10
-伽玛刀治疗	gā mǎ dāo zhì liáo	10
 噶玛噶举派	gá mǎ gá jǔ pài	10
 伽马伽马法	gā mǎ gā mǎ fǎ	10
 嘎玛仁波切	gā mǎ rén bō qiè	10
 伽马射线暴	gā mǎ shè xiàn bào	10
-伽玛射线爆	gā mǎ shè xiàn bào	10
 伽马探矿法	gā mǎ tàn kuàng fǎ	10
 伽马吸收法	gā mǎ xī shōu fǎ	10
 伽马中子法	gā mǎ zhōng zǐ fǎ	10
-伽姆扎托夫	gā mǔ zhā tuō fū	10
 戛纳电影节	gā nà diàn yǐng jié	10
-伽倪墨得斯	gā ní mò dé sī	10
 嘎日迪五味	gā rì dí wǔ wèi	10
 尕斯库勒湖	gǎ sī kù lè hú	10
-伽特曼反应	gā tè màn fǎn yìng	10
 钙白碧玄岩	gài bái bì xuán yán	10
 改编的电影	gǎi biān de diàn yǐng	10
 改变的契机	gǎi biàn de qì jī	10
@@ -1424507,7 +1424496,7 @@ sort: by_weight
 孤独又骄傲	gū dú yòu jiāo ào	10
 孤独与寂寞	gū dú yǔ jì mò	10
 孤独症谱系	gū dú zhèng pǔ xì	10
-骨咄禄毘伽	gǔ duō lù pí gā	10
+骨咄禄毘伽	gǔ duō lù pí jiā	10
 孤儿救祖记	gū ér jiù zǔ jì	10
 股二头肌腱	gǔ èr tóu jī jiàn	10
 孤帆天际看	gū fān tiān jì kàn	10
@@ -1432659,6 +1432648,7 @@ sort: by_weight
 架口径均为	jià kǒu jìng jūn wéi	10
 贾奎诺利益	jiǎ kuí nuò lì yì	10
 加拉赫集团	jiā lā hè jí tuán	10
+伽兰德步枪	jiā lán dé bù qiāng	10
 迦兰陀竹园	jiā lán tuó zhú yuán	10
 嘉乐庇大桥	jiā lè bì dà qiáo	10
 迦勒底王国	jiā lè dǐ wáng guó	10
@@ -1432670,12 +1432660,14 @@ sort: by_weight
 家里的卧室	jiā lǐ de wò shì	10
 家里的钥匙	jiā lǐ de yào shi	10
 家里的重担	jiā lǐ de zhòng dàn	10
+伽利尔步枪	jiā lì ěr bù qiāng	10
 加利福尼亚	jiā lì fú ní yà	10
 加里曼丹岛	jiā lǐ màn dān dǎo	10
 家里没有矿	jiā lǐ méi yǒu kuàng	10
 假脸姐妹团	jiǎ liǎn jiě mèi tuán	10
 假两难推理	jiǎ liǎng nán tuī lǐ	10
 加廖金方法	jiā liào jīn fāng fǎ	10
+伽列里乌斯	jiā liè lǐ wū sī	10
 假令不愈者	jiǎ lìng bú yù zhě	10
 假零级反应	jiǎ líng jí fǎn yìng	10
 嘉陵机械厂	jiā líng jī xiè chǎng	10
@@ -1432691,8 +1432683,14 @@ sort: by_weight
 驾笼真太郎	jià lóng zhēn tài láng	10
 嘉鲁达之盾	jiā lǔ dá zhī dùn	10
 嘉伦姊妹花	jiā lún zǐ mèi huā	10
+伽罗瓦代数	jiā luó wǎ dài shù	10
+伽罗瓦对应	jiā luó wǎ duì yìng	10
+伽罗瓦扩张	jiā luó wǎ kuò zhāng	10
+伽罗瓦连接	jiā luó wǎ lián jiē	10
 加略人犹大	jiā lüè rén yóu dà	10
+伽玛刀治疗	jiā mǎ dāo zhì liáo	10
 甲麻黄碱片	jiǎ má huáng jiǎn piàn	10
+伽玛射线爆	jiā mǎ shè xiàn bào	10
 加满一箱油	jiā mǎn yì xiāng yóu	10
 加芒硝半两	jiā máng xiāo bàn liǎng	10
 假冒为善的	jiǎ mào wéi shàn de	10
@@ -1432714,6 +1432712,7 @@ sort: by_weight
 迦摩缕波国	jiā mó lǚ bō guó	10
 嘉模圣母堂	jiā mó shèng mǔ táng	10
 嘉木美术馆	jiā mù měi shù guǎn	10
+伽姆扎托夫	jiā mǔ zhā tuō fū	10
 加拿大罗氏	jiā ná dà luó shì	10
 加纳共和国	jiā nà gòng hé guó	10
 迦纳基督徒	jiā nà jī dū tú	10
@@ -1432721,6 +1432720,7 @@ sort: by_weight
 甲萘氢醌片	jiǎ nài qīng kūn piàn	10
 甲南山手站	jiǎ nán shān shǒu zhàn	10
 甲你揽牢牢	jiǎ nǐ lǎn láo láo	10
+伽倪墨得斯	jiā ní mò dé sī	10
 迦腻色迦王	jiā nì sè jiā wáng	10
 加你为好友	jiā nǐ wèi hǎo yǒu	10
 嘉年华大街	jiā nián huá dà jiē	10
@@ -1432833,6 +1432833,7 @@ sort: by_weight
 嘉泰会稽志	jiā tài kuài jī zhì	10
 嘉泰普灯录	jiā tài pǔ dēng lù	10
 嘉泰吴兴志	jiā tài wú xīng zhì	10
+伽特曼反应	jiā tè màn fǎn yìng	10
 加替沙星片	jiā tì shā xīng piàn	10
 甲天下广场	jiǎ tiān xià guǎng chǎng	10
 甲天下集团	jiǎ tiān xià jí tuán	10
@@ -1449046,8 +1449047,6 @@ sort: by_weight
 皮肤康洗液	pí fū kāng xǐ yè	10
 皮肤科医师	pí fū kē yī shī	10
 皮肤癣菌病	pí fū xuǎn jūn bìng	10
-毗伽可汗碑	pí gā kè hán bēi	10
-毗伽阙可汗	pí gā quē kè hán	10
 皮革清洁剂	pí gé qīng jié jì	10
 皮革制造商	pí gé zhì zào shāng	10
 脾功能亢进	pí gōng néng kàng jìn	10
@@ -1449057,6 +1449056,8 @@ sort: by_weight
 皮划艇静水	pí huá tǐng jìng shuǐ	10
 皮划艇协会	pí huá tǐng xié huì	10
 皮基尼条约	pí jī ní tiáo yuē	10
+毗伽可汗碑	pí jiā kè hán bēi	10
+毗伽阙可汗	pí jiā quē kè hán	10
 披肩的长发	pī jiān de cháng fà	10
 僻静的角落	pì jìng de jiǎo luò	10
 啤酒纯酿法	pí jiǔ chún niàng fǎ	10
@@ -1455704,7 +1455705,7 @@ sort: by_weight
 扇他一巴掌	shàn tā yì bā zhang	10
 山题材作品	shān tí cái zuò pǐn	10
 山田规三生	shān tián guī sān shēng	10
-山田惠里伽	shān tián huì lǐ gā	10
+山田惠里伽	shān tián huì lǐ jiā	10
 山田玛丽亚	shān tián mǎ lì yà	10
 山田玛利亚	shān tián mǎ lì yà	10
 山田亲太朗	shān tián qīn tài lǎng	10
@@ -1457357,10 +1457358,10 @@ sort: by_weight
 深邃的五官	shēn suì de wǔ guān	10
 深邃的眼窝	shēn suì de yǎn wō	10
 伸缩缝盖板	shēn suō fèng gài bǎn	10
-神探伽里略	shén tàn gā lǐ lüè	10
-神探伽俐略	shén tàn gā lì lüè	10
 神探亨特张	shén tàn hēng tè zhāng	10
 神探加杰特	shén tàn jiā jié tè	10
+神探伽里略	shén tàn jiā lǐ lüè	10
+神探伽俐略	shén tàn jiā lì lüè	10
 神探科伦坡	shén tàn kē lún pō	10
 神探可伦坡	shén tàn kě lún pō	10
 神探杨金邦	shén tàn yáng jīn bāng	10
@@ -1458575,7 +1458576,6 @@ sort: by_weight
 师父领进门	shī fu lǐng jìn mén	10
 石驸马大街	shí fù mǎ dà jiē	10
 师父明白了	shī fu míng bai le	10
-释伽牟尼佛	shì gā móu ní fó	10
 是盖世英雄	shì gài shì yīng xióng	10
 实干的精神	shí gàn de jīng shén	10
 是干什么的	shì gàn shén me de	10
@@ -1458788,6 +1458788,7 @@ sort: by_weight
 石家河遗址	shí jiā hé yí zhǐ	10
 市价净值比	shì jià jìng zhí bǐ	10
 释迦摩尼佛	shì jiā mó ní fó	10
+释伽牟尼佛	shì jiā móu ní fó	10
 释迦牟尼佛	shì jiā móu ní fó	10
 释迦牟尼像	shì jiā móu ní xiàng	10
 世嘉三四郎	shì jiā sān sì láng	10
@@ -1461719,7 +1461720,6 @@ sort: by_weight
 双缝线工艺	shuāng féng xiàn gōng yì	10
 爽肤水补水	shuǎng fū shuǐ bǔ shuǐ	10
 双福音假说	shuāng fú yīn jiǎ shuō	10
-双伽玛函数	shuāng gā mǎ hán shù	10
 双港车辆段	shuāng gǎng chē liàng duàn	10
 双港东大街	shuāng gǎng dōng dà jiē	10
 双缸发动机	shuāng gāng fā dòng jī	10
@@ -1461743,6 +1461743,7 @@ sort: by_weight
 双级压缩机	shuāng jí yā suō jī	10
 双极坐标系	shuāng jí zuò biāo xì	10
 双甲路边摊	shuāng jiǎ lù biān tān	10
+双伽玛函数	shuāng jiā mǎ hán shù	10
 双鉴楼主人	shuāng jiàn lóu zhǔ rén	10
 双交代作用	shuāng jiāo dài zuò yòng	10
 双焦点透镜	shuāng jiāo diǎn tòu jìng	10
@@ -1463427,7 +1463428,6 @@ sort: by_weight
 索佛克里斯	suǒ fó kè lǐ sī	10
 所负的债务	suǒ fù de zhài wù	10
 索福克勒斯	suǒ fú kè lè sī	10
-娑伽罗龙王	suō gā luó lóng wáng	10
 锁港紫微宫	suǒ gǎng zǐ wēi gōng	10
 锁骨干骨折	suǒ gǔ gàn gǔ zhé	10
 锁骨下动脉	suǒ gǔ xià dòng mài	10
@@ -1463439,6 +1463439,7 @@ sort: by_weight
 索基里亚内	suǒ jī lǐ yà nèi	10
 索基里亚尼	suǒ jī lǐ yà ní	10
 羧甲淀粉钠	suō jiǎ diàn fěn nà	10
+娑伽罗龙王	suō jiā luó lóng wáng	10
 索甲仁波切	suǒ jiǎ rén bō qiè	10
 羧甲司坦片	suō jiǎ sī tǎn piàn	10
 羧甲纤维素	suō jiǎ xiān wéi sù	10
@@ -1491572,7 +1491573,7 @@ sort: by_weight
 阿利耶夫中心	ā lì yé fū zhōng xīn	10
 阿仑膦酸钠片	ā lún lìn suān nà piàn	10
 阿马二氏学说	ā mǎ èr shì xué shuō	10
-阿马伽压力计	ā mǎ gā yā lì jì	10
+阿马伽压力计	ā mǎ jiā yā lì jì	10
 阿美石油公司	ā měi shí yóu gōng sī	10
 阿米卡星洗剂	ā mǐ kǎ xīng xǐ jì	10
 阿莫尔戈斯岛	ā mò ěr gē sī dǎo	10
@@ -1502475,11 +1502476,8 @@ sort: by_weight
 噶哈巫语文法	gá hā wū yǔ wén fǎ	10
 噶哈巫语语法	gá hā wū yǔ yǔ fǎ	10
 嘎拉卡巴斯基	gā lā kǎ bā sī jī	10
-伽罗瓦上同调	gā luó wǎ shàng tóng diào	10
 噶玛兰族夏咪	gá mǎ lán zú xià mī	10
-伽玛射线爆发	gā mǎ shè xiàn bào fā	10
 嘎洒国际机场	gā sǎ guó jì jī chǎng	10
-伽斯底里奥内	gā sī dǐ lǐ ào nèi	10
 丐帮帮主乔峰	gài bāng bāng zhǔ qiáo fēng	10
 改编不是乱编	gǎi biān bú shì luàn biān	10
 改编的电视剧	gǎi biān de diàn shì jù	10
@@ -1508940,6 +1508938,8 @@ sort: by_weight
 甲硫咪唑软膏	jiǎ liú mī zuò ruǎn gāo	10
 甲硫氧嘧啶片	jiǎ liú yǎng mì dìng piàn	10
 佳龙科技工程	jiā lóng kē jì gōng chéng	10
+伽罗瓦上同调	jiā luó wǎ shàng tóng diào	10
+伽玛射线爆发	jiā mǎ shè xiàn bào fā	10
 嘉茂购物中心	jiā mào gòu wù zhōng xīn	10
 假冒伪劣产品	jiǎ mào wěi liè chǎn pǐn	10
 假冒伪劣农资	jiǎ mào wěi liè nóng zī	10
@@ -1509084,6 +1509084,7 @@ sort: by_weight
 嘉实智能汽车	jiā shí zhì néng qì chē	10
 嘉实中创联接	jiā shí zhōng chuàng lián jiē	10
 嘉实主题精选	jiā shí zhǔ tí jīng xuǎn	10
+伽斯底里奥内	jiā sī dǐ lǐ ào nèi	10
 加斯东鸟形目	jiā sī dōng niǎo xíng mù	10
 加斯顿鸟形目	jiā sī dùn niǎo xíng mù	10
 加斯科涅战役	jiā sī kē niè zhàn yì	10
@@ -1511555,7 +1511556,7 @@ sort: by_weight
 绝对不可约簇	jué duì bù kě yuē cù	10
 绝对不能忽视	jué duì bù néng hū shì	10
 绝对独一无二	jué duì dú yī wú èr	10
-绝对伽罗瓦群	jué duì gā luó wǎ qún	10
+绝对伽罗瓦群	jué duì jiā luó wǎ qún	10
 绝对君主专制	jué duì jūn zhǔ zhuān zhì	10
 绝对可和序列	jué duì kě hé xù liè	10
 绝对魔兽战线	jué duì mó shòu zhàn xiàn	10
@@ -1512362,7 +1512363,7 @@ sort: by_weight
 科联系统集团	kē lián xì tǒng jí tuán	10
 柯列斯基分解	kē liè sī jī fēn jiě	10
 科列斯基分解	kē liè sī jī fēn jiě	10
-科林伽的机制	kē lín gā de jī zhì	10
+科林伽的机制	kē lín jiā de jī zhì	10
 克林霉素胶囊	kè lín méi sù jiāo náng	10
 克林霉素溶液	kè lín méi sù róng yè	10
 科林斯湾战役	kē lín sī wān zhàn yì	10
@@ -1515993,7 +1515994,7 @@ sort: by_weight
 名侦探的会集	míng zhēn tàn de huì jí	10
 名侦探的守则	míng zhēn tàn de shǒu zé	10
 明治大学校史	míng zhì dà xué xiào shǐ	10
-明治东京恋伽	míng zhì dōng jīng liàn gā	10
+明治东京恋伽	míng zhì dōng jīng liàn jiā	10
 明治二十八年	míng zhì èr shí bā nián	10
 明知或者应知	míng zhī huò zhě yīng zhī	10
 明志技术学院	míng zhì jì shù xué yuàn	10
@@ -1536792,7 +1536793,7 @@ sort: by_weight
 珍珠面标准柄	zhēn zhū miàn biāo zhǔn bǐng	10
 珍珠面金属杯	zhēn zhū miàn jīn shǔ bēi	10
 珍珠面金属臼	zhēn zhū miàn jīn shǔ jiù	10
-真珠毗伽可汗	zhēn zhū pí gā kè hán	10
+真珠毗伽可汗	zhēn zhū pí jiā kè hán	10
 珍珠山医疗点	zhēn zhū shān yī liáo diǎn	10
 真宗本愿寺派	zhēn zōng běn yuàn sì pài	10
 正按计划推进	zhèng àn jì huà tuī jìn	10
@@ -1540436,7 +1540437,7 @@ sort: by_weight
 阿本二氏测热计	ā běn èr shì cè rè jì	10
 阿波罗型小行星	ā bō luó xíng xiǎo xíng xīng	10
 阿查特提尔斯氏	ā chá tè tí ěr sī shì	10
-阿达马伽玛函数	ā dá mǎ gā mǎ hán shù	10
+阿达马伽玛函数	ā dá mǎ jiā mǎ hán shù	10
 阿德福韦酯胶囊	ā dé fú wéi zhǐ jiāo náng	10
 阿迪朗达克山脉	ā dí lǎng dá kè shān mài	10
 阿第伦达克山脉	ā dì lún dá kè shān mài	10
@@ -1542431,7 +1542432,7 @@ sort: by_weight
 不同种族的人们	bù tóng zhǒng zú de rén men	10
 不脱蓑衣卧月明	bù tuō suō yī wò yuè míng	10
 不完全变态发育	bù wán quán biàn tài fā yù	10
-不完全伽玛函数	bù wán quán gā mǎ hán shù	10
+不完全伽玛函数	bù wán quán jiā mǎ hán shù	10
 不畏浮云遮望眼	bú wèi fú yún zhē wàng yǎn	10
 不为公众所知悉	bú wèi gōng zhòng suǒ zhī xī	10
 不为人知的故事	bù wéi rén zhī de gù shi	10
@@ -1552328,7 +1552329,7 @@ sort: by_weight
 托德西拉斯条约	tuō dé xī lā sī tiáo yuē	10
 脱帽露顶王公前	tuō mào lù dǐng wáng gōng qián	10
 脱敏漱口水漱口	tuō mǐn shù kǒu shuǐ shù kǒu	10
-拓扑伽罗瓦理论	tuò pū gā luó wǎ lǐ lùn	10
+拓扑伽罗瓦理论	tuò pū jiā luó wǎ lǐ lùn	10
 拓扑量子场理论	tuò pū liàng zǐ chǎng lǐ lùn	10
 脱氧台式计算器	tuō yǎng tái shì jì suàn qì	10
 椭圆偏微分方程	tuǒ yuán piān wēi fēn fāng chéng	10
@@ -1552408,7 +1552409,7 @@ sort: by_weight
 维尔京群岛美属	wéi ěr jīng qún dǎo měi shǔ	10
 为发最上乘者说	wéi fā zuì shàng chéng zhě shuō	10
 未妨惆怅是清狂	wèi fáng chóu chàng shì qīng kuáng	10
-微分伽罗瓦理论	wēi fēn gā luó wǎ lǐ lùn	10
+微分伽罗瓦理论	wēi fēn jiā luó wǎ lǐ lùn	10
 微分学基本定理	wēi fēn xué jī běn dìng lǐ	10
 为赋新词强说愁	wéi fù xīn cí qiáng shuō chóu	10
 惟改革创新者胜	wéi gǎi gé chuàng xīn zhě shèng	10
@@ -1555007,7 +1555008,7 @@ sort: by_weight
 华北军区烈士陵园	huá běi jūn qū liè shì líng yuán	10
 花开花落云卷云舒	huā kāi huā luò yún juǎn yún shū	10
 花开两朵各表一枝	huā kāi liǎng duǒ gè biǎo yì zhī	10
-华严寺薄伽教藏殿	huá yán sì báo gā jiào zàng diàn	10
+华严寺薄伽教藏殿	huá yán sì báo jiā jiào zàng diàn	10
 环境水文地质调查	huán jìng shuǐ wén dì zhì diào chá	10
 黄鹤之飞尚不得过	huáng hè zhī fēi shàng bù dé guò	10
 会哭的孩子有奶吃	huì kū de hái zi yǒu nǎi chī	10

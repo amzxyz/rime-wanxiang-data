@@ -1971,7 +1971,6 @@ sort: by_weight
 附着体增换	fù zhuó tǐ zēng huàn	10
 副左肾动脉	fù zuǒ shèn dòng mài	10
 伽马刀治疗	gā mǎ dāo zhì liáo	10
-伽玛刀治疗	gā mǎ dāo zhì liáo	10
 钙代谢激素	gài dài xiè jī sù	10
 钙代谢紊乱	gài dài xiè wěn luàn	10
 盖嵴式桥体	gài jǐ shì qiáo tǐ	10
@@ -2075,8 +2074,8 @@ sort: by_weight
 感染疾病科	gǎn rǎn jí bìng kē	10
 感染性肌炎	gǎn rǎn xìng jī yán	10
 感染性炎症	gǎn rǎn xìng yán zhèng	10
-干扰素伽玛	gān rǎo sù gā mǎ	10
 干扰素伽马	gān rǎo sù gā mǎ	10
+干扰素伽玛	gān rǎo sù jiā mǎ	10
 干扰素受体	gān rǎo sù shòu tǐ	10
 肝热上扰证	gān rè shàng rǎo zhèng	10
 甘瑟症候群	gān sè zhèng hòu qún	10
@@ -3338,6 +3337,7 @@ sort: by_weight
 假两性畸形	jiǎ liǎng xìng jī xíng	10
 假两性同体	jiǎ liǎng xìng tóng tǐ	10
 颊瘘切除术	jiá lòu qiē chú shù	10
+伽玛刀治疗	jiā mǎ dāo zhì liáo	10
 甲糜蛋白酶	jiǎ mí dàn bái méi	10
 假膜性肠炎	jiǎ mó xìng cháng yán	10
 颊粘附给药	jiá nián fù gěi yào	10
@@ -4409,7 +4409,6 @@ sort: by_weight
 颅缝重建术	lú fèng chóng jiàn shù	10
 颅缝切开术	lú fèng qiē kāi shù	10
 颅缝再造术	lú fèng zài zào shù	10
-卢伽雷氏症	lú gā léi shì zhèng	10
 颅骨成型术	lú gǔ chéng xíng shù	10
 颅骨成形术	lú gǔ chéng xíng shù	10
 颅骨的连结	lú gǔ de lián jié	10
@@ -4417,6 +4416,7 @@ sort: by_weight
 颅骨活检术	lú gǔ huó jiǎn shù	10
 颅骨牵引术	lú gǔ qiān yǐn shù	10
 颅骨钻孔术	lú gǔ zuān kǒng shù	10
+卢伽雷氏症	lú jiā léi shì zhèng	10
 鲁雷二氏征	lǔ léi èr shì zhēng	10
 辘轳转关病	lù lu zhuǎn guān bìng	10
 颅面成形术	lú miàn chéng xíng shù	10

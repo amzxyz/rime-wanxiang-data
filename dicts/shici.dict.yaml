@@ -9608,7 +9608,7 @@ sort: by_weight
 绵绵葛爰	mián mián gé yuán	10
 绵绵若存	mián mián ruò cún	44
 缅思功业	miǎn sī gōng yè	10
-免我伽梨	miǎn wǒ gā lí	10
+免我伽梨	miǎn wǒ jiā lí	10
 湎淫不修	miǎn yín bù xiū	10
 免于刑戮	miǎn yú xíng lù	44
 邈邈昭昭	miǎo miǎo zhāo zhāo	10
@@ -16228,7 +16228,7 @@ sort: by_weight
 有力如虎	yǒu lì rú hǔ	10
 又良御忌	yòu liáng yù jì	10
 友僚萃止	yǒu liáo cuì zhǐ	10
-游灵伽寺	yóu líng gā sì	10
+游灵伽寺	yóu líng jiā sì	10
 由六合兮	yóu liù hé xī	10
 麀鹿麌麌	yōu lù yǔ yǔ	10
 又乱人也	yòu luàn rén yě	10
@@ -109155,7 +109155,7 @@ sort: by_weight
 庐峰莲刻削	lú fēng lián kè xuē	10
 路逢陆道士	lù féng lù dào shì	10
 路逢眇道士	lù féng miǎo dào shì	10
-路逢摩登伽	lù féng mó dēng gā	10
+路逢摩登伽	lù féng mó dēng jiā	10
 路逢泥泞阻	lù féng ní nìng zǔ	10
 炉峰期结跏	lú fēng qī jié jiā	10
 炉峰气作烟	lú fēng qì zuò yān	10
@@ -243468,7 +243468,6 @@ sort: by_weight
 不见当年秦始皇	bú jiàn dāng nián qín shǐ huáng	10
 不见定王城旧处	bú jiàn dìng wáng chéng jiù chù	10
 不见东风二月时	bú jiàn dōng fēng èr yuè shí	10
-不见伽朵一臂风	bú jiàn gā duǒ yí bì fēng	10
 不见高人王右丞	bú jiàn gāo rén wáng yòu chéng	10
 不见高贤独倚楼	bú jiàn gāo xián dú yǐ lóu	10
 不见故人十年馀	bú jiàn gù rén shí nián yú	10
@@ -243479,6 +243478,7 @@ sort: by_weight
 不见海棠相似人	bú jiàn hǎi táng xiāng sì rén	10
 不见何戡唱渭城	bú jiàn hé kān chàng wèi chéng	10
 不拣花朝与雪朝	bù jiǎn huā zhāo yǔ xuě cháo	10
+不见伽朵一臂风	bú jiàn jiā duǒ yí bì fēng	10
 不见江湖行路难	bú jiàn jiāng hú xíng lù nán	10
 不见金波照玉山	bú jiàn jīn bō zhào yù shān	10
 不见居人只见城	bú jiàn jū rén zhǐ jiàn chéng	10
@@ -259492,7 +259492,7 @@ sort: by_weight
 故将屏砚送两范	gù jiāng píng yàn sòng liǎng fàn	10
 故将诗律变寒暄	gù jiāng shī lǜ biàn hán xuān	10
 故将俗物恼幽人	gù jiāng sú wù nǎo yōu rén	10
-故将藤面乞伽陀	gù jiāng téng miàn qǐ gā tuó	10
+故将藤面乞伽陀	gù jiāng téng miàn qǐ jiā tuó	10
 菰蒋喂马行无力	gū jiǎng wèi mǎ xíng wú lì	10
 故将新巧发阴机	gù jiāng xīn qiǎo fā yīn jī	10
 故将移住南山边	gù jiāng yí zhù nán shān biān	10
@@ -269323,7 +269323,7 @@ sort: by_weight
 截镫须防旧所临	jié dèng xū fáng jiù suǒ lín	10
 阶底蔷薇入夏开	jiē dǐ qiáng wēi rù xià kāi	10
 解钓鲈鱼能几人	jiě diào lú yú néng jǐ rén	10
-戒定慧香补陀伽	jiè dìng huì xiāng bǔ tuó gā	10
+戒定慧香补陀伽	jiè dìng huì xiāng bǔ tuó jiā	10
 戒定真如和作香	jiè dìng zhēn rú hé zuò xiāng	10
 解冻风来末上青	jiě dòng fēng lái mò shàng qīng	10
 街东街西翠幄成	jiē dōng jiē xī cuì wò chéng	10
@@ -279842,7 +279842,7 @@ sort: by_weight
 摩挲金狄会当同	mā sā jīn dí huì dāng tóng	10
 摩挲穹石宝剑湿	mā sā qióng shí bǎo jiàn shī	10
 摩挲石刻鬓成丝	mā sā shí kè bìn chéng sī	10
-摩挲俗羽双隈伽	mā sā sú yǔ shuāng wēi gā	10
+摩挲俗羽双隈伽	mā sā sú yǔ shuāng wēi jiā	10
 摩挲玉质云生手	mā sā yù zhì yún shēng shǒu	10
 马上抱鸡三市斗	mǎ shàng bào jī sān shì dòu	10
 马上操笔为赋之	mǎ shàng cāo bǐ wéi fù zhī	10
@@ -282946,13 +282946,13 @@ sort: by_weight
 那复晨妆觐阿姑	nà fù chén zhuāng jìn ā gū	10
 那复典刑留近岁	nà fù diǎn xíng liú jìn suì	10
 那复有当时风气	nà fù yǒu dāng shí fēng qì	10
-那伽定后一炉香	nà gā dìng hòu yì lú xiāng	10
 那敢烦君车马来	nà gǎn fán jūn chē mǎ lái	10
 那个髇儿射雁落	nà ge xiāo ér shè yàn luò	10
 那更陪君作诗瘦	nà gèng péi jūn zuò shī shòu	10
 那更元戎按剑嗔	nà gèng yuán róng àn jiàn chēn	10
 那关齐地商羊舞	nà guān qí dì shāng yáng wǔ	10
 那及春朝携手度	nà jí chūn cháo xié shǒu dù	10
+那伽定后一炉香	nà jiā dìng hòu yì lú xiāng	10
 那将趁伴著朝衣	nà jiāng chèn bàn zhù cháo yī	10
 那将红豆寄无聊	nà jiāng hóng dòu jì wú liáo	10
 那将屋漏供悬河	nà jiāng wū lòu gōng xuán hé	10
@@ -295128,7 +295128,7 @@ sort: by_weight
 神马潜龙涌圣泉	shén mǎ qián lóng yǒng shèng quán	10
 深埋粉堠路浑迷	shēn mái fěn hòu lù hún mí	10
 深门潜酝客来稀	shēn mén qián yùn kè lái xī	10
-深密伽陀枯战笔	shēn mì gā tuó kū zhàn bǐ	10
+深密伽陀枯战笔	shēn mì jiā tuó kū zhàn bǐ	10
 神妙独到秋毫颠	shén miào dú dào qiū háo diān	10
 神妙独数江都王	shén miào dú shù jiāng dū wáng	10
 身名不问十年馀	shēn míng bú wèn shí nián yú	10
@@ -314808,7 +314808,7 @@ sort: by_weight
 眼角眉稍都似恨	yǎn jiǎo méi shāo dōu sì hèn	10
 炎徼南穷鬼作关	yán jiǎo nán qióng guǐ zuò guān	10
 雁叫汀沙不可闻	yàn jiào tīng shā bù kě wén	10
-眼净不觑登伽女	yǎn jìng bù qù dēng gā nǚ	10
+眼净不觑登伽女	yǎn jìng bù qù dēng jiā nǚ	10
 眼净尘空无可扫	yǎn jìng chén kōng wú kě sǎo	10
 掩镜沉吟吟旧诗	yǎn jìng chén yín yín jiù shī	10
 岩径初欣缭绕通	yán jìng chū xīn liáo rào tōng	10
@@ -334961,7 +334961,7 @@ sort: by_weight
 又恐汝日日为吾担忧	yòu kǒng rǔ rì rì wéi wú dān yōu	10
 又况乎昆弟亲戚之謦	yòu kuàng hū kūn dì qīn qi zhī qǐng	10
 由来犬羊著冠坐庙堂	yóu lái quǎn yáng zhù guān zuò miào táng	10
-游灵伽寺以下见统签	yóu líng gā sì yǐ xià jiàn tǒng qiān	10
+游灵伽寺以下见统签	yóu líng jiā sì yǐ xià jiàn tǒng qiān	10
 又如翰海日暮愁阴浓	yòu rú hàn hǎi rì mù chóu yīn nóng	10
 犹如结缡未久的少妇	yóu rú jié lí wèi jiǔ de shào fù	10
 有如怒流云山三峡泉	yǒu rú nù liú yún shān sān xiá quán	10
