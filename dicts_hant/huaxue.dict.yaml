@@ -7012,7 +7012,6 @@ sort: by_weight
 碘乙酰胺	diǎn yǐ xiān àn	180
 碘硬脂酸	diǎn yìng zhī suān	45
 碘正離子	diǎn zhèng lí zǐ	52
-調環酸鈣	diào huán suān gài	52
 疊氮硅烷	dié dàn guī wán	230
 迭氮化鋇	dié dàn huà bèi	90
 疊氮化鉀	dié dàn huà jiǎ	220
@@ -11272,6 +11271,7 @@ sort: by_weight
 天然硼酸	tiān rán péng suān	99
 天然石膏	tiān rán shí gāo	274
 添田黴素	tiān tián méi sù	45
+調環酸鈣	tiáo huán suān gài	52
 鐵氟化物	tiě fú huà wù	4
 鐵氟龍管	tiě fú lóng guǎn	50
 鐵硅酸鹽	tiě guī suān yán	144
@@ -14695,7 +14695,6 @@ sort: by_weight
 鈣標準溶液	gài biāo zhǔn róng yè	10
 鈣的同位素	gài de tóng wèi sù	10
 鈣的氧化物	gài de yǎng huà wù	12
-鈣調磷酸酶	gài diào lín suān méi	10
 蓋爾貝反應	gài ěr bèi fǎn yìng	10
 鈣硅酸鹽巖	gài guī suān yán yán	10
 鈣紅指示劑	gài hóng zhǐ shì jì	10
@@ -14708,6 +14707,7 @@ sort: by_weight
 鈣鎂電氣石	gài měi diàn qì shí	10
 鈣鎂指示劑	gài měi zhǐ shì jì	10
 鈣羧酸鈉鹽	gài suō suān nà yán	10
+鈣調磷酸酶	gài tiáo lín suān méi	10
 改性共價鍵	gǎi xìng gòng jià jiàn	10
 改性環氧類	gǎi xìng huán yǎng lèi	10
 改性聚丙烯	gǎi xìng jù bǐng xī	10
@@ -20200,7 +20200,7 @@ sort: by_weight
 蓖麻油脂肪酸	bì má yóu zhī fáng suān	10
 鉍鎂碳酸氫鈉	bì měi tàn suān qīng nà	10
 比濃對數黏度	bǐ nóng duì shù nián dù	10
-吡效隆調吡脲	bǐ xiào lóng diào bǐ niào	10
+吡效隆調吡脲	bǐ xiào lóng tiáo bǐ niào	10
 必需微量元素	bì xū wēi liàng yuán sù	10
 必需脂脂肪酸	bì xū zhī zhī fáng suān	10
 鉍雜環茂二烯	bì zá huán mào èr xī	10
@@ -26105,7 +26105,7 @@ sort: by_weight
 雙眼視象融合	shuāng yǎn shì xiàng róng hé	10
 雙眼運動疾患	shuāng yǎn yùn dòng jí huàn	10
 雙氧基陽離子	shuāng yǎng jī yáng lí zǐ	10
-雙液法調剖劑	shuāng yè fǎ diào pōu jì	12
+雙液法調剖劑	shuāng yè fǎ tiáo pōu jì	12
 雙葉型機械瓣	shuāng yè xíng jī xiè bàn	10
 雙葉狀種植體	shuāng yè zhuàng zhòng zhí tǐ	10
 雙乙酸代鄰氨	shuāng yǐ suān dài lín ān	10
@@ -28485,7 +28485,7 @@ sort: by_weight
 油溶性抗氧劑	yóu róng xìng kàng yǎng jì	10
 右上頜頰溝區	yòu shàng hé jiá gōu qū	10
 右上頜結節區	yòu shàng hé jié jié qū	10
-右上頰繫帶區	yòu shàng jiá jì dài qū	10
+右上頰繫帶區	yòu shàng jiá xì dài qū	10
 右室異常肌束	yòu shì yì cháng jī shù	10
 右手的無名指	yòu shǒu de wú míng zhǐ	10
 右束傳導阻滯	yòu shù chuán dǎo zǔ zhì	10
@@ -28498,7 +28498,7 @@ sort: by_weight
 油酸單甘油酯	yóu suān dān gān yóu zhǐ	10
 油酸膽甾醇酯	yóu suān dǎn zāi chún zhǐ	10
 油酸三乙醇胺	yóu suān sān yǐ chún àn	10
-右下頰繫帶區	yòu xià jiá jì dài qū	10
+右下頰繫帶區	yòu xià jiá xì dài qū	10
 有效氯指示卡	yǒu xiào lǜ zhǐ shì kǎ	10
 右心室跨壁壓	yòu xīn shì kuà bì yā	10
 右心室雙出口	yòu xīn shì shuāng chū kǒu	10
@@ -28983,7 +28983,7 @@ sort: by_weight
 左上頜結節區	zuǒ shàng hé jié jié qū	10
 左室輔助搏動	zuǒ shì fǔ zhù bó dòng	10
 左室射血分數	zuǒ shì shè xuè fēn shù	10
-左下頰繫帶區	zuǒ xià jiá jì dài qū	10
+左下頰繫帶區	zuǒ xià jiá xì dài qū	10
 左心室跨壁壓	zuǒ xīn shì kuà bì yā	10
 左心室雙出口	zuǒ xīn shì shuāng chū kǒu	10
 左旋氨氯地平	zuǒ xuán ān lǜ dì píng	10
@@ -30622,8 +30622,6 @@ sort: by_weight
 氟鈾碳鉀釔氧鈾	fú yóu tàn jiǎ yǐ yǎng yóu	10
 腐殖質碳酸鹽土	fǔ zhí zhì tàn suān yán tǔ	10
 伽瑪刀放射外科	gā mǎ dāo fàng shè wài kē	10
-鈣調鈣蛋白系統	gài diào gài dàn bái xì tǒng	10
-鈣調神經磷酸酶	gài diào shén jīng lín suān méi	10
 鈣二醇單加氧酶	gài èr chún dān jiā yǎng méi	10
 蓋格米勒二氏區	gài gé mǐ lè èr shì qū	10
 鈣磷脂結合蛋白	gài lín zhī jié hé dàn bái	10
@@ -30631,6 +30629,8 @@ sort: by_weight
 蓋森纖維蛋白原	gài sēn xiān wéi dàn bái yuán	10
 改善胰島素抵抗	gǎi shàn yí dǎo sù dǐ kàng	10
 蓋斯熱加和定律	gài sī rè jiā hé dìng lǜ	10
+鈣調鈣蛋白系統	gài tiáo gài dàn bái xì tǒng	10
+鈣調神經磷酸酶	gài tiáo shén jīng lín suān méi	10
 改性氨基甲酸酯	gǎi xìng ān jī jiǎ suān zhǐ	10
 改性變性纖維素	gǎi xìng biàn xìng xiān wéi sù	10
 鈣依賴性調節劑	gài yī lài xìng tiáo jié jì	10

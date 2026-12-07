@@ -42008,8 +42008,9 @@ sort: by_weight
 汞灯	gǒng dēng	86
 工地	gōng dì	9106
 功底	gōng dǐ	7752
-供地	gōng dì	436
-公敌	gōng dí	348
+公敌	gōng dí	436
+共地	gòng dì	382
+供地	gōng dì	348
 公地	gōng dì	278
 恭帝	gōng dì	222
 拱地	gǒng dì	62
@@ -55234,9 +55235,9 @@ sort: by_weight
 灰狐	huī hú	93
 会糊	huì hú	73
 回呼	huí hū	32
-绘画	huì huà	24979
-会话	huì huà	2998
-回话	huí huà	1039
+回话	huí huà	24979
+绘画	huì huà	2998
+会话	huì huà	1039
 会画	huì huà	659
 汇华	huì huá	624
 汇划	huì huà	324
@@ -94912,7 +94913,7 @@ sort: by_weight
 爿部	pán bù	180
 盘菜	pán cài	1125
 盘查	pán chá	342
-盘缠	pán chán	264
+盘缠	pán chan	264
 攀扯	pān chě	41
 盘车	pán chē	37
 叛臣	pàn chén	534
@@ -105231,7 +105232,6 @@ sort: by_weight
 全媒	quán méi	125
 全美	quán měi	100
 全酶	quán méi	80
-券门	quàn mén	666
 权门	quán mén	633
 圈门	quān mén	599
 全盟	quán méng	603
@@ -149044,6 +149044,7 @@ sort: by_weight
 炫迈	xuàn mài	572
 选美	xuǎn měi	427
 选煤	xuǎn méi	116
+券门	xuàn mén	666
 玄门	xuán mén	195
 玄米	xuán mǐ	878
 玄秘	xuán mì	834
@@ -173280,9 +173281,9 @@ sort: by_weight
 主裁	zhǔ cái	232
 竹材	zhú cái	185
 助裁	zhù cái	35
-助餐	zhù cān	1760
-助残	zhù cán	1672
-主餐	zhǔ cān	1584
+助残	zhù cán	1760
+助餐	zhù cān	1072
+主餐	zhǔ cān	584
 贮藏	zhù cáng	688
 驻藏	zhù cáng	295
 主仓	zhǔ cāng	236
@@ -175999,6 +176000,7 @@ sort: by_weight
 秭归	zǐ guī	358
 子规	zǐ guī	150
 自嗨	zì hāi	2735
+字海	zì hǎi	210
 渍害	zì hài	61
 子涵	zǐ hán	129
 自汗	zì hàn	123
@@ -291264,6 +291266,7 @@ sort: by_weight
 丢弃吧	diū qì ba	212
 丢弃了	diū qì le	374
 丢弃物	diū qì wù	338
+丢弃帧	diū qì zhēn	40
 丢钱包	diū qián bāo	590
 丢球后	diū qiú hòu	513
 丢球数	diū qiú shù	78
@@ -421595,7 +421598,6 @@ sort: by_weight
 金竹花	jīn zhú huā	171
 金竹街	jīn zhú jiē	180
 进驻了	jìn zhù le	680
-金竹里	jīn zhú lǐ	212
 浸猪笼	jìn zhū lóng	644
 金珠路	jīn zhū lù	270
 金主们	jīn zhǔ men	522
@@ -500310,11 +500312,9 @@ sort: by_weight
 嗯知道	ǹg zhī dào	549
 嗯自己	ǹg zì jǐ	446
 你阿爸	nǐ ā bà	310
-你啊不	nǐ à bù	490
 你阿爹	nǐ ā diē	508
 你啊好	nǐ a hǎo	459
 你阿姐	nǐ ā jiě	518
-你啊就	nǐ a jiù	464
 你阿里	nǐ ā lǐ	360
 你阿妈	nǐ ā mā	360
 你阿玛	nǐ ā mǎ	262
@@ -500325,14 +500325,10 @@ sort: by_weight
 你阿娘	nǐ ā niáng	531
 你阿婆	nǐ ā pó	324
 你阿嫂	nǐ ā sǎo	256
-你啊是	nǐ a shì	400
 你阿叔	nǐ ā shū	99
-你啊我	nǐ a wǒ	684
 你阿兄	nǐ ā xiōng	266
-你啊要	nǐ a yào	364
 你阿爷	nǐ ā yé	410
 你阿姨	nǐ ā yí	598
-你啊这	nǐ a zhè	490
 你爱不	nǐ ài bù	837
 你爱车	nǐ ài chē	576
 你爱吃	nǐ ài chī	914
@@ -500360,7 +500356,6 @@ sort: by_weight
 你爱哪	nǐ ài nǎ	472
 你爱你	nǐ ài nǐ	1480
 你爱情	nǐ ài qíng	634
-你哀求	nǐ āi qiú	252
 你爱去	nǐ ài qù	410
 你爱人	nǐ ài rén	724
 你爱上	nǐ ài shàng	990
@@ -597066,6 +597061,7 @@ sort: by_weight
 谁约会	shuí yuē huì	387
 水月陵	shuǐ yuè líng	284
 水月亭	shuǐ yuè tíng	220
+水月雨	shuǐ yuè yǔ	17
 水跃值	shuǐ yuè zhí	45
 水运报	shuǐ yùn bào	130
 水运动	shuǐ yùn dòng	891
@@ -740309,6 +740305,8 @@ sort: by_weight
 饮用时	yǐn yòng shí	616
 引用数	yǐn yòng shù	760
 饮用水	yǐn yòng shuǐ	1796
+饮用完	yǐn yòng wán	64
+引用完	yǐn yòng wán	48
 引用文	yǐn yòng wén	9
 饮用性	yǐn yòng xìng	225
 饮用型	yǐn yòng xíng	84
@@ -896008,6 +896006,7 @@ sort: by_weight
 丢了又找	diū le yòu zhǎo	40
 丢脸的事	diū liǎn de shì	756
 丢眉弄眼	diū méi nòng yǎn	4
+丢弃整帧	diū qì zhěng zhēn	16
 丢人败兴	diū rén bài xìng	225
 丢人得很	diū rén de hěn	117
 丢人的事	diū rén de shì	810
@@ -1014132,7 +1014131,7 @@ sort: by_weight
 节电技术	jié diàn jì shù	396
 节点连接	jié diǎn lián jiē	508
 节电模式	jié diàn mó shì	47
-借点盘缠	jiè diǎn pán chán	50
+借点盘缠	jiè diǎn pán chan	50
 介电强度	jiè diàn qiáng dù	31
 结点曲线	jié diǎn qū xiàn	50
 接点烧蚀	jiē diǎn shāo shí	44
@@ -1135061,6 +1135060,8 @@ sort: by_weight
 清洗一番	qīng xǐ yì fān	333
 清洗衣服	qīng xǐ yī fu	531
 清洗衣机	qīng xǐ yī jī	79
+清晰易见	qīng xī yì jiàn	31
+清洗一件	qīng xǐ yí jiàn	24
 清溪一曲	qīng xī yì qǔ	4
 清洗衣物	qīng xǐ yī wù	616
 情系一线	qíng xì yí xiàn	50
@@ -1312127,6 +1312128,7 @@ sort: by_weight
 异火焚天	yì huǒ fén tiān	4
 以火攻火	yǐ huǒ gōng huǒ	171
 胰活检术	yí huó jiǎn shù	45
+异或检验	yì huò jiǎn yàn	16
 异或校验	yì huò jiào yàn	96
 易货交易	yì huò jiāo yì	13
 以火救火	yǐ huǒ jiù huǒ	50
@@ -1530503,12 +1530505,9 @@ sort: by_weight
 它的制作过程	tā de zhì zuò guò chéng	10
 他改变了中国	tā gǎi biàn le zhōng guó	10
 他和她的故事	tā hé tā de gù shi	10
-她和她的孩子	tā hé tā de hái zi	10
-她和她的迷藏	tā hé tā de mí cáng	10
-她和他的女儿	tā hé tā de nǚ er	10
+他和她的孩子	tā hé tā de hái zi	10
 他和她的事情	tā hé tā de shì qíng	10
 他化自在天王	tā huà zì zài tiān wáng	10
-踏箭山庄庄主	tà jiàn shān zhuāng zhuāng zhǔ	10
 它究竟是什么	tā jiū jìng shì shén me	10
 他卡西醇软膏	tā kǎ xī chún ruǎn gāo	10
 塔康导航系统	tǎ kāng dǎo háng xì tǒng	10
@@ -1530609,13 +1530608,7 @@ sort: by_weight
 太理想主义了	tài lǐ xiǎng zhǔ yì le	10
 台罗拼音方案	tái luó pīn yīn fāng àn	10
 台茂购物中心	tái mào gòu wù zhōng xīn	10
-台盟北京市委	tái méng běi jīng shì wěi	10
-台盟福建省委	tái méng fú jiàn shěng wěi	10
-台盟辽宁省委	tái méng liáo níng shěng wěi	10
-台盟陕西省委	tái méng shǎn xī shěng wěi	10
-台盟上海市委	tái méng shàng hǎi shì wěi	10
 太盟投资集团	tài méng tóu zī jí tuán	10
-台盟浙江省委	tái méng zhè jiāng shěng wěi	10
 泰米尔纳德邦	tài mǐ ěr nà dé bāng	10
 太米斯托克利	tài mǐ sī tuō kè lì	10
 台面型晶体管	tái miàn xíng jīng tǐ guǎn	10

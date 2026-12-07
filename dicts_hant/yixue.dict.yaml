@@ -9,7 +9,9 @@ sort: by_weight
 ...
 疰夏	zhù xià	140
 痰濁證	tán zhuó zhèng	4
+胃大彎	wèi dà wān	9
 疰夏病	zhù xià bìng	50
+克羅恩症	kè luó ēn zhèng	10
 輸卵管癌	shū luǎn guǎn ái	486
 輸卵管襞	shū luǎn guǎn bì	45
 輸卵管端	shū luǎn guǎn duān	117
@@ -1065,7 +1067,7 @@ sort: by_weight
 第對腦神經	dì duì nǎo shén jīng	10
 第二房間孔	dì èr fáng jiān kǒng	10
 第二腰椎體	dì èr yāo zhuī tǐ	10
-第二指縫線	dì èr zhǐ féng xiàn	10
+第二指縫線	dì èr zhǐ fèng xiàn	10
 地方性梅毒	dì fāng xìng méi dú	10
 低分化腺癌	dī fēn huà xiàn ái	10
 骶副交感核	dǐ fù jiāo gǎn hé	10
@@ -1094,7 +1096,7 @@ sort: by_weight
 第三腓骨肌	dì sān féi gǔ jī	10
 第三腰椎體	dì sān yāo zhuī tǐ	10
 第三枕神經	dì sān zhěn shén jīng	10
-第三指縫線	dì sān zhǐ féng xiàn	10
+第三指縫線	dì sān zhǐ fèng xiàn	10
 第神經病損	dì shén jīng bìng sǔn	10
 第神經病症	dì shén jīng bìng zhèng	10
 低滲性脫水	dī shèn xìng tuō shuǐ	10
@@ -1119,7 +1121,7 @@ sort: by_weight
 第一房間孔	dì yī fáng jiān kǒng	10
 第一腰椎體	dì yī yāo zhuī tǐ	10
 第一音間期	dì yī yīn jiān qī	10
-第一指縫線	dì yī zhǐ féng xiàn	10
+第一指縫線	dì yī zhǐ fèng xiàn	10
 第因子缺乏	dì yīn zǐ quē fá	10
 第因子缺陷	dì yīn zǐ quē xiàn	10
 低應答個體	dī yìng dá gè tǐ	10
@@ -2912,7 +2914,7 @@ sort: by_weight
 回返性抑制	huí fǎn xìng yì zhì	10
 回結腸動脈	huí jié cháng dòng mài	10
 回結腸靜脈	huí jié cháng jìng mài	10
-迴盲瓣繫帶	huí máng bàn jì dài	10
+迴盲瓣繫帶	huí máng bàn xì dài	10
 回盲部結核	huí máng bù jié hé	10
 回盲部憩室	huí máng bù qì shì	10
 回盲部腫物	huí máng bù zhǒng wù	10
@@ -3006,9 +3008,6 @@ sort: by_weight
 記波照相術	jì bō zhào xiàng shù	10
 機採血小板	jī cǎi xuè xiǎo bǎn	10
 急促的呼吸	jí cù de hū xī	10
-繫帶成形術	jì dài chéng xíng shù	10
-繫帶矯正術	jì dài jiǎo zhèng shù	10
-繫帶切斷術	jì dài qiē duàn shù	10
 吉德綜合徵	jí dé zōng hé zhēng	10
 基底動脈瘤	jī dǐ dòng mài liú	10
 基底靜脈叢	jī dǐ jìng mài cóng	10
@@ -4362,7 +4361,7 @@ sort: by_weight
 淋巴管發炎	lín bā guǎn fā yán	10
 淋巴管肌瘤	lín bā guǎn jī liú	10
 淋巴管畸形	lín bā guǎn jī xíng	10
-淋巴管曲張	lín bā guǎn qǔ zhāng	10
+淋巴管曲張	lín bā guǎn qū zhāng	10
 淋巴活檢術	lín bā huó jiǎn shù	10
 淋巴結髮炎	lín bā jié fā yán	10
 淋巴結結核	lín bā jié jié hé	10
@@ -5604,7 +5603,7 @@ sort: by_weight
 驅血止血帶	qū xuè zhǐ xuè dài	10
 去眼袋手術	qù yǎn dài shǒu shù	10
 祛眼袋手術	qū yǎn dài shǒu shù	10
-曲張靜脈炎	qǔ zhāng jìng mài yán	10
+曲張靜脈炎	qū zhāng jìng mài yán	10
 屈掌指關節	qū zhǎng zhǐ guān jié	10
 全鼻再造術	quán bí zài zào shù	10
 全病毒疫苗	quán bìng dú yì miáo	10
@@ -6003,7 +6002,7 @@ sort: by_weight
 上臂截斷術	shàng bì jié duàn shù	10
 上臂再植術	shàng bì zài zhí shù	10
 上部膽管癌	shàng bù dǎn guǎn ái	10
-上脣繫帶區	shàng chún jì dài qū	10
+上脣繫帶區	shàng chún xì dài qū	10
 上脣正中裂	shàng chún zhèng zhōng liè	10
 尚茨截骨術	shàng cí jié gǔ shù	10
 上段支氣管	shàng duàn zhī qì guǎn	10
@@ -6077,12 +6076,12 @@ sort: by_weight
 舌骨上肌群	shé gǔ shàng jī qún	10
 舌骨下肌群	shé gǔ xià jī qún	10
 舌紅苔黃膩	shé hóng tái huáng nì	10
-舌繫帶過短	shé jì dài guò duǎn	10
 社交牛逼症	shè jiāo niú bī zhèng	10
 舌良性腫瘤	shé liáng xìng zhǒng liú	10
 舌淋巴管瘤	shé lín bā guǎn liú	10
 舌乳頭萎縮	shé rǔ tóu wěi suō	10
 蛇舌狀蟲病	shé shé zhuàng chóng bìng	10
+舌繫帶過短	shé xì dài guò duǎn	10
 舌下管結石	shé xià guǎn jié shí	10
 舌下前置核	shé xià qián zhì hé	10
 舌下神經管	shé xià shén jīng guǎn	10
@@ -7378,6 +7377,9 @@ sort: by_weight
 細胞質基質	xì bāo zhì jī zhì	10
 細胞質遺傳	xì bāo zhì yí chuán	10
 膝部擠壓傷	xī bù jǐ yā shāng	10
+繫帶成形術	xì dài chéng xíng shù	10
+繫帶矯正術	xì dài jiǎo zhèng shù	10
+繫帶切斷術	xì dài qiē duàn shù	10
 洗滌紅細胞	xǐ dí hóng xì bāo	10
 洗滌紅血球	xǐ dí hóng xuè qiú	10
 希恩綜合徵	xī ēn zōng hé zhēng	10
@@ -7425,7 +7427,7 @@ sort: by_weight
 下班沉默症	xià bān chén mò zhèng	10
 下半口缺失	xià bàn kǒu quē shī	10
 嚇出心臟病	xià chū xīn zàng bìng	10
-下脣繫帶區	xià chún jì dài qū	10
+下脣繫帶區	xià chún xì dài qū	10
 下脣正中裂	xià chún zhèng zhōng liè	10
 下橄欖核門	xià gǎn lǎn hé mén	10
 下頷骨骨折	xià hàn gǔ gǔ zhé	10
@@ -7638,7 +7640,7 @@ sort: by_weight
 小葉間靜脈	xiǎo yè jiān jìng mài	10
 小葉間小管	xiǎo yè jiān xiǎo guǎn	10
 小葉性肺炎	xiǎo yè xìng fèi yán	10
-小陰脣繫帶	xiǎo yīn chún jì dài	10
+小陰脣繫帶	xiǎo yīn chún xì dài	10
 小於胎齡兒	xiǎo yú tāi líng ér	10
 小指短屈肌	xiǎo zhǐ duǎn qū jī	10
 小趾短屈肌	xiǎo zhǐ duǎn qū jī	10
@@ -10581,8 +10583,6 @@ sort: by_weight
 脣部黏液腺炎	chún bù nián yè xiàn yán	10
 脣粉膜移植術	chún fěn mó yí zhí shù	10
 脣溝惡性腫瘤	chún gōu è xìng zhǒng liú	10
-脣繫帶切除術	chún jì dài qiē chú shù	10
-脣繫帶切斷術	chún jì dài qiē duàn shù	10
 脣基底細胞癌	chún jī dǐ xì bāo ái	10
 脣畸形矯正術	chún jī xíng jiǎo zhèng shù	10
 春季性結膜炎	chūn jì xìng jié mó yán	10
@@ -10597,6 +10597,8 @@ sort: by_weight
 純鈦內固定板	chún tài nèi gù dìng bǎn	10
 脣外翻矯正術	chún wài fān jiǎo zhèng shù	10
 脣外傷修補術	chún wài shāng xiū bǔ shù	10
+脣繫帶切除術	chún xì dài qiē chú shù	10
+脣繫帶切斷術	chún xì dài qiē duàn shù	10
 純音衰減試驗	chún yīn shuāi jiǎn shì yàn	10
 純音聽閾測定	chún yīn tīng yù cè dìng	10
 脣腫塊冷凍術	chún zhǒng kuài lěng dòng shù	10
@@ -11489,7 +11491,7 @@ sort: by_weight
 分子診斷試劑	fēn zǐ zhěn duàn shì jì	10
 豐班二氏手術	fēng bān èr shì shǒu shù	10
 俸俸伲購美病	fèng fèng nì gòu měi bìng	10
-縫匠肌腱下囊	fèng jiàng jī jiàn xià náng	10
+縫匠肌腱下囊	féng jiàng jī jiàn xià náng	10
 馮拉二氏定律	féng lā èr shì dìng lǜ	10
 風強則爲隱疹	fēng qiáng zé wéi yǐn zhěn	10
 風濕性動脈炎	fēng shī xìng dòng mài yán	10
@@ -14011,16 +14013,16 @@ sort: by_weight
 舌骨下淋巴結	shé gǔ xià lín bā jié	10
 舌會厭外側襞	shé huì yàn wài cè bì	10
 舌會厭正中襞	shé huì yàn zhèng zhōng bì	10
-舌繫帶成形術	shé jì dài chéng xíng shù	10
-舌繫帶切除術	shé jì dài qiē chú shù	10
-舌繫帶切開術	shé jì dài qiē kāi shù	10
-舌繫帶修正術	shé jì dài xiū zhèng shù	10
-舌繫帶延長術	shé jì dài yán cháng shù	10
 舌開放性傷口	shé kāi fàng xìng shāng kǒu	10
 舌裂傷縫合術	shé liè shāng féng hé shù	10
 射頻消融手術	shè pín xiāo róng shǒu shù	10
 舌切開引流術	shé qiē kāi yǐn liú shù	10
 舌全部切除術	shé quán bù qiē chú shù	10
+舌繫帶成形術	shé xì dài chéng xíng shù	10
+舌繫帶切除術	shé xì dài qiē chú shù	10
+舌繫帶切開術	shé xì dài qiē kāi shù	10
+舌繫帶修正術	shé xì dài xiū zhèng shù	10
+舌繫帶延長術	shé xì dài yán cháng shù	10
 舌下靜脈曲張	shé xià jìng mài qū zhāng	10
 舌下良性腫瘤	shé xià liáng xìng zhǒng liú	10
 舌下神經麻痹	shé xià shén jīng má bì	10
@@ -16122,10 +16124,8 @@ sort: by_weight
 脣瓣帶蒂移植術	chún bàn dài dì yí zhí shù	10
 脣部疤痕修整術	chún bù bā hén xiū zhěng shù	10
 脣惡性黑色素瘤	chún è xìng hēi sè sù liú	10
-脣繫帶惡性腫瘤	chún jì dài è xìng zhǒng liú	10
-脣繫帶良性腫瘤	chún jì dài liáng xìng zhǒng liú	10
 鶉雞皰疹病毒型	chún jī pào zhěn bìng dú xíng	10
-脣頰繫帶延長術	chún jiá jì dài yán cháng shù	10
+脣頰繫帶延長術	chún jiá xì dài yán cháng shù	10
 脣交界惡性腫瘤	chún jiāo jiè è xìng zhǒng liú	10
 脣聯合惡性腫瘤	chún lián hé è xìng zhǒng liú	10
 脣裂二次修復術	chún liè èr cì xiū fù shù	10
@@ -16133,7 +16133,9 @@ sort: by_weight
 脣黏膜良性腫瘤	chún nián mó liáng xìng zhǒng liú	10
 脣皮膚惡性腫瘤	chún pí fū è xìng zhǒng liú	10
 脣皮膚良性腫瘤	chún pí fū liáng xìng zhǒng liú	10
-脣舌繫帶修整術	chún shé jì dài xiū zhěng shù	10
+脣舌繫帶修整術	chún shé xì dài xiū zhěng shù	10
+脣繫帶惡性腫瘤	chún xì dài è xìng zhǒng liú	10
+脣繫帶良性腫瘤	chún xì dài liáng xìng zhǒng liú	10
 脣血管瘤切除術	chún xuè guǎn liú qiē chú shù	10
 脣原位黑色素瘤	chún yuán wèi hēi sè sù liú	10
 磁共振波譜成像	cí gòng zhèn bō pǔ chéng xiàng	10
@@ -19206,7 +19208,7 @@ sort: by_weight
 軀幹異物取出術	qū gàn yì wù qǔ chū shù	10
 麴黴菌病麴菌病	qū méi jūn bìng qū jūn bìng	10
 軀體運動性癲癇	qū tǐ yùn dòng xìng diān xián	10
-曲張靜脈切除術	qǔ zhāng jìng mài qiē chú shù	10
+曲張靜脈切除術	qū zhāng jìng mài qiē chú shù	10
 屈指功能重建術	qū zhǐ gōng néng chóng jiàn shù	10
 屈指淺肌切除術	qū zhǐ qiǎn jī qiē chú shù	10
 屈肘功能重建術	qū zhǒu gōng néng chóng jiàn shù	10
@@ -19534,11 +19536,11 @@ sort: by_weight
 舌骨上頸清掃術	shé gǔ shàng jǐng qīng sǎo shù	10
 舌骨下嚥切開術	shé gǔ xià yàn qiē kāi shù	10
 舌頜突擊切除術	shé hé tū jī qiē chú shù	10
-舌繫帶惡性腫瘤	shé jì dài è xìng zhǒng liú	10
 舌繼發惡性腫瘤	shé jì fā è xìng zhǒng liú	10
 舌口涎腺血管瘤	shé kǒu xián xiàn xuè guǎn liú	10
 舌淋巴組織增生	shé lín bā zǔ zhī zēng shēng	10
 社區獲得性肺炎	shè qū huò dé xìng fèi yán	10
+舌繫帶惡性腫瘤	shé xì dài è xìng zhǒng liú	10
 舌下病損切除術	shé xià bìng sǔn qiē chú shù	10
 舌下神經管內口	shé xià shén jīng guǎn nèi kǒu	10
 舌下神經管外口	shé xià shén jīng guǎn wài kǒu	10
