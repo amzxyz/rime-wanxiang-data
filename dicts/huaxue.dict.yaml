@@ -14688,6 +14688,8 @@ sort: by_weight
 氟乙酸乙酯	fú yǐ suān yǐ zhǐ	10
 呋咱甲氢龙	fū zán jiǎ qīng lóng	10
 钆的同位素	gá de tóng wèi sù	10
+伽马丁内酯	gā mǎ dīng nèi zhǐ	10
+伽马射线𫟷	gā mǎ shè xiàn lì	10
 钆喷酸葡胺	gá pēn suān pú àn	10
 钆特酸葡胺	gá tè suān pú àn	10
 钙标准溶液	gài biāo zhǔn róng yè	10
@@ -15508,8 +15510,6 @@ sort: by_weight
 甲硫戊唑醇	jiǎ liú wù zuò chún	12
 甲硫氧嘧啶	jiǎ liú yǎng mì dìng	10
 甲氯芬那酸	jiǎ lǜ fēn nà suān	10
-伽玛丁内酯	jiā mǎ dīng nèi zhǐ	10
-伽玛射线𫟷	jiā mǎ shè xiàn lì	10
 甲麦角新碱	jiǎ mài jiǎo xīn jiǎn	10
 甲醚黄芩素	jiǎ mí huáng qín sù	10
 甲脒亚磺酸	jiǎ mǐ yà huáng suān	10
@@ -21671,6 +21671,8 @@ sort: by_weight
 氟乙酸氟乙酯	fú yǐ suān fú yǐ zhǐ	10
 氟乙酰水杨酸	fú yǐ xiān shuǐ yáng suān	10
 腐植酸钠颗粒	fǔ zhí suān nà kē lì	10
+伽马氨基丁酸	gā mǎ ān jī dīng suān	10
+伽马羟基丁酸	gā mǎ qiǎng jī dīng suān	10
 钙黄绿素钾盐	gài huáng lǜ sù jiǎ yán	10
 钙碱性火山岩	gài jiǎn xìng huǒ shān yán	10
 该暱称乙醇在	gāi nì chēng yǐ chún zài	10
@@ -22890,9 +22892,7 @@ sort: by_weight
 甲硫氨酸转移	jiǎ liú ān suān zhuǎn yí	10
 甲硫基苯硼酸	jiǎ liú jī běn péng suān	10
 甲氯芬那酸钠	jiǎ lǜ fēn nà suān nà	10
-伽玛氨基丁酸	jiā mǎ ān jī dīng suān	10
 加马二氏试验	jiā mǎ èr shì shì yàn	10
-伽玛羟基丁酸	jiā mǎ qiǎng jī dīng suān	10
 假尿嘧啶核苷	jiǎ niào mì dìng hé gān	10
 甲羟甲尿嘧啶	jiǎ qiǎng jiǎ niào mì dìng	10
 甲羟戊酸内酯	jiǎ qiǎng wù suān nèi zhǐ	10
@@ -30621,6 +30621,7 @@ sort: by_weight
 匐行性回状红斑	fú xíng xìng huí zhuàng hóng bān	10
 氟铀碳钾钇氧铀	fú yóu tàn jiǎ yǐ yǎng yóu	10
 腐殖质碳酸盐土	fǔ zhí zhì tàn suān yán tǔ	10
+伽马刀放射外科	gā mǎ dāo fàng shè wài kē	10
 钙二醇单加氧酶	gài èr chún dān jiā yǎng méi	10
 盖格米勒二氏区	gài gé mǐ lè èr shì qū	10
 钙磷脂结合蛋白	gài lín zhī jié hé dàn bái	10
@@ -30987,7 +30988,6 @@ sort: by_weight
 甲硫醚巯基木素	jiǎ liú mí qiú jī mù sù	10
 甲硫酸新斯的明	jiǎ liú suān xīn sī de míng	10
 甲氯甲基氯噻嗪	jiǎ lǜ jiǎ jī lǜ sāi qín	10
-伽玛刀放射外科	jiā mǎ dāo fàng shè wài kē	10
 甲萘氢醌硫酸钠	jiǎ nài qīng kūn liú suān nà	10
 甲硼烷二甲硫醚	jiǎ péng wán èr jiǎ liú mí	10
 甲泼尼龙乙酸酯	jiǎ pō ní lóng yǐ suān zhǐ	10
@@ -31494,7 +31494,7 @@ sort: by_weight
 雷霍二氏绝缘镊	léi huò èr shì jué yuán niè	10
 雷基二氏缝合针	léi jī èr shì féng hé zhēn	10
 累积尿排泄曲线	lěi jī niào pái xiè qū xiàn	10
-雷克塞尔伽玛刀	léi kè sāi ěr jiā mǎ dāo	10
+雷克塞尔伽马刀	léi kè sāi ěr gā mǎ dāo	10
 肋软骨发育不全	lèi ruǎn gǔ fā yù bù quán	10
 肋头关节内韧带	lèi tóu guān jié nèi rèn dài	10
 泪腺动脉吻合支	lèi xiàn dòng mài wěn hé zhī	10

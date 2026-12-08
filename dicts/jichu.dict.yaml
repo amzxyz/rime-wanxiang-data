@@ -59291,7 +59291,6 @@ sort: by_weight
 甲龙	jiǎ lóng	889
 嘉隆	jiā lóng	842
 加仑	jiā lún	521
-伽罗	jiā luó	1004
 嘉旅	jiā lǚ	724
 加氯	jiā lǜ	498
 加码	jiā mǎ	1614
@@ -84330,8 +84329,9 @@ sort: by_weight
 曼桢	màn zhēn	824
 满纸	mǎn zhǐ	860
 满枝	mǎn zhī	817
+满秩	mǎn zhì	800
 满值	mǎn zhí	774
-慢支	màn zhī	650
+慢支	màn zhī	550
 蛮重	mán zhòng	945
 满洲	mǎn zhōu	1699
 瞒住	mán zhù	210
@@ -102105,6 +102105,7 @@ sort: by_weight
 切粒	qiē lì	765
 切料	qiè liào	77
 挈领	qiè lǐng	3
+伽罗	qié luó	1004
 切脉	qiè mài	53
 且慢	qiě màn	1083
 郄门	qiè mén	261
@@ -112627,7 +112628,6 @@ sort: by_weight
 烧蓝	shāo lán	77
 少了	shǎo le	29660
 烧了	shāo le	3490
-韶乐	sháo lè	838
 少练	shǎo liàn	752
 少量	shǎo liàng	18143
 稍凉	shāo liáng	806
@@ -112840,6 +112840,7 @@ sort: by_weight
 少御	shǎo yù	73
 稍远	shāo yuǎn	474
 勺园	sháo yuán	450
+韶乐	sháo yuè	838
 少云	shǎo yún	75
 稍早	shāo zǎo	345
 烧造	shāo zào	328
@@ -214694,6 +214695,7 @@ sort: by_weight
 不补习	bù bǔ xí	25
 步步行	bù bù xíng	544
 补补血	bǔ bǔ xuè	392
+部部长	bù bù zhǎng	30
 补补妆	bǔ bǔ zhuāng	405
 步步走	bù bù zǒu	1089
 补不足	bǔ bù zú	760
@@ -226643,7 +226645,6 @@ sort: by_weight
 蔡小姐	cài xiǎo jiě	518
 踩小人	cǎi xiǎo rén	297
 才潇洒	cái xiāo sǎ	266
-才小时	cái xiǎo shí	500
 采血笔	cǎi xiě bǐ	356
 采写编	cǎi xiě biān	333
 采血车	cǎi xiě chē	504
@@ -229712,7 +229713,6 @@ sort: by_weight
 查好了	chá hǎo le	675
 插好了	chā hǎo le	399
 查号码	chá hào mǎ	338
-差毫米	chà háo mǐ	39
 查号台	chá hào tái	9
 差好远	chà hǎo yuǎn	57
 茶喝了	chá hē le	729
@@ -229916,7 +229916,6 @@ sort: by_weight
 查理德	chá lǐ dé	346
 察里津	chá lǐ jīn	72
 查理曼	chá lǐ màn	46
-差厘米	chà lí mǐ	39
 茶里面	chá lǐ miàn	837
 查历史	chá lì shǐ	603
 查理士	chá lǐ shì	483
@@ -231601,7 +231600,6 @@ sort: by_weight
 长达近	cháng dá jìn	185
 畅达路	chàng dá lù	414
 厂大门	chǎng dà mén	612
-长达米	cháng dá mǐ	860
 长大人	cháng dà rén	657
 长达数	cháng dá shù	135
 长达天	cháng dá tiān	918
@@ -236706,6 +236704,7 @@ sort: by_weight
 乘车证	chéng chē zhèng	598
 称臣于	chēng chén yú	504
 铛铛车	chēng chēng chē	531
+城城主	chéng chéng zhǔ	30
 城池吧	chéng chí ba	302
 城池了	chéng chí le	351
 成虫盘	chéng chóng pán	310
@@ -242432,6 +242431,7 @@ sort: by_weight
 处处为	chù chù wéi	210
 处处吻	chù chù wěn	338
 处处有	chù chù yǒu	873
+处处长	chù chù zhǎng	30
 出船舱	chū chuán cāng	64
 橱窗里	chú chuāng lǐ	405
 橱窗内	chú chuāng nèi	522
@@ -256069,7 +256069,6 @@ sort: by_weight
 打倒他	dǎ dǎo tā	135
 打刀塔	dǎ dāo tǎ	122
 大倒退	dà dào tuì	88
-达到瓦	dá dào wǎ	436
 达道湾	dá dào wān	238
 大刀文	dà dāo wén	76
 大道西	dà dào xī	868
@@ -268261,7 +268260,6 @@ sort: by_weight
 丹德河	dān dé hé	117
 但得了	dàn dé le	414
 担得起	dān dé qǐ	776
-但的人	dàn de rén	410
 淡得像	dàn de xiàng	19
 但等到	dàn děng dào	724
 但灯光	dàn dēng guāng	477
@@ -269049,7 +269047,6 @@ sort: by_weight
 但个性	dàn gè xìng	648
 但隔音	dàn gé yīn	459
 但各有	dàn gè yǒu	598
-但个月	dàn gè yuè	558
 耽搁在	dān ge zài	1346
 但隔着	dàn gé zhe	400
 但各种	dàn gè zhǒng	747
@@ -270353,7 +270350,6 @@ sort: by_weight
 但快递	dàn kuài dì	729
 但会计	dàn kuài jì	518
 但快乐	dàn kuài lè	526
-但块钱	dàn kuài qián	405
 但快速	dàn kuài sù	540
 单块装	dān kuài zhuāng	31
 但宽度	dàn kuān dù	382
@@ -282472,7 +282468,6 @@ sort: by_weight
 低杠杆	dī gàng gǎn	738
 低高度	dī gāo dù	44
 迪高平	dí gāo píng	90
-第高塔	dì gāo tǎ	382
 地高辛	dì gāo xīn	66
 低高型	dī gāo xíng	6
 迪哥夫	dí gē fū	310
@@ -282909,7 +282904,6 @@ sort: by_weight
 抵抗住	dǐ kàng zhù	657
 翟克诚	dí kè chéng	225
 敌可摧	dí kě cuī	256
-第客队	dì kè duì	378
 迪克尔	dí kè ěr	328
 迪科夫	dí kē fū	284
 迪克湖	dí kè hú	207
@@ -283523,7 +283517,6 @@ sort: by_weight
 第千年	dì qiān nián	414
 低强度	dī qiáng dù	842
 帝琴湾	dì qín wān	248
-第亲卫	dì qīn wèi	590
 低清版	dī qīng bǎn	50
 狄青麟	dí qīng lín	38
 低情商	dī qíng shāng	1221
@@ -286038,6 +286031,8 @@ sort: by_weight
 点电压	diǎn diàn yā	486
 点点盐	diǎn diǎn yán	675
 点点赞	diǎn diǎn zàn	662
+店店长	diàn diàn zhǎng	30
+店店主	diàn diàn zhǔ	30
 点掉了	diǎn diào le	567
 奠定了	diàn dìng le	6346
 点定位	diǎn dìng wèi	738
@@ -286161,7 +286156,6 @@ sort: by_weight
 淀粉糖	diàn fěn táng	9
 电分析	diàn fēn xī	477
 点分享	diǎn fēn xiǎng	855
-点分许	diǎn fēn xǔ	788
 淀粉样	diàn fěn yàng	31
 淀粉液	diàn fěn yè	328
 淀粉质	diàn fěn zhì	60
@@ -295238,7 +295232,6 @@ sort: by_weight
 读当时	dú dāng shí	572
 读悼词	dú dào cí	39
 独到的	dú dào de	1197
-度到度	dù dào dù	720
 督导队	dū dǎo duì	360
 读到过	dú dào guò	770
 督导会	dū dǎo huì	382
@@ -295391,7 +295384,6 @@ sort: by_weight
 读汉书	dú hàn shū	410
 读好了	dú hǎo le	482
 读好书	dú hǎo shū	392
-度和度	dù hé dù	644
 渡河后	dù hé hòu	436
 渡河桥	dù hé qiáo	302
 渡河时	dù hé shí	500
@@ -297203,6 +297195,7 @@ sort: by_weight
 对对碰	duì duì pèng	113
 堆堆袜	duī duī wà	428
 对对账	duì duì zhàng	1269
+队队长	duì duì zhǎng	30
 队对阵	duì duì zhèn	1004
 对对子	duì duì zi	88
 堆垛车	duī duò chē	234
@@ -315041,12 +315034,10 @@ sort: by_weight
 分支比	fēn zhī bǐ	500
 分支部	fēn zhī bù	482
 分支点	fēn zhī diǎn	634
-分至点	fēn zhì diǎn	471
 分枝点	fēn zhī diǎn	143
 粉之都	fěn zhī dū	261
 分枝多	fēn zhī duō	405
 分治法	fēn zhì fǎ	129
-分至分	fēn zhì fēn	652
 分支杆	fēn zhī gān	94
 分值高	fēn zhí gāo	490
 分支管	fēn zhī guǎn	522
@@ -315066,7 +315057,6 @@ sort: by_weight
 分趾鞋	fēn zhǐ xié	3
 分支行	fēn zhī xíng	693
 分之一	fēn zhī yī	1074
-分至月	fēn zhì yuè	446
 分支状	fēn zhī zhuàng	252
 分执着	fēn zhí zhuó	558
 分钟啊	fēn zhōng a	706
@@ -327711,10 +327701,6 @@ sort: by_weight
 高达斌	gāo dá bīn	320
 高大的	gāo dà de	1341
 高达德	gāo dá dé	293
-高达点	gāo dá diǎn	526
-高达度	gāo dá dù	670
-高达吨	gāo dá dūn	526
-高达分	gāo dá fēn	662
 高大化	gāo dà huà	274
 高达基	gāo dá jī	43
 高大姐	gāo dà jiě	3
@@ -327731,7 +327717,6 @@ sort: by_weight
 高大师	gāo dà shī	410
 高大树	gāo dà shù	684
 高大帅	gāo dà shuài	760
-高达位	gāo dá wèi	441
 高大型	gāo dà xíng	495
 高达型	gāo dá xíng	243
 高大爷	gāo dà ye	414
@@ -335923,7 +335908,6 @@ sort: by_weight
 共花了	gòng huā le	1156
 汞化物	gǒng huà wù	256
 公花园	gōng huā yuán	396
-共花元	gòng huā yuán	334
 共患病	gòng huàn bìng	544
 共欢乐	gòng huān lè	310
 共患难	gòng huàn nàn	540
@@ -339595,6 +339579,7 @@ sort: by_weight
 鼓鼓掌	gǔ gǔ zhǎng	144
 股估值	gǔ gū zhí	918
 咕咕钟	gū gū zhōng	3
+谷谷主	gǔ gǔ zhǔ	30
 骨刮匙	gǔ guā shi	121
 古怪啊	gǔ guài a	356
 古怪吧	gǔ guài ba	292
@@ -352741,6 +352726,7 @@ sort: by_weight
 行列中	háng liè zhōng	449
 航路点	háng lù diǎn	51
 航路图	háng lù tú	52
+行满秩	háng mǎn zhì	20
 航模包	háng mó bāo	38
 航模店	háng mó diàn	38
 航模机	háng mó jī	38
@@ -396046,9 +396032,7 @@ sort: by_weight
 加仑盆	jiā lún pén	110
 加罗林	jiā luó lín	657
 加洛林	jiā luò lín	52
-伽罗明	jiā luó míng	76
 加洛普	jiā luò pǔ	364
-伽罗奢	jiā luó shē	315
 加洛韦	jiā luò wéi	44
 加绿茶	jiā lǜ chá	450
 家旅馆	jiā lǚ guǎn	842
@@ -403636,7 +403620,6 @@ sort: by_weight
 将耗时	jiāng hào shí	472
 将好事	jiāng hǎo shì	285
 将毫无	jiāng háo wú	720
-将号线	jiāng hào xiàn	513
 将好友	jiāng hǎo yǒu	464
 将好于	jiāng hǎo yú	428
 将好运	jiāng hǎo yùn	378
@@ -406022,7 +406005,6 @@ sort: by_weight
 将年年	jiāng nián nián	814
 将念念	jiāng niàn niàn	308
 将年前	jiāng nián qián	414
-将年至	jiāng nián zhì	446
 将尿布	jiāng niào bù	364
 将鸟类	jiāng niǎo lèi	423
 降尿酸	jiàng niào suān	364
@@ -412600,7 +412582,6 @@ sort: by_weight
 交往中	jiāo wǎng zhōng	675
 教委办	jiào wěi bàn	392
 交尾场	jiāo wěi chǎng	32
-角为度	jiǎo wéi dù	706
 胶未干	jiāo wèi gàn	40
 教委会	jiào wěi huì	6
 矫味剂	jiǎo wèi jì	25
@@ -419315,6 +419296,7 @@ sort: by_weight
 今天下	jīn tiān xià	1530
 尽天下	jìn tiān xià	676
 金天下	jīn tiān xià	203
+今天想	jīn tiān xiǎng	452
 今天选	jīn tiān xuǎn	666
 今天也	jīn tiān yě	1292
 今天用	jīn tiān yòng	36
@@ -424491,7 +424473,6 @@ sort: by_weight
 久了啊	jiǔ le a	603
 久了吧	jiǔ le ba	824
 旧了吧	jiù le ba	414
-就了吧	jiù le ba	273
 旧乐高	jiù lè gāo	32
 就乐了	jiù lè le	684
 救了命	jiù le mìng	47
@@ -427088,6 +427069,7 @@ sort: by_weight
 橘桔平	jú jú píng	297
 聚居区	jù jū qū	455
 聚居于	jù jū yú	608
+局局长	jú jú zhǎng	30
 聚居着	jù jū zhe	13
 拒绝啊	jù jué a	621
 拒绝吧	jù jué ba	630
@@ -428976,6 +428958,7 @@ sort: by_weight
 骏景园	jùn jǐng yuán	423
 均聚物	jūn jù wù	346
 均具有	jūn jù yǒu	239
+军军长	jūn jūn zhǎng	30
 君看了	jūn kàn le	558
 君可见	jūn kě jiàn	594
 均可见	jūn kě jiàn	270
@@ -437278,6 +437261,7 @@ sort: by_weight
 课可以	kè kě yǐ	900
 可可油	kě kě yóu	346
 可可皂	kě kě zào	31
+科科长	kē kē zhǎng	30
 可可脂	kě kě zhī	120
 可刻字	kě kè zì	162
 可可棕	kě kě zōng	432
@@ -456315,6 +456299,7 @@ sort: by_weight
 练练琴	liàn liàn qín	310
 练练嗓	liàn liàn sǎng	52
 练练手	liàn liàn shǒu	1278
+连连长	lián lián zhǎng	30
 练练字	liàn liàn zì	639
 练两遍	liàn liǎng biàn	93
 连梁表	lián liáng biǎo	50
@@ -460020,6 +460005,7 @@ sort: by_weight
 猎鹿犬	liè lù quǎn	410
 猎鹿人	liè lù rén	141
 列马车	liè mǎ chē	153
+列满秩	liè mǎn zhì	17
 列明了	liè míng le	603
 猎命师	liè mìng shī	482
 列莫夫	liè mò fū	410
@@ -501898,7 +501884,6 @@ sort: by_weight
 你分享	nǐ fēn xiǎng	1228
 你分心	nǐ fēn xīn	549
 你分忧	nǐ fēn yōu	459
-你分钟	nǐ fēn zhōng	693
 倪凤宾	ní fèng bīn	45
 你讽刺	nǐ fěng cì	436
 你缝的	nǐ féng de	238
@@ -502315,7 +502300,6 @@ sort: by_weight
 你阁下	nǐ gé xià	194
 你个小	nǐ gè xiǎo	922
 你个性	nǐ gè xìng	554
-你个月	nǐ gè yuè	549
 你哥在	nǐ gē zài	436
 你搁这	nǐ gē zhè	185
 你隔着	nǐ gé zhe	166
@@ -506571,7 +506555,6 @@ sort: by_weight
 你描绘	nǐ miáo huì	472
 你秒杀	nǐ miǎo shā	428
 你描述	nǐ miáo shù	994
-你秒钟	nǐ miǎo zhōng	346
 你瞄准	nǐ miáo zhǔn	405
 你灭口	nǐ miè kǒu	338
 你灭了	nǐ miè le	396
@@ -515261,25 +515244,8 @@ sort: by_weight
 鲶鱼王	nián yú wáng	113
 年元旦	nián yuán dàn	496
 年月吧	nián yuè ba	392
-年月布	nián yuè bù	796
-年月部	nián yuè bù	551
-年月产	nián yuè chǎn	680
-年月场	nián yuè chǎng	670
-年月代	nián yuè dài	747
-年月动	nián yuè dòng	864
-年月格	nián yuè gé	693
-年月关	nián yuè guān	792
-年月款	nián yuè kuǎn	29
 年月日	nián yuè rì	433
-年月生	nián yuè shēng	1134
 年月时	nián yuè shí	1134
-年月始	nián yuè shǐ	479
-年月释	nián yuè shì	309
-年月售	nián yuè shòu	432
-年月署	nián yuè shǔ	418
-年月斯	nián yuè sī	738
-年月席	nián yuè xí	364
-年月现	nián yuè xiàn	756
 年运量	nián yùn liàng	472
 年运行	nián yùn xíng	652
 黏在了	nián zài le	580
@@ -538331,6 +538297,8 @@ sort: by_weight
 切轮廓	qiè lún kuò	40
 切萝卜	qiè luó bo	16
 切罗基	qiè luó jī	814
+伽罗明	qié luó míng	76
+伽罗奢	qié luó shē	315
 切铝机	qiè lǚ jī	45
 且慢行	qiě màn xíng	279
 切眉术	qiè méi shù	3
@@ -562455,7 +562423,6 @@ sort: by_weight
 森永制	sēn yǒng zhì	518
 森之宫	sēn zhī gōng	504
 森茱莉	sēn zhū lì	225
-僧伽罗	sēng jiā luó	752
 僧录司	sēng lù sī	400
 僧侣们	sēng lǚ men	608
 僧帽壶	sēng mào hú	351
@@ -562465,6 +562432,7 @@ sort: by_weight
 僧伽歌	sēng qié gē	76
 僧伽蓝	sēng qié lán	346
 僧伽梨	sēng qié lí	220
+僧伽罗	sēng qié luó	752
 僧伽咤	sēng qié zhà	418
 僧伽证	sēng qié zhèng	4
 僧佉论	sēng qū lùn	45
@@ -580170,7 +580138,6 @@ sort: by_weight
 十七人	shí qī rén	69
 十七日	shí qī rì	44
 食其肉	shí qí ròu	38
-时起时	shí qǐ shí	968
 十七世	shí qī shì	612
 十七师	shí qī shī	315
 是其时	shì qí shí	238
@@ -580999,6 +580966,7 @@ sort: by_weight
 是使用	shì shǐ yòng	3313
 适时用	shì shí yòng	315
 试试再	shì shì zài	680
+市市长	shì shì zhǎng	30
 实施者	shí shī zhě	298
 逝世者	shì shì zhě	268
 施事者	shī shì zhě	241
@@ -593590,7 +593558,6 @@ sort: by_weight
 水碾河	shuǐ niǎn hé	25
 谁年龄	shuí nián líng	382
 谁年轻	shuí nián qīng	621
-谁年月	shuí nián yuè	387
 水凝固	shuǐ níng gù	432
 水凝胶	shuǐ níng jiāo	430
 水凝膜	shuǐ níng mó	38
@@ -599066,6 +599033,7 @@ sort: by_weight
 四四五	sì sì wǔ	77
 四四席	sì sì xí	212
 四四一	sì sì yī	77
+司司长	sī sī zhǎng	30
 四艘船	sì sōu chuán	25
 死算了	sǐ suàn le	738
 四岁吧	sì suì ba	400
@@ -608094,7 +608062,6 @@ sort: by_weight
 他分享	tā fēn xiǎng	868
 他分心	tā fēn xīn	540
 他分忧	tā fēn yōu	378
-他分钟	tā fēn zhōng	522
 他封闭	tā fēng bì	423
 他缝补	tā féng bǔ	266
 他奉承	tā fèng cheng	266
@@ -608510,7 +608477,6 @@ sort: by_weight
 他割下	tā gē xià	228
 他个性	tā gè xìng	680
 踏歌行	tà gē xíng	270
-他个月	tā gè yuè	621
 他搁在	tā gē zài	333
 他隔着	tā gé zhe	558
 他革职	tā gé zhí	320
@@ -616358,7 +616324,6 @@ sort: by_weight
 塔塔酱	tǎ tǎ jiàng	32
 他踏进	tā tà jìn	454
 塔塔拉	tǎ tǎ lā	288
-他他妈	tā tā mā	454
 榻榻米	tà tà mǐ	2342
 挞挞面	tà tà miàn	41
 踏踏青	tà tà qīng	472
@@ -656428,7 +656393,6 @@ sort: by_weight
 我底子	wǒ dǐ zi	432
 我弟子	wǒ dì zǐ	365
 我点吧	wǒ diǎn ba	364
-我点半	wǒ diǎn bàn	585
 我点不	wǒ diǎn bù	418
 我点菜	wǒ diǎn cài	824
 我点餐	wǒ diǎn cān	598
@@ -656477,7 +656441,6 @@ sort: by_weight
 我点醒	wǒ diǎn xǐng	312
 我点赞	wǒ diǎn zàn	945
 我点着	wǒ diǎn zháo	396
-我点钟	wǒ diǎn zhōng	374
 我店中	wǒ diàn zhōng	217
 我电子	wǒ diàn zǐ	468
 我点咗	wǒ diǎn zuo	414
@@ -657466,7 +657429,6 @@ sort: by_weight
 我分享	wǒ fēn xiǎng	1161
 我分心	wǒ fēn xīn	477
 我分忧	wǒ fēn yōu	338
-我分钟	wǒ fēn zhōng	711
 我风采	wǒ fēng cǎi	490
 我讽刺	wǒ fěng cì	549
 我缝的	wǒ féng de	328
@@ -663707,7 +663669,6 @@ sort: by_weight
 我撵出	wǒ niǎn chū	319
 我年代	wǒ nián dài	454
 我念叨	wǒ niàn dāo	580
-我年到	wǒ nián dào	407
 我念到	wǒ niàn dào	200
 我年底	wǒ nián dǐ	590
 我念给	wǒ niàn gěi	436
@@ -663729,7 +663690,6 @@ sort: by_weight
 我年去	wǒ nián qù	513
 我年入	wǒ nián rù	540
 我年少	wǒ nián shào	756
-我年生	wǒ nián shēng	522
 我念书	wǒ niàn shū	580
 我年岁	wǒ nián suì	428
 我念完	wǒ niàn wán	392
@@ -666647,7 +666607,6 @@ sort: by_weight
 我算下	wǒ suàn xià	9
 我算账	wǒ suàn zhàng	580
 我算着	wǒ suàn zhe	342
-我岁半	wǒ suì bàn	441
 我随便	wǒ suí biàn	1066
 我虽不	wǒ suī bù	792
 我虽非	wǒ suī fēi	288
@@ -666656,7 +666615,6 @@ sort: by_weight
 我随即	wǒ suí jí	448
 我随军	wǒ suí jūn	252
 我随口	wǒ suí kǒu	788
-我岁了	wǒ suì le	855
 我虽没	wǒ suī méi	531
 我随你	wǒ suí nǐ	544
 我碎片	wǒ suì piàn	374
@@ -687081,6 +687039,7 @@ sort: by_weight
 咸鲜口	xián xiān kǒu	684
 咸鲜辣	xián xiān là	414
 显现了	xiǎn xiàn le	801
+县县令	xiàn xiàn lìng	30
 涎腺瘘	xián xiàn lòu	100
 先贤们	xiān xián men	594
 县县通	xiàn xiàn tōng	585
@@ -701025,6 +700984,7 @@ sort: by_weight
 鞋松了	xié sōng le	37
 写诉状	xiě sù zhuàng	68
 卸酸区	xiè suān qū	45
+写算式	xiě suàn shì	61
 写随笔	xiě suí bǐ	558
 鞋太挤	xié tài jǐ	37
 鞋太宽	xié tài kuān	37
@@ -706811,7 +706771,6 @@ sort: by_weight
 性感度	xìng gǎn dù	22
 性感风	xìng gǎn fēng	616
 性感黑	xìng gǎn hēi	410
-性感冒	xìng gǎn mào	41
 性感美	xìng gǎn měi	3
 性感男	xìng gǎn nán	590
 性感女	xìng gǎn nǚ	1012
@@ -706944,7 +706903,6 @@ sort: by_weight
 姓何的	xìng hé de	20
 刑合格	xíng hé gé	50
 兴和街	xīng hé jiē	225
-性和抗	xìng hé kàng	53
 星河里	xīng hé lǐ	306
 行和列	xíng hé liè	716
 星河路	xīng hé lù	333
@@ -722789,7 +722747,6 @@ sort: by_weight
 也老了	yě lǎo le	806
 也老去	yě lǎo qù	382
 叶老师	yè lǎo shī	783
-也了吧	yě le ba	266
 冶勒湖	yě lè hú	16
 也乐了	yě lè le	486
 爷乐意	yé lè yì	578
@@ -726658,6 +726615,7 @@ sort: by_weight
 已多次	yǐ duō cì	850
 已多达	yǐ duō dá	518
 已夺得	yǐ duó dé	392
+亿多吨	yì duō dūn	30
 一朵朵	yì duǒ duǒ	254
 亿多个	yì duō gè	464
 一朵花	yì duǒ huā	1262
@@ -726677,6 +726635,7 @@ sort: by_weight
 一哆嗦	yī duō suo	559
 亿多元	yì duō yuán	141
 一朵云	yì duǒ yún	276
+亿多只	yì duō zhī	30
 以多种	yǐ duō zhǒng	44
 一萼红	yí è hóng	207
 乙鳄龙	yǐ è lóng	225
@@ -729953,7 +729912,6 @@ sort: by_weight
 已满年	yǐ mǎn nián	626
 役满牌	yì mǎn pái	26
 已满是	yǐ mǎn shì	490
-已满岁	yǐ mǎn suì	536
 已满位	yǐ mǎn wèi	43
 已蔓延	yǐ màn yán	544
 一满意	yī mǎn yì	612
@@ -734717,6 +734675,7 @@ sort: by_weight
 已责成	yǐ zé chéng	626
 义泽河	yì zé hé	117
 已责令	yǐ zé lìng	630
+一则则	yì zé zé	30
 以怎样	yǐ zěn yàng	358
 已增加	yǐ zēng jiā	1818
 以增进	yǐ zēng jìn	53
@@ -740640,7 +740599,6 @@ sort: by_weight
 用你的	yòng nǐ de	52
 用腻了	yòng nì le	495
 用你呢	yòng nǐ ne	346
-用年了	yòng nián le	504
 永年路	yǒng nián lù	306
 用镊子	yòng niè zi	279
 用您的	yòng nín de	927
@@ -753101,7 +753059,6 @@ sort: by_weight
 圆直通	yuán zhí tōng	4
 原职务	yuán zhí wù	644
 原植物	yuán zhí wù	319
-元至元	yuán zhì yuán	38
 原之战	yuán zhī zhàn	57
 元中都	yuán zhōng dū	43
 圆中方	yuán zhōng fāng	23
@@ -754142,7 +754099,6 @@ sort: by_weight
 月全食	yuè quán shí	160
 月缺时	yuè quē shí	220
 越人歌	yuè rén gē	176
-月日点	yuè rì diǎn	1318
 月日时	yuè rì shí	1796
 悦榕阁	yuè róng gé	248
 越容易	yuè róng yì	5746
@@ -758609,7 +758565,6 @@ sort: by_weight
 在念佛	zài niàn fó	468
 在年前	zài nián qián	1413
 在年轻	zài nián qīng	826
-在年时	zài nián shí	1174
 在鸟市	zài niǎo shì	266
 再捏捏	zài niē niē	37
 在您家	zài nín jiā	472
@@ -759428,7 +759383,6 @@ sort: by_weight
 再算算	zài suàn suàn	119
 在随后	zài suí hòu	1510
 再随时	zài suí shí	1152
-在岁时	zài suì shí	597
 在随时	zài suí shí	234
 在所有	zài suǒ yǒu	6556
 在他的	zài tā de	16127
@@ -765011,6 +764965,7 @@ sort: by_weight
 栈展开	zhàn zhǎn kāi	3
 站站停	zhàn zhàn tíng	508
 战战战	zhàn zhàn zhàn	6
+站站长	zhàn zhàn zhǎng	30
 粘蟑板	zhān zhāng bǎn	79
 站长们	zhàn zhǎng men	66
 站长圈	zhàn zhǎng quān	6
@@ -775582,7 +775537,6 @@ sort: by_weight
 支点处	zhī diǎn chù	238
 指点法	zhǐ diǎn fǎ	76
 指点杆	zhǐ diǎn gān	72
-至点间	zhì diǎn jiān	382
 知点解	zhī diǎn jiě	796
 只点了	zhǐ diǎn le	1148
 指点了	zhǐ diǎn le	661
@@ -777567,7 +777521,6 @@ sort: by_weight
 纸捻儿	zhǐ niǎn ér	52
 执念了	zhí niàn le	472
 执念于	zhí niàn yú	144
-至年止	zhì nián zhǐ	616
 纸捻子	zhǐ niǎn zi	52
 直娘贼	zhí niáng zéi	378
 纸尿布	zhǐ niào bù	19
@@ -794761,7 +794714,6 @@ sort: by_weight
 走私者	zǒu sī zhě	60
 走私罪	zǒu sī zuì	19
 走隧道	zǒu suì dào	392
-揍她了	zòu tā le	410
 揍他了	zòu tā le	274
 揍他们	zòu tā men	60
 走台步	zǒu tái bù	436
@@ -830567,7 +830519,6 @@ sort: by_weight
 步步为营	bù bù wéi yíng	1118
 步步相逼	bù bù xiāng bī	324
 步步严谨	bù bù yán jǐn	76
-部部长张	bù bù zhǎng zhāng	3
 布布种子	bù bù zhǒng zi	212
 步步追踪	bù bù zhuī zōng	171
 不采而佩	bù cǎi ér pèi	194
@@ -837885,9 +837836,9 @@ sort: by_weight
 不特定的	bú tè dìng de	621
 不特定人	bú tè dìng rén	526
 布特哈旗	bù tè hā qí	338
-补特伽罗	bǔ tè jiā luó	572
 布特莱齐	bù tè lái qí	225
 布特林特	bù tè lín tè	369
+补特伽罗	bǔ tè qié luó	572
 不疼不痛	bù téng bú tòng	3
 不疼不痒	bù téng bù yǎng	427
 补体成分	bǔ tǐ chéng fèn	9
@@ -903077,7 +903028,6 @@ sort: by_weight
 多加练习	duō jiā liàn xí	958
 多加留心	duō jiā liú xīn	423
 多加留意	duō jiā liú yì	693
-多伽罗香	duō jiā luó xiāng	99
 多家媒体	duō jiā méi tǐ	1053
 多家门店	duō jiā mén diàn	729
 多家平台	duō jiā píng tái	648
@@ -903560,6 +903510,7 @@ sort: by_weight
 多钱善贾	duō qián shàn gǔ	9
 多钱一平	duō qián yì píng	207
 夺桥遗恨	duó qiáo yí hèn	266
+多伽罗香	duō qié luó xiāng	99
 多切斯特	duō qiè sī tè	508
 多情彩佩	duō qíng cǎi pèi	50
 多情多感	duō qíng duō gǎn	6
@@ -977878,6 +977829,7 @@ sort: by_weight
 化为己有	huà wèi jǐ yǒu	16
 华伟家具	huá wěi jiā jù	4
 华为禁令	huá wéi jìn lìng	194
+画为九州	huà wéi jiǔ zhōu	7
 花为君开	huā wèi jūn kāi	50
 华为科技	huá wéi kē jì	405
 华威科技	huá wēi kē jì	38
@@ -999432,9 +999384,6 @@ sort: by_weight
 加罗律师	jiā luó lǜ shī	162
 迦罗摩巴	jiā luó mó bā	284
 加洛斯赛	jiā luò sī sài	99
-伽罗瓦论	jiā luó wǎ lùn	45
-伽罗瓦群	jiā luó wǎ qún	464
-伽罗瓦域	jiā luó wǎ yù	225
 加氯处理	jiā lǜ chǔ lǐ	162
 假绿泥石	jiǎ lǜ ní shí	45
 嘉绿西苑	jiā lǜ xī yuàn	45
@@ -1017243,6 +1017192,7 @@ sort: by_weight
 金融领域	jīn róng lǐng yù	3473
 金融论坛	jīn róng lùn tán	724
 金融贸易	jīn róng mào yì	28
+金融秘书	jīn róng mì shū	10
 金融模型	jīn róng mó xíng	562
 金榕南路	jīn róng nán lù	266
 金融女郎	jīn róng nǚ láng	171
@@ -1029691,7 +1029641,6 @@ sort: by_weight
 距离很远	jù lí hěn yuǎn	747
 巨力挥舞	jù lì huī wǔ	76
 巨力集团	jù lì jí tuán	44
-俱利伽罗	jù lì jiā luó	468
 俱利迦罗	jù lì jiā luó	130
 居里家族	jū lǐ jiā zú	171
 距离较大	jù lí jiào dà	468
@@ -1029709,6 +1029658,7 @@ sort: by_weight
 举例论证	jǔ lì lùn zhèng	339
 距离模数	jù lí mó shù	320
 聚力前行	jù lì qián xíng	274
+俱利伽罗	jù lì qié luó	468
 举例如下	jǔ lì rú xià	675
 距离伤害	jù lí shāng hài	346
 聚力生辉	jù lì shēng huī	45
@@ -1074795,6 +1074745,7 @@ sort: by_weight
 茫茫烟水	máng máng yān shuǐ	130
 茫茫夜色	máng máng yè sè	490
 茫茫一片	máng máng yí piàn	724
+芒芒禹迹	máng máng yǔ jì	7
 莽莽撞撞	mǎng mǎng zhuàng zhuàng	38
 尨眉皓发	máng méi hào fà	52
 盲目补钙	máng mù bǔ gài	374
@@ -1127691,6 +1127642,9 @@ sort: by_weight
 切了气管	qiē le qì guǎn	52
 怯里马赤	qiè lǐ mǎ chì	252
 切列普宁	qiè liè pǔ níng	194
+伽罗瓦论	qié luó wǎ lùn	45
+伽罗瓦群	qié luó wǎ qún	464
+伽罗瓦域	qié luó wǎ yù	225
 怯绿连河	qiè lǜ lián hé	171
 切脉微实	qiè mài wēi shí	45
 且慢一慢	qiě màn yí màn	50
@@ -1143268,7 +1143222,7 @@ sort: by_weight
 人傻钱多	rén shǎ qián duō	896
 壬山丙向	rén shān bǐng xiàng	194
 人山人海	rén shān rén hǎi	1639
-仁山知水	rén shān zhī shuǐ	153
+仁山知水	rén shān zhì shuǐ	153
 仁山智水	rén shān zhì shuǐ	38
 任尚书郎	rèn shàng shū láng	418
 人上一百	rén shàng yì bǎi	382
@@ -1147225,6 +1147179,7 @@ sort: by_weight
 柔媚娇俏	róu mèi jiāo qiào	171
 柔美可人	róu měi kě rén	212
 肉米鱼唇	ròu mǐ yú chún	50
+肉末炊饭	ròu mò chuī fàn	31
 肉沫茄子	ròu mò qié zi	50
 肉末茄子	ròu mò qié zi	45
 肉末烧饼	ròu mò shāo bing	464
@@ -1296958,6 +1296913,7 @@ sort: by_weight
 厌恶治疗	yàn wù zhì liáo	171
 盐吴茱萸	yán wú zhū yú	4
 焰舞字谜	yàn wǔ zì mí	256
+盐务总局	yán wù zǒng jú	10
 演戏唱歌	yǎn xì chàng gē	468
 沿袭传统	yán xí chuán tǒng	16
 烟溪钓艇	yān xī diào tǐng	4
@@ -1378413,7 +1378369,7 @@ sort: by_weight
 重核裂变	zhòng hé liè biàn	22
 中河南路	zhōng hé nán lù	360
 中荷人寿	zhōng hé rén shòu	446
-中和韶乐	zhōng hé sháo lè	3
+中和韶乐	zhōng hé sháo yuè	3
 中和试验	zhōng hé shì yàn	13
 中和实业	zhōng hé shí yè	230
 中核苏阀	zhōng hé sū fá	4
@@ -1408067,6 +1408023,7 @@ sort: by_weight
 彩云国物语	cǎi yún guó wù yǔ	10
 踩在棉花上	cǎi zài mián huā shàng	10
 才真正懂得	cái zhēn zhèng dǒng de	10
+财政部部长	cái zhèng bù bù zhǎng	10
 财政部大厦	cái zhèng bù dà shà	10
 财政和金融	cái zhèng hé jīn róng	10
 财政与金融	cái zhèng yǔ jīn róng	10
@@ -1417221,6 +1417178,7 @@ sort: by_weight
 多夫多妻制	duō fū duō qī zhì	10
 多辐式轮圈	duō fú shì lún quān	10
 剁斧石做法	duò fǔ shí zuò fǎ	10
+多伽马函数	duō gā mǎ hán shù	10
 多缸发动机	duō gāng fā dòng jī	10
 多高的智商	duō gāo de zhì shāng	10
 多哥共和国	duō gē gòng hé guó	10
@@ -1417253,7 +1417211,6 @@ sort: by_weight
 多剂量包装	duō jì liàng bāo zhuāng	10
 多剂量贮库	duō jì liàng zhù kù	10
 多基因遗传	duō jī yīn yí chuán	10
-多伽玛函数	duō jiā mǎ hán shù	10
 多架无人机	duō jià wú rén jī	10
 多简单的事	duō jiǎn dān de shì	10
 多结交朋友	duō jié jiāo péng you	10
@@ -1418469,6 +1418426,7 @@ sort: by_weight
 反符合线路	fǎn fú hé xiàn lù	10
 反服贸游行	fǎn fú mào yóu xíng	10
 反腐维权网	fǎn fǔ wéi quán wǎng	10
+反伽马函数	fǎn gā mǎ hán shù	10
 饭冈佳奈子	fàn gāng jiā nài zǐ	10
 饭冈加奈子	fàn gāng jiā nài zǐ	10
 凡高博物馆	fán gāo bó wù guǎn	10
@@ -1418523,7 +1418481,6 @@ sort: by_weight
 反鸡奸条例	fǎn jī jiān tiáo lì	10
 樊记腊汁肉	fán jì là zhī ròu	10
 樊家圐圙站	fán jiā kū lüè zhàn	10
-反伽玛函数	fǎn jiā mǎ hán shù	10
 反家庭暴力	fǎn jiā tíng bào lì	10
 繁简一对多	fán jiǎn yí duì duō	10
 繁简转换器	fán jiǎn zhuǎn huàn qì	10
@@ -1421624,6 +1421581,7 @@ sort: by_weight
 伽马伽马法	gā mǎ gā mǎ fǎ	10
 嘎玛仁波切	gā mǎ rén bō qiè	10
 伽马射线暴	gā mǎ shè xiàn bào	10
+伽马射线爆	gā mǎ shè xiàn bào	10
 伽马探矿法	gā mǎ tàn kuàng fǎ	10
 伽马吸收法	gā mǎ xī shōu fǎ	10
 伽马中子法	gā mǎ zhōng zǐ fǎ	10
@@ -1426826,6 +1426784,7 @@ sort: by_weight
 航空总部站	háng kōng zǒng bù zhàn	10
 杭濑川之战	háng lài chuān zhī zhàn	10
 行列式因子	háng liè shì yīn zǐ	10
+行满秩矩阵	háng mǎn zhì jǔ zhèn	10
 航母打击群	háng mǔ dǎ jī qún	10
 航母的建造	háng mǔ de jiàn zào	10
 航拍飞行器	háng pāi fēi xíng qì	10
@@ -1432683,14 +1432642,8 @@ sort: by_weight
 驾笼真太郎	jià lóng zhēn tài láng	10
 嘉鲁达之盾	jiā lǔ dá zhī dùn	10
 嘉伦姊妹花	jiā lún zǐ mèi huā	10
-伽罗瓦代数	jiā luó wǎ dài shù	10
-伽罗瓦对应	jiā luó wǎ duì yìng	10
-伽罗瓦扩张	jiā luó wǎ kuò zhāng	10
-伽罗瓦连接	jiā luó wǎ lián jiē	10
 加略人犹大	jiā lüè rén yóu dà	10
-伽玛刀治疗	jiā mǎ dāo zhì liáo	10
 甲麻黄碱片	jiǎ má huáng jiǎn piàn	10
-伽玛射线爆	jiā mǎ shè xiàn bào	10
 加满一箱油	jiā mǎn yì xiāng yóu	10
 加芒硝半两	jiā máng xiāo bàn liǎng	10
 假冒为善的	jiǎ mào wéi shàn de	10
@@ -1444648,6 +1444601,7 @@ sort: by_weight
 美人鱼之恋	měi rén yú zhī liàn	10
 每日的饮食	měi rì de yǐn shí	10
 没日没夜地	méi rì méi yè de	10
+每日摄入量	měi rì shè rù liàng	10
 每日野兽网	měi rì yě shòu wǎng	10
 每日一禁果	měi rì yī jìn guǒ	10
 每日一苹果	měi rì yī píng guǒ	10
@@ -1451461,6 +1451415,10 @@ sort: by_weight
 切科尼达拉	qiè kē ní dá lā	10
 茄科小作品	qié kē xiǎo zuò pǐn	10
 切利比达克	qiè lì bǐ dá kè	10
+伽罗瓦代数	qié luó wǎ dài shù	10
+伽罗瓦对应	qié luó wǎ duì yìng	10
+伽罗瓦扩张	qié luó wǎ kuò zhāng	10
+伽罗瓦连接	qié luó wǎ lián jiē	10
 且屡教不改	qiě lǚ jiào bù gǎi	10
 且买且珍惜	qiě mǎi qiě zhēn xī	10
 切乔特公式	qiè qiáo tè gōng shì	10
@@ -1455683,6 +1455641,7 @@ sort: by_weight
 山市火车站	shān shì huǒ chē zhàn	10
 删是可以删	shān shì kě yǐ shān	10
 山是眉峰聚	shān shì méi fēng jù	10
+膳食摄入量	shàn shí shè rù liàng	10
 善逝世间解	shàn shì shì jiān jiě	10
 善始者实繁	shàn shǐ zhě shí fán	10
 山手货物线	shān shǒu huò wù xiàn	10
@@ -1457360,8 +1457319,7 @@ sort: by_weight
 伸缩缝盖板	shēn suō fèng gài bǎn	10
 神探亨特张	shén tàn hēng tè zhāng	10
 神探加杰特	shén tàn jiā jié tè	10
-神探伽里略	shén tàn jiā lǐ lüè	10
-神探伽俐略	shén tàn jiā lì lüè	10
+神探伽利略	shén tàn jiā lì lüè	10
 神探科伦坡	shén tàn kē lún pō	10
 神探可伦坡	shén tàn kě lún pō	10
 神探杨金邦	shén tàn yáng jīn bāng	10
@@ -1461720,6 +1461678,7 @@ sort: by_weight
 双缝线工艺	shuāng féng xiàn gōng yì	10
 爽肤水补水	shuǎng fū shuǐ bǔ shuǐ	10
 双福音假说	shuāng fú yīn jiǎ shuō	10
+双伽马函数	shuāng gā mǎ hán shù	10
 双港车辆段	shuāng gǎng chē liàng duàn	10
 双港东大街	shuāng gǎng dōng dà jiē	10
 双缸发动机	shuāng gāng fā dòng jī	10
@@ -1461743,7 +1461702,6 @@ sort: by_weight
 双级压缩机	shuāng jí yā suō jī	10
 双极坐标系	shuāng jí zuò biāo xì	10
 双甲路边摊	shuāng jiǎ lù biān tān	10
-双伽玛函数	shuāng jiā mǎ hán shù	10
 双鉴楼主人	shuāng jiàn lóu zhǔ rén	10
 双交代作用	shuāng jiāo dài zuò yòng	10
 双焦点透镜	shuāng jiāo diǎn tòu jìng	10
@@ -1463439,7 +1463397,6 @@ sort: by_weight
 索基里亚内	suǒ jī lǐ yà nèi	10
 索基里亚尼	suǒ jī lǐ yà ní	10
 羧甲淀粉钠	suō jiǎ diàn fěn nà	10
-娑伽罗龙王	suō jiā luó lóng wáng	10
 索甲仁波切	suǒ jiǎ rén bō qiè	10
 羧甲司坦片	suō jiǎ sī tǎn piàn	10
 羧甲纤维素	suō jiǎ xiān wéi sù	10
@@ -1463453,6 +1463410,7 @@ sort: by_weight
 索纳蒂基里	suǒ nà dì jī lǐ	10
 索尼克世代	suǒ ní kè shì dài	10
 所念皆星河	suǒ niàn jiē xīng hé	10
+娑伽罗龙王	suō qié luó lóng wáng	10
 所求皆如愿	suǒ qiú jiē rú yuàn	10
 索瑞森大帝	suǒ ruì sēn dà dì	10
 所视即所得	suǒ shì jí suǒ dé	10
@@ -1475233,7 +1475191,6 @@ sort: by_weight
 星落凝成糖	xīng luò níng chéng táng	10
 姓马名蜂窝	xìng mǎ míng fēng wō	10
 形码输入法	xíng mǎ shū rù fǎ	10
-行满秩矩阵	xíng mǎn zhì jǔ zhèn	10
 型煤压球机	xíng méi yā qiú jī	10
 姓名和地址	xìng míng hé dì zhǐ	10
 星名美津纪	xīng míng měi jīn jì	10
@@ -1502477,6 +1502434,7 @@ sort: by_weight
 噶哈巫语语法	gá hā wū yǔ yǔ fǎ	10
 嘎拉卡巴斯基	gā lā kǎ bā sī jī	10
 噶玛兰族夏咪	gá mǎ lán zú xià mī	10
+伽马射线爆发	gā mǎ shè xiàn bào fā	10
 嘎洒国际机场	gā sǎ guó jì jī chǎng	10
 丐帮帮主乔峰	gài bāng bāng zhǔ qiáo fēng	10
 改编不是乱编	gǎi biān bú shì luàn biān	10
@@ -1508938,8 +1508896,6 @@ sort: by_weight
 甲硫咪唑软膏	jiǎ liú mī zuò ruǎn gāo	10
 甲硫氧嘧啶片	jiǎ liú yǎng mì dìng piàn	10
 佳龙科技工程	jiā lóng kē jì gōng chéng	10
-伽罗瓦上同调	jiā luó wǎ shàng tóng diào	10
-伽玛射线爆发	jiā mǎ shè xiàn bào fā	10
 嘉茂购物中心	jiā mào gòu wù zhōng xīn	10
 假冒伪劣产品	jiǎ mào wěi liè chǎn pǐn	10
 假冒伪劣农资	jiǎ mào wěi liè nóng zī	10
@@ -1511556,12 +1511512,12 @@ sort: by_weight
 绝对不可约簇	jué duì bù kě yuē cù	10
 绝对不能忽视	jué duì bù néng hū shì	10
 绝对独一无二	jué duì dú yī wú èr	10
-绝对伽罗瓦群	jué duì jiā luó wǎ qún	10
 绝对君主专制	jué duì jūn zhǔ zhuān zhì	10
 绝对可和序列	jué duì kě hé xù liè	10
 绝对魔兽战线	jué duì mó shòu zhàn xiàn	10
 绝对平均主义	jué duì píng jūn zhǔ yì	10
 绝对奇异同岛	jué duì qí yì tóng dǎo	10
+绝对伽罗瓦群	jué duì qié luó wǎ qún	10
 绝对收敛级数	jué duì shōu liǎn jí shù	10
 绝对素食主义	jué duì sù shí zhǔ yì	10
 绝对统治地位	jué duì tǒng zhì dì wèi	10
@@ -1518678,6 +1518634,7 @@ sort: by_weight
 切连科夫效应	qiè lián kē fū xiào yìng	10
 切伦科夫辐射	qiè lún kē fū fú shè	10
 切伦科夫效应	qiè lún kē fū xiào yìng	10
+伽罗瓦上同调	qié luó wǎ shàng tóng diào	10
 窃取他人财物	qiè qǔ tā rén cái wù	10
 切入点着力点	qiē rù diǎn zhuó lì diǎn	10
 切申西里西亚	qiè shēn xī lǐ xī yà	10
@@ -1540437,7 +1540394,7 @@ sort: by_weight
 阿本二氏测热计	ā běn èr shì cè rè jì	10
 阿波罗型小行星	ā bō luó xíng xiǎo xíng xīng	10
 阿查特提尔斯氏	ā chá tè tí ěr sī shì	10
-阿达马伽玛函数	ā dá mǎ jiā mǎ hán shù	10
+阿达马伽马函数	ā dá mǎ gā mǎ hán shù	10
 阿德福韦酯胶囊	ā dé fú wéi zhǐ jiāo náng	10
 阿迪朗达克山脉	ā dí lǎng dá kè shān mài	10
 阿第伦达克山脉	ā dì lún dá kè shān mài	10
@@ -1542432,7 +1542389,7 @@ sort: by_weight
 不同种族的人们	bù tóng zhǒng zú de rén men	10
 不脱蓑衣卧月明	bù tuō suō yī wò yuè míng	10
 不完全变态发育	bù wán quán biàn tài fā yù	10
-不完全伽玛函数	bù wán quán jiā mǎ hán shù	10
+不完全伽马函数	bù wán quán gā mǎ hán shù	10
 不畏浮云遮望眼	bú wèi fú yún zhē wàng yǎn	10
 不为公众所知悉	bú wèi gōng zhòng suǒ zhī xī	10
 不为人知的故事	bù wéi rén zhī de gù shi	10
@@ -1542708,9 +1542665,6 @@ sort: by_weight
 采用一体化设计	cǎi yòng yì tǐ huà shè jì	10
 采油工艺研究所	cǎi yóu gōng yì yán jiū suǒ	10
 彩云易散琉璃脆	cǎi yún yì sàn liú lí cuì	10
-财政部部长刘昆	cái zhèng bù bù zhǎng liú kūn	10
-财政部金融秘书	cái zhèng bù jīn róng mì shū	10
-财政部盐务总局	cái zhèng bù yán wù zǒng jú	10
 财政和货币政策	cái zhèng hé huò bì zhèng cè	10
 财政科学研究所	cái zhèng kē xué yán jiū suǒ	10
 财政理论与政策	cái zhèng lǐ lùn yǔ zhèng cè	10
@@ -1542718,7 +1542672,6 @@ sort: by_weight
 才子佳人的故事	cái zǐ jiā rén de gù shi	10
 才子佳人乾隆皇	cái zǐ jiā rén qián lóng huáng	10
 才自精明志自高	cái zì jīng míng zhì zì gāo	10
-才自清明志自高	cái zì qīng míng zhì zì gāo	10
 惨惨柴门风雪夜	cǎn cǎn chái mén fēng xuě yè	10
 餐叉胜过手术刀	cān chā shèng guò shǒu shù dāo	10
 残灯无焰影幢幢	cán dēng wú yàn yǐng chuáng chuáng	10
@@ -1542745,8 +1542698,6 @@ sort: by_weight
 参加注册会计师	cān jiā zhù cè kuài jì shī	10
 参加专场招聘会	cān jiā zhuān chǎng zhāo pìn huì	10
 参加综艺节目时	cān jiā zōng yì jié mù shí	10
-参考每日摄入量	cān kǎo měi rì shè rù liàng	10
-参考膳食摄入量	cān kǎo shàn shí shè rù liàng	10
 残漏声催秋雨急	cán lòu shēng cuī qiū yǔ jí	10
 参谋首长联席会	cān móu shǒu zhǎng lián xí huì	10
 残年兀坐守遗编	cán nián wù zuò shǒu yí biān	10
@@ -1552329,8 +1552280,8 @@ sort: by_weight
 托德西拉斯条约	tuō dé xī lā sī tiáo yuē	10
 脱帽露顶王公前	tuō mào lù dǐng wáng gōng qián	10
 脱敏漱口水漱口	tuō mǐn shù kǒu shuǐ shù kǒu	10
-拓扑伽罗瓦理论	tuò pū jiā luó wǎ lǐ lùn	10
 拓扑量子场理论	tuò pū liàng zǐ chǎng lǐ lùn	10
+拓扑伽罗瓦理论	tuò pū qié luó wǎ lǐ lùn	10
 脱氧台式计算器	tuō yǎng tái shì jì suàn qì	10
 椭圆偏微分方程	tuǒ yuán piān wēi fēn fāng chéng	10
 瓦尔斯塔特战役	wǎ ěr sī tǎ tè zhàn yì	10
@@ -1552409,7 +1552360,7 @@ sort: by_weight
 维尔京群岛美属	wéi ěr jīng qún dǎo měi shǔ	10
 为发最上乘者说	wéi fā zuì shàng chéng zhě shuō	10
 未妨惆怅是清狂	wèi fáng chóu chàng shì qīng kuáng	10
-微分伽罗瓦理论	wēi fēn jiā luó wǎ lǐ lùn	10
+微分伽罗瓦理论	wēi fēn qié luó wǎ lǐ lùn	10
 微分学基本定理	wēi fēn xué jī běn dìng lǐ	10
 为赋新词强说愁	wéi fù xīn cí qiáng shuō chóu	10
 惟改革创新者胜	wéi gǎi gé chuàng xīn zhě shèng	10
