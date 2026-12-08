@@ -59291,6 +59291,7 @@ sort: by_weight
 甲龙	jiǎ lóng	889
 嘉隆	jiā lóng	842
 加仑	jiā lún	521
+伽罗	jiā luó	1004
 嘉旅	jiā lǚ	724
 加氯	jiā lǜ	498
 加码	jiā mǎ	1614
@@ -102105,7 +102106,6 @@ sort: by_weight
 切粒	qiē lì	765
 切料	qiè liào	77
 挈领	qiè lǐng	3
-伽罗	qié luó	1004
 切脉	qiè mài	53
 且慢	qiě màn	1083
 郄门	qiè mén	261
@@ -231605,9 +231605,7 @@ sort: by_weight
 长达天	cháng dá tiān	918
 唱大戏	chàng dà xì	35
 常大爷	cháng dà ye	747
-长达页	cháng dá yè	220
 长大衣	cháng dà yī	666
-长达周	cháng dá zhōu	616
 长待机	cháng dài jī	6
 长戴型	cháng dài xíng	53
 常带着	cháng dài zhe	44
@@ -294119,7 +294117,6 @@ sort: by_weight
 逗你玩	dòu nǐ wán	135
 逗你笑	dòu nǐ xiào	576
 都蔫了	dōu niān le	846
-都年了	dōu nián le	448
 斗牛场	dòu niú chǎng	110
 斗牛城	dòu niú chéng	270
 斗牛梗	dòu niú gěng	472
@@ -381528,7 +381525,6 @@ sort: by_weight
 会年薪	huì nián xīn	374
 回黏性	huí nián xìng	52
 会碾压	huì niǎn yā	396
-会年月	huì nián yuè	1228
 会黏在	huì nián zài	540
 会粘着	huì nián zhuó	446
 会酿成	huì niàng chéng	675
@@ -396032,7 +396028,9 @@ sort: by_weight
 加仑盆	jiā lún pén	110
 加罗林	jiā luó lín	657
 加洛林	jiā luò lín	52
+伽罗明	jiā luó míng	76
 加洛普	jiā luò pǔ	364
+伽罗奢	jiā luó shē	315
 加洛韦	jiā luò wéi	44
 加绿茶	jiā lǜ chá	450
 家旅馆	jiā lǚ guǎn	842
@@ -404478,7 +404476,6 @@ sort: by_weight
 将近百	jiāng jìn bǎi	652
 将近半	jiāng jìn bàn	932
 奖金包	jiǎng jīn bāo	119
-将近倍	jiāng jìn bèi	630
 将金币	jiāng jīn bì	369
 奖金表	jiǎng jīn biǎo	320
 将进场	jiāng jìn chǎng	396
@@ -404489,7 +404486,6 @@ sort: by_weight
 将近点	jiāng jìn diǎn	742
 将近度	jiāng jìn dù	464
 将禁毒	jiāng jìn dú	266
-将近吨	jiāng jìn dūn	423
 将金额	jiāng jīn é	788
 奖金额	jiǎng jīn é	319
 将近翻	jiāng jìn fān	378
@@ -404514,7 +404510,6 @@ sort: by_weight
 将近六	jiāng jìn liù	670
 江津路	jiāng jīn lù	288
 江锦路	jiāng jǐn lù	205
-将近亩	jiāng jìn mǔ	342
 将近年	jiāng jìn nián	1058
 将浸泡	jiāng jìn pào	590
 将近期	jiāng jìn qī	616
@@ -404539,7 +404534,6 @@ sort: by_weight
 将金属	jiāng jīn shǔ	693
 奖金税	jiǎng jīn shuì	6
 将紧随	jiāng jǐn suí	423
-将近台	jiāng jìn tái	346
 将今天	jiāng jīn tiān	738
 将近天	jiāng jìn tiān	540
 将金条	jiāng jīn tiáo	346
@@ -405555,7 +405549,6 @@ sort: by_weight
 将满满	jiāng mǎn mǎn	621
 将慢慢	jiāng màn màn	388
 将满腔	jiāng mǎn qiāng	410
-将满岁	jiāng mǎn suì	531
 将馒头	jiāng mán tou	558
 将漫威	jiāng màn wēi	351
 将慢性	jiāng màn xìng	382
@@ -409654,7 +409647,6 @@ sort: by_weight
 将原木	jiāng yuán mù	360
 酱园弄	jiàng yuán nòng	43
 将怨气	jiāng yuàn qì	387
-降元起	jiàng yuán qǐ	129
 将园区	jiāng yuán qū	450
 将原生	jiāng yuán shēng	441
 将原始	jiāng yuán shǐ	1166
@@ -502434,7 +502426,6 @@ sort: by_weight
 你功课	nǐ gōng kè	346
 你攻克	nǐ gōng kè	289
 你功劳	nǐ gōng láo	333
-你公里	nǐ gōng lǐ	500
 你功力	nǐ gōng lì	331
 你宫里	nǐ gōng lǐ	211
 你攻略	nǐ gōng lüè	351
@@ -510357,7 +510348,6 @@ sort: by_weight
 你玩呀	nǐ wán ya	248
 你弯腰	nǐ wān yāo	396
 你万一	nǐ wàn yī	590
-你万元	nǐ wàn yuán	472
 你玩这	nǐ wán zhè	594
 你玩着	nǐ wán zhe	327
 你完整	nǐ wán zhěng	554
@@ -538297,8 +538287,6 @@ sort: by_weight
 切轮廓	qiè lún kuò	40
 切萝卜	qiè luó bo	16
 切罗基	qiè luó jī	814
-伽罗明	qié luó míng	76
-伽罗奢	qié luó shē	315
 切铝机	qiè lǚ jī	45
 且慢行	qiě màn xíng	279
 切眉术	qiè méi shù	3
@@ -553178,7 +553166,6 @@ sort: by_weight
 人缘佳	rén yuán jiā	387
 人元龙	rén yuán lóng	99
 人员们	rén yuán men	855
-人元起	rén yuán qǐ	346
 人元人	rén yuán rén	716
 人员少	rén yuán shǎo	702
 人员数	rén yuán shù	968
@@ -570304,7 +570291,6 @@ sort: by_weight
 舌内肌	shé nèi jī	45
 舍尼通	shě ní tōng	256
 舌黏膜	shé nián mó	279
-设年制	shè nián zhì	225
 涉农区	shè nóng qū	400
 舍农索	shě nóng suǒ	432
 蛇盘疮	shé pán chuāng	302
@@ -594092,7 +594078,6 @@ sort: by_weight
 谁送我	shuí sòng wǒ	522
 水塑性	shuǐ sù xìng	50
 谁随便	shuí suí biàn	364
-谁岁前	shuí suì qián	333
 谁虽然	shuí suī rán	396
 谁孙子	shuí sūn zi	392
 水塔花	shuǐ tǎ huā	292
@@ -596629,7 +596614,6 @@ sort: by_weight
 说俗点	shuō sú diǎn	320
 说算了	shuō suàn le	922
 说随便	shuō suí biàn	950
-说岁前	shuō suì qián	396
 说虽然	shuō suī rán	1269
 说随时	shuō suí shí	549
 说孙子	shuō sūn zi	531
@@ -613285,7 +613269,6 @@ sort: by_weight
 他念完	tā niàn wán	356
 他年薪	tā nián xīn	441
 他年幼	tā nián yòu	616
-他年月	tā nián yuè	684
 他念在	tā niàn zài	562
 他年在	tā nián zài	179
 他年长	tā nián zhǎng	580
@@ -617126,7 +617109,6 @@ sort: by_weight
 他弯下	tā wān xià	630
 他玩笑	tā wán xiào	508
 他弯腰	tā wān yāo	680
-他万元	tā wàn yuán	544
 他玩着	tā wán zhe	446
 他弯着	tā wān zhe	334
 他挽着	tā wǎn zhe	203
@@ -658010,7 +657992,6 @@ sort: by_weight
 我公会	wǒ gōng huì	333
 我攻击	wǒ gōng jī	675
 我共计	wǒ gòng jì	160
-我公斤	wǒ gōng jīn	454
 我共进	wǒ gòng jìn	361
 我宫颈	wǒ gōng jǐng	396
 我恭敬	wǒ gōng jìng	312
@@ -658021,7 +658002,6 @@ sort: by_weight
 我功劳	wǒ gōng láo	234
 我功力	wǒ gōng lì	446
 我宫里	wǒ gōng lǐ	365
-我公里	wǒ gōng lǐ	205
 我攻略	wǒ gōng lüè	410
 我公民	wǒ gōng mín	320
 我共鸣	wǒ gòng míng	400
@@ -661604,7 +661584,6 @@ sort: by_weight
 我理论	wǒ lǐ lùn	608
 我立马	wǒ lì mǎ	1048
 我礼貌	wǒ lǐ mào	554
-我厘米	wǒ lí mǐ	346
 我里面	wǒ lǐ miàn	860
 我立庙	wǒ lì miào	99
 我李某	wǒ lǐ mǒu	315
@@ -663695,7 +663674,6 @@ sort: by_weight
 我念完	wǒ niàn wán	392
 我年薪	wǒ nián xīn	549
 我年幼	wǒ nián yòu	585
-我年月	wǒ nián yuè	868
 我念在	wǒ niàn zài	630
 我年在	wǒ nián zài	289
 我念着	wǒ niàn zhe	369
@@ -667497,7 +667475,6 @@ sort: by_weight
 我晚些	wǒ wǎn xiē	436
 我弯腰	wǒ wān yāo	482
 我万一	wǒ wàn yī	562
-我万元	wǒ wàn yuán	504
 我玩着	wǒ wán zhe	482
 我挽着	wǒ wǎn zhe	353
 我完整	wǒ wán zhěng	608
@@ -837836,9 +837813,9 @@ sort: by_weight
 不特定的	bú tè dìng de	621
 不特定人	bú tè dìng rén	526
 布特哈旗	bù tè hā qí	338
+补特伽罗	bǔ tè jiā luó	572
 布特莱齐	bù tè lái qí	225
 布特林特	bù tè lín tè	369
-补特伽罗	bǔ tè qié luó	572
 不疼不痛	bù téng bú tòng	3
 不疼不痒	bù téng bù yǎng	427
 补体成分	bǔ tǐ chéng fèn	9
@@ -903028,6 +903005,7 @@ sort: by_weight
 多加练习	duō jiā liàn xí	958
 多加留心	duō jiā liú xīn	423
 多加留意	duō jiā liú yì	693
+多伽罗香	duō jiā luó xiāng	99
 多家媒体	duō jiā méi tǐ	1053
 多家门店	duō jiā mén diàn	729
 多家平台	duō jiā píng tái	648
@@ -903510,7 +903488,6 @@ sort: by_weight
 多钱善贾	duō qián shàn gǔ	9
 多钱一平	duō qián yì píng	207
 夺桥遗恨	duó qiáo yí hèn	266
-多伽罗香	duō qié luó xiāng	99
 多切斯特	duō qiè sī tè	508
 多情彩佩	duō qíng cǎi pèi	50
 多情多感	duō qíng duō gǎn	6
@@ -1029644,6 +1029621,7 @@ sort: by_weight
 距离很远	jù lí hěn yuǎn	747
 巨力挥舞	jù lì huī wǔ	76
 巨力集团	jù lì jí tuán	44
+俱利伽罗	jù lì jiā luó	468
 俱利迦罗	jù lì jiā luó	130
 居里家族	jū lǐ jiā zú	171
 距离较大	jù lí jiào dà	468
@@ -1029661,7 +1029639,6 @@ sort: by_weight
 举例论证	jǔ lì lùn zhèng	339
 距离模数	jù lí mó shù	320
 聚力前行	jù lì qián xíng	274
-俱利伽罗	jù lì qié luó	468
 举例如下	jǔ lì rú xià	675
 距离伤害	jù lí shāng hài	346
 聚力生辉	jù lì shēng huī	45
