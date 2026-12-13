@@ -1765,7 +1765,7 @@ sort: by_weight
 巴士	bā shì	1890
 巴適	bā shì	414
 八世	bā shì	345
-把式	bǎ shì	317
+把式	bǎ shi	317
 捌拾	bā shí	288
 巴氏	bā shì	230
 八師	bā shī	187
@@ -4689,8 +4689,6 @@ sort: by_weight
 爆竹	bào zhú	1463
 包住	bāo zhù	496
 寶珠	bǎo zhū	288
-抱著	bào zhù	230
-包著	bāo zhù	157
 爆珠	bào zhū	138
 抱柱	bào zhù	119
 包賺	bāo zhuàn	608
@@ -5994,7 +5992,6 @@ sort: by_weight
 本州	běn zhōu	665
 笨豬	bèn zhū	157
 本主	běn zhǔ	149
-本著	běn zhù	127
 本專	běn zhuān	166
 本傳	běn zhuàn	60
 本莊	běn zhuāng	41
@@ -10644,7 +10641,6 @@ sort: by_weight
 不皺	bú zhòu	434
 補助	bǔ zhù	5187
 不住	bú zhù	4951
-不著	bù zhù	185
 補註	bǔ zhù	148
 補住	bǔ zhù	73
 布住	bù zhù	10
@@ -14624,9 +14620,10 @@ sort: by_weight
 炒鱔	chǎo shàn	680
 超山	chāo shān	536
 朝上	cháo shàng	1922
+抄上	chāo shàng	322
+炒上	chǎo shàng	176
 潮商	cháo shāng	119
 超商	chāo shāng	95
-炒上	chǎo shàng	76
 炒勺	chǎo sháo	170
 超少	chāo shǎo	153
 超神	chāo shén	1765
@@ -14815,7 +14812,6 @@ sort: by_weight
 朝中	cháo zhōng	1639
 巢中	cháo zhōng	760
 潮州	cháo zhōu	1049
-朝著	cháo zhù	891
 朝珠	cháo zhū	846
 超準	chāo zhǔn	53
 超卓	chāo zhuó	179
@@ -15427,8 +15423,6 @@ sort: by_weight
 郴州	chēn zhōu	270
 沉舟	chén zhōu	256
 辰州	chén zhōu	230
-趁著	chèn zhù	819
-沉著	chén zhù	778
 晨妝	chén zhuāng	103
 沉着	chén zhuó	1253
 陳子	chén zǐ	1256
@@ -16126,7 +16120,6 @@ sort: by_weight
 成州	chéng zhōu	784
 撐住	chēng zhù	1275
 城主	chéng zhǔ	1105
-乘著	chéng zhù	972
 成竹	chéng zhú	688
 成住	chéng zhù	595
 成株	chéng zhū	350
@@ -17171,7 +17164,6 @@ sort: by_weight
 崇州	chóng zhōu	129
 重鑄	chóng zhù	782
 蟲蛀	chóng zhù	326
-衝著	chōng zhù	260
 充注	chōng zhù	68
 重裝	chóng zhuāng	2324
 衝撞	chōng zhuàng	2094
@@ -23303,8 +23295,7 @@ sort: by_weight
 代種	dài zhǒng	42
 袋重	dài zhòng	28
 代州	dài zhōu	724
-帶著	dài zhù	1292
-呆住	dāi zhù	640
+呆住	dāi zhù	1292
 逮住	dǎi zhù	512
 帶住	dài zhù	180
 代助	dài zhù	130
@@ -27327,8 +27318,8 @@ sort: by_weight
 調防	diào fáng	25
 吊放	diào fàng	24
 釣費	diào fèi	54
-掉粉	diào fěn	631
-掉分	diào fēn	562
+掉分	diào fēn	631
+掉粉	diào fěn	562
 掉鋒	diào fēng	29
 釣浮	diào fú	54
 掉蓋	diào gài	37
@@ -27800,6 +27791,8 @@ sort: by_weight
 定案	dìng àn	399
 定安	dìng ān	135
 丁胺	dīng àn	108
+定吧	dìng ba	263
+訂吧	dìng ba	188
 頂吧	dǐng ba	73
 頂白	dǐng bái	54
 頂板	dǐng bǎn	254
@@ -30946,8 +30939,6 @@ sort: by_weight
 對重	duì zhòng	253
 對衆	duì zhòng	202
 對中	duì zhōng	39
-對著	duì zhù	945
-對主	duì zhǔ	26
 對轉	duì zhuǎn	122
 對撞	duì zhuàng	1196
 對準	duì zhǔn	5627
@@ -34914,7 +34905,6 @@ sort: by_weight
 放逐	fàng zhú	1526
 防住	fáng zhù	1180
 防蛀	fáng zhù	260
-放著	fàng zhù	208
 方竹	fāng zhú	166
 方柱	fāng zhù	163
 方磚	fāng zhuān	66
@@ -37452,8 +37442,8 @@ sort: by_weight
 副機	fù jī	32
 輔基	fǔ jī	25
 復級	fù jí	20
-副駕	fù jià	12648
-附加	fù jiā	1130
+附加	fù jiā	12648
+副駕	fù jià	1130
 富家	fù jiā	584
 夫家	fū jiā	310
 福佳	fú jiā	248
@@ -38406,7 +38396,6 @@ sort: by_weight
 扶住	fú zhù	737
 扶助	fú zhù	370
 縛住	fù zhù	200
-附著	fù zhù	189
 伏誅	fú zhū	167
 腹蛛	fù zhū	150
 浮竹	fú zhú	118
@@ -39479,7 +39468,7 @@ sort: by_weight
 甘薯	gān shǔ	323
 杆數	gān shù	307
 肝俞	gān shù	291
-幹刷	gàn shuā	544
+乾刷	gàn shuā	544
 乾爽	gān shuǎng	1206
 甘爽	gān shuǎng	562
 泔水	gān shuǐ	383
@@ -41363,7 +41352,6 @@ sort: by_weight
 各州	gè zhōu	1363
 隔周	gé zhōu	116
 各洲	gè zhōu	92
-隔著	gé zhù	1215
 閣主	gé zhǔ	1154
 個豬	gè zhū	870
 隔住	gé zhù	271
@@ -46861,7 +46849,6 @@ sort: by_weight
 果重	guǒ zhòng	84
 裹住	guǒ zhù	408
 國主	guó zhǔ	388
-過著	guò zhù	330
 國柱	guó zhù	297
 過柱	guò zhù	62
 鍋莊	guō zhuāng	57
@@ -53827,7 +53814,6 @@ sort: by_weight
 懷中	huái zhōng	1435
 壞種	huài zhǒng	135
 懷州	huái zhōu	616
-懷著	huái zhù	688
 懷珠	huái zhū	654
 患癌	huàn ái	961
 歡愛	huān ài	913
@@ -56726,7 +56712,6 @@ sort: by_weight
 惑衆	huò zhòng	336
 火咒	huǒ zhòu	688
 火洲	huǒ zhōu	619
-活著	huó zhù	1071
 貨主	huò zhǔ	1017
 活豬	huó zhū	447
 火主	huǒ zhǔ	350
@@ -58689,7 +58674,6 @@ sort: by_weight
 寄住	jì zhù	110
 幾注	jǐ zhù	88
 極柱	jí zhù	73
-急著	jí zhù	70
 輯注	jí zhù	68
 機杼	jī zhù	56
 吉珠	jí zhū	44
@@ -69475,7 +69459,6 @@ sort: by_weight
 開鍾	kāi zhōng	43
 開州	kāi zhōu	788
 開軸	kāi zhóu	96
-開著	kāi zhù	734
 鎧裝	kǎi zhuāng	13
 開桌	kāi zhuō	806
 凱子	kǎi zi	546
@@ -73547,7 +73530,6 @@ sort: by_weight
 拉制	lā zhì	75
 蠟燭	là zhú	3916
 拉住	lā zhù	2734
-拉著	lā zhù	638
 拉拽	lā zhuài	367
 蠟狀	là zhuàng	594
 辣子	là zi	509
@@ -73702,6 +73684,7 @@ sort: by_weight
 來料	lái liào	94
 來臨	lái lín	5699
 來領	lái lǐng	261
+來流	lái liú	39
 來咯	lái lo	562
 來龍	lái lóng	28
 來嘍	lái lóu	214
@@ -80451,7 +80434,6 @@ sort: by_weight
 六州	liù zhōu	464
 六軸	liù zhóu	371
 留住	liú zhù	5464
-留著	liú zhù	279
 流注	liú zhù	223
 留駐	liú zhù	178
 流轉	liú zhuǎn	3850
@@ -84864,7 +84846,6 @@ sort: by_weight
 毛質	máo zhì	4
 毛重	máo zhòng	119
 貓種	māo zhǒng	118
-冒著	mào zhù	824
 毛竹	máo zhú	783
 毛豬	máo zhū	742
 帽柱	mào zhù	96
@@ -90319,6 +90300,8 @@ sort: by_weight
 那玉	nà yù	821
 那咋	nà zǎ	698
 拿在	ná zài	1386
+那再	nà zài	333
+那在	nà zài	203
 那咱	nà zán	681
 鈉皁	nà zào	180
 那則	nà zé	702
@@ -95908,7 +95891,6 @@ sort: by_weight
 配重	pèi zhòng	301
 配粥	pèi zhōu	657
 胚軸	pēi zhóu	624
-陪著	péi zhù	644
 陪住	péi zhù	612
 裴注	péi zhù	580
 胚珠	pēi zhū	535
@@ -97912,7 +97894,6 @@ sort: by_weight
 平洲	píng zhōu	749
 平州	píng zhōu	709
 屏軸	píng zhóu	170
-憑著	píng zhù	900
 評註	píng zhù	855
 評傳	píng zhuàn	223
 平轉	píng zhuǎn	201
@@ -105012,6 +104993,9 @@ sort: by_weight
 全點	quán diǎn	268
 全掉	quán diào	734
 圈定	quān dìng	801
+全訂	quán dìng	621
+全定	quán dìng	442
+全頂	quán dǐng	103
 全動	quán dòng	63
 全都	quán dōu	29017
 全段	quán duàn	792
@@ -105635,6 +105619,7 @@ sort: by_weight
 卻把	què bǎ	2490
 雀斑	què bān	631
 確保	què bǎo	35190
+缺包	quē bāo	303
 卻被	què bèi	14155
 卻比	què bǐ	1278
 卻變	què biàn	72
@@ -114152,7 +114137,6 @@ sort: by_weight
 神洲	shén zhōu	60
 神主	shén zhǔ	879
 神助	shén zhù	835
-身著	shēn zhù	712
 身柱	shēn zhù	444
 沈注	shěn zhù	4
 神專	shén zhuān	896
@@ -117387,7 +117371,6 @@ sort: by_weight
 是豬	shì zhū	590
 事主	shì zhǔ	536
 施主	shī zhǔ	442
-試著	shì zhù	353
 時柱	shí zhù	282
 石竹	shí zhú	225
 試注	shì zhù	156
@@ -118973,10 +118956,11 @@ sort: by_weight
 輸了	shū le	16620
 熟了	shú le	4003
 數了	shù le	1400
+梳了	shū le	302
+豎了	shù le	300
 署樂	shǔ lè	252
 疏勒	shū lè	244
 舒了	shū le	128
-梳了	shū le	102
 薯類	shǔ lèi	685
 鼠類	shǔ lèi	197
 舒蕾	shū lěi	157
@@ -121141,7 +121125,6 @@ sort: by_weight
 水鍾	shuǐ zhōng	572
 水煮	shuǐ zhǔ	1768
 水珠	shuǐ zhū	1303
-睡著	shuì zhù	1183
 水柱	shuǐ zhù	782
 水注	shuǐ zhù	595
 水竹	shuǐ zhú	343
@@ -123866,7 +123849,6 @@ sort: by_weight
 睢州	suī zhōu	257
 綏州	suí zhōu	231
 穗軸	suì zhóu	42
-隨著	suí zhù	1642
 碎磚	suì zhuān	44
 穗狀	suì zhuàng	6
 穗子	suì zi	148
@@ -132781,6 +132763,7 @@ sort: by_weight
 脫泡	tuō pào	53
 脫盆	tuō pén	129
 脫皮	tuō pí	1199
+妥皮	tuǒ pí	165
 托劈	tuō pī	72
 脫貧	tuō pín	722
 拓撲	tuò pū	4946
@@ -135176,6 +135159,7 @@ sort: by_weight
 僞畫	wěi huà	62
 爲懷	wéi huái	47
 未還	wèi huán	185
+微環	wēi huán	180
 爲患	wéi huàn	163
 爲歡	wéi huān	149
 未換	wèi huàn	134
@@ -135599,11 +135583,12 @@ sort: by_weight
 味千	wèi qiān	689
 未籤	wèi qiān	587
 圍牆	wéi qiáng	2386
-爲搶	wéi qiǎng	1066
-圍搶	wéi qiǎng	861
+危牆	wēi qiáng	1427
+圍搶	wéi qiǎng	661
 偉強	wěi qiáng	608
-危牆	wēi qiáng	427
+微腔	wēi qiāng	520
 胃腔	wèi qiāng	235
+爲搶	wèi qiǎng	201
 危橋	wēi qiáo	795
 微翹	wēi qiào	608
 渭橋	wèi qiáo	252
@@ -136190,7 +136175,6 @@ sort: by_weight
 爲主	wéi zhǔ	91820
 圍住	wéi zhù	1369
 餵豬	wèi zhū	536
-圍著	wéi zhù	428
 尾註	wěi zhù	342
 微珠	wēi zhū	308
 尾珠	wěi zhū	69
@@ -142871,11 +142855,12 @@ sort: by_weight
 箱貨	xiāng huò	64
 相機	xiàng jī	52118
 相繼	xiāng jì	6813
-項集	xiàng jí	109
+想記	xiǎng jì	299
+項集	xiàng jí	118
+鄉級	xiāng jí	103
 香雞	xiāng jī	87
 香基	xiāng jī	84
 香跡	xiāng jì	84
-鄉級	xiāng jí	69
 項籍	xiàng jí	55
 相濟	xiāng jì	44
 湘籍	xiāng jí	35
@@ -146918,9 +146903,9 @@ sort: by_weight
 新周	xīn zhōu	53
 新竹	xīn zhú	587
 信主	xìn zhǔ	558
-新著	xīn zhù	528
-新主	xīn zhǔ	487
-新築	xīn zhù	382
+新築	xīn zhù	528
+新著	xīn zhù	487
+新主	xīn zhǔ	382
 芯柱	xīn zhù	147
 新專	xīn zhuān	1418
 新傳	xīn zhuàn	1347
@@ -153515,7 +153500,6 @@ sort: by_weight
 咬着	yǎo zhe	2364
 夭折	yāo zhé	1296
 搖着	yáo zhe	505
-要著	yào zhe	404
 藥枕	yào zhěn	634
 藥疹	yào zhěn	602
 腰枕	yāo zhěn	69
@@ -153857,6 +153841,7 @@ sort: by_weight
 夜裏	yè lǐ	7357
 也離	yě lí	260
 業力	yè lì	150
+曳力	yè lì	125
 液力	yè lì	120
 爺倆	yé liǎ	345
 冶煉	yě liàn	1429
@@ -161558,6 +161543,7 @@ sort: by_weight
 羽山	yǔ shān	16
 禺山	yú shān	8
 遇上	yù shàng	10933
+餘上	yú shàng	3312
 瘀傷	yū shāng	1386
 欲上	yù shàng	819
 愈傷	yù shāng	634
@@ -166306,10 +166292,10 @@ sort: by_weight
 站點	zhàn diǎn	7165
 沾點	zhān diǎn	621
 佔點	zhàn diǎn	496
+蘸點	zhàn diǎn	450
 展點	zhǎn diǎn	396
 粘點	zhān diǎn	371
 氈墊	zhān diàn	62
-蘸點	zhàn diǎn	55
 佔掉	zhàn diào	806
 斬掉	zhǎn diào	766
 站調	zhàn diào	524
@@ -170067,9 +170053,9 @@ sort: by_weight
 止跌	zhǐ diē	518
 雉堞	zhì dié	466
 指定	zhǐ dìng	29912
-制定	zhì dìng	14845
-制訂	zhì dìng	2741
-置頂	zhì dǐng	1538
+置頂	zhì dǐng	14845
+制定	zhì dìng	2741
+制訂	zhì dìng	1538
 只訂	zhǐ dìng	466
 直訂	zhí dìng	73
 之頂	zhī dǐng	62
@@ -176215,6 +176201,7 @@ sort: by_weight
 紫泥	zǐ ní	812
 滋膩	zī nì	770
 自釀	zì niàng	678
+紫鳥	zǐ niǎo	41
 紫牛	zǐ niú	464
 子女	zǐ nǚ	2070
 自虐	zì nüè	1044
@@ -177979,6 +177966,7 @@ sort: by_weight
 做會	zuò huì	567
 坐回	zuò huí	510
 做活	zuò huó	239
+做貨	zuò huò	112
 座機	zuò jī	798
 佐劑	zuǒ jì	163
 作家	zuò jiā	35328
@@ -187915,7 +187903,7 @@ sort: by_weight
 把獅子	bǎ shī zi	357
 把石子	bǎ shí zǐ	244
 八十字	bā shí zì	158
-把式子	bǎ shì zǐ	76
+把式子	bǎ shi zǐ	76
 八世祖	bā shì zǔ	540
 把事做	bǎ shì zuò	662
 把手按	bǎ shǒu àn	513
@@ -196566,6 +196554,7 @@ sort: by_weight
 報菜名	bào cài míng	484
 包菜絲	bāo cài sī	495
 飽餐後	bǎo cān hòu	567
+包餐制	bāo cān zhì	114
 爆倉後	bào cāng hòu	66
 保藏庫	bǎo cáng kù	45
 爆倉了	bào cāng le	336
@@ -208523,6 +208512,7 @@ sort: by_weight
 變美女	biàn měi nǚ	482
 便沒有	biàn méi yǒu	669
 變沒有	biàn méi yǒu	602
+便沒再	biàn méi zài	12
 變萌了	biàn méng le	52
 便祕啊	biàn mì a	346
 便祕吧	biàn mì ba	225
@@ -230383,6 +230373,9 @@ sort: by_weight
 差一口	chà yì kǒu	26
 差一塊	chà yí kuài	508
 詫異了	chà yì le	770
+差一輪	chà yì lún	173
+差異論	chā yì lùn	94
+查一輪	chá yì lún	90
 差異率	chā yì lǜ	423
 差一門	chà yì mén	26
 差一秒	chà yì miǎo	441
@@ -231601,7 +231594,6 @@ sort: by_weight
 廠大門	chǎng dà mén	612
 長大人	cháng dà rén	657
 長達數	cháng dá shù	135
-長達天	cháng dá tiān	918
 唱大戲	chàng dà xì	35
 常大爺	cháng dà ye	747
 長大衣	cháng dà yī	666
@@ -235182,7 +235174,7 @@ sort: by_weight
 車安全	chē ān quán	1395
 車把包	chē bǎ bāo	135
 車壩河	chē bà hé	130
-車把式	chē bǎ shì	41
+車把式	chē bǎ shi	41
 車把手	chē bǎ shǒu	594
 車把鎖	chē bǎ suǒ	44
 車把套	chē bǎ tào	44
@@ -239595,6 +239587,7 @@ sort: by_weight
 赤黴酸	chì méi suān	6
 喫美味	chī měi wèi	792
 喫沒有	chī méi yǒu	1071
+持門卡	chí mén kǎ	12
 喫悶虧	chī mèn kuī	441
 喫燜子	chī mèn zi	333
 池夢彪	chí mèng biāo	220
@@ -244852,6 +244845,7 @@ sort: by_weight
 踹開門	chuài kāi mén	508
 踹了踹	chuài le chuài	52
 搋了搋	chuāi le chuāi	52
+揣了只	chuāi le zhǐ	73
 踹兩腳	chuài liǎng jiǎo	22
 踹門了	chuài mén le	315
 搋麵粉	chuāi miàn fěn	52
@@ -254609,7 +254603,7 @@ sort: by_weight
 大壩上	dà bà shàng	517
 大巴士	dà bā shì	567
 搭巴士	dā bā shì	445
-打把式	dǎ bǎ shì	179
+打把式	dǎ bǎ shi	179
 搭把手	dā bǎ shǒu	342
 大把手	dà bǎ shǒu	25
 打扒他	dǎ bā tā	52
@@ -286134,7 +286128,6 @@ sort: by_weight
 電費時	diàn fèi shí	382
 電費用	diàn fèi yong	657
 澱粉啊	diàn fěn a	378
-點分吧	diǎn fēn ba	436
 澱粉吧	diàn fěn ba	236
 點分播	diǎn fēn bō	567
 點分布	diǎn fēn bù	57
@@ -286144,7 +286137,6 @@ sort: by_weight
 澱粉多	diàn fěn duō	590
 澱粉糊	diàn fěn hú	626
 澱粉漿	diàn fěn jiāng	19
-點分了	diǎn fēn le	562
 澱粉類	diàn fěn lèi	267
 澱粉粒	diàn fěn lì	482
 電分離	diàn fēn lí	353
@@ -336899,7 +336891,6 @@ sort: by_weight
 公司小	gōng sī xiǎo	1008
 公司信	gōng sī xìn	1170
 公司型	gōng sī xíng	684
-公司研	gōng sī yán	1256
 公私鑰	gōng sī yào	75
 公司也	gōng sī yě	1598
 公司有	gōng sī yǒu	1624
@@ -341776,6 +341767,7 @@ sort: by_weight
 怪嚇人	guài xià rén	720
 怪現象	guài xiàn xiàng	273
 怪現狀	guài xiàn zhuàng	78
+怪像的	guài xiàng de	36
 乖小孩	guāi xiǎo hái	549
 怪小孩	guài xiǎo hái	353
 怪笑了	guài xiào le	324
@@ -352963,7 +352955,7 @@ sort: by_weight
 好八連	hǎo bā lián	3
 好霸氣	hǎo bà qì	675
 好巴適	hǎo bā shì	19
-好把式	hǎo bǎ shì	17
+好把式	hǎo bǎ shi	17
 好把戲	hǎo bǎ xì	43
 好白啊	hǎo bái a	450
 好白菜	hǎo bái cài	572
@@ -366816,7 +366808,6 @@ sort: by_weight
 後大門	hòu dà mén	495
 後大橋	hòu dà qiáo	410
 後大學	hòu dà xué	954
-厚達頁	hòu dá yè	446
 厚大衣	hòu dà yī	428
 後代啊	hòu dài a	364
 後代吧	hòu dài ba	382
@@ -380787,6 +380778,7 @@ sort: by_weight
 回了家	huí le jiā	1394
 回了句	huí le jù	455
 會了嗎	huì le ma	63
+回了嗎	huí le ma	60
 會了沒	huì le méi	540
 回了沒	huí le méi	369
 惠勒年	huì lè nián	230
@@ -394428,7 +394420,7 @@ sort: by_weight
 加把勁	jiā bǎ jìn	553
 加把力	jiā bǎ lì	28
 甲八里	jiǎ bā lǐ	22
-假把式	jiǎ bǎ shì	154
+假把式	jiǎ bǎ shi	154
 加把油	jiā bǎ yóu	44
 加白醋	jiā bái cù	522
 駕白鳳	jià bái fèng	45
@@ -399951,6 +399943,7 @@ sort: by_weight
 兼容度	jiān róng dù	97
 鹼熔法	jiǎn róng fǎ	50
 兼容機	jiān róng jī	283
+兼容嗎	jiān róng ma	121
 兼容碼	jiān róng mǎ	99
 兼容區	jiān róng qū	256
 鹼熔融	jiǎn róng róng	50
@@ -410175,7 +410168,6 @@ sort: by_weight
 講知識	jiǎng zhī shi	130
 將只是	jiāng zhǐ shì	112
 醬汁時	jiàng zhī shí	100
-降至時	jiàng zhì shí	90
 將之首	jiāng zhī shǒu	508
 將指數	jiāng zhǐ shù	626
 將汁水	jiāng zhī shuǐ	392
@@ -427848,6 +427840,7 @@ sort: by_weight
 居中國	jū zhōng guó	787
 局中局	jú zhōng jú	104
 劇中劇	jù zhōng jù	94
+橘中祕	jú zhōng mì	25
 局中人	jú zhōng rén	427
 劇中人	jù zhōng rén	232
 舉重賽	jǔ zhòng sài	0
@@ -433750,6 +433743,7 @@ sort: by_weight
 看星盤	kàn xīng pán	360
 看興趣	kàn xìng qù	558
 看形勢	kàn xíng shì	630
+看形式	kàn xíng shì	342
 看形體	kàn xíng tǐ	33
 看星星	kàn xīng xīng	782
 看星爺	kàn xīng yé	3
@@ -436820,7 +436814,6 @@ sort: by_weight
 客戶節	kè hù jié	562
 客戶看	kè hù kàn	864
 客戶類	kè hù lèi	675
-客戶聯	kè hù lián	765
 客戶量	kè hù liàng	783
 刻葫蘆	kè hú lu	369
 可忽略	kě hū lüè	986
@@ -449085,7 +449078,7 @@ sort: by_weight
 老八股	lǎo bā gǔ	472
 老八路	lǎo bā lù	41
 老爸們	lǎo bà men	490
-老把式	lǎo bǎ shì	16
+老把式	lǎo bǎ shi	16
 老爸説	lǎo bà shuō	198
 老巴斯	lǎo bā sī	396
 老把戲	lǎo bǎ xì	47
@@ -450638,15 +450631,15 @@ sort: by_weight
 老實話	lǎo shi huà	317
 老師話	lǎo shī huà	285
 老是壞	lǎo shì huài	423
-老師會	lǎo shī huì	1210
-老實會	lǎo shi huì	262
+老是會	lǎo shì huì	1210
+老師會	lǎo shī huì	262
 老師家	lǎo shī jiā	192
 老十家	lǎo shí jiā	173
 老時間	lǎo shí jiān	508
 老實講	lǎo shi jiǎng	917
 老師講	lǎo shī jiǎng	825
 老石匠	lǎo shí jiàng	256
-老師教	lǎo shī jiào	2185
+老師教	lǎo shī jiāo	2185
 撈世界	lāo shì jiè	3
 老視鏡	lǎo shì jìng	53
 老食客	lǎo shí kè	644
@@ -486530,7 +486523,6 @@ sort: by_weight
 明天來	míng tiān lái	850
 明天了	míng tiān le	644
 明天聊	míng tiān liáo	9
-明天麻	míng tiān má	310
 明天買	míng tiān mǎi	621
 明天沒	míng tiān méi	675
 明天夢	míng tiān mèng	252
@@ -506104,12 +506096,10 @@ sort: by_weight
 你沒醉	nǐ méi zuì	310
 你沒做	nǐ méi zuò	724
 你們啊	nǐ men a	968
-你們阿	nǐ men ā	391
 你們愛	nǐ men ài	954
 你們按	nǐ men àn	558
 你們吧	nǐ men ba	1076
 你們把	nǐ men bǎ	688
-你們扒	nǐ men bā	234
 你們擺	nǐ men bǎi	454
 你們班	nǐ men bān	578
 你們搬	nǐ men bān	520
@@ -506122,27 +506112,20 @@ sort: by_weight
 你們背	nǐ men bèi	521
 你們本	nǐ men běn	729
 你們比	nǐ men bǐ	792
-你們逼	nǐ men bī	374
 你們變	nǐ men biàn	666
 你們便	nǐ men biàn	479
-你們編	nǐ men biān	283
-你們辯	nǐ men biàn	255
 你們邊	nǐ men biān	104
 你們別	nǐ men bié	1130
-你們憋	nǐ men biē	357
 你們並	nǐ men bìng	734
 你們不	nǐ men bù	1616
 你們猜	nǐ men cāi	958
 你們才	nǐ men cái	775
-你們踩	nǐ men cǎi	229
 你們差	nǐ men chà	594
 你們查	nǐ men chá	490
-你們拆	nǐ men chāi	441
 你們廠	nǐ men chǎng	9
 你們常	nǐ men cháng	8
 你們長	nǐ men cháng	7
 你們唱	nǐ men chàng	6
-你們嘗	nǐ men cháng	5
 你們吵	nǐ men chǎo	702
 你們扯	nǐ men chě	468
 你們成	nǐ men chéng	824
@@ -506152,30 +506135,22 @@ sort: by_weight
 你們穿	nǐ men chuān	648
 你們吹	nǐ men chuī	518
 你們從	nǐ men cóng	896
-你們催	nǐ men cuī	418
 你們村	nǐ men cūn	729
 你們錯	nǐ men cuò	585
 你們打	nǐ men dǎ	1084
-你們噠	nǐ men dā	863
 你們大	nǐ men dà	385
-你們答	nǐ men dá	197
 你們帶	nǐ men dài	986
-你們代	nǐ men dài	471
-你們待	nǐ men dài	307
 你們當	nǐ men dāng	1089
 你們到	nǐ men dào	1080
 你們倒	nǐ men dào	669
-你們道	nǐ men dào	385
 你們的	nǐ men de	27886
 你們得	nǐ men dé	864
 你們等	nǐ men děng	855
-你們地	nǐ men dì	612
 你們店	nǐ men diàn	860
 你們點	nǐ men diǎn	699
 你們爹	nǐ men diē	648
 你們訂	nǐ men dìng	612
 你們定	nǐ men dìng	441
-你們丟	nǐ men diū	572
 你們懂	nǐ men dǒng	1134
 你們動	nǐ men dòng	536
 你們都	nǐ men dōu	4584
@@ -506183,20 +506158,15 @@ sort: by_weight
 你們對	nǐ men duì	1161
 你們隊	nǐ men duì	498
 你們多	nǐ men duō	936
-你們躲	nǐ men duǒ	376
 你們餓	nǐ men è	526
 你們發	nǐ men fā	976
 你們煩	nǐ men fán	706
-你們犯	nǐ men fàn	456
-你們反	nǐ men fǎn	283
 你們翻	nǐ men fān	255
 你們放	nǐ men fàng	990
 你們飛	nǐ men fēi	747
 你們非	nǐ men fēi	422
 你們分	nǐ men fēn	1017
 你們服	nǐ men fú	738
-你們付	nǐ men fù	471
-你們府	nǐ men fǔ	260
 你們該	nǐ men gāi	792
 你們改	nǐ men gǎi	528
 你們敢	nǐ men gǎn	909
@@ -506205,12 +506175,10 @@ sort: by_weight
 你們搞	nǐ men gǎo	860
 你們高	nǐ men gāo	642
 你們各	nǐ men gè	760
-你們哥	nǐ men gē	464
 你們給	nǐ men gěi	1107
 你們跟	nǐ men gēn	900
 你們更	nǐ men gèng	927
 你們夠	nǐ men gòu	711
-你們顧	nǐ men gù	522
 你們怪	nǐ men guài	418
 你們管	nǐ men guǎn	698
 你們慣	nǐ men guàn	334
@@ -506218,10 +506186,8 @@ sort: by_weight
 你們逛	nǐ men guàng	361
 你們跪	nǐ men guì	567
 你們過	nǐ men guò	958
-你們國	nǐ men guó	627
 你們哈	nǐ men hā	616
 你們還	nǐ men hái	1449
-你們害	nǐ men hài	524
 你們喊	nǐ men hǎn	500
 你們好	nǐ men hǎo	779
 你們和	nǐ men hé	945
@@ -506231,28 +506197,20 @@ sort: by_weight
 你們很	nǐ men hěn	976
 你們狠	nǐ men hěn	353
 你們恨	nǐ men hèn	221
-你們後	nǐ men hòu	783
-你們互	nǐ men hù	693
 你們畫	nǐ men huà	652
-你們劃	nǐ men huà	429
 你們花	nǐ men huā	242
 你們話	nǐ men huà	218
 你們換	nǐ men huàn	680
 你們會	nǐ men huì	1269
 你們回	nǐ men huí	897
-你們毀	nǐ men huǐ	257
 你們混	nǐ men hùn	459
 你們活	nǐ men huó	684
-你們或	nǐ men huò	543
 你們記	nǐ men jì	1062
 你們既	nǐ men jì	432
 你們急	nǐ men jí	300
-你們寄	nǐ men jì	124
 你們家	nǐ men jiā	2879
 你們加	nǐ men jiā	774
-你們價	nǐ men jià	357
 你們見	nǐ men jiàn	1040
-你們撿	nǐ men jiǎn	331
 你們間	nǐ men jiān	224
 你們將	nǐ men jiāng	909
 你們講	nǐ men jiǎng	741
@@ -506265,15 +506223,12 @@ sort: by_weight
 你們竟	nǐ men jìng	778
 你們就	nǐ men jiù	3109
 你們救	nǐ men jiù	626
-你們舉	nǐ men jǔ	594
-你們捐	nǐ men juān	414
 你們開	nǐ men kāi	981
 你們看	nǐ men kàn	2741
 你們考	nǐ men kǎo	774
 你們靠	nǐ men kào	403
 你們可	nǐ men kě	1458
 你們科	nǐ men kē	524
-你們扣	nǐ men kòu	554
 你門口	nǐ mén kǒu	350
 你們哭	nǐ men kū	495
 你們誇	nǐ men kuā	472
@@ -506294,7 +506249,6 @@ sort: by_weight
 你們咧	nǐ men liě	256
 你們留	nǐ men liú	774
 你們咯	nǐ men lo	472
-你們樓	nǐ men lóu	526
 你們亂	nǐ men luàn	450
 你們嘛	nǐ men ma	734
 你們罵	nǐ men mà	494
@@ -506304,22 +506258,18 @@ sort: by_weight
 你們忙	nǐ men máng	648
 你們沒	nǐ men méi	1233
 你們美	nǐ men měi	442
-你們摸	nǐ men mō	454
 你們那	nǐ men nà	377
 你們拿	nǐ men ná	339
 你們哪	nǐ men nǎ	305
 你們吶	nǐ men nà	274
 你們難	nǐ men nán	900
-你們男	nǐ men nán	711
 你們鬧	nǐ men nào	554
 你們呢	nǐ men ne	571
 你們能	nǐ men néng	1341
-你們年	nǐ men nián	891
 你們念	nǐ men niàn	361
 你們娘	nǐ men niáng	698
 你們牛	nǐ men niú	486
 你們弄	nǐ men nòng	662
-你們女	nǐ men nǚ	896
 你們哦	nǐ men ó	760
 你們噢	nǐ men ō	300
 你們喔	nǐ men ō	192
@@ -506330,111 +506280,61 @@ sort: by_weight
 你們跑	nǐ men pǎo	666
 你們配	nǐ men pèi	644
 你們陪	nǐ men péi	498
-你們賠	nǐ men péi	317
-你們噴	nǐ men pēn	639
-你們捧	nǐ men pěng	405
-你們騙	nǐ men piàn	500
-你們拼	nǐ men pīn	526
-你們評	nǐ men píng	747
-你們起	nǐ men qǐ	585
-你們錢	nǐ men qián	670
-你們欠	nǐ men qiàn	536
-你們前	nǐ men qián	289
-你們籤	nǐ men qiān	247
-你們牽	nǐ men qiān	120
 你門前	nǐ mén qián	89
 你們強	nǐ men qiáng	598
 你們搶	nǐ men qiǎng	505
 你們瞧	nǐ men qiáo	684
-你們且	nǐ men qiě	500
 你們請	nǐ men qǐng	796
 你們窮	nǐ men qióng	428
-你們求	nǐ men qiú	549
 你們去	nǐ men qù	1586
 你們區	nǐ men qū	666
-你們取	nǐ men qǔ	550
 你們全	nǐ men quán	918
 你們卻	nǐ men què	814
 你們讓	nǐ men ràng	954
-你們惹	nǐ men rě	464
 你們認	nǐ men rèn	1102
 你們人	nǐ men rén	722
-你們扔	nǐ men rēng	405
 你們若	nǐ men ruò	774
 你們仨	nǐ men sā	119
 你們傻	nǐ men shǎ	644
-你們殺	nǐ men shā	471
 你們啥	nǐ men shá	263
 你們上	nǐ men shàng	954
-你們商	nǐ men shāng	589
-你們傷	nǐ men shāng	328
 你們少	nǐ men shǎo	675
-你們燒	nǐ men shāo	403
-你們身	nǐ men shēn	825
 你們省	nǐ men shěng	868
-你們生	nǐ men shēng	536
 你們是	nǐ men shì	5545
 你們試	nǐ men shì	666
-你們使	nǐ men shǐ	444
-你們事	nǐ men shì	290
-你們手	nǐ men shǒu	824
-你們收	nǐ men shōu	676
-你們受	nǐ men shòu	411
-你們守	nǐ men shǒu	264
-你們輸	nǐ men shū	518
-你們數	nǐ men shù	407
-你們書	nǐ men shū	255
-你們刷	nǐ men shuā	468
 你們耍	nǐ men shuǎ	369
 你們誰	nǐ men shuí	1040
-你們睡	nǐ men shuì	509
 你們説	nǐ men shuō	5925
-你們撕	nǐ men sī	644
 你們死	nǐ men sǐ	448
 你們送	nǐ men sòng	860
-你們搜	nǐ men sōu	490
 你們算	nǐ men suàn	716
 你們隨	nǐ men suí	873
 你們所	nǐ men suǒ	1134
 你們太	nǐ men tài	936
-你們抬	nǐ men tái	372
 你們談	nǐ men tán	747
 你們提	nǐ men tí	873
 你們替	nǐ men tì	414
-你們踢	nǐ men tī	242
 你們跳	nǐ men tiào	562
 你們挑	nǐ men tiāo	395
-你們貼	nǐ men tiē	500
 你們聽	nǐ men tīng	173
 你們挺	nǐ men tǐng	156
-你們同	nǐ men tóng	864
-你們投	nǐ men tóu	608
-你們偷	nǐ men tōu	502
 你們頭	nǐ men tóu	309
 你們圖	nǐ men tú	464
-你們團	nǐ men tuán	688
 你們退	nǐ men tuì	801
-你們推	nǐ men tuī	513
-你們挖	nǐ men wā	454
 你們外	nǐ men wài	648
 你門外	nǐ mén wài	228
 你們玩	nǐ men wán	295
-你們忘	nǐ men wàng	675
 你們往	nǐ men wǎng	475
 你們爲	nǐ men wèi	1170
-你們喂	nǐ men wèi	231
 你們問	nǐ men wèn	788
 你們無	nǐ men wú	536
 你們系	nǐ men xì	1035
 你們洗	nǐ men xǐ	304
-你們下	nǐ men xià	868
 你們瞎	nǐ men xiā	448
-你們嚇	nǐ men xià	283
 你門下	nǐ mén xià	175
 你們先	nǐ men xiān	1148
 你們嫌	nǐ men xián	426
 你們想	nǐ men xiǎng	1305
-你們相	nǐ men xiāng	806
 你們像	nǐ men xiàng	325
 你們向	nǐ men xiàng	292
 你們小	nǐ men xiǎo	958
@@ -506454,9 +506354,7 @@ sort: by_weight
 你們養	nǐ men yǎng	626
 你們要	nǐ men yào	2999
 你們也	nǐ men yě	3401
-你們爺	nǐ men yé	594
 你們以	nǐ men yǐ	954
-你們因	nǐ men yīn	680
 你們贏	nǐ men yíng	566
 你們喲	nǐ men yō	572
 你們用	nǐ men yòng	631
@@ -506469,7 +506367,6 @@ sort: by_weight
 你們再	nǐ men zài	1012
 你們造	nǐ men zào	846
 你們早	nǐ men zǎo	623
-你們佔	nǐ men zhàn	666
 你們站	nǐ men zhàn	407
 你們找	nǐ men zhǎo	936
 你們照	nǐ men zhào	559
@@ -506477,30 +506374,16 @@ sort: by_weight
 你們這	nǐ men zhè	1710
 你們真	nǐ men zhēn	1269
 你們正	nǐ men zhèng	747
-你們整	nǐ men zhěng	612
-你們爭	nǐ men zhēng	374
-你們掙	nǐ men zhèng	254
 你們只	nǐ men zhǐ	1292
-你們指	nǐ men zhǐ	400
 你們中	nǐ men zhōng	1017
-你們終	nǐ men zhōng	593
-你們種	nǐ men zhǒng	278
-你們住	nǐ men zhù	752
-你們祝	nǐ men zhù	467
-你們抓	nǐ men zhuā	688
-你們賺	nǐ men zhuàn	720
-你們轉	nǐ men zhuǎn	521
 你們裝	nǐ men zhuāng	634
 你們追	nǐ men zhuī	590
 你們總	nǐ men zǒng	860
 你們走	nǐ men zǒu	940
 你們組	nǐ men zǔ	192
-你們族	nǐ men zú	173
-你們租	nǐ men zū	156
 你們最	nǐ men zuì	1112
 你們嘴	nǐ men zuǐ	521
 你們做	nǐ men zuò	377
-你們作	nǐ men zuò	339
 你們坐	nǐ men zuò	305
 你矇蔽	nǐ méng bì	310
 你萌不	nǐ méng bù	410
@@ -514094,6 +513977,7 @@ sort: by_weight
 你轉述	nǐ zhuǎn shù	243
 你轉頭	nǐ zhuǎn tóu	446
 逆轉王	nì zhuǎn wáng	310
+你轉我	nǐ zhuǎn wǒ	84
 泥磚屋	ní zhuān wū	248
 你轉向	nǐ zhuǎn xiàng	356
 你撰寫	nǐ zhuàn xiě	576
@@ -514840,7 +514724,6 @@ sort: by_weight
 黏結煤	nián jié méi	99
 粘結煤	nián jié méi	38
 年節時	nián jié shí	490
-年屆時	nián jiè shí	369
 粘結性	nián jié xìng	446
 年金險	nián jīn xiǎn	810
 年禁止	nián jìn zhǐ	765
@@ -517895,8 +517778,8 @@ sort: by_weight
 努力着	nǔ lì zhe	766
 努力者	nǔ lì zhě	495
 努力爭	nǔ lì zhēng	1004
-努力值	nǔ lì zhí	1188
-奴隸制	nú lì zhì	456
+奴隸制	nú lì zhì	1188
+努力值	nǔ lì zhí	456
 努力中	nǔ lì zhōng	878
 奴隸主	nú lì zhǔ	1714
 努力做	nǔ lì zuò	392
@@ -523526,6 +523409,7 @@ sort: by_weight
 配件多	pèi jiàn duō	454
 配件費	pèi jiàn fèi	482
 配件貴	pèi jiàn guì	387
+配件號	pèi jiàn hào	80
 配件盒	pèi jiàn hé	315
 配件機	pèi jiàn jī	32
 配件架	pèi jiàn jià	54
@@ -531174,7 +531058,7 @@ sort: by_weight
 起滑區	qǐ huá qū	37
 汽化熱	qì huà rè	16
 氣化熱	qì huà rè	14
-企劃人	qǐ huà rén	0
+企劃人	qǐ huà rén	40
 企劃時	qǐ huà shí	356
 氣化室	qì huà shì	84
 企劃書	qǐ huà shū	154
@@ -531827,7 +531711,7 @@ sort: by_weight
 啓明宮	qǐ míng gōng	171
 起名叫	qǐ míng jiào	719
 啓明街	qǐ míng jiē	256
-起名了	qǐ míng le	0
+起名了	qǐ míng le	10
 啓明裏	qǐ míng lǐ	320
 啓明樓	qǐ míng lóu	189
 啓明路	qǐ míng lù	297
@@ -533555,7 +533439,7 @@ sort: by_weight
 騎着馬	qí zhe mǎ	499
 起這麼	qǐ zhè me	1107
 氣着呢	qì zhe ne	396
-騎着你	qí zhe nǐ	0
+騎着你	qí zhe nǐ	20
 七折起	qī zhé qǐ	234
 騎着他	qí zhe tā	47
 騎着它	qí zhe tā	42
@@ -533581,7 +533465,6 @@ sort: by_weight
 起爭端	qǐ zhēng duān	19
 旗政府	qí zhèng fǔ	639
 齊整了	qí zhěng le	387
-其蒸汽	qí zhēng qì	0
 齊政權	qí zhèng quán	504
 起爭議	qǐ zhēng yì	1030
 齊整整	qí zhěng zhěng	612
@@ -534241,7 +534124,7 @@ sort: by_weight
 前碟剎	qián dié shā	44
 簽訂單	qiān dìng dān	598
 簽訂的	qiān dìng de	1296
-簽訂地	qiān dìng dì	0
+簽訂地	qiān dìng dì	60
 簽訂過	qiān dìng guò	63
 簽訂後	qiān dìng hòu	78
 簽訂了	qiān dìng le	2892
@@ -535618,7 +535501,7 @@ sort: by_weight
 簽署了	qiān shǔ le	1881
 簽署流	qiān shǔ liú	52
 簽署前	qiān shǔ qián	9
-簽署人	qiān shǔ rén	0
+簽署人	qiān shǔ rén	120
 簽署日	qiān shǔ rì	16
 簽署時	qiān shǔ shí	562
 前束式	qián shù shì	4
@@ -536433,7 +536316,6 @@ sort: by_weight
 前置柱	qián zhì zhù	38
 前中超	qián zhōng chāo	9
 鉛中毒	qiān zhòng dú	276
-前中國	qián zhōng guó	0
 淺中烘	qiǎn zhōng hōng	235
 前中後	qián zhōng hòu	540
 黔中郡	qián zhōng jùn	490
@@ -537173,7 +537055,7 @@ sort: by_weight
 槍射擊	qiāng shè jī	936
 強社交	qiáng shè jiāo	1004
 槍神紀	qiāng shén jì	536
-強什麼	qiáng shén me	0
+搶什麼	qiǎng shén me	140
 強身術	qiáng shēn shù	382
 嗆聲了	qiāng shēng le	288
 強盛時	qiáng shèng shí	594
@@ -537355,7 +537237,7 @@ sort: by_weight
 強續航	qiáng xù háng	513
 強需求	qiáng xū qiú	666
 強學報	qiáng xué bào	310
-強學會	qiáng xué huì	0
+強學會	qiáng xué huì	10
 搶雪票	qiǎng xuě piào	71
 強壓了	qiáng yā le	414
 強壓力	qiáng yā lì	702
@@ -542849,7 +542731,7 @@ sort: by_weight
 球搭子	qiú dā zi	52
 求帶飛	qiú dài fēi	243
 球袋口	qiú dài kǒu	43
-求代碼	qiú dài mǎ	0
+求代碼	qiú dài mǎ	20
 求帶走	qiú dài zǒu	634
 球蛋白	qiú dàn bái	283
 球道板	qiú dào bǎn	20
@@ -542992,7 +542874,7 @@ sort: by_weight
 求觀音	qiú guān yīn	356
 求關照	qiú guān zhào	256
 秋官正	qiū guān zhèng	180
-求關注	qiú guān zhù	0
+求關注	qiú guān zhù	80
 邱光和	qiū guāng hé	387
 邱光平	qiū guāng píng	207
 丘光庭	qiū guāng tíng	99
@@ -545890,7 +545772,7 @@ sort: by_weight
 區人才	qū rén cái	752
 去人大	qù rén dà	986
 區人大	qū rén dà	498
-去人多	qù rén duō	0
+去人多	qù rén duō	20
 去人間	qù rén jiān	544
 去認可	qù rèn kě	446
 區人民	qū rén mín	1521
@@ -546096,7 +545978,7 @@ sort: by_weight
 去收穫	qù shōu huò	540
 去收集	qù shōu jí	806
 去授權	qù shòu quán	364
-取首勝	qǔ shǒu shèng	0
+取首勝	qǔ shǒu shèng	20
 去收拾	qù shōu shi	1017
 去首頁	qù shǒu yè	306
 取手鐲	qǔ shǒu zhuó	77
@@ -549227,7 +549109,7 @@ sort: by_weight
 確認他	què rèn tā	122
 確認完	què rèn wán	57
 確認爲	què rèn wéi	757
-確認我	què rèn wǒ	0
+確認我	què rèn wǒ	10
 確認下	què rèn xià	873
 確認信	què rèn xìn	38
 確認性	què rèn xìng	464
@@ -551096,7 +550978,7 @@ sort: by_weight
 熱土上	rè tǔ shàng	13
 熱退火	rè tuì huǒ	338
 熱脫附	rè tuō fù	202
-熱瓦甫	rè wǎ fǔ	0
+熱瓦甫	rè wǎ fǔ	2
 熱瓦普	rè wǎ pǔ	3
 熱彎爐	rè wān lú	50
 熱網水	rè wǎng shuǐ	34
@@ -551402,7 +551284,7 @@ sort: by_weight
 人才時	rén cái shí	630
 人才網	rén cái wǎng	832
 人財物	rén cái wù	100
-人才學	rén cái xué	0
+人才學	rén cái xué	10
 人才呀	rén cái ya	504
 人才證	rén cái zhèng	387
 人才中	rén cái zhōng	891
@@ -551927,7 +551809,7 @@ sort: by_weight
 任建新	rèn jiàn xīn	531
 人間有	rén jiān yǒu	900
 人尖子	rén jiān zi	69
-人將會	rén jiāng huì	0
+人將會	rén jiāng huì	10
 人講究	rén jiǎng jiu	806
 人教版	rén jiào bǎn	1272
 人教處	rén jiào chù	22
@@ -552105,7 +551987,6 @@ sort: by_weight
 人買啊	rén mǎi a	357
 人脈吧	rén mài ba	310
 人脈廣	rén mài guǎng	738
-人買過	rén mǎi guò	0
 人脈圈	rén mài quān	860
 人脈王	rén mài wáng	666
 人脈網	rén mài wǎng	285
@@ -552551,6 +552432,7 @@ sort: by_weight
 人事費	rén shì fèi	428
 任師傅	rén shī fu	432
 認識高	rèn shi gāo	648
+認識個	rèn shi gè	84
 人事股	rén shì gǔ	500
 任時光	rèn shí guāng	598
 認識過	rèn shi guò	819
@@ -552881,7 +552763,8 @@ sort: by_weight
 任務五	rèn wù wǔ	428
 任務線	rèn wù xiàn	652
 人物線	rén wù xiàn	448
-人物像	rén wù xiàng	576
+任務項	rèn wù xiàng	576
+人物像	rén wù xiàng	311
 任務型	rèn wù xíng	1112
 任務一	rèn wù yī	1022
 人物一	rén wù yī	859
@@ -553057,10 +552940,10 @@ sort: by_weight
 人一多	rén yì duō	1030
 任意多	rèn yì duō	505
 任一方	rèn yì fāng	657
-任意改	rèn yì gǎi	0
+任意改	rèn yì gǎi	50
 人一個	rén yí gè	1692
 任一個	rèn yí gè	749
-任意換	rèn yì huàn	0
+任意換	rèn yì huàn	50
 忍一會	rěn yí huì	468
 任意鍵	rèn yì jiàn	35
 任意角	rèn yì jiǎo	662
@@ -553449,7 +553332,6 @@ sort: by_weight
 任總統	rén zǒng tǒng	637
 人總要	rén zǒng yào	873
 人總有	rén zǒng yǒu	963
-人走吧	rén zǒu ba	414
 人揍的	rén zòu de	378
 人走動	rén zǒu dòng	675
 人走過	rén zǒu guò	1026
@@ -553457,8 +553339,6 @@ sort: by_weight
 人走進	rén zǒu jìn	1035
 人走了	rén zǒu le	386
 人走路	rén zǒu lù	878
-人組隊	rén zǔ duì	850
-人組合	rén zǔ hé	0
 人祖廟	rén zǔ miào	225
 人祖山	rén zǔ shān	284
 任組長	rèn zǔ zhǎng	25
@@ -553468,11 +553348,8 @@ sort: by_weight
 人最少	rén zuì shǎo	801
 認罪書	rèn zuì shū	504
 人做的	rén zuò de	1260
-人做了	rén zuò le	289
 認作了	rèn zuò le	260
-人作品	rén zuò pǐn	1102
 人做事	rén zuò shì	1210
-人左右	rén zuǒ yòu	1341
 仍保持	réng bǎo chí	518
 仍保留	réng bǎo liú	1030
 扔鞭炮	rēng biān pào	346
@@ -573864,11 +573741,6 @@ sort: by_weight
 勝柯潔	shèng kē jié	346
 升可樂	shēng kě lè	155
 生可樂	shēng kě lè	61
-聖科隆	shèng kē lóng	531
-聖克盧	shèng kè lú	914
-聖克魯	shèng kè lǔ	456
-聖克洛	shèng kè luò	594
-聖科洛	shèng kē luò	270
 省科委	shěng kē wěi	3
 省科協	shěng kē xié	670
 生科院	shēng kē yuàn	330
@@ -574007,7 +573879,6 @@ sort: by_weight
 聖羅克	shèng luó kè	441
 聖羅蘭	shèng luó lán	170
 聖洛朗	shèng luò lǎng	734
-聖洛倫	shèng luò lún	652
 聖羅曼	shèng luó màn	504
 聖羅薩	shèng luó sà	526
 聖羅撒	shèng luó sā	353
@@ -574033,13 +573904,9 @@ sort: by_weight
 聖馬克	shèng mǎ kè	99
 聖瑪麗	shèng mǎ lì	798
 聖瑪利	shèng mǎ lì	447
-聖瑪莉	shèng mǎ lì	250
-聖馬林	shèng mǎ lín	207
 聖馬洛	shèng mǎ luò	608
 聲碼器	shēng mǎ qì	25
-聖馬塞	shèng mǎ sāi	508
 升麻素	shēng má sù	4
-聖馬田	shèng mǎ tián	356
 聖瑪田	shèng mǎ tián	152
 生脈散	shēng mài sàn	333
 生麥芽	shēng mài yá	410
@@ -574050,10 +573917,7 @@ sort: by_weight
 生毛病	shēng máo bìng	356
 省貿易	shěng mào yì	378
 聖美安	shèng měi ān	338
-聖梅昂	shèng méi áng	382
 聖美倫	shèng měi lún	392
-聖梅曼	shèng méi màn	423
-聖梅姆	shèng méi mǔ	400
 生沒娘	shēng méi niáng	3
 省煤器	shěng méi qì	13
 生沒有	shēng méi yǒu	1386
@@ -576778,7 +576642,8 @@ sort: by_weight
 釋放出	shì fàng chū	3589
 是放大	shì fàng dà	846
 釋放到	shì fàng dào	506
-什邡的	shí fāng de	378
+釋放的	shì fàng de	378
+什邡的	shí fāng de	62
 釋放點	shì fàng diǎn	464
 釋放掉	shì fàng diào	608
 釋放度	shì fàng dù	6
@@ -577517,7 +577382,6 @@ sort: by_weight
 侍候了	shì hòu le	338
 時候沒	shí hou méi	1652
 時候能	shí hou néng	1566
-時候你	shí hou nǐ	1908
 時候起	shí hou qǐ	1116
 時候去	shí hou qù	1737
 使後人	shǐ hòu rén	72
@@ -577527,7 +577391,6 @@ sort: by_weight
 時候睡	shí hou shuì	936
 時候説	shí hou shuō	1472
 時候玩	shí hou wán	1071
-時候我	shí hou wǒ	389
 時候下	shí hou xià	1166
 時候寫	shí hou xiě	1058
 時候呀	shí hou ya	662
@@ -582335,6 +582198,7 @@ sort: by_weight
 石小滿	shí xiǎo mǎn	238
 是小貓	shì xiǎo māo	706
 石小猛	shí xiǎo měng	22
+時效內	shí xiào nèi	51
 時小念	shí xiǎo niàn	518
 是小女	shì xiǎo nǚ	958
 試銷品	shì xiāo pǐn	50
@@ -593141,7 +593005,6 @@ sort: by_weight
 水樂洞	shuǐ lè dòng	270
 睡了會	shuì le huì	41
 睡了覺	shuì le jiào	44
-誰了就	shuí le jiù	387
 睡了嗎	shuì le ma	107
 睡了嘛	shuì le ma	96
 睡了麼	shuì le me	6
@@ -615419,7 +615282,6 @@ sort: by_weight
 他是男	tā shì nán	814
 他是能	tā shì néng	644
 他是你	tā shì nǐ	972
-他是年	tā shì nián	864
 他十年	tā shí nián	566
 他是您	tā shì nín	414
 他是怕	tā shì pà	639
@@ -631988,7 +631850,6 @@ sort: by_weight
 添置了	tiān zhì le	760
 天智路	tiān zhì lù	230
 天之內	tiān zhī nèi	820
-天至天	tiān zhì tiān	648
 天之下	tiān zhī xià	846
 天之涯	tiān zhī yá	72
 天之眼	tiān zhī yǎn	356
@@ -648300,6 +648161,7 @@ sort: by_weight
 桅帆船	wéi fān chuán	16
 爲反對	wèi fǎn duì	85
 未返還	wèi fǎn huán	6
+未返回	wèi fǎn huí	50
 未反饋	wèi fǎn kuì	320
 違反了	wéi fǎn le	3966
 違犯了	wéi fàn le	414
@@ -656857,7 +656719,6 @@ sort: by_weight
 我對狗	wǒ duì gǒu	482
 我對國	wǒ duì guó	760
 我對好	wǒ duì hǎo	526
-我對和	wǒ duì hé	500
 我對話	wǒ duì huà	720
 我兌換	wǒ duì huàn	495
 我對家	wǒ duì jiā	662
@@ -658783,7 +658644,6 @@ sort: by_weight
 我很多	wǒ hěn duō	1323
 我很餓	wǒ hěn è	576
 我很煩	wǒ hěn fán	778
-我很感	wǒ hěn gǎn	1170
 我很高	wǒ hěn gāo	1148
 我很乖	wǒ hěn guāi	576
 我很貴	wǒ hěn guì	360
@@ -662522,8 +662382,6 @@ sort: by_weight
 我沒坐	wǒ méi zuò	395
 我們啊	wǒ men a	882
 我們愛	wǒ men ài	1116
-我們挨	wǒ men āi	456
-我們哎	wǒ men āi	213
 我們按	wǒ men àn	1004
 我們熬	wǒ men áo	536
 我們把	wǒ men bǎ	13345
@@ -662535,9 +662393,7 @@ sort: by_weight
 我們被	wǒ men bèi	1152
 我們笨	wǒ men bèn	234
 我們比	wǒ men bǐ	1516
-我們逼	wǒ men bī	346
 我們便	wǒ men biàn	1036
-我們擦	wǒ men cā	634
 我們才	wǒ men cái	2509
 我們猜	wǒ men cāi	788
 我們曾	wǒ men céng	1233
@@ -662548,20 +662404,13 @@ sort: by_weight
 我們撤	wǒ men chè	483
 我們趁	wǒ men chèn	580
 我們成	wǒ men chéng	1215
-我們撐	wǒ men chēng	954
-我們稱	wǒ men chēng	432
-我們乘	wǒ men chéng	329
 我們喫	wǒ men chī	1580
-我們持	wǒ men chí	688
 我們衝	wǒ men chōng	688
-我們抽	wǒ men chōu	688
 我們出	wǒ men chū	1292
 我們船	wǒ men chuán	309
-我們創	wǒ men chuàng	1053
 我們吹	wǒ men chuī	603
 我們從	wǒ men cóng	9398
 我們湊	wǒ men còu	590
-我們催	wǒ men cuī	747
 我們村	wǒ men cūn	1243
 我們存	wǒ men cún	783
 我們錯	wǒ men cuò	860
@@ -662570,80 +662419,52 @@ sort: by_weight
 我們大	wǒ men dà	458
 我們答	wǒ men dá	382
 我們帶	wǒ men dài	1521
-我們代	wǒ men dài	665
-我們待	wǒ men dài	380
-我們戴	wǒ men dài	310
 我們呆	wǒ men dāi	148
 我們黨	wǒ men dǎng	129
 我們到	wǒ men dào	1386
 我們倒	wǒ men dào	794
 我們的	wǒ men de	187885
-我們得	wǒ men dé	1269
 我悶得	wǒ mèn de	294
+我們得	wǒ men děi	1269
 我們等	wǒ men děng	1206
-我們登	wǒ men dēng	578
 我們滴	wǒ men dī	886
-我們地	wǒ men dì	585
 我們低	wǒ men dī	309
-我們遞	wǒ men dì	264
 我們店	wǒ men diàn	1678
 我們點	wǒ men diǎn	878
-我們掉	wǒ men diào	932
-我們釣	wǒ men diào	283
 我們訂	wǒ men dìng	1089
 我們定	wǒ men dìng	787
 我們頂	wǒ men dǐng	372
-我們盯	wǒ men dīng	247
 我們丟	wǒ men diū	680
 我們懂	wǒ men dǒng	878
 我們動	wǒ men dòng	669
-我們凍	wǒ men dòng	229
 我們都	wǒ men dōu	14274
-我們兜	wǒ men dōu	500
-我們逗	wǒ men dòu	449
-我們讀	wǒ men dú	1026
 我們賭	wǒ men dǔ	426
-我們堵	wǒ men dǔ	237
-我們端	wǒ men duān	724
 我們短	wǒ men duǎn	578
-我們斷	wǒ men duàn	343
 我們對	wǒ men duì	14871
 我們隊	wǒ men duì	662
-我們蹲	wǒ men dūn	436
 我們多	wǒ men duō	1188
 我們躲	wǒ men duǒ	521
 我們餓	wǒ men è	652
-我們兒	wǒ men er	570
 我們發	wǒ men fā	1472
-我們犯	wǒ men fàn	1030
-我們反	wǒ men fǎn	665
-我們翻	wǒ men fān	408
 我們飯	wǒ men fàn	362
-我們凡	wǒ men fán	178
 我們煩	wǒ men fán	118
 我們放	wǒ men fàng	1116
 我們房	wǒ men fáng	665
 我們方	wǒ men fāng	416
 我們飛	wǒ men fēi	1170
-我們費	wǒ men fèi	369
 我們分	wǒ men fēn	1390
-我們份	wǒ men fèn	353
 我們瘋	wǒ men fēng	765
-我們奉	wǒ men fèng	490
-我們佛	wǒ men fó	657
 我們否	wǒ men fǒu	508
 我們付	wǒ men fù	764
 我們該	wǒ men gāi	1328
 我們改	wǒ men gǎi	813
 我們蓋	wǒ men gài	302
-我們感	wǒ men gǎn	1386
 我們趕	wǒ men gǎn	885
 我們幹	wǒ men gàn	556
 我們敢	wǒ men gǎn	348
 我們剛	wǒ men gāng	1228
 我們搞	wǒ men gǎo	1120
 我們高	wǒ men gāo	730
-我們個	wǒ men gè	1386
 我們各	wǒ men gè	840
 我們隔	wǒ men gé	478
 我們哥	wǒ men gē	398
@@ -662651,14 +662472,11 @@ sort: by_weight
 我們跟	wǒ men gēn	955
 我們更	wǒ men gèng	1670
 我們供	wǒ men gōng	517
-我們拱	wǒ men gǒng	218
 我們夠	wǒ men gòu	742
 我們狗	wǒ men gǒu	276
 我們股	wǒ men gǔ	783
-我們顧	wǒ men gù	367
 我們怪	wǒ men guài	410
 我們管	wǒ men guǎn	1210
-我們慣	wǒ men guàn	114
 我們逛	wǒ men guàng	774
 我們光	wǒ men guāng	635
 我們跪	wǒ men guì	598
@@ -662681,7 +662499,6 @@ sort: by_weight
 我們畫	wǒ men huà	999
 我們話	wǒ men huà	600
 我們壞	wǒ men huài	886
-我們懷	wǒ men huái	346
 我們換	wǒ men huàn	1148
 我們會	wǒ men huì	25377
 我們回	wǒ men huí	97
@@ -662701,7 +662518,6 @@ sort: by_weight
 我們教	wǒ men jiāo	362
 我們腳	wǒ men jiǎo	150
 我們接	wǒ men jiē	1238
-我們結	wǒ men jié	1003
 我們借	wǒ men jiè	512
 我們姐	wǒ men jiě	442
 我們進	wǒ men jìn	1449
@@ -662716,7 +662532,6 @@ sort: by_weight
 我們開	wǒ men kāi	1404
 我們看	wǒ men kàn	1809
 我們砍	wǒ men kǎn	357
-我們扛	wǒ men káng	428
 我們考	wǒ men kǎo	1048
 我們烤	wǒ men kǎo	714
 我們靠	wǒ men kào	460
@@ -662724,13 +662539,11 @@ sort: by_weight
 我們科	wǒ men kē	525
 我們課	wǒ men kè	389
 我們肯	wǒ men kěn	994
-我們啃	wǒ men kěn	334
 我們空	wǒ men kōng	760
 我門口	wǒ mén kǒu	467
 我們哭	wǒ men kū	644
 我們苦	wǒ men kǔ	513
 我們誇	wǒ men kuā	598
-我們跨	wǒ men kuà	429
 我們快	wǒ men kuài	1148
 我們狂	wǒ men kuáng	554
 我們虧	wǒ men kuī	504
@@ -662746,7 +662559,6 @@ sort: by_weight
 我們離	wǒ men lí	541
 我們立	wǒ men lì	408
 我們歷	wǒ men lì	179
-我們李	wǒ men lǐ	158
 我們哩	wǒ men lī	68
 我們倆	wǒ men liǎ	4606
 我們連	wǒ men lián	1026
@@ -662754,45 +662566,28 @@ sort: by_weight
 我們臉	wǒ men liǎn	408
 我們兩	wǒ men liǎng	1638
 我們量	wǒ men liàng	464
-我們晾	wǒ men liàng	283
 我們聊	wǒ men liáo	1152
-我們列	wǒ men liè	670
-我們拎	wǒ men līn	450
 我們領	wǒ men lǐng	1008
 我們另	wǒ men lìng	665
-我們令	wǒ men lìng	252
 我們留	wǒ men liú	737
-我們流	wǒ men liú	398
 我們咯	wǒ men lo	396
 我們樓	wǒ men lóu	806
 我們路	wǒ men lù	711
 我們錄	wǒ men lù	467
 我們亂	wǒ men luàn	500
 我們落	wǒ men luò	734
-我們羅	wǒ men luó	437
 我們略	wǒ men lüè	513
 我們嘛	wǒ men ma	972
 我們罵	wǒ men mà	304
 我們媽	wǒ men mā	254
 我們買	wǒ men mǎi	1251
 我們賣	wǒ men mài	703
-我們埋	wǒ men mái	328
-我們邁	wǒ men mài	295
-我們滿	wǒ men mǎn	707
 我們蠻	wǒ men mán	239
 我們忙	wǒ men máng	720
-我們冒	wǒ men mào	540
 我們麼	wǒ men me	585
 我們沒	wǒ men méi	1688
 我們美	wǒ men měi	549
-我們夢	wǒ men mèng	680
-我們萌	wǒ men méng	467
 我們懵	wǒ men měng	244
-我們迷	wǒ men mí	662
-我們面	wǒ men miàn	1256
-我們免	wǒ men miǎn	718
-我們明	wǒ men míng	1161
-我們名	wǒ men míng	521
 我們摸	wǒ men mō	608
 我們某	wǒ men mǒu	639
 我們木	wǒ men mù	536
@@ -662806,12 +662601,10 @@ sort: by_weight
 我們呢	wǒ men ne	990
 我們能	wǒ men néng	9875
 我們擬	wǒ men nǐ	486
-我們年	wǒ men nián	1166
 我們念	wǒ men niàn	574
 我們娘	wǒ men niáng	770
 我們牛	wǒ men niú	580
 我們弄	wǒ men nòng	783
-我們挪	wǒ men nuó	450
 我們女	wǒ men nǚ	1022
 我們哦	wǒ men ó	1004
 我們噢	wǒ men ō	369
@@ -662823,76 +662616,53 @@ sort: by_weight
 我們盼	wǒ men pàn	490
 我們胖	wǒ men pàng	441
 我們跑	wǒ men pǎo	842
-我們拋	wǒ men pāo	631
 我們泡	wǒ men pào	330
 我們配	wǒ men pèi	765
 我們陪	wǒ men péi	635
 我們賠	wǒ men péi	377
-我們噴	wǒ men pēn	423
 我們碰	wǒ men pèng	756
-我們捧	wǒ men pěng	403
 我們騙	wǒ men piàn	626
 我們偏	wǒ men piān	445
 我們拼	wǒ men pīn	783
-我們評	wǒ men píng	850
 我們憑	wǒ men píng	627
-我們頗	wǒ men pō	418
-我們鋪	wǒ men pù	1084
 我們起	wǒ men qǐ	1098
 我們錢	wǒ men qián	1179
 我們前	wǒ men qián	657
-我們牽	wǒ men qiān	450
 我們籤	wǒ men qiān	405
 我們欠	wǒ men qiàn	200
 我門前	wǒ mén qián	93
 我們強	wǒ men qiáng	994
 我們搶	wǒ men qiǎng	612
-我們敲	wǒ men qiāo	626
 我們切	wǒ men qiè	729
 我們且	wǒ men qiě	585
-我們親	wǒ men qīn	972
 我們請	wǒ men qǐng	976
 我們輕	wǒ men qīng	638
 我們情	wǒ men qíng	429
 我們窮	wǒ men qióng	729
 我們求	wǒ men qiú	711
-我們秋	wǒ men qiū	437
 我們去	wǒ men qù	1809
 我們區	wǒ men qū	798
 我們取	wǒ men qǔ	525
 我們勸	wǒ men quàn	1287
 我們全	wǒ men quán	528
-我們圈	wǒ men quān	328
 我們卻	wǒ men què	1476
 我們確	wǒ men què	1107
 我們缺	wǒ men quē	798
 我們群	wǒ men qún	720
 我們讓	wǒ men ràng	1066
-我們繞	wǒ men rào	630
 我們熱	wǒ men rè	886
-我們惹	wǒ men rě	410
 我們人	wǒ men rén	1602
 我們忍	wǒ men rěn	387
-我們扔	wǒ men rēng	1202
 我們仍	wǒ men réng	502
-我們容	wǒ men róng	698
 我們仨	wǒ men sā	675
 我們啥	wǒ men shá	693
 我們殺	wǒ men shā	540
 我們傻	wǒ men shǎ	330
-我們曬	wǒ men shài	482
 我們上	wǒ men shàng	1400
-我們傷	wǒ men shāng	749
-我們商	wǒ men shāng	426
 我們尚	wǒ men shàng	338
-我們稍	wǒ men shāo	882
 我們少	wǒ men shǎo	657
 我們燒	wǒ men shāo	367
-我們設	wǒ men shè	1022
 我們社	wǒ men shè	817
-我們舍	wǒ men shě	338
-我們身	wǒ men shēn	1007
-我們深	wǒ men shēn	666
 我們神	wǒ men shén	182
 我們省	wǒ men shěng	909
 我們勝	wǒ men shèng	348
@@ -662909,8 +662679,6 @@ sort: by_weight
 我們算	wǒ men suàn	940
 我們隨	wǒ men suí	999
 我們所	wǒ men suǒ	1642
-我們鎖	wǒ men suǒ	437
-我們踏	wǒ men tà	675
 我們太	wǒ men tài	1102
 我們臺	wǒ men tái	638
 我們談	wǒ men tán	1156
@@ -662920,65 +662688,45 @@ sort: by_weight
 我們逃	wǒ men táo	467
 我們掏	wǒ men tāo	307
 我們替	wǒ men tì	359
-我們填	wǒ men tián	770
 我們挑	wǒ men tiāo	886
 我們跳	wǒ men tiào	604
-我們貼	wǒ men tiē	576
 我們挺	wǒ men tǐng	1156
 我們聽	wǒ men tīng	676
 我們停	wǒ men tíng	408
-我們同	wǒ men tóng	1350
-我們通	wǒ men tōng	1094
 我們痛	wǒ men tòng	398
 我們頭	wǒ men tóu	1066
-我們投	wǒ men tóu	760
-我們偷	wǒ men tōu	403
 我們圖	wǒ men tú	626
-我們吐	wǒ men tǔ	502
 我們團	wǒ men tuán	1102
 我們退	wǒ men tuì	1197
 我們推	wǒ men tuī	711
 我們腿	wǒ men tuǐ	239
-我們拖	wǒ men tuō	644
-我們脫	wǒ men tuō	517
-我們挖	wǒ men wā	634
 我們娃	wǒ men wá	262
 我們外	wǒ men wài	896
 我門外	wǒ mén wài	312
 我們玩	wǒ men wán	1116
 我們完	wǒ men wán	942
 我們晚	wǒ men wǎn	585
-我們忘	wǒ men wàng	1076
 我們望	wǒ men wàng	809
 我們往	wǒ men wǎng	484
 我們網	wǒ men wǎng	386
-我們王	wǒ men wáng	149
 我們爲	wǒ men wéi	1508
 我們圍	wǒ men wéi	403
-我們胃	wǒ men wèi	355
 我們位	wǒ men wèi	161
 我們喂	wǒ men wèi	122
 我們問	wǒ men wèn	1062
 我們聞	wǒ men wén	448
 我們屋	wǒ men wū	1422
 我們無	wǒ men wú	825
-我們誤	wǒ men wù	322
 我們系	wǒ men xì	922
 我們洗	wǒ men xǐ	680
-我們西	wǒ men xī	429
 我們細	wǒ men xì	384
-我們吸	wǒ men xī	187
 我們下	wǒ men xià	1256
 我們嚇	wǒ men xià	562
-我們夏	wǒ men xià	356
 我們瞎	wǒ men xiā	262
 我門下	wǒ mén xià	128
 我們先	wǒ men xiān	11109
-我們現	wǒ men xiàn	480
 我們閒	wǒ men xián	384
-我們線	wǒ men xiàn	245
 我們嫌	wǒ men xián	196
-我們獻	wǒ men xiàn	156
 我們想	wǒ men xiǎng	3727
 我們相	wǒ men xiāng	1454
 我們向	wǒ men xiàng	979
@@ -662988,21 +662736,17 @@ sort: by_weight
 我們小	wǒ men xiǎo	703
 我們校	wǒ men xiào	439
 我們寫	wǒ men xiě	986
-我們些	wǒ men xiē	388
 我們心	wǒ men xīn	1269
 我們新	wǒ men xīn	901
 我們信	wǒ men xìn	502
 我們行	wǒ men xíng	972
-我們性	wǒ men xìng	642
 我們醒	wǒ men xǐng	294
 我們修	wǒ men xiū	824
 我們秀	wǒ men xiù	399
 我們許	wǒ men xǔ	695
 我們須	wǒ men xū	335
-我們續	wǒ men xù	269
 我們選	wǒ men xuǎn	1377
 我們學	wǒ men xué	653
-我們尋	wǒ men xún	810
 我們壓	wǒ men yā	716
 我們演	wǒ men yǎn	1084
 我們眼	wǒ men yǎn	638
@@ -663017,19 +662761,15 @@ sort: by_weight
 我們易	wǒ men yì	140
 我們移	wǒ men yí	115
 我們因	wǒ men yīn	1022
-我們引	wǒ men yǐn	733
 我們贏	wǒ men yíng	1836
-我們迎	wǒ men yíng	460
 我們硬	wǒ men yìng	312
 我們用	wǒ men yòng	1444
 我們有	wǒ men yǒu	9087
 我們又	wǒ men yòu	4091
 我們由	wǒ men yóu	743
-我們遊	wǒ men yóu	669
 我們呦	wǒ men yōu	259
 我們與	wǒ men yǔ	1206
 我們於	wǒ men yú	460
-我們愈	wǒ men yù	266
 我們欲	wǒ men yù	132
 我們魚	wǒ men yú	116
 我們院	wǒ men yuàn	973
@@ -663047,9 +662787,7 @@ sort: by_weight
 我們造	wǒ men zào	695
 我們則	wǒ men zé	810
 我們炸	wǒ men zhà	423
-我們摘	wǒ men zhāi	540
 我們站	wǒ men zhàn	958
-我們佔	wǒ men zhàn	593
 我們賬	wǒ men zhàng	255
 我們找	wǒ men zhǎo	1251
 我們這	wǒ men zhè	5203
@@ -663060,27 +662798,14 @@ sort: by_weight
 我們整	wǒ men zhěng	923
 我們爭	wǒ men zhēng	468
 我們掙	wǒ men zhèng	314
-我們睜	wǒ men zhēng	116
 我們只	wǒ men zhǐ	1724
-我們指	wǒ men zhǐ	871
 我們之	wǒ men zhī	571
-我們至	wǒ men zhì	246
-我們直	wǒ men zhí	220
-我們支	wǒ men zhī	198
-我們執	wǒ men zhí	155
-我們置	wǒ men zhì	140
-我們治	wǒ men zhì	126
 我們中	wǒ men zhōng	1472
 我們終	wǒ men zhōng	1003
 我們重	wǒ men zhòng	684
-我們種	wǒ men zhǒng	365
 我們州	wǒ men zhōu	396
 我們住	wǒ men zhù	1170
-我們主	wǒ men zhǔ	973
 我們祝	wǒ men zhù	421
-我們煮	wǒ men zhǔ	298
-我們助	wǒ men zhù	144
-我們駐	wǒ men zhù	119
 我們抓	wǒ men zhuā	855
 我們轉	wǒ men zhuǎn	1134
 我們賺	wǒ men zhuàn	445
@@ -663354,7 +663079,6 @@ sort: by_weight
 我拿了	wǒ ná le	1035
 我哪裏	wǒ nǎ lǐ	747
 我那裏	wǒ nà lǐ	672
-我那兩	wǒ nà liǎng	648
 我那輛	wǒ nà liàng	388
 我那麼	wǒ nà me	1192
 我那沒	wǒ nà méi	423
@@ -663379,7 +663103,6 @@ sort: by_weight
 我那人	wǒ nà rén	387
 我那日	wǒ nà rì	459
 我納入	wǒ nà rù	405
-我那三	wǒ nà sān	544
 我那啥	wǒ nà shá	320
 我拿上	wǒ ná shàng	44
 我那是	wǒ nà shì	1274
@@ -743160,12 +742883,11 @@ sort: by_weight
 郵寄到	yóu jì dào	996
 有幾道	yǒu jǐ dào	778
 有機稻	yǒu jī dào	361
+有機地	yǒu jī de	842
 猶記得	yóu jì de	791
-又記得	yòu jì de	712
-有機的	yǒu jī de	641
-有記得	yǒu jì de	456
+有機的	yǒu jī de	712
+有記得	yǒu jì de	641
 幽寂的	yōu jì de	256
-有機地	yǒu jī dì	842
 有幾點	yǒu jǐ diǎn	2804
 又激動	yòu jī dòng	783
 又嫉妒	yòu jí dù	616
@@ -745444,7 +745166,6 @@ sort: by_weight
 有酸味	yǒu suān wèi	82
 酉算子	yǒu suàn zǐ	248
 又碎了	yòu suì le	662
-有歲了	yǒu suì le	376
 有碎石	yǒu suì shí	37
 有損於	yǒu sǔn yú	163
 有所愛	yǒu suǒ ài	57
@@ -751302,7 +751023,6 @@ sort: by_weight
 原本是	yuán běn shì	6415
 原本在	yuán běn zài	1127
 原比例	yuán bǐ lì	35
-元比元	yuán bǐ yuán	603
 元編程	yuán biān chéng	286
 圓邊點	yuán biān diǎn	25
 圓變換	yuán biàn huàn	315
@@ -757581,7 +757301,6 @@ sort: by_weight
 再加倉	zài jiā cāng	549
 在家喫	zài jiā chī	1089
 再加醋	zài jiā cù	58
-在加大	zài jiā dà	141
 再加大	zài jiā dà	106
 在家的	zài jiā de	1251
 再加點	zài jiā diǎn	1062
@@ -783732,6 +783451,7 @@ sort: by_weight
 帚石南	zhǒu shí nán	342
 帚石楠	zhǒu shí nán	110
 軸視圖	zhóu shì tú	238
+周視圖	zhōu shì tú	185
 周師兄	zhōu shī xiōng	6
 咒世主	zhòu shì zhǔ	220
 州首府	zhōu shǒu fǔ	968
@@ -795864,7 +795584,7 @@ sort: by_weight
 嘴巴裏	zuǐ ba lǐ	1209
 最霸氣	zuì bà qì	792
 最巴適	zuì bā shì	35
-嘴把式	zuǐ bǎ shì	32
+嘴把式	zuǐ bǎ shi	32
 嘴巴甜	zuǐ ba tián	698
 嘴巴歪	zuǐ ba wāi	436
 醉八仙	zuì bā xiān	9
@@ -857790,6 +857510,8 @@ sort: by_weight
 充值到賬	chōng zhí dào zhàng	324
 充值點卡	chōng zhí diǎn kǎ	338
 充值點券	chōng zhí diǎn quàn	171
+充值額度	chōng zhí é dù	88
+重置額度	chóng zhì é dù	56
 充值發票	chōng zhí fā piào	261
 充值返點	chōng zhí fǎn diǎn	171
 充值返利	chōng zhí fǎn lì	60
@@ -974899,7 +974621,7 @@ sort: by_weight
 湖天春色	hú tiān chūn sè	117
 戶田點陣	hù tián diǎn zhèn	45
 呼天喊地	hū tiān hǎn dì	35
-呼天號地	hū tiān hào dì	76
+呼天號地	hū tiān háo dì	76
 胡天胡帝	hú tiān hú dì	28
 胡天胡地	hú tiān hú dì	25
 呼天喚地	hū tiān huàn dì	3
@@ -997685,7 +997407,6 @@ sort: by_weight
 嘉澳環保	jiā ào huán bǎo	207
 加把勁兒	jiā bǎ jìn er	78
 加巴噴丁	jiā bā pēn dīng	9
-假把式兒	jiǎ bǎ shì ér	50
 甲白斑症	jiǎ bái bān zhèng	90
 假白榴石	jiǎ bái liú shí	4
 假白榴巖	jiǎ bái liú yán	50
@@ -1050232,7 +1049953,7 @@ sort: by_weight
 老師教的	lǎo shī jiāo de	1382
 老師交流	lǎo shī jiāo liú	850
 老師教你	lǎo shī jiāo nǐ	670
-老師教授	lǎo shī jiào shòu	688
+老師教授	lǎo shī jiāo shòu	688
 老師教我	lǎo shī jiāo wǒ	693
 老師教學	lǎo shī jiào xué	783
 老師介紹	lǎo shī jiè shào	963
@@ -1052819,6 +1052540,7 @@ sort: by_weight
 離崗待退	lí gǎng dài tuì	99
 離港計劃	lí gǎng jì huà	43
 離崗交接	lí gǎng jiāo jiē	91
+力扛九鼎	lì gāng jiǔ dǐng	76
 荔港南灣	lì gǎng nán wān	189
 離崗培訓	lí gǎng péi xùn	171
 李剛評話	lǐ gāng píng huà	50
@@ -1053526,7 +1053248,6 @@ sort: by_weight
 離開租界	lí kāi zū jiè	99
 離開座位	lí kāi zuò wèi	724
 利康搬家	lì kāng bān jiā	76
-力扛九鼎	lì káng jiǔ dǐng	76
 麗康可松	lì kāng kě sōng	45
 麗康瑞居	lì kāng ruì jū	130
 利康藥店	lì kāng yào diàn	4
@@ -1064596,14 +1064317,6 @@ sort: by_weight
 劉家少爺	liú jiā shào ye	99
 硫甲雙磷	liú jiǎ shuāng lín	45
 硫鎵銅礦	liú jiā tóng kuàng	45
-劉家媳婦	liú jiā xí fù	279
-柳家媳婦	liǔ jiā xí fù	160
-劉家峽的	liú jiā xiá de	162
-劉家下河	liú jiā xià hé	130
-柳家小三	liǔ jiā xiǎo sān	76
-劉家小水	liú jiā xiǎo shuǐ	50
-劉家學房	liú jiā xué fáng	99
-劉家窯上	liú jiā yáo shàng	144
 六甲樂團	liù jiǎ yuè tuán	189
 六甲咒語	liù jiǎ zhòu yǔ	90
 劉家子弟	liú jiā zǐ dì	144
@@ -1064974,7 +1064687,7 @@ sort: by_weight
 六六八六	liù liù bā liù	5
 六六八四	liù liù bā sì	5
 六六財經	liù liù cái jīng	90
-溜溜達達	liū liū dá dá	532
+溜溜達達	liū liū dā dā	532
 六六大順	liù liù dà shùn	50
 六六二零	liù liù èr líng	5
 六六二六	liù liù èr liù	4
@@ -1065528,10 +1065241,6 @@ sort: by_weight
 劉氏中醫	liú shì zhōng yī	99
 六十周年	liù shí zhōu nián	47
 六十字令	liù shí zì lìng	50
-劉氏宗祠	liú shì zōng cí	423
-劉氏宗親	liú shì zōng qīn	405
-劉氏宗室	liú shì zōng shì	306
-劉氏族譜	liú shì zú pǔ	562
 留守部隊	liú shǒu bù duì	418
 留守兒童	liú shǒu ér tóng	1240
 留守婦女	liú shǒu fù nǚ	612
@@ -1076679,7 +1076388,6 @@ sort: by_weight
 玫瑰子姜	méi gui zǐ jiāng	76
 玫瑰紫釉	méi gui zǐ yòu	256
 美國安利	měi guó ān lì	396
-美國爸爸	měi guó bà ba	675
 美國霸權	měi guó bà quán	630
 美國巴士	měi guó bā shì	230
 美國白蛾	měi guó bái é	405
@@ -1144150,8 +1143858,8 @@ sort: by_weight
 人物立體	rén wù lì tǐ	378
 人物練習	rén wù liàn xí	33
 任務量大	rèn wù liàng dà	369
-人物列表	rén wù liè biǎo	878
-任務列表	rèn wù liè biǎo	692
+任務列表	rèn wù liè biǎo	878
+人物列表	rén wù liè biǎo	692
 任務流程	rèn wù liú chéng	738
 人物輪廓	rén wù lún kuò	549
 任務落實	rèn wù luò shí	6
@@ -1147146,7 +1146854,6 @@ sort: by_weight
 柔美可人	róu měi kě rén	212
 肉米魚脣	ròu mǐ yú chún	50
 肉末炊飯	ròu mò chuī fàn	31
-肉沫茄子	ròu mò qié zi	50
 肉末茄子	ròu mò qié zi	45
 肉末燒餅	ròu mò shāo bing	464
 肉末燒茄	ròu mò shāo qié	279
@@ -1232323,7 +1232030,6 @@ sort: by_weight
 萬惡之源	wàn è zhī yuán	628
 玩兒啊啊	wán er a a	76
 萬兒八千	wàn ér bā qiān	154
-婉兒別鬧	wǎn ér bié nào	45
 婉而成章	wǎn ér chéng zhāng	144
 玩兒蛋去	wán er dàn qù	28
 玩兒到膩	wán er dào nì	50
@@ -1232366,8 +1232072,6 @@ sort: by_weight
 萬芳橋南	wàn fāng qiáo nán	117
 刓方爲圓	wán fāng wéi yuán	45
 萬方有罪	wàn fāng yǒu zuì	266
-萬芳專輯	wàn fāng zhuān jí	117
-婉芳作品	wǎn fāng zuò pǐn	45
 玩飛車啊	wán fēi chē a	50
 玩飛車嗎	wán fēi chē ma	4
 玩飛車呢	wán fēi chē ne	45
@@ -1232409,7 +1232113,6 @@ sort: by_weight
 萬佛朝宗	wàn fó cháo zōng	38
 萬佛之祖	wàn fó zhī zǔ	50
 萬夫不當	wàn fū bù dāng	13
-萬夫不擋	wàn fū bù dǎng	12
 萬福金安	wàn fú jīn ān	66
 脘腹冷痛	wǎn fù lěng tòng	441
 萬夫莫當	wàn fū mò dāng	13
@@ -1247296,7 +1246999,6 @@ sort: by_weight
 我們的船	wǒ men de chuán	648
 我們的錯	wǒ men de cuò	760
 我們的黨	wǒ men de dǎng	35
-我們得到	wǒ men dé dào	917
 我們的風	wǒ men de fēng	657
 我們的根	wǒ men de gēn	626
 我們的國	wǒ men de guó	1080
@@ -1247308,6 +1247010,7 @@ sort: by_weight
 我們的笑	wǒ men de xiào	518
 我們的心	wǒ men de xīn	477
 我們的性	wǒ men de xìng	734
+我們得到	wǒ men děi dào	917
 我們地大	wǒ men dì dà	234
 我們店上	wǒ men diàn shàng	180
 我們東營	wǒ men dōng yíng	162
@@ -1248751,7 +1248454,7 @@ sort: by_weight
 我無私的	wǒ wú sī de	459
 我無所謂	wǒ wú suǒ wèi	433
 我舞跳的	wǒ wǔ tiào de	50
-我武惟揚	wǒ wǔ wéi yáng	189
+我武惟揚	wǒ wǔ wéi yáng	18
 我無錫的	wǒ wú xī de	99
 我無錫人	wǒ wú xī rén	99
 我無言了	wǒ wú yán le	238
@@ -1248761,7 +1248464,7 @@ sort: by_weight
 我喜愛的	wǒ xǐ ài de	587
 我西安的	wǒ xī ān de	284
 我媳婦家	wǒ xí fù jiā	292
-我洗個頭	wǒ xǐ gè tóu	3
+我洗個頭	wǒ xǐ gè tóu	13
 我習慣了	wǒ xí guàn le	273
 我洗過澡	wǒ xǐ guò zǎo	230
 我稀罕你	wǒ xī han nǐ	405
@@ -1402617,6 +1402320,7 @@ sort: by_weight
 愛在有情天	ài zài yǒu qíng tiān	10
 矮造父變星	ǎi zào fù biàn xīng	10
 愛佔小便宜	ài zhàn xiǎo pián yi	10
+愛着你的人	ài zhe nǐ de rén	10
 癌症的風險	ái zhèng de fēng xiǎn	10
 癌症的預防	ái zhèng de yù fáng	10
 癌症的種類	ái zhèng de zhǒng lèi	10
@@ -1402626,7 +1402330,6 @@ sort: by_weight
 愛知電視臺	ài zhī diàn shì tái	10
 愛知世博會	ài zhī shì bó huì	10
 愛洲移香齋	ài zhōu yí xiāng zhāi	10
-愛著你的人	ài zhù nǐ de rén	10
 愛主你的神	ài zhǔ nǐ de shén	10
 艾滋病抗體	ài zī bìng kàng tǐ	10
 愛子方程式	ài zǐ fāng chéng shì	10
@@ -1408437,6 +1408140,7 @@ sort: by_weight
 差異交往論	chā yì jiāo wǎng lùn	10
 查閱的資料	chá yuè de zī liào	10
 查找和替換	chá zhǎo hé tì huàn	10
+叉指換能器	chā zhǐ huàn néng qì	10
 叉指快速球	chā zhǐ kuài sù qiú	10
 柴比氏定理	chái bǐ shì dìng lǐ	10
 拆掉這堵牆	chāi diào zhè dǔ qiáng	10
@@ -1424691,7 +1424395,6 @@ sort: by_weight
 固態離子學	gù tài lí zǐ xué	10
 骨肽注射液	gǔ tài zhù shè yè	10
 古特提斯洋	gǔ tè tí sī yáng	10
-古滕堡計劃	gǔ téng bǎo jì huà	10
 古騰堡計劃	gǔ téng bǎo jì huà	10
 古騰堡聖經	gǔ téng bǎo shèng jīng	10
 谷騰堡聖經	gǔ téng bǎo shèng jīng	10
@@ -1424809,8 +1424512,6 @@ sort: by_weight
 瓜達富伊角	guā dá fù yī jiǎo	10
 瓜達拉哈拉	guā dá lā hā la	10
 瓜達盧佩島	guā dá lú pèi dǎo	10
-瓜達盧普島	guā dá lú pǔ dǎo	10
-瓜德魯普島	guā dé lǔ pǔ dǎo	10
 瓜德羅普島	guā dé luó pǔ dǎo	10
 瓜分中國圖	guā fēn zhōng guó tú	10
 寡婦起彷徨	guǎ fù qǐ páng huáng	10
@@ -1463728,8 +1463429,8 @@ sort: by_weight
 臺客狂饗曲	tái kè kuáng xiǎng qǔ	10
 臺科人社院	tái kē rén shè yuàn	10
 太空杯系列	tài kōng bēi xì liè	10
+太空飛行器	tài kōng fēi xíng qì	12
 太空飛行棋	tài kōng fēi xíng qí	10
-太空飛行器	tài kōng fēi xíng qì	10
 太空人賓賓	tài kōng rén bīn bīn	10
 太空嘻哈族	tài kōng xī hā zú	10
 臺口式路基	tái kǒu shì lù jī	10
@@ -1463744,7 +1463445,6 @@ sort: by_weight
 抬梁式構架	tái liáng shì gòu jià	10
 太了不起了	tài liǎo bù qǐ le	10
 泰梅爾半島	tài méi ěr bàn dǎo	10
-太梅爾半島	tài méi ěr bàn dǎo	10
 鈦鎂合金門	tài měi hé jīn mén	10
 臺美基金會	tái měi jī jīn huì	10
 太沒人性了	tài méi rén xìng le	10
@@ -1466208,7 +1465908,7 @@ sort: by_weight
 頭痛得厲害	tóu tòng de lì hai	10
 頭痛腦熱的	tóu tòng nǎo rè de	10
 頭痛寧膠囊	tóu tòng níng jiāo náng	10
-偷偷愛著你	tōu tōu ài zhù nǐ	10
+偷偷愛着你	tōu tōu ài zhe nǐ	10
 偷偷摸摸地	tōu tōu mō mō de	10
 透透小香批	tòu tòu xiǎo xiāng pī	10
 頭陀十八物	tóu tuó shí bā wù	10
@@ -1467837,6 +1467537,7 @@ sort: by_weight
 維護建設稅	wéi hù jiàn shè shuì	10
 危化品泄漏	wēi huà pǐn xiè lòu	10
 爲華語樂壇	wéi huá yǔ yuè tán	10
+微環諧振器	wēi huán xié zhèn qì	10
 味皇茶餐廳	wèi huáng chá cān tīng	10
 位皇家騎士	wèi huáng jiā qí shì	10
 爲活動致辭	wéi huó dòng zhì cí	10
@@ -1481489,7 +1481190,7 @@ sort: by_weight
 誘惑力十足	yòu huò lì shí zú	10
 有幾把刷子	yǒu jǐ bǎ shuā zi	10
 有機成因論	yǒu jī chéng yīn lùn	10
-有機的結合	yǒu jī de jié hé	10
+有機地結合	yǒu jī de jié hé	10
 游擊隊隊長	yóu jī duì duì zhǎng	10
 有機肥施用	yǒu jī féi shī yòng	10
 有幾分神似	yǒu jǐ fēn shén sì	10
@@ -1484453,6 +1484154,7 @@ sort: by_weight
 再也不回來	zài yě bù huí lái	10
 再也不可能	zài yě bù kě néng	10
 在也不可能	zài yě bù kě néng	10
+再也遇不到	zài yě yù bú dào	10
 在一定程度	zài yí dìng chéng dù	10
 在一個點上	zài yí gè diǎn shàng	10
 再一個謊言	zài yí gè huǎng yán	10
@@ -1548433,8 +1548135,8 @@ sort: by_weight
 光柵圖像處理器	guāng shān tú xiàng chǔ lǐ qì	10
 廣順南大街北口	guǎng shùn nán dà jiē běi kǒu	10
 廣順南大街南口	guǎng shùn nán dà jiē nán kǒu	10
-光説不練假把式	guāng shuō bú liàn jiǎ bǎ shì	10
-光説不練嘴把式	guāng shuō bú liàn zuǐ bǎ shì	10
+光説不練假把式	guāng shuō bú liàn jiǎ bǎ shi	10
+光説不練嘴把式	guāng shuō bú liàn zuǐ bǎ shi	10
 光田羅二氏試驗	guāng tián luó èr shì shì yàn	10
 廣外南國商學院	guǎng wài nán guó shāng xué yuàn	10
 廣西僮族自治區	guǎng xī tóng zú zì zhì qū	10
