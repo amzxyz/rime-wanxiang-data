@@ -22199,8 +22199,8 @@ sort: by_weight
 打去	dǎ qù	295
 大去	dà qù	236
 大驱	dà qū	188
-打拳	dǎ quán	3005
-大全	dà quán	1623
+大全	dà quán	3005
+打拳	dǎ quán	1623
 大圈	dà quān	1444
 大权	dà quán	530
 打全	dǎ quán	320
@@ -26198,6 +26198,7 @@ sort: by_weight
 低能	dī néng	1473
 迪尼	dí ní	364
 底泥	dǐ ní	346
+帝辇	dì niǎn	120
 涤捻	dí niǎn	90
 低扭	dī niǔ	443
 地牛	dì niú	84
@@ -36550,6 +36551,7 @@ sort: by_weight
 风能	fēng néng	816
 封泥	fēng ní	113
 丰年	fēng nián	267
+凤辇	fèng niǎn	110
 蜂鸟	fēng niǎo	738
 凤鸟	fèng niǎo	648
 风鸟	fēng niǎo	504
@@ -42718,6 +42720,7 @@ sort: by_weight
 公庄	gōng zhuāng	796
 公装	gōng zhuāng	647
 弓状	gōng zhuàng	460
+宫装	gōng zhuāng	123
 公锥	gōng zhuī	76
 供桌	gòng zhuō	126
 工拙	gōng zhuō	113
@@ -77280,7 +77283,8 @@ sort: by_weight
 莲台	lián tái	131
 联泰	lián tài	124
 练摊	liàn tān	85
-莲塘	lián táng	38
+莲塘	lián táng	52
+连堂	lián táng	38
 脸膛	liǎn táng	36
 练塘	liàn táng	31
 脸疼	liǎn téng	738
@@ -80642,6 +80646,7 @@ sort: by_weight
 龙脑	lóng nǎo	69
 笼内	lóng nèi	44
 龙年	lóng nián	110
+龙辇	lóng niǎn	62
 龙娘	lóng niáng	459
 龙鸟	lóng niǎo	608
 龙女	lóng nǚ	1346
@@ -92779,6 +92784,7 @@ sort: by_weight
 撵我	niǎn wǒ	28
 廿五	niàn wǔ	53
 年息	nián xī	345
+辇席	niǎn xí	29
 年下	nián xià	1737
 年限	nián xiàn	5401
 年线	nián xiàn	5131
@@ -172907,8 +172913,8 @@ sort: by_weight
 种竹	zhǒng zhú	112
 中渚	zhōng zhǔ	101
 重煮	zhòng zhǔ	58
-中专	zhōng zhuān	2239
-中转	zhōng zhuǎn	1770
+中转	zhōng zhuǎn	2239
+中专	zhōng zhuān	1770
 中装	zhōng zhuāng	2324
 中庄	zhōng zhuāng	819
 钟状	zhōng zhuàng	521
@@ -456667,6 +456673,7 @@ sort: by_weight
 连滩组	lián tān zǔ	45
 莲塘坳	lián táng ào	180
 炼糖厂	liàn táng chǎng	3
+连堂课	lián táng kè	73
 莲塘路	lián táng lù	220
 莲塘尾	lián táng wěi	441
 连特河	lián tè hé	162
@@ -634397,6 +634404,7 @@ sort: by_weight
 听耳机	tīng ěr jī	724
 听儿童	tīng ér tóng	392
 听发财	tīng fā cái	26
+挺发愁	tǐng fā chóu	240
 停发了	tíng fā le	414
 挺烦的	tǐng fán de	305
 听烦了	tīng fán le	626
@@ -790790,6 +790798,7 @@ sort: by_weight
 自己爱	zì jǐ ài	1310
 自己按	zì jǐ àn	896
 自己吧	zì jǐ ba	1451
+自己把	zì jǐ bǎ	264
 自己办	zì jǐ bàn	336
 自己搬	zì jǐ bān	97
 自己班	zì jǐ bān	77
@@ -800787,7 +800796,6 @@ sort: by_weight
 坐这儿	zuò zhè er	47
 做着饭	zuò zhe fàn	436
 做这个	zuò zhè ge	8522
-作者郭	zuò zhě guō	508
 作者号	zuò zhě hào	68
 坐着喝	zuò zhe hē	28
 作者君	zuò zhě jūn	400
@@ -800795,9 +800803,7 @@ sort: by_weight
 作者卡	zuò zhě kǎ	477
 坐着看	zuò zhe kàn	279
 坐着来	zuò zhe lái	414
-作者李	zuò zhě lǐ	796
-坐这里	zuò zhè lǐ	36
-作者刘	zuò zhě liú	806
+坐这里	zuò zhè lǐ	796
 做这么	zuò zhè me	1035
 坐着没	zuò zhe méi	652
 作者们	zuò zhě men	1004
@@ -800819,7 +800825,6 @@ sort: by_weight
 坐着听	zuò zhe tīng	69
 做着玩	zuò zhe wán	157
 坐着玩	zuò zhe wán	106
-作者吴	zuò zhě wú	684
 坐着洗	zuò zhe xǐ	47
 作者系	zuò zhě xì	31
 作者想	zuò zhě xiǎng	963
@@ -1249888,7 +1249893,8 @@ sort: by_weight
 我坐公交	wǒ zuò gōng jiāo	38
 我坐后面	wǒ zuò hòu miàn	22
 我坐火车	wǒ zuò huǒ chē	47
-我坐了个	wǒ zuò le gè	360
+我做了个	wǒ zuò le gè	360
+我坐了个	wǒ zuò le gè	109
 我琢磨着	wǒ zuó mo zhe	52
 我坐轻轨	wǒ zuò qīng guǐ	153
 我坐三轮	wǒ zuò sān lún	76
@@ -1449302,6 +1449308,7 @@ sort: by_weight
 婆罗摩火山	pó luó mó huǒ shān	10
 婆罗摩笈多	pó luó mó jí duō	10
 婆罗痆斯国	pó luó niè sī guó	10
+珀罗谐振腔	pò luó xié zhèn qiāng	10
 婆罗洲州属	pó luó zhōu zhōu shǔ	10
 破密集防守	pò mì jí fáng shǒu	10
 破迷正道歌	pò mí zhèng dào gē	10
