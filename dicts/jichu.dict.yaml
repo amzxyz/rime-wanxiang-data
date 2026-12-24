@@ -33444,7 +33444,7 @@ sort: by_weight
 罚站	fá zhàn	982
 发站	fā zhàn	785
 发粘	fā zhān	103
-发毡	fā zhān	4
+发毡	fà zhān	4
 发张	fā zhāng	1328
 发胀	fā zhàng	310
 法杖	fǎ zhàng	307
@@ -55100,8 +55100,8 @@ sort: by_weight
 会报	huì bào	1256
 会被	huì bèi	47442
 回呗	huí bei	378
-绘本	huì běn	9634
-回本	huí běn	6496
+回本	huí běn	9634
+绘本	huì běn	6496
 回避	huí bì	20413
 会比	huì bǐ	9118
 挥笔	huī bǐ	188
@@ -122295,6 +122295,7 @@ sort: by_weight
 死口	sǐ kǒu	54
 撕口	sī kǒu	32
 四库	sì kù	873
+私库	sī kù	510
 寺库	sì kù	357
 司库	sī kù	285
 四块	sì kuài	1080
@@ -130853,10 +130854,10 @@ sort: by_weight
 铜缆	tóng lǎn	60
 通廊	tōng láng	35
 童姥	tóng lǎo	896
-痛了	tòng le	3416
-同乐	tóng lè	1274
+同乐	tóng lè	3416
+通了	tōng le	1274
 捅了	tǒng le	1218
-通了	tōng le	251
+痛了	tòng le	451
 童乐	tóng lè	200
 同类	tóng lèi	13559
 酮类	tóng lèi	210
@@ -136803,7 +136804,7 @@ sort: by_weight
 问到	wèn dào	5212
 文道	wén dào	222
 闻道	wén dào	116
-问倒	wèn dào	92
+问倒	wèn dǎo	92
 问的	wèn de	11734
 问得	wèn de	2216
 文德	wén dé	640
@@ -153984,6 +153985,7 @@ sort: by_weight
 瑶瑶	yáo yáo	593
 摇摇	yáo yáo	555
 要要	yào yào	510
+幺幺	yāo yāo	446
 遥遥	yáo yáo	436
 夭夭	yāo yāo	106
 咬咬	yǎo yǎo	84
@@ -205320,7 +205322,6 @@ sort: by_weight
 苯丙胺	běn bǐng àn	166
 苯并芘	běn bìng pí	842
 奔波吧	bēn bō ba	248
-奔波霸	bēn bō bà	179
 本博客	běn bó kè	490
 奔波了	bēn bō le	66
 奔波时	bēn bō shí	418
@@ -225537,6 +225538,7 @@ sort: by_weight
 擦擦地	cā cā dì	338
 擦擦粉	cā cā fěn	117
 擦擦汗	cā cā hàn	603
+擦擦灰	cā cā huī	199
 擦擦脸	cā cā liǎn	580
 嚓嚓声	cā cā shēng	52
 擦擦手	cā cā shǒu	598
@@ -230721,6 +230723,8 @@ sort: by_weight
 查纳甘	chá nà gān	162
 刹那间	chà nà jiān	1171
 差哪了	chà nǎ le	346
+差哪里	chà nǎ lǐ	71
+插哪里	chā nǎ lǐ	51
 差那么	chà nà me	1112
 查那些	chá nà xiē	28
 查男女	chá nán nǚ	52
@@ -244347,7 +244351,7 @@ sort: by_weight
 触摸者	chù mō zhě	144
 处木昆	chù mù kūn	261
 畜牧区	chù mù qū	306
-出木衫	chū mù shān	40
+出木杉	chū mù shān	40
 出纳处	chū nà chù	3
 出纳官	chū nà guān	279
 出纳机	chū nà jī	297
@@ -322170,6 +322174,7 @@ sort: by_weight
 该爆料	gāi bào liào	536
 该保留	gāi bǎo liú	734
 该报名	gāi bào míng	400
+改包名	gǎi bāo míng	64
 盖薄膜	gài báo mó	42
 该报哪	gāi bào nǎ	446
 该包容	gāi bāo róng	572
@@ -416271,6 +416276,7 @@ sort: by_weight
 结实度	jié shí dù	41
 节食法	jié shí fǎ	662
 解释法	jiě shì fǎ	361
+借十法	jiè shí fǎ	51
 解释个	jiě shì gè	756
 姐是个	jiě shì gè	494
 碣石宫	jié shí gōng	171
@@ -529438,6 +529444,7 @@ sort: by_weight
 坪石邨	píng shí cūn	454
 平时的	píng shí de	1498
 平时都	píng shí dōu	854
+平十法	píng shí fǎ	24
 平时分	píng shí fēn	706
 平时高	píng shí gāo	666
 平时家	píng shí jiā	832
@@ -530165,6 +530172,7 @@ sort: by_weight
 破折点	pò shé diǎn	39
 颇深吧	pō shēn ba	180
 破事儿	pò shì er	666
+破十法	pò shí fǎ	37
 破事了	pò shì le	450
 破事水	pò shì shuǐ	6
 破石头	pò shí tou	536
@@ -535915,6 +535923,7 @@ sort: by_weight
 千家诗	qiān jiā shī	319
 乾嘉时	qián jiā shí	213
 前加速	qián jiā sù	486
+签假条	qiān jià tiáo	34
 千家网	qiān jiā wǎng	328
 千家姓	qiān jiā xìng	3
 钱夹子	qián jiā zi	428
@@ -650782,7 +650791,8 @@ sort: by_weight
 唯美吧	wéi měi ba	248
 唯美版	wéi měi bǎn	302
 尾煤槽	wěi méi cáo	45
-维美德	wéi měi dé	292
+唯美的	wéi měi de	292
+维美德	wéi měi dé	24
 唯美度	wéi měi dù	9
 唯美风	wéi měi fēng	544
 唯美感	wéi měi gǎn	468
@@ -711806,7 +711816,8 @@ sort: by_weight
 需要读	xū yào dú	972
 需要对	xū yào duì	7523
 需要改	xū yào gǎi	1458
-需要感	xū yào gǎn	922
+需要干	xū yào gàn	422
+需要感	xū yào gǎn	123
 需要高	xū yào gāo	1341
 需要管	xū yào guǎn	940
 需要光	xū yào guāng	711
@@ -807567,7 +807578,6 @@ sort: by_weight
 巴丙顿道	bā bǐng dùn dào	297
 八病九痛	bā bìng jiǔ tòng	50
 把病治好	bǎ bìng zhì hǎo	639
-霸波尔奔	bà bō ěr bēn	387
 灞波儿奔	bà bō ér bēn	84
 巴不巴适	bā bù bā shì	99
 拔不出脚	bá bù chū jiǎo	130
@@ -899351,7 +899361,6 @@ sort: by_weight
 东西合璧	dōng xi hé bì	396
 东西合一	dōng xi hé yī	4
 东西几何	dōng xi jǐ hé	4
-东羲既驾	dōng xī jì jià	162
 东曦既驾	dōng xī jì jià	38
 东曦既上	dōng xī jì shàng	3
 东西夹击	dōng xi jiā jī	378
@@ -1135182,8 +1135191,8 @@ sort: by_weight
 前前男友	qián qián nán yǒu	639
 前前女友	qián qián nǚ yǒu	554
 潜前培训	qián qián péi xùn	30
-千千阙歌	qiān qiān quē gē	192
-千千阕歌	qiān qiān què gē	173
+千千阕歌	qiān qiān què gē	192
+千千阙歌	qiān qiān quē gē	173
 浅浅时光	qiǎn qiǎn shí guāng	99
 浅浅岁月	qiǎn qiǎn suì yuè	130
 千千万个	qiān qiān wàn gè	207
@@ -1235575,6 +1235584,8 @@ sort: by_weight
 挺傻逼的	tǐng shǎ bī de	63
 汀上白沙	tīng shàng bái shā	423
 挺上火的	tǐng shàng huǒ de	279
+停上几天	tíng shàng jǐ tiān	63
+听上几天	tīng shàng jǐ tiān	35
 听上去是	tīng shàng qù shì	107
 町上寿司	tǐng shàng shòu sī	10
 挺上头的	tǐng shàng tóu de	234
@@ -1316874,6 +1316885,8 @@ sort: by_weight
 也不明白	yě bù míng bai	1012
 也不能够	yě bù néng gòu	806
 也不能离	yě bù néng lí	590
+也不能吗	yě bù néng ma	49
+也不能骂	yě bù néng mà	19
 夜不能寐	yè bù néng mèi	584
 夜不能眠	yè bù néng mián	19
 也不能说	yě bù néng shuō	4823
@@ -1346613,8 +1346626,8 @@ sort: by_weight
 有德无才	yǒu dé wú cái	31
 有的无的	yǒu de wú de	441
 有的学生	yǒu de xué shēng	923
-有的一比	yǒu de yì bǐ	634
-有的一拼	yǒu de yì pīn	587
+有得一比	yǒu de yì bǐ	634
+有得一拼	yǒu de yì pīn	587
 有德有才	yǒu dé yǒu cái	28
 有得有失	yǒu de yǒu shī	330
 有德之人	yǒu dé zhī rén	85
