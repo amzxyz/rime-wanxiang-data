@@ -128453,6 +128453,7 @@ sort: by_weight
 甜豆	tián dòu	936
 甜度	tián dù	3451
 添堵	tiān dǔ	1287
+天都	tiān dū	678
 填肚	tián dù	125
 天妒	tiān dù	100
 填堵	tián dǔ	80
@@ -193857,7 +193858,7 @@ sort: by_weight
 白天不	bái tiān bù	976
 白天场	bái tiān chǎng	43
 拜天地	bài tiān dì	78
-白天都	bái tiān dōu	814
+白天都	bái tiān dū	814
 白天多	bái tiān duō	783
 白天鹅	bái tiān é	452
 拜天公	bài tiān gōng	369
@@ -238756,7 +238757,7 @@ sort: by_weight
 成天变	chéng tiān biàn	180
 承天场	chéng tiān chǎng	436
 成天的	chéng tiān de	598
-成天都	chéng tiān dōu	562
+成天都	chéng tiān dū	562
 承天府	chéng tiān fǔ	16
 承天宫	chéng tiān gōng	220
 成天价	chéng tiān jià	495
@@ -459997,7 +459998,7 @@ sort: by_weight
 两天半	liǎng tiān bàn	688
 两天班	liǎng tiān bān	452
 量天尺	liàng tiān chǐ	75
-两天都	liǎng tiān dōu	976
+两天都	liǎng tiān dū	976
 两天后	liǎng tiān hòu	1708
 两天假	liǎng tiān jiǎ	163
 两天就	liǎng tiān jiù	1346
@@ -631575,14 +631576,14 @@ sort: by_weight
 天冬草	tiān dōng cǎo	153
 添动力	tiān dòng lì	612
 田东路	tián dōng lù	306
-天都峰	tiān dōu fēng	446
 甜豆花	tián dòu huā	544
 甜豆浆	tián dòu jiāng	41
-天都晴	tiān dōu qíng	274
 天斗士	tiān dòu shì	364
 天都城	tiān dū chéng	19
+天都峰	tiān dū fēng	446
 甜度高	tián dù gāo	286
 添堵了	tiān dǔ le	572
+天都晴	tiān dū qíng	274
 填肚子	tián dù zi	1048
 天对地	tiān duì dì	423
 天多了	tiān duō le	680
@@ -775465,7 +775466,7 @@ sort: by_weight
 正体字	zhèng tǐ zì	132
 整体座	zhěng tǐ zuò	279
 整天吃	zhěng tiān chī	688
-整天都	zhěng tiān dōu	1152
+整天都	zhěng tiān dū	1152
 整天价	zhěng tiān jià	297
 整天就	zhěng tiān jiù	173
 整天哭	zhěng tiān kū	508
@@ -823255,7 +823256,7 @@ sort: by_weight
 彼岸江山	bǐ àn jiāng shān	4
 币安交易	bì ān jiāo yì	180
 币安平台	bì ān píng tái	99
-彼岸天都	bǐ àn tiān dōu	117
+彼岸天都	bǐ àn tiān dū	117
 彼岸天空	bǐ àn tiān kōng	4
 彼岸童话	bǐ àn tóng huà	4
 彼岸荼靡	bǐ àn tú mí	4
@@ -1230256,7 +1230257,6 @@ sort: by_weight
 天冬氨酸	tiān dōng ān suān	214
 天东门窗	tiān dōng mén chuāng	45
 天冬酰胺	tiān dōng xiān àn	31
-天都芳庭	tiān dōu fāng tíng	4
 甜豆腐脑	tián dòu fu nǎo	572
 天都黑了	tiān dōu hēi le	170
 天都黄了	tiān dōu huáng le	4
@@ -1230264,17 +1230264,18 @@ sort: by_weight
 天都没黑	tiān dōu méi hēi	230
 天都没亮	tiān dōu méi liàng	346
 天都塌了	tiān dōu tā le	52
-天都仙府	tiān dōu xiān fǔ	4
-天都妖尸	tiān dōu yāo shī	52
-天都一号	tiān dōu yī hào	50
 田都元帅	tián dōu yuán shuài	464
-天都照明	tiān dōu zhào míng	4
 甜度爆表	tián dù bào biǎo	35
+天都芳庭	tiān dū fāng tíng	4
 天妒风流	tiān dù fēng liú	4
 天妒红颜	tiān dù hóng yán	19
 舔犊情深	tiǎn dú qíng shēn	256
 甜度适中	tián dù shì zhōng	226
+天都仙府	tiān dū xiān fǔ	4
+天都妖尸	tiān dū yāo shī	52
+天都一号	tiān dū yī hào	50
 天妒英才	tiān dù yīng cái	323
+天都照明	tiān dū zhào míng	4
 天夺其魄	tiān duó qí pò	9
 甜多酸少	tián duō suān shǎo	153
 天鹅抱蛋	tiān é bào dàn	117
@@ -1375315,7 +1375316,7 @@ sort: by_weight
 这两首歌	zhè liǎng shǒu gē	801
 这两首诗	zhè liǎng shǒu shī	518
 这两天的	zhè liǎng tiān de	981
-这两天都	zhè liǎng tiān dōu	760
+这两天都	zhè liǎng tiān dū	760
 这两天吗	zhè liǎng tiān ma	50
 这两天忙	zhè liǎng tiān máng	522
 这两天在	zhè liǎng tiān zài	850
@@ -1382174,8 +1382175,8 @@ sort: by_weight
 整体走势	zhěng tǐ zǒu shì	954
 整天抱怨	zhěng tiān bào yuàn	590
 整天到晚	zhěng tiān dào wǎn	306
-整天都是	zhěng tiān dōu shì	693
-整天都在	zhěng tiān dōu zài	846
+整天都是	zhěng tiān dū shì	693
+整天都在	zhěng tiān dū zài	846
 整天飞着	zhěng tiān fēi zhe	4
 整天摸鱼	zhěng tiān mō yú	207
 征天水库	zhēng tiān shuǐ kù	50
@@ -1483089,7 +1483090,7 @@ sort: by_weight
 太阳与月亮	tài yáng yǔ yuè liàng	10
 太阳照常升	tài yáng zhào cháng shēng	10
 太阳贞女宫	tài yáng zhēn nǚ gōng	10
-太乙近天都	tài yǐ jìn tiān dōu	10
+太乙近天都	tài yǐ jìn tiān dū	10
 台裔美国人	tái yì měi guó rén	10
 太一秘文石	tài yí mì wén shí	10
 太乙仙魔录	tài yǐ xiān mó lù	10
